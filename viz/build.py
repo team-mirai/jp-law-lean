@@ -288,7 +288,7 @@ def main():
 <h3>先の確定例のうち、各モデルが誤りと判定した割合</h3>
 {bar_rows(model_rows, 100, fmt=lambda v: f"{v}%")}
 <h3>判断が分かれた {sum(adj.values())} 件の裁定（Claude Opus と Claude Fable が同じ物差しで独立に判定）</h3>
-<p class="lede">分かれた理由の大半は、効力を終えた経過規定が古い条番号を引く場合に誤りと数えるかどうかだった。これを「古い規定に残った参照」として誤りと分けた。2 者の裁定が割れた {len(OVERRIDE)} 件は、同じ形の前例に揃えて決めた。</p>
+<p class="lede">分かれた理由の大半は、役目を終えた一回限りの規定が古い条番号を引く場合に誤りと数えるかどうかだった。これを「古い規定に残った参照」として誤りと分けた。2 者の裁定が割れた {len(OVERRIDE)} 件は、同じ形の前例に揃えて決めた。</p>
 {bar_rows(adj_rows, max(adj.values()))}
 <details><summary>表で見る</summary><table><tr><th>裁定</th><th>件数</th></tr>{"".join(f'<tr><td>{esc(l)}</td><td>{v}</td></tr>' for l, v, _ in adj_rows)}</table></details>
 </section>"""
@@ -298,9 +298,10 @@ def main():
     funnel = [
         ("抽出した参照", f"{cache['refs_total']:,}"),
         ("Lean で照合した参照", f"{cache['tree_refs']:,}"),
-        ("Lean で実在を証明（重複除去）", f"{L['positive_keys']:,}"),
-        ("木に無い参照（不存在の定理）", f"{len(li['negative']):,}"),
-        ("読解した候補", f"{judged}"),
+        ("Lean で実在を証明したキー", f"{L['positive_keys']:,}"),
+        ("不存在の定理", f"{len(li['negative']):,}"),
+        ("判定した候補", f"{judged}"),
+        ("母集団に残る候補", f"{judged - n_left}"),
         ("確定した誤り", f"{len(conf)}"),
     ]
 
@@ -359,19 +360,19 @@ td,th{{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}}
 <body class="viz-root"><main>
 <p class="lede">2026-12-08 時点・e-Gov 法令データ</p>
 <h1>日本の現行法令を Lean で形式化し、参照と字句の誤りを洗い出す</h1>
-<p class="lede">Lexifina が米国連邦法で行った手法を、日本の現行法令 8,999 件に当てた。条・項・号の木を Lean の値にし、参照の実在と不存在を定理として証明した。機械チェックの候補は Claude の読み手で判定し、誤りとしたものを 2 人目が読み直した。さらに Gemini・GPT・Claude Fable の 3 モデルのパネルで照合した。実装そのものも 4 つのモデルにレビューさせ、指摘された欠陥を直してから数え直している。</p>
+<p class="lede">Lexifina が米国連邦法で行った手法を、日本の現行法令 8,999 件に当てた。条・項・号の木を Lean の値にし、参照の実在と不存在を定理として証明した。機械チェックの候補は Claude の読み手で判定し、誤りとしたものを 2 人目が読み直した。さらに Gemini・GPT・Claude Fable の 3 モデルのパネルで照合した。実装は 2 回直した。1 回目は 4 つのモデルのレビューで指摘された欠陥を、2 回目は 3 つの Claude サブエージェントの監査で見つかった抽出と集計の欠陥を直した。どちらの後にも全体を数え直している。</p>
 
 <div class="hero">
 <div class="tile"><div class="tl">法令</div><div class="tv">8,999</div><div class="ts">憲法・法律・政令・府省令・規則（勅令・太政官布告を含む）</div></div>
 <div class="tile"><div class="tl">条（本則）</div><div class="tv">242,639</div><div class="ts">項 504,014 ／ 号 464,862</div></div>
-<div class="tile"><div class="tl">実在を証明した参照</div><div class="tv">{L['positive_keys']:,}</div><div class="ts">{L['positive_thms']:,} 定理（native_decide）。別の読み方でだけ解決する {L['alt_keys']:,} 件は別の定理</div></div>
+<div class="tile"><div class="tl">実在を証明したキー</div><div class="tv">{L['positive_keys']:,}</div><div class="ts">参照元の法令ごとに同じ参照先をまとめたもの。{L['positive_thms']:,} 定理（native_decide）。別の読み方でだけ解決する {L['alt_keys']:,} キーは別の定理</div></div>
 <div class="tile"><div class="tl">不存在の定理</div><div class="tv">{len(li['negative']):,}</div><div class="ts">decide +kernel。誤りの候補</div></div>
 <div class="tile"><div class="tl">確定した誤り</div><div class="tv">{len(conf)}</div><div class="ts">strong {sum(r['severity'] == 'strong' for r in conf)} ／ slip {sum(r['severity'] == 'slip' for r in conf)}。全体の推定 約 {est_real:,}</div></div>
-<div class="tile"><div class="tl">古い規定に残った参照</div><div class="tv">{len(stale)}</div><div class="ts">効力を終えた規定の古い条番号。誤りとは分けて数えた</div></div>
+<div class="tile"><div class="tl">古い規定に残った参照</div><div class="tv">{len(stale)}</div><div class="ts">役目を終えた一回限りの規定が引く古い条番号。誤りとは分けて数えた</div></div>
 </div>
 
 <section><h2>参照 {cache['refs_total'] / 10000:.0f} 万件から誤り {len(conf)} 件まで</h2>
-<p class="lede">Lean が証明するのは「抽出器が出した参照先が木にあるか」まで。木に無い参照の多くは抽出の誤りで、誤りかどうかは読解で決めた。読解した候補には、不存在の定理から取った参照の候補のほか、字句・法令名・相対参照のチェックの候補も含む。</p>
+<p class="lede">Lean が証明するのは「抽出器が出した参照先が木にあるか」まで。木に無い参照の多くは抽出の誤りで、誤りかどうかは判定で決めた。判定した候補には、不存在の定理から取った参照の候補のほか、字句・法令名・相対参照のチェックの候補も含む。うち {n_left} 件は 2 回目の修正で母集団から外れたので、確定した誤りは母集団に残る {judged - n_left} 件で数えた。</p>
 <div class="funnel">{"".join(f'<div class="step"><div class="tl">{esc(a)}</div><div class="tv">{esc(b)}</div></div>' for a, b in funnel)}</div>
 <h3>Lean の定理の形</h3>
 <pre>{esc(lean_ok)}
@@ -418,7 +419,7 @@ td,th{{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}}
 <div class="ex">{"".join(f'<div class="card"><span class="badge">古い規定</span><h4>{esc(t)}</h4><p>{esc(d)}</p></div>' for t, d in stale_examples)}</div>
 </section>
 
-<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定は、略称の修正で出た {n_manual} 件を人が読んだほかはすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を {est["LNIF"]["sampled"]} 件だけ標本判定した。判定した候補のうち {n_left} 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
+<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定は、略称の修正で出た {n_manual} 件を私が読んだほかはすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を {est["LNIF"]["sampled"]} 件だけ標本判定した。判定した候補のうち {n_left} 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
 </main>
 <div id="tip" role="tooltip"></div>
 <script>

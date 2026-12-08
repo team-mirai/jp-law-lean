@@ -53,20 +53,20 @@ td,th{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}
 <body class="viz-root"><main>
 <p class="lede">2026-12-08 時点・e-Gov 法令データ</p>
 <h1>日本の現行法令を Lean で形式化し、参照と字句の誤りを洗い出す</h1>
-<p class="lede">Lexifina が米国連邦法で行った手法を、日本の現行法令 8,999 件に当てた。条・項・号の木を Lean の値にし、参照の実在と不存在を定理として証明した。機械チェックの候補は Claude の読み手で判定し、誤りとしたものを 2 人目が読み直した。さらに Gemini・GPT・Claude Fable の 3 モデルのパネルで照合した。実装そのものも 4 つのモデルにレビューさせ、指摘された欠陥を直してから数え直している。</p>
+<p class="lede">Lexifina が米国連邦法で行った手法を、日本の現行法令 8,999 件に当てた。条・項・号の木を Lean の値にし、参照の実在と不存在を定理として証明した。機械チェックの候補は Claude の読み手で判定し、誤りとしたものを 2 人目が読み直した。さらに Gemini・GPT・Claude Fable の 3 モデルのパネルで照合した。実装は 2 回直した。1 回目は 4 つのモデルのレビューで指摘された欠陥を、2 回目は 3 つの Claude サブエージェントの監査で見つかった抽出と集計の欠陥を直した。どちらの後にも全体を数え直している。</p>
 
 <div class="hero">
 <div class="tile"><div class="tl">法令</div><div class="tv">8,999</div><div class="ts">憲法・法律・政令・府省令・規則（勅令・太政官布告を含む）</div></div>
 <div class="tile"><div class="tl">条（本則）</div><div class="tv">242,639</div><div class="ts">項 504,014 ／ 号 464,862</div></div>
-<div class="tile"><div class="tl">実在を証明した参照</div><div class="tv">556,355</div><div class="ts">8,347 定理（native_decide）。別の読み方でだけ解決する 1,312 件は別の定理</div></div>
+<div class="tile"><div class="tl">実在を証明したキー</div><div class="tv">556,355</div><div class="ts">参照元の法令ごとに同じ参照先をまとめたもの。8,347 定理（native_decide）。別の読み方でだけ解決する 1,312 キーは別の定理</div></div>
 <div class="tile"><div class="tl">不存在の定理</div><div class="tv">5,839</div><div class="ts">decide +kernel。誤りの候補</div></div>
 <div class="tile"><div class="tl">確定した誤り</div><div class="tv">119</div><div class="ts">strong 12 ／ slip 107。全体の推定 約 395</div></div>
-<div class="tile"><div class="tl">古い規定に残った参照</div><div class="tv">80</div><div class="ts">効力を終えた規定の古い条番号。誤りとは分けて数えた</div></div>
+<div class="tile"><div class="tl">古い規定に残った参照</div><div class="tv">80</div><div class="ts">役目を終えた一回限りの規定が引く古い条番号。誤りとは分けて数えた</div></div>
 </div>
 
 <section><h2>参照 136 万件から誤り 119 件まで</h2>
-<p class="lede">Lean が証明するのは「抽出器が出した参照先が木にあるか」まで。木に無い参照の多くは抽出の誤りで、誤りかどうかは読解で決めた。読解した候補には、不存在の定理から取った参照の候補のほか、字句・法令名・相対参照のチェックの候補も含む。</p>
-<div class="funnel"><div class="step"><div class="tl">抽出した参照</div><div class="tv">1,358,708</div></div><div class="step"><div class="tl">Lean で照合した参照</div><div class="tv">1,042,577</div></div><div class="step"><div class="tl">Lean で実在を証明（重複除去）</div><div class="tv">556,355</div></div><div class="step"><div class="tl">木に無い参照（不存在の定理）</div><div class="tv">5,839</div></div><div class="step"><div class="tl">読解した候補</div><div class="tv">789</div></div><div class="step"><div class="tl">確定した誤り</div><div class="tv">119</div></div></div>
+<p class="lede">Lean が証明するのは「抽出器が出した参照先が木にあるか」まで。木に無い参照の多くは抽出の誤りで、誤りかどうかは判定で決めた。判定した候補には、不存在の定理から取った参照の候補のほか、字句・法令名・相対参照のチェックの候補も含む。うち 89 件は 2 回目の修正で母集団から外れたので、確定した誤りは母集団に残る 700 件で数えた。</p>
+<div class="funnel"><div class="step"><div class="tl">抽出した参照</div><div class="tv">1,358,708</div></div><div class="step"><div class="tl">Lean で照合した参照</div><div class="tv">1,042,577</div></div><div class="step"><div class="tl">Lean で実在を証明したキー</div><div class="tv">556,355</div></div><div class="step"><div class="tl">不存在の定理</div><div class="tv">5,839</div></div><div class="step"><div class="tl">判定した候補</div><div class="tv">789</div></div><div class="step"><div class="tl">母集団に残る候補</div><div class="tv">700</div></div><div class="step"><div class="tl">確定した誤り</div><div class="tv">119</div></div></div>
 <h3>Lean の定理の形</h3>
 <pre>theorem refs_ok_340AC0000000034 :
   checkGroupsT [(T_340AC0000000034, &quot;…&quot;), …] = true := by native_decide
@@ -119,7 +119,7 @@ theorem fail_413M60000008104_470cf41e :
 <div class="row" data-tip="gemini-4-argon：先の確定 98 件中 88 件で誤りと判定。棄却標本 60 件中 3 件を誤りと判定"><span class="lab">gemini-4-argon</span><svg class="bar" width="430" height="20" role="img" aria-label="gemini-4-argon 90%"><path d="M0 4 H320 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="330" y="15" class="val">90%</text></svg></div>
 <div class="row" data-tip="gpt-6.2-astra：先の確定 98 件中 77 件で誤りと判定。棄却標本 60 件中 1 件を誤りと判定"><span class="lab">gpt-6.2-astra</span><svg class="bar" width="430" height="20" role="img" aria-label="gpt-6.2-astra 79%"><path d="M0 4 H280 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="290" y="15" class="val">79%</text></svg></div>
 <h3>判断が分かれた 59 件の裁定（Claude Opus と Claude Fable が同じ物差しで独立に判定）</h3>
-<p class="lede">分かれた理由の大半は、効力を終えた経過規定が古い条番号を引く場合に誤りと数えるかどうかだった。これを「古い規定に残った参照」として誤りと分けた。2 者の裁定が割れた 2 件は、同じ形の前例に揃えて決めた。</p>
+<p class="lede">分かれた理由の大半は、役目を終えた一回限りの規定が古い条番号を引く場合に誤りと数えるかどうかだった。これを「古い規定に残った参照」として誤りと分けた。2 者の裁定が割れた 2 件は、同じ形の前例に揃えて決めた。</p>
 <div class="row" data-tip="古い規定に残った参照：49 件"><span class="lab">古い規定に残った参照</span><svg class="bar" width="430" height="20" role="img" aria-label="古い規定に残った参照 49"><path d="M0 4 H356 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="366" y="15" class="val">49</text></svg></div>
 <div class="row" data-tip="誤り：5 件"><span class="lab">誤り</span><svg class="bar" width="430" height="20" role="img" aria-label="誤り 5"><path d="M0 4 H33 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="43" y="15" class="val">5</text></svg></div>
 <div class="row" data-tip="起草慣行上正しい：3 件"><span class="lab">起草慣行上正しい</span><svg class="bar" width="430" height="20" role="img" aria-label="起草慣行上正しい 3"><path d="M0 4 H18 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="28" y="15" class="val">3</text></svg></div>
@@ -164,7 +164,7 @@ theorem fail_413M60000008104_470cf41e :
 <div class="ex"><div class="card"><span class="badge">古い規定</span><h4>阪神・淡路大震災の国税特例法・施行令・施行規則</h4><p>租税特別措置法の連結納税の条（第68条の41 など）を引いたまま。連結納税は令和2年改正で廃止された。割増償却の適用期間（平成7〜12年の取得分）も終わっており、実際には働かない。</p></div><div class="card"><span class="badge">古い規定</span><h4>企業再建整備法施行令 第27条第3項</h4><p>平成17年に削除された商法 第125条を準用したまま。戦後の企業整備のための一回限りの手続。</p></div><div class="card"><span class="badge">古い規定</span><h4>独立行政法人造幣局法・国立印刷局法の整備政令</h4><p>改題され条を置かなくなった昭和25年政令の「第一条」を準用したまま。両法人が成立した平成15年より前の退職者に関わる納付の経過措置。</p></div></div>
 </section>
 
-<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定は、略称の修正で出た 5 件を人が読んだほかはすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を 25 件だけ標本判定した。判定した候補のうち 89 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
+<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定は、略称の修正で出た 5 件を私が読んだほかはすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を 25 件だけ標本判定した。判定した候補のうち 89 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
 </main>
 <div id="tip" role="tooltip"></div>
 <script>

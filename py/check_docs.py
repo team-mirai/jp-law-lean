@@ -30,17 +30,24 @@ def J(p):
     return json.loads((D / p).read_text())
 
 
+def git(*args):
+    p = subprocess.run(["git", "-C", str(R), *args], capture_output=True, text=True)
+    if p.returncode:
+        sys.exit(f"git {' '.join(args)} failed. py/check_docs.py needs the git history up to commit {BASE}.\n{p.stderr}")
+    return p.stdout
+
+
 def at_base(p):
-    out = subprocess.run(["git", "-C", str(R), "show", f"{BASE}:data/{p}"], capture_output=True, text=True, check=True)
-    return json.loads(out.stdout)
+    return json.loads(git("show", f"{BASE}:data/{p}"))
 
 
 def fmt(n):
     return f"{n:,}"
 
 
-def need(doc, anchor, *texts):
-    ln = next((i for i, l in enumerate(DOCS[doc]) if anchor in l), None)
+def need(doc, anchor, *texts, after=None):
+    start = 0 if after is None else next(i for i, l in enumerate(DOCS[doc]) if after in l)
+    ln = next((i for i, l in enumerate(DOCS[doc]) if i >= start and anchor in l), None)
     if ln is None:
         results.append(("NOTFOUND", doc, anchor, ""))
         return
@@ -171,7 +178,7 @@ def main():
     for doc in ("README.md", "REPORT.md"):
         need(doc, "8,999", fmt(len(current)), date)
     need("README.md", "- 結果:", f"誤りは {len(fin)} 件", f"重い誤り {sev['strong']} 件、軽い書き誤り {sev['slip']} 件", f"別に {len(stl)} 件")
-    size = sum((R / p).stat().st_size for p in subprocess.run(["git", "-C", str(R), "ls-files", "data"], capture_output=True, text=True, check=True).stdout.split())
+    size = sum((R / p).stat().st_size for p in git("ls-files", "data").split())
     need("README.md", "判定の結果と中間データ", f"約 {size / 1e6:.0f}MB")
     ver = J("verified.json")
     gone = [r for r in ver if r["id"] in F.GONE]
@@ -188,7 +195,13 @@ def main():
     need("README.md", "`in_pool`", f"{len(left)} 件")
     need("README.md", "`newly_bad.json`", f"{len(J('newly_bad.json'))} 件")
     need("README.md", "`empty_before.json`", f"{fmt(len(J('fixcheck/empty_before.json')))} 法令")
-    need("README.md", "`pools_before_round3.json`", f"{fmt(len(J('fixcheck/pools_before_round3.json')))} 件")
+    pb3 = J("fixcheck/pools_before_round3.json")
+    same("pools_before_round3.json keys are distinct", len({tuple(k) for k in pb3}), len(pb3))
+    pb3_cls = sorted({k[0] for k in pb3})
+    same("pools_before_round3.json classes", pb3_cls, sorted(set(E) - {"LNIF", "STRUCT"}))
+    need("README.md", "`pools_before_round3.json`", f"{len(pb3_cls)} クラスで {fmt(len(pb3))} 個")
+    pb3_n = C(k[0] for k in pb3)
+    same("pools_before_round3.json counts differ from the base populations", any(pb3_n[c] != b_fs["estimates"][c]["population"] for c in pb3_cls), True)
     need("README.md", "`seamA_newly_bad.json`", f"{len(J('fixcheck/seamA_newly_bad.json'))} 件", f"{len(J('fixcheck/seamA_no_longer_bad.json'))} 件")
     need("README.md", "`future_ok.json`", f"{len(J('future_ok.json'))} 件")
     need("README.md", "`mis_titles.json`", f"{len(J('mis_titles.json'))} 件")
@@ -203,10 +216,12 @@ def main():
 
     need("REPORT.md", "| 法令数 |", f"| {fmt(len(current))} |")
     need("REPORT.md", "| 抽出した参照", fmt(vc["refs_total"]))
-    need("REPORT.md", "| 参照の定理（Lean）", f"実在の証明 {fmt(pos_keys)} 参照を {fmt(pos_thms)} 定理", f"{fmt(alt_keys)} 参照は {alt_thms} の別定理",
-         f"証明 {fmt(neg)} 定理", f"先行条項なしの証明 {noante} 定理")
-    need("REPORT.md", "| 確定した誤り |", f"字句の誤り {len(fin)} 件", f"候補 {len(rs)} 件を判定", f"残る {len(pool)} 件", f"点推定は約 {tot_est} 件",
-         f"古い参照が {len(stl)} 件（推定約 {tot_stale} 件）")
+    need("REPORT.md", "| 参照の定理（Lean）", f"{fmt(pos_keys)} キーを {fmt(pos_thms)} 定理に束ねた")
+    need("REPORT.md", "| 別の読み方だけの証明 | ― |", f"| {fmt(alt_keys)} キーを {alt_thms} 定理に束ねた |")
+    need("REPORT.md", "| 不存在・削除済みの定理 | ― |", f"| {fmt(neg)}（注4） |")
+    need("REPORT.md", "| 先行条項なしの定理 | ― |", f"| {noante} |")
+    need("REPORT.md", "| 確定した誤り |", f"字句の誤り {len(fin)} 件", f"候補 {len(rs)} 件を判定", f"残る {len(pool)} 件", f"点推定は約 {tot_est} 件")
+    need("REPORT.md", "| 古い規定に残った参照 | ― |", f"| {len(stl)} 件", f"推定は約 {tot_stale} 件")
     need("REPORT.md", "- 注2:", f"約 {unchecked / 1e4:.1f} 万件")
     need("REPORT.md", "法令名を特定できない前置きが付いた参照（", fmt(st["law_unresolved"]))
     need("REPORT.md", "参照先の法令が現行データに無いもの（", fmt(st["law_not_in_force_dataset"]))
@@ -267,15 +282,16 @@ def main():
         ("| 別の読み方で解決した参照 |", [bs["status"]["ok_alt"], b_vc["status"]["ok_alt"], st["ok_alt"]]),
         ("| 不存在・削除済みの定理 |", [len(bli["negative"]), len(b_li["negative"]), neg]),
     ]
+    ba = "### 修正の前後"
     for anchor, vals in rows3:
-        need("REPORT.md", anchor, "| " + " | ".join(fmt(v) for v in vals) + " |")
+        need("REPORT.md", anchor, "| " + " | ".join(fmt(v) for v in vals) + " |", after=ba)
     same("before_status has no law_unresolved", "law_unresolved" in bs["status"], False)
-    need("REPORT.md", "| 法令名を特定できない参照 |", f"| 記録なし | {fmt(b_vc['status']['law_unresolved'])} | {fmt(st['law_unresolved'])} |")
+    need("REPORT.md", "| 法令名を特定できない参照 |", f"| 記録なし | {fmt(b_vc['status']['law_unresolved'])} | {fmt(st['law_unresolved'])} |", after=ba)
     need("REPORT.md", "| 実在の証明（主たる読み方） |", f"| {fmt(sum(bli['positive'].values()))} キー（別読みだけのキー 1,422 を含む）",
-         f"| {fmt(sum(b_li['positive'].values()))} キー・{fmt(len(b_li['positive']))} 定理 | {fmt(pos_keys)} キー・{fmt(pos_thms)} 定理 |")
+         f"| {fmt(sum(b_li['positive'].values()))} キー・{fmt(len(b_li['positive']))} 定理 | {fmt(pos_keys)} キー・{fmt(pos_thms)} 定理 |", after=ba)
     same("before_lean_index has no positive_alt", "positive_alt" in bli, False)
-    need("REPORT.md", "| 別の読み方だけの証明 |", f"| 区別なし | {fmt(sum(b_li['positive_alt'].values()))} キー・{len(b_li['positive_alt'])} 定理 | {fmt(alt_keys)} キー・{alt_thms} 定理 |")
-    need("REPORT.md", "| 先行条項なしの定理 |", f"| {len(bli['noante'])} | {len(b_li['noante'])}（ほかに記録のみ {len(b_li['noante_unproven'])} 件） | {noante}（ほかに記録のみ {nounp} 件） |")
+    need("REPORT.md", "| 別の読み方だけの証明 |", f"| 区別なし | {fmt(sum(b_li['positive_alt'].values()))} キー・{len(b_li['positive_alt'])} 定理 | {fmt(alt_keys)} キー・{alt_thms} 定理 |", after=ba)
+    need("REPORT.md", "| 先行条項なしの定理 |", f"| {len(bli['noante'])} | {len(b_li['noante'])}（ほかに記録のみ {len(b_li['noante_unproven'])} 件） | {noante}（ほかに記録のみ {nounp} 件） |", after=ba)
     old_t, new_t = {n["thm"] for n in b_li["negative"]}, {n["thm"] for n in li["negative"]}
     need("REPORT.md", "不存在・削除済みの定理は", f"{len(new_t - old_t)} 個増え、{len(old_t - new_t)} 個減った")
     c3 = C(r["cls"] for r in n3)
@@ -310,10 +326,17 @@ def main():
 
     dis = {d["id"]: d for d in J("adjudicate/disputed.json")}
     same("adjudicate/disputed.json covers the round 1-2 splits", sorted(dis), sorted(r["id"] for r in adj12))
-    top = lambda d: C(x.get("verdict") for x in d.values() if x).most_common(1)[0][0]
-    c2p = [r for r in adj12 if r["claude"] and top(dis[r["id"]]["panel"]) == "not_error_convention"]
-    p2c = [r for r in adj12 if not r["claude"] and any(v and v.get("verdict") == "not_error_convention" for v in dis[r["id"]]["claude_readers"].values())]
-    need("REPORT.md", "向きは対象によって逆だった", f"割れが {sum(rnd[r['id']] == 'sample' for r in c2p)} 件", f"合わせて {len(c2p)} 件対 {len(p2c)} 件")
+    pv = lambda r: C(v["verdict"] for v in dis[r["id"]]["panel"].values())
+    conv_reader = lambda r: any(v and v.get("verdict") == "not_error_convention" for v in dis[r["id"]]["claude_readers"].values())
+    s12 = [r for r in adj12 if rnd[r["id"]] == "sample"]
+    n12 = [r for r in adj12 if rnd[r["id"]] == "n1"]
+    c2p = [r for r in s12 if r["claude"] and pv(r)["not_error_convention"] * 2 > r["panel_n"]]
+    tie = [r for r in s12 if r["claude"] and max(pv(r).values()) == 1]
+    p2c = [r for r in n12 if not r["claude"] and maj(r) and conv_reader(r)]
+    same("tied sample split has one vote each for error, convention and unclear", [sorted(pv(r)) for r in tie], [["not_error_convention", "real_error", "unclear"]])
+    same("round-1 splits go the other way only", [r["id"] for r in n12 if r["claude"] and pv(r)["not_error_convention"] * 2 > r["panel_n"]], [])
+    need("REPORT.md", "割れる向きは対象によって逆だった", f"判定が割れた {len(adj12)} 件", f"標本の割れ {len(s12)} 件のうち {len(c2p)} 件", f"ほかに {len(tie)} 件",
+         f"候補の割れ {len(n12)} 件のうち {len(p2c)} 件")
     v3, cost3 = votes("crossjudge_new3")
     c_only = [r for r in adj3 if r["claude"] and not maj(r)]
     same("round-3 Claude-only splits are all stale by Claude", {r["r2"]["verdict"] for r in c_only}, {"stale_in_spent_provision"})
@@ -483,6 +506,9 @@ def main():
     same("令和2年法律第8号 broke only 阪神 and 水俣病 rows", sum(("阪神" in o["src_title"]) + ("水俣病" in o["src_title"]) for o in r2l8), len(r2l8))
     need("REPORT.md", "所得税法等の一部を改正する法律（", f"国税特例 {sum('阪神' in o['src_title'] for o in r2l8)} 件", f"施行令 {sum('水俣病' in o['src_title'] for o in r2l8)} 件")
     ww = C(o["src_title"] for o in orig if o["origin"] == "wrong_when_written")
+    rep = DOCS["REPORT.md"]
+    ww_sec = "\n".join(rep[rep.index("書かれた時点で誤っていたもの"):rep.index("履歴の始まりより前から壊れていたもの")])
+    same("REPORT names every wrong_when_written law by its current title", sorted(t for t in ww if t not in ww_sec), [])
     wb = {o["id"]: o for o in orig}
     need("REPORT.md", "- 児童福祉法施行令 第44条の12（", f"（{ww['児童福祉法施行令']} 件）", f"{wb['N0001']['written_by']['num']}（{wb['N0001']['written_by']['date']} 施行）")
     same("国際物流・金融サービス rows were written and broken by the same amendment", [wb[i]["written_by"] == wb[i]["broken_by"] for i in ("N0029", "N0036")], [True, True])
@@ -516,7 +542,7 @@ def main():
     need("REPORT.md", "構造の欠番", f"{sum(f.startswith('struct_') for f in finds)} 件", f"精度 {100 * E['STRUCT']['final']['k'] // max(1, sum(r['cls'] == 'STRUCT' for r in pool))}%")
 
     need("REPORT.md", "確定 119 件を含め", f"確定 {len(fin)} 件")
-    need("REPORT.md", "効力を終えた規定に残った参照を誤りに含めると", f"確定は {len(fin) + len(stl)} 件", f"約 {fmt(tot_est + tot_stale)} 件")
+    need("REPORT.md", "古い規定に残った参照を誤りに含めると", f"確定は {len(fin) + len(stl)} 件", f"約 {fmt(tot_est + tot_stale)} 件")
     need("REPORT.md", "裁定が割れた", f"{len(F.OVERRIDE)} 件", f"略称の修正で出た {sum(r['basis'] == 'manual' for r in rs)} 件を私が読んだ")
     same("manual rows are the abbreviation-fix candidates", sorted(r["id"] for r in rs if r["basis"] == "manual"), sorted(ids["newcands2.json"]))
     need("REPORT.md", "法令番号の妥当性だけ", f"{E['LNIF']['sampled']} 件")
@@ -524,14 +550,16 @@ def main():
     html = "\n".join(DOCS["viz/index.html"])
     conf_n = sum(r["panel_judged"] for r in rs if r["set"] == "new")
     need("viz/index.html", '<div class="tl">法令</div>', f'<div class="tv">{fmt(len(current))}</div>')
-    need("viz/index.html", "実在を証明した参照", f'<div class="tv">{fmt(pos_keys)}</div>', f"{fmt(pos_thms)} 定理", f"{fmt(alt_keys)} 件")
+    need("viz/index.html", "実在を証明したキー", f'<div class="tv">{fmt(pos_keys)}</div>', f"{fmt(pos_thms)} 定理", f"{fmt(alt_keys)} キー")
     need("viz/index.html", "不存在の定理</div>", f'<div class="tv">{fmt(neg)}</div>')
     need("viz/index.html", "確定した誤り</div><div", f'<div class="tv">{len(fin)}</div>', f"strong {sev['strong']} ／ slip {sev['slip']}", f"推定 約 {fmt(tot_est)}")
     need("viz/index.html", "古い規定に残った参照</div><div", f'<div class="tv">{len(stl)}</div>')
     need("viz/index.html", "<section><h2>参照", f"参照 {vc['refs_total'] / 10000:.0f} 万件から誤り {len(fin)} 件まで")
-    for lab, val in (("抽出した参照", fmt(vc["refs_total"])), ("Lean で照合した参照", fmt(vc["tree_refs"])), ("Lean で実在を証明", fmt(pos_keys)),
-                     ("木に無い参照", fmt(neg)), ("読解した候補", str(len(rs))), ("確定した誤り", str(len(fin)))):
-        same(f"viz funnel {lab}", re.search(rf'<div class="tl">{re.escape(lab)}[^<]*</div><div class="tv">([^<]+)</div>', html).group(1) if re.search(rf'<div class="tl">{re.escape(lab)}[^<]*</div><div class="tv">([^<]+)</div>', html) else None, val)
+    funnel = next((l for l in DOCS["viz/index.html"] if l.startswith('<div class="funnel">')), "")
+    same("viz funnel", re.findall(r'<div class="tl">([^<]*)</div><div class="tv">([^<]+)</div>', funnel),
+         [("抽出した参照", fmt(vc["refs_total"])), ("Lean で照合した参照", fmt(vc["tree_refs"])), ("Lean で実在を証明したキー", fmt(pos_keys)),
+          ("不存在の定理", fmt(neg)), ("判定した候補", str(len(rs))), ("母集団に残る候補", str(len(pool))), ("確定した誤り", str(len(fin)))])
+    need("viz/index.html", "誤りかどうかは判定で決めた", f"うち {len(left)} 件は 2 回目の修正で母集団から外れた", f"母集団に残る {len(pool)} 件で数えた")
     for cls in E:
         n = sum(r["cls"] == cls for r in pool)
         same(f"viz precision tip {cls}", f"判定 {n} 件中 {E[cls]['final']['k']} 件が誤り" in html, True)
@@ -541,7 +569,7 @@ def main():
          f"{sum(o['origin'] == 'broke_later' for o in orig)} 件は", f"{sum(o['origin'] == 'wrong_when_written' for o in orig)} 件は書かれた", f"{sum(o['origin'] == 'before_history' for o in orig)} 件は履歴")
     need("viz/index.html", "判定した他法令の参照切れ", f"参照切れ {len(ext)} 件のうち誤りは {sum(r['final'] for r in ext)} 件", f"参照は {sum(r['stale'] for r in ext)} 件")
     need("viz/index.html", "（各 40 回）", f"各 {next(iter(pa.values()))['trials']} 回")
-    need("viz/index.html", 'class="foot"', f"{len(left)} 件", f"{E['LNIF']['sampled']} 件")
+    need("viz/index.html", 'class="foot"', f"{len(left)} 件", f"{E['LNIF']['sampled']} 件", f"略称の修正で出た {sum(r['basis'] == 'manual' for r in rs)} 件を私が読んだ")
     need("viz/index.html", "<p class=\"lede\">2026-12-08", date)
     for name in re.findall(r"theorem (\S+) :", html):
         same(f"viz theorem {name} exists", name in thm_names, True)
