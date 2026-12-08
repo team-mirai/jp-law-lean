@@ -293,7 +293,7 @@ def law_abbrevs(alltext, own_title, own_id, titles, lawnums):
         ln = lawnum_from_text(m.group(1))
         if ln:
             ab.setdefault(m.group(2), lawnums.get(ln, "LN:" + ln))
-    for m in re.finditer(r"([^、。「」（）]{2,60}?)（以下(?:単に)?「([^」]{1,40})」という。?）", alltext):
+    for m in re.finditer(r"([^、。「」（）]{2,}?)（以下(?:単に)?「([^」]{1,40})」という。?）", alltext):
         name = m.group(1)
         for L in range(min(len(name), longest), 1, -1):
             if name[-L:] in titles:
