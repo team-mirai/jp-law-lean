@@ -6,7 +6,7 @@ BAD = {"missing_article", "missing_paragraph", "missing_item", "deleted_article"
 future = json.load(open(ROOT / "data" / "future_ok.json"))
 titles, ext, status, kinds = {}, collections.Counter(), collections.Counter(), collections.Counter()
 tot = tree_refs = 0
-files = glob.glob(str(ROOT / "data" / "extracted" / "*.json"))
+files = sorted(glob.glob(str(ROOT / "data" / "extracted" / "*.json")))
 if not files:
     raise SystemExit("data/extracted/ が空です。先に python3 py/extract.py を実行してください")
 for f in files:
