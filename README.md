@@ -30,3 +30,7 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 
 Claude による読み取り判定と裁定はエージェントのワークフローで行ったため、スクリプトとしては含まれていません。
 その結果は `data/` 以下の JSON として集計に使っています。
+
+## ライセンス
+
+[GNU Affero General Public License v3.0](LICENSE)
