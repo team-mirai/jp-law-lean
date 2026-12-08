@@ -239,17 +239,20 @@ def main():
                 body.append(f"/-- {laws[lid]['title']}: {nalt} references resolve only under an alternative reading -/")
                 body.append(f"theorem alt_ok_{lid} : checkGroupsT [{', '.join(pairs)}] = true := by native_decide")
             names = set()
+            neg = {}
             for (_, law, which, r) in fails_by_src.get(lid, []):
                 if law not in laws:
                     continue
                 thm = f"fail_{lid}_{h8(law, which, r['target'], r['status'])}"
-                if thm in names:
+                if thm in neg:
+                    if r["loc"] not in neg[thm]["locs"]:
+                        neg[thm]["locs"].append(r["loc"])
                     continue
-                names.add(thm)
                 deps.add(data_mod[law])
-                index["negative"].append({"thm": thm, "module": mname, "src": lid, "tgt": law, "which": which,
-                                          "target": r["target"], "status": r["status"], "raw": r["raw"], "ctx": r["ctx"],
-                                          "loc": r["loc"], "kind": r["kind"]})
+                neg[thm] = {"thm": thm, "module": mname, "src": lid, "tgt": law, "which": which,
+                            "target": r["target"], "status": r["status"], "raw": r["raw"], "ctx": r["ctx"],
+                            "loc": r["loc"], "locs": [r["loc"]], "kind": r["kind"]}
+                index["negative"].append(neg[thm])
                 body.append(f"/-- {laws[lid]['title']} {r['loc']['art']}条{r['loc']['para']}項: 「{r['raw']}」 → {laws[law]['title']} -/")
                 body.append(f"theorem {thm} : resolve {tname(law, which)} {key_term(r['target'])} = .{BAD[r['status']]} := by decide +kernel")
             for r in noante_by_src.get(lid, []):
