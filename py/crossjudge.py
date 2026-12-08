@@ -9,8 +9,9 @@ ROOT = Path(__file__).resolve().parent.parent
 from finalize import GONE
 from openrouter import load_key, chat
 
-NEW = "--new" in sys.argv
-OUT = ROOT / "data" / ("crossjudge_new" if NEW else "crossjudge")
+ROUND3 = "--new3" in sys.argv
+NEW = "--new" in sys.argv or ROUND3
+OUT = ROOT / "data" / ("crossjudge_new3" if ROUND3 else "crossjudge_new" if NEW else "crossjudge")
 MODELS = ["google/gemini-4-argon", "openai/gpt-6.2-astra", "anthropic/claude-fable-5.2"]
 BATCH = 8
 WINDOW = 5000
@@ -112,7 +113,7 @@ def run_batch(key, model, name, items):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     if NEW:
-        items = [dict(c, group="new") for c in json.load(open(ROOT / "data" / "newcands.json"))]
+        items = [dict(c, group="new") for c in json.load(open(ROOT / "data" / ("newcands3.json" if ROUND3 else "newcands.json")))]
     else:
         pos, neg = sample()
         items = [dict(c, group="confirmed") for c in pos] + [dict(c, group="rejected") for c in neg]

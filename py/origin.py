@@ -123,10 +123,9 @@ def lookup_key(c):
 
 
 def main():
-    if len(sys.argv) < 2:
-        sys.exit("usage: origin.py CONFIRMED_JSON [OUT_JSON]")
     CACHE.mkdir(parents=True, exist_ok=True)
-    confirmed = json.loads(Path(sys.argv[1]).read_text())
+    confirmed = [r for r in json.loads((ROOT / "data" / "final.json").read_text())
+                 if (r["final"] or r["stale"]) and r["cls"] in ("R-INT", "R-EXT")]
     out = []
     for c in confirmed:
         tk, tl = lookup_key(c)
@@ -141,7 +140,7 @@ def main():
         r.update({"id": c["id"], "src_title": c["src_title"], "raw": c["raw"], "tgt_title": c.get("tgt_title")})
         print(json.dumps(r, ensure_ascii=False), flush=True)
         out.append(r)
-    (Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "data" / "origins.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    (Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "origins.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

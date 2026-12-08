@@ -191,7 +191,7 @@ def main():
     fs = load("final_summary.json")
     est = fs["estimates"]
     cat = {r["id"]: r["category"] for r in final}
-    origins = [o for o in load("origins.json", []) + load("origins_new.json", []) if cat.get(o["id"]) in ("real_error", "stale_in_spent_provision")]
+    origins = [o for o in load("origins.json", []) if cat.get(o["id"]) in ("real_error", "stale_in_spent_provision")]
     mut = load("mutation_results.json", {}).get("per_kind", {})
     li = load("lean_index.json")
     cache = load("viz_cache.json")

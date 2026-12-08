@@ -1,52 +1,52 @@
 {
- "refs_total": 1358618,
- "tree_refs": 1043274,
+ "refs_total": 1358708,
+ "tree_refs": 1042577,
  "lean": {
-  "positive_keys": 556383,
-  "positive_thms": 8321,
-  "alt_keys": 2155,
-  "alt_thms": 642,
-  "negative": 6543,
+  "positive_keys": 556355,
+  "positive_thms": 8347,
+  "alt_keys": 1312,
+  "alt_thms": 470,
+  "negative": 5839,
   "noante": 17,
   "noante_unproven": 7
  },
  "status": {
-  "ok": 1263974,
-  "law_unresolved": 52859,
-  "missing_paragraph": 1371,
-  "missing_article": 3888,
-  "deleted_article": 1200,
-  "ok_alt": 2972,
+  "ok": 1264299,
+  "law_unresolved": 53063,
+  "missing_paragraph": 1265,
+  "missing_article": 3379,
+  "deleted_article": 1152,
+  "ok_alt": 2856,
   "pending_appdx": 9875,
-  "missing_item": 2029,
-  "law_not_in_force_dataset": 16452,
-  "suppl_extract_skip": 3913,
+  "missing_item": 1871,
+  "law_not_in_force_dataset": 16482,
+  "suppl_extract_skip": 4386,
   "no_antecedent": 30,
-  "deleted_item": 16,
-  "ok_ambiguous": 39
+  "deleted_item": 17,
+  "ok_ambiguous": 33
  },
  "kinds": {
   "relative": 227786,
-  "internal": 510907,
-  "external": 540591,
-  "unknown_external": 52859,
-  "suppl_to_main": 11276,
+  "internal": 510816,
+  "external": 540474,
+  "unknown_external": 53063,
+  "suppl_to_main": 11291,
   "appdx": 9875,
-  "suppl_local": 4459,
-  "suppl_internal": 865
+  "suppl_local": 4539,
+  "suppl_internal": 864
  },
  "hotspots": [
   {
-   "law": "租税特別措置法",
-   "n": 443
+   "law": "道路運送法",
+   "n": 391
   },
   {
-   "law": "道路運送法",
-   "n": 390
+   "law": "租税特別措置法",
+   "n": 364
   },
   {
    "law": "地方自治法",
-   "n": 377
+   "n": 344
   },
   {
    "law": "商法",
@@ -66,11 +66,7 @@
   },
   {
    "law": "法人税法",
-   "n": 132
-  },
-  {
-   "law": "行政手続における特定の個人を識別するための番号の利用等に関する法律施行令",
-   "n": 111
+   "n": 130
   },
   {
    "law": "会社法の施行に伴う関係法律の整備等に関する法律",
@@ -83,6 +79,10 @@
   {
    "law": "地方公務員等共済組合法",
    "n": 80
+  },
+  {
+   "law": "地方税法",
+   "n": 75
   }
  ]
 }
