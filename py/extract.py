@@ -199,11 +199,11 @@ STRUCT_RE = re.compile(r"(?:同(?:編|章|節|款|目))?(?:第" + K + r"(?:編|�
 APPDX_RE = re.compile(r"別表(?:第(" + K + r")(?:の(" + K + r"))?)?")
 CONNECTOR_RE = re.compile(r"^(?:及び|又は|並びに|若しくは|並ニ|又ハ|若ハ|若クハ|及ビ|及|並|又|ヨリ|迄|ニ|、|・|から|まで|ないし|乃至|，|ただし書|本文|前段|後段|中段|各号列記以外の部分|各号|柱書|[イロハニホヘトチリヌルヲワカヨタレソツネナラムウヰノオクヤマケフコエテアサキユメミシヱヒモセス])*$")
 LAWISH_END = ("法", "令", "規則", "法律", "条約", "協定", "規程", "条例", "憲章", "議定書", "細則", "勅令", "布告", "基準", "要綱", "定款", "規約", "協約", "指針", "要領", "告示", "訓令", "通達", "規格", "準則", "約款", "宣言", "決議")
-TABLE_PREFIX = re.compile(r"(の項|欄|同表の|表の|の項の|の部)$")
+TABLE_PREFIX = re.compile(r"(の項|欄|欄の|同表の|表の|の項の|の部)$")
 LAWNUM_TAIL = re.compile(r"(明治|大正|昭和|平成|令和)(元|" + K + r")年" + LAWKIND + r"第" + K + r"号$")
 BARE_LAWNUM_TAIL = re.compile(r"(法律|政令|勅令|省令|府令|規則|告示|太政官布告)第" + K + r"号$")
 JUNYO_RE = re.compile(r"^(?:の規定)?(?:において|により|によって)(?:読み替えて|読替えて)?(?:準用|適用)(?:する|される)$")
-APPX_PREFIX = re.compile(r"(別表|様式|別記|別紙|備考|付表|附表|別図|書式|別添|別冊|表|図)(第?" + K + r"(?:[のノ]" + K + r")*)?(?:の" + K + r")?$")
+APPX_PREFIX = re.compile(r"(別表|様式|別記|別紙|備考|付表|附表|附録|付録|別図|書式|別添|別冊|表|図)(第?" + K + r"(?:[のノ]" + K + r")*)?(?:の" + K + r")?の?$")
 EXT_NUMBERED = re.compile(r"(規則|告示|訓令|通達|規程|指令)[〇一二三四五六七八九十百千]+[―－\-][〇一二三四五六七八九十百千―－\-]+$")
 STALE_ANY = re.compile(r"(改正前|廃止前|失効前|削除前|改正する前|廃止される前)")
 SCOPE_NOTE = re.compile(r"(?:(?:及び|又は|並びに|、|から|まで|ただし書|本文|前段|後段|各号列記以外の部分|[イロハニホヘトチリヌルヲワカヨタレソツネナラム]|（[０-９0-9一二三四五六七八九十]+）|第" + K + r"(?:条|項|号)(?:[のノ]" + K + r")*)*)(?:において|に限り|を除き)(?:単に)?(?:「|〓|同じ)")
@@ -458,6 +458,7 @@ def relative_base(u, rel, reln, relu):
 
 TERM_OK_AFTER = set("及又並若中本前後各柱列括第乃至迄等以但")
 LAWNUM_PART = re.compile(r"(年|法律|政令|勅令|省令|府令|規則|告示|条約|布告|太政官達|令|訓令|号外|号)$")
+NOT_REF_PRE = re.compile(r"台風$|第[0-9０-９]+(?:条|項)(?:[のノ][0-9０-９]+)*$")
 MISSING_DAI = re.compile(r"(?<![第〇一二三四五六七八九十百千])" + K + r"条(?:[のノ]" + K + r")*$")
 
 
@@ -533,6 +534,9 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
             continue
         if g["item"] and not (g["rel"] or g["art"] or g["para"]) and LAWNUM_PART.search(text[max(0, s - 12):s]):
             last_by_gid[gid[s]] = {"end": cm.end(), "full": None, "ctx": ("lawnum", None), "suppl": False, "xart": False, "main": False}
+            continue
+        if not (g["rel"] or g["art"]) and NOT_REF_PRE.search(text[max(0, s - 12):s]):
+            last_by_gid[gid[s]] = {"end": cm.end(), "full": None, "ctx": ("not_ref", None), "suppl": False, "xart": False, "main": False}
             continue
         if text.startswith("の項", cm.end()):
             last_by_gid[gid[s]] = {"end": cm.end(), "full": None, "ctx": ("appendix", None), "suppl": False, "xart": False, "main": False}
