@@ -8,7 +8,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "py"))
-import candidates as C
 
 GONE = {"C0012", "C0144", "C0146", "C0151", "C0157", "C0184", "C0200", "C0203"}
 OVERRIDE = {"N0125": {"verdict": "stale_in_spent_provision", "severity": "slip",
@@ -19,7 +18,8 @@ TARGET_DESC = re.compile(r"第(\d+)条((?:の\d+)*)(?:第(\d+)項)?(?:第(\d+)�
 
 
 def lean_thms():
-    status_of = {v: k for k, v in C.STJP.items()}
+    from candidates import STJP
+    status_of = {v: k for k, v in STJP.items()}
     li = json.loads((D / "lean_index.json").read_text())
     fail = {(n["src"], n["tgt"], n["which"], n["target"], n["status"]): n["thm"] for n in li["negative"]}
     noante = {(n["src"], json.dumps(n["loc"], sort_keys=True), n["rel"]): n["thm"] for n in li["noante"]}
@@ -86,7 +86,8 @@ def wilson(k, n, z=1.96):
 
 
 def estimates(rs):
-    pools = {k: len(v) for k, v in C.build_pools(C.load_laws()).items()}
+    from candidates import build_pools, load_laws
+    pools = {k: len(v) for k, v in build_pools(load_laws()).items()}
     out = {}
     for cls, pop in pools.items():
         samp = [r for r in rs if r["set"] == "sample" and r["cls"] == cls]
