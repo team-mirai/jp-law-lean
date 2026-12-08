@@ -229,12 +229,12 @@ theorem refs_ok_409M50000400052 : checkGroupsT [(T_339AC0000000170, "38|1|"), (T
 theorem refs_ok_409M50000400053 : checkGroupsT [(T_409M50000400052, "19|11|;19|13|")] = true := by native_decide
 /-- 航空法の一部を改正する法律の施行に伴う経過措置を定める省令: 11 distinct references resolve -/
 theorem refs_ok_409M50000800025 : checkGroupsT [(T_327AC0000000231, "10|4|2;10|4|3;20|1|3;20|1|5"), (T_327M50000800056, "12.2|2|;17|2|"), (T_409M50000800025, "1|1|;1|1|1;1|1|2;1|2|;5||")] = true := by native_decide
-/-- 航空法の一部を改正する法律の施行に伴う経過措置を定める省令: 1 references resolve only under an alternative reading -/
-theorem alt_ok_409M50000800025 : checkGroupsT [(T_327AC0000000231, "20|1|3")] = true := by native_decide
 /-- 航空法の一部を改正する法律の施行に伴う経過措置を定める省令 1条1項: 「第十二条の二第三項」 → 航空法施行規則 -/
 theorem fail_409M50000800025_6c5a16f0 : resolve T_327M50000800056 ⟨[12,2], some 3, none⟩ = .missingPara := by decide +kernel
 /-- 航空法の一部を改正する法律の施行に伴う経過措置を定める省令 6条1項: 「第二十四条第二号」 → 航空法施行規則 -/
 theorem fail_409M50000800025_fe10c863 : resolve T_327M50000800056 ⟨[24], none, some [2]⟩ = .missingItem := by decide +kernel
+/-- 航空法の一部を改正する法律の施行に伴う経過措置を定める省令 6条1項: 「第三号」 → 航空法施行規則 -/
+theorem fail_409M50000800025_2476bfbe : resolve T_327M50000800056 ⟨[24], none, some [3]⟩ = .missingItem := by decide +kernel
 /-- 外国人観光旅客の来訪の促進等による国際観光の振興に関する法律施行規則: 9 distinct references resolve -/
 theorem refs_ok_409M50000800039 : checkGroupsT [(T_409AC0000000091, "10|1|;10|2|;6|1|;8|1|;8|3|;8|4|;9|1|;9|3|"), (T_409M50000800039, "4|2|")] = true := by native_decide
 /-- 私的独占の禁止及び公正取引の確保に関する法律の適用除外制度の整理等に関する法律第十六条及び第二十条の施行に伴う経過措置を定める省令: 4 distinct references resolve -/

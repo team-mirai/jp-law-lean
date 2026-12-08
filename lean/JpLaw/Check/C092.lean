@@ -108,8 +108,6 @@ theorem refs_ok_415M60000080017 : checkGroupsT [(T_322AC0000000026, "4|1|;4|2|")
 theorem refs_ok_415M60000080018 : checkGroupsT [(T_322AC0000000026, "103||"), (T_331M50000080028, "36|1|;37||"), (T_349M50000080028, "19||;24|1|;29||"), (T_350M50000080021, "30||"), (T_414AC0000000189, "2|1|;2|4|;4|9|;6|1|")] = true := by native_decide
 /-- 放送大学学園に関する省令: 15 distinct references resolve -/
 theorem refs_ok_415M60000080039 : checkGroupsT [(T_324AC0000000270, "101||;102|1|;103|1|;103|2|;107|1|1"), (T_325M50000080012, "24||;29|2|1;30|1|;30|2|;34|1|2;52||"), (T_410CO0000000392, "34|1|"), (T_415M60000080039, "1|1|;2|1|;3|1|")] = true := by native_decide
-/-- 放送大学学園に関する省令: 1 references resolve only under an alternative reading -/
-theorem alt_ok_415M60000080039 : checkGroupsT [(T_325M50000080012, "52||")] = true := by native_decide
 /-- エネルギーの使用の合理化及び非化石エネルギーの転換等に関する法律の規定に基づく立入検査をする職員の携帯する身分を示す証明書の様式を定める省令: 1 distinct references resolve -/
 theorem refs_ok_415M60000080040 : checkGroupsT [(T_354AC0000000049, "166|11|")] = true := by native_decide
 /-- 文化財の不法な輸出入等の規制等に関する法律施行規則: 2 distinct references resolve -/

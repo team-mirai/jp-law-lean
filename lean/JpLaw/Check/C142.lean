@@ -94,8 +94,8 @@ theorem refs_ok_505CO0000000282 : checkGroupsT [(T_414AC0000000151, "3||8;6|1|")
 theorem refs_ok_505CO0000000290 : checkGroupsT [(T_505AC0000000054, "18|1|;18|6|;27|1|;27|2|;30|1|"), (T_505CO0000000290, "1|3|;2||;2||1;3|1|;4|1|;4|2|")] = true := by native_decide
 /-- 令和五年八月十二日から同月十七日までの間の暴風雨による災害についての激甚災害及びこれに対し適用すべき措置の指定に関する政令: 4 distinct references resolve -/
 theorem refs_ok_505CO0000000301 : checkGroupsT [(T_337AC0000000150, "2|1|"), (T_337CO0000000403, "1|1|;43|1|;7|1|")] = true := by native_decide
-/-- 遊漁船業の適正化に関する法律第三条第二項の期間を定める政令: 7 distinct references resolve -/
-theorem refs_ok_505CO0000000306 : checkGroupsT [(T_363AC1000000099, "20||;21|1|;3|1|;3|2|;3|3|;38||;38||1")] = true := by native_decide
+/-- 遊漁船業の適正化に関する法律第三条第二項の期間を定める政令: 8 distinct references resolve -/
+theorem refs_ok_505CO0000000306 : checkGroupsT [(T_363AC1000000099, "20||;21|1|;3|1|;3|2|;3|3|;38||;38||1"), (T_505CO0000000306, "0|1|3")] = true := by native_decide
 /-- 日本語教育の適正かつ確実な実施を図るための日本語教育機関の認定等に関する法律施行令: 7 distinct references resolve -/
 theorem refs_ok_505CO0000000327 : checkGroupsT [(T_505AC0000000041, "15|1|;17|1|;20||;23||;25||;27|2|;60||")] = true := by native_decide
 /-- 漁港水面施設運営権登録令: 111 distinct references resolve -/

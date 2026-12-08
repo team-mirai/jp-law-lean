@@ -57,8 +57,8 @@ set_option maxRecDepth 200000
 set_option maxHeartbeats 0
 namespace JpLaw
 
-/-- 地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令: 3 distinct references resolve -/
-theorem refs_ok_504CO0000000001 : checkGroupsT [(T_322AC0000000067, "252.19|1|"), (T_503AC0000000040, "2|1|"), (T_504CO0000000001, "0|1|6")] = true := by native_decide
+/-- 地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令: 6 distinct references resolve -/
+theorem refs_ok_504CO0000000001 : checkGroupsT [(T_322AC0000000067, "252.19|1|"), (T_503AC0000000040, "2|1|"), (T_504CO0000000001, "0||7;0|1|4;0|1|6;0|1|8")] = true := by native_decide
 /-- 内航海運業法施行令: 2 distinct references resolve -/
 theorem refs_ok_504CO0000000007 : checkGroupsT [(T_327AC1000000151, "27||;9|2|")] = true := by native_decide
 /-- 公益通報者保護法第十九条の規定により消費者庁長官に委任されない権限を定める政令: 5 distinct references resolve -/
@@ -71,22 +71,12 @@ theorem refs_ok_504CO0000000025 : checkGroupsT [(T_345AC0000000137, "12|5|;2|2|;
 theorem refs_ok_504CO0000000037 : checkGroupsT [(T_339AC0000000170, "28.4||")] = true := by native_decide
 /-- 民法の一部を改正する法律の施行に伴う恩給給与規則の規定の整備及び経過措置に関する政令: 4 distinct references resolve -/
 theorem refs_ok_504CO0000000040 : checkGroupsT [(T_212IO0000000369, "10.12|2|;11.2|2|;2.3|2|;3.3|2|")] = true := by native_decide
-/-- 民法の一部を改正する法律の施行に伴う恩給給与規則の規定の整備及び経過措置に関する政令 2条1項: 「附則第二項」 → 民法の一部を改正する法律の施行に伴う恩給給与規則の規定の整備及び経過措置に関する政令 -/
-theorem fail_504CO0000000040_b028d7dd : resolve S_504CO0000000040 ⟨[0], some 2, none⟩ = .missingPara := by decide +kernel
 /-- 取引デジタルプラットフォームを利用する消費者の利益の保護に関する法律施行令: 1 distinct references resolve -/
 theorem refs_ok_504CO0000000049 : checkGroupsT [(T_503AC0000000032, "2|1|2")] = true := by native_decide
 /-- 令和三年等における特定地域に係る激甚災害及びこれに対し適用すべき措置の指定に関する政令: 4 distinct references resolve -/
 theorem refs_ok_504CO0000000061 : checkGroupsT [(T_337AC0000000150, "2|1|"), (T_337CO0000000403, "1|1|;43|1|;7|1|")] = true := by native_decide
 /-- 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令: 10 distinct references resolve -/
 theorem refs_ok_504CO0000000128 : checkGroupsT [(T_322AC0000000120, "106.23|3|;2||"), (T_333AC0000000128, "2|1|1"), (T_333CO0000000207, "21.2||;21.2|1|2;21.2|1|4;21.2|5|"), (T_411AC0000000103, "2|4|"), (T_420CO0000000389, "33||2"), (T_420CO0000000390, "19||1")] = true := by native_decide
-/-- 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 11条1項: 「附則第三条」 → 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 -/
-theorem fail_504CO0000000128_34aae2e8 : resolve S_504CO0000000128 ⟨[3], none, none⟩ = .missingArticle := by decide +kernel
-/-- 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 12条1項: 「附則第四条」 → 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 -/
-theorem fail_504CO0000000128_a69fa7e1 : resolve S_504CO0000000128 ⟨[4], none, none⟩ = .missingArticle := by decide +kernel
-/-- 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 12条1項: 「附則第四条第一号」 → 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 -/
-theorem fail_504CO0000000128_c84bef1e : resolve S_504CO0000000128 ⟨[4], none, some [1]⟩ = .missingArticle := by decide +kernel
-/-- 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 12条1項: 「附則第四条第二号」 → 国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 -/
-theorem fail_504CO0000000128_06958d7a : resolve S_504CO0000000128 ⟨[4], none, some [2]⟩ = .missingArticle := by decide +kernel
 /-- 沖縄振興特別措置法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令: 2 distinct references resolve -/
 theorem refs_ok_504CO0000000167 : checkGroupsT [(T_414AC0000000014, "41|4|"), (T_414CO0000000102, "17||")] = true := by native_decide
 /-- 国際関係の緊急時に特定の国を原産地とする物品に課する関税に関する政令: 1 distinct references resolve -/
