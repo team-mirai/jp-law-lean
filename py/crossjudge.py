@@ -6,6 +6,7 @@ import concurrent.futures as cf
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+from finalize import GONE
 from openrouter import load_key, chat
 
 NEW = "--new" in sys.argv
@@ -13,7 +14,6 @@ OUT = ROOT / "data" / ("crossjudge_new" if NEW else "crossjudge")
 MODELS = ["google/gemini-4-argon", "openai/gpt-6.2-astra", "anthropic/claude-fable-5.2"]
 BATCH = 8
 WINDOW = 5000
-GONE = {"C0012", "C0144", "C0146", "C0151", "C0157", "C0184", "C0200", "C0203"}
 NEGATIVE_QUOTA = {"R-INT": 10, "R-EXT": 20, "CITE": 15, "TXT-BR": 10, "R-SUP": 5}
 VERDICTS = ["real_error", "not_error_convention", "false_positive_parser", "data_issue_egov", "unclear"]
 

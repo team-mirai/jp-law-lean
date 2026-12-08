@@ -2,11 +2,13 @@ import collections
 import html
 import json
 import math
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
-GONE = {"C0012", "C0144", "C0146", "C0151", "C0157", "C0184", "C0200", "C0203"}
+sys.path.insert(0, str(ROOT / "py"))
+from finalize import GONE
 
 CLASS_LABEL = {
     "R-INT": "自法令内の参照先が無い",
