@@ -393,6 +393,17 @@ def covered(nodes):
     return sum(span(n) for n in nodes)
 
 
+def prev_all_deleted(nodes, need, every):
+    n = 0
+    for x in reversed(nodes):
+        if not x.deleted:
+            return False
+        n += span(x)
+        if n >= need and not every:
+            break
+    return True
+
+
 def relative_base(u, rel, reln, relu):
     a, arts = u.a, u.art_nodes
     if rel == "次条" or rel in ("前条", "前各条") or relu == "条":
@@ -407,7 +418,8 @@ def relative_base(u, rel, reln, relu):
         if covered(arts[:u.art_idx]) < need:
             return {"status": "no_antecedent", "target": f"prev-{need}-article"}, None
         if need > 1 or rel == "前各条":
-            return {"status": "ok", "target": f"prev-{need}-article"}, None
+            st = "deleted_article" if prev_all_deleted(arts[:u.art_idx], need, rel == "前各条") else "ok"
+            return {"status": st, "target": f"prev-{need}-article"}, None
         t = arts[u.art_idx - 1]
         return {"status": "deleted_article" if t.deleted else "ok", "target": key_str((t.lo, None, None))}, (t.lo, None, None)
     if rel == "次項" or rel in ("前項", "前各項") or relu == "項":
@@ -420,7 +432,8 @@ def relative_base(u, rel, reln, relu):
         if covered(a.children[:u.pi]) < need:
             return {"status": "no_antecedent", "target": f"prev-{need}-paragraph"}, None
         if need > 1 or rel == "前各項":
-            return {"status": "ok", "target": f"prev-{need}-paragraph"}, None
+            st = "deleted_paragraph" if prev_all_deleted(a.children[:u.pi], need, rel == "前各項") else "ok"
+            return {"status": st, "target": f"prev-{need}-paragraph"}, None
         t = a.children[u.pi - 1]
         return {"status": "deleted_paragraph" if t.deleted else "ok", "target": str(t.lo[0])}, (a.lo, t.lo[0], None)
     if rel == "次号" or rel in ("前号", "前各号") or relu == "号":
@@ -438,7 +451,8 @@ def relative_base(u, rel, reln, relu):
         if need == 1 and rel == "前号":
             t = p.children[u.item_idx - 1]
             return {"status": "deleted_item" if t.deleted else "ok", "target": "_".join(map(str, t.lo))}, (a.lo, u.pnum, t.lo)
-        return {"status": "ok", "target": f"prev-{need}-item"}, None
+        st = "deleted_item" if prev_all_deleted(p.children[:u.item_idx], need, rel == "前各号") else "ok"
+        return {"status": st, "target": f"prev-{need}-item"}, None
     return None, None
 
 
