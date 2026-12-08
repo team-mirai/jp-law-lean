@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日本の現行法令を Lean で検証する</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#fff;--plane:#f9f9f9;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--s1:#257de0;--s2:#f47230;--ring:#fff;--border:rgba(11,11,11,.10)}
+@media (prefers-color-scheme:dark){.viz-root{color-scheme:dark;--surface-1:#191919;--plane:#0b0b0b;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--s1:#338ced;--s2:#e76624;--ring:#191919;--border:rgba(255,255,255,.10)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);font:15px/1.7 "Hiragino Sans","Hiragino Kaku Gothic ProN",system-ui,sans-serif}
+.viz-root{background:var(--plane);color:var(--ink)}
+main{max-width:980px;margin:0 auto;padding:40px 24px 80px}
+h1{font-size:30px;line-height:1.35;margin:0 0 8px}
+h2{font-size:21px;margin:56px 0 8px;padding-top:8px;border-top:1px solid var(--grid)}
+h3{font-size:15px;margin:24px 0 8px;color:var(--ink2);font-weight:600}
+.lede{color:var(--ink2);margin:0 0 16px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:28px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.tl{color:var(--ink2);font-size:13px}
+.tv{font-size:28px;font-weight:600;line-height:1.3}
+.ts{color:var(--ink2);font-size:12px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin:12px 0}
+.row{display:flex;align-items:center;gap:12px;min-height:26px}
+.lab{flex:0 0 270px;font-size:13px;text-align:right;color:var(--ink)}
+.val,.tick,.ann{fill:var(--ink2);font-size:12px;font-variant-numeric:tabular-nums}
+.ann{fill:var(--ink);font-size:12px}
+.s1{fill:var(--s1)} .s2{fill:var(--s2)}
+.grid{stroke:var(--grid);stroke-width:1}
+.axisline{stroke:var(--axis);stroke-width:1}
+.leader{stroke:var(--axis);stroke-width:1}
+.whisker{stroke:var(--s1);stroke-width:2;stroke-linecap:round}
+.dot{fill:var(--s1);stroke:var(--ring);stroke-width:2}
+.legend{display:flex;gap:18px;font-size:13px;color:var(--ink2);margin:4px 0 10px 282px}
+.key{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.funnel{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0;margin:12px 0}
+.step{padding:12px 14px;border-left:3px solid var(--s1);background:var(--surface-1);margin:0 6px 6px 0;border-radius:0 8px 8px 0}
+.step .tv{font-size:22px}
+pre{background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:12px 14px;overflow:auto;font-size:12.5px;line-height:1.55}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.ex .card{margin:0}
+.badge{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid var(--border);color:var(--ink2);margin-bottom:6px}
+.ex h4{margin:0 0 6px;font-size:14px}
+.ex p{margin:0;font-size:13.5px}
+details{margin:10px 0} summary{cursor:pointer;color:var(--ink2);font-size:13px}
+table{border-collapse:collapse;font-size:13px;margin-top:8px;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}
+#tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--ink);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12.5px;max-width:360px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;z-index:9}
+[data-tip]{cursor:default} [data-tip]:hover .s1,[data-tip]:hover .dot{opacity:.85}
+.timeline{width:100%;height:auto}
+.tl-list{margin:8px 0 0;padding-left:22px;font-size:13px} .tl-list li{margin:2px 0}
+.foot{color:var(--ink2);font-size:12.5px;margin-top:48px}
+@media (max-width:700px){.lab{flex-basis:130px}.legend{margin-left:0}}
+</style></head>
+<body class="viz-root"><main>
+<p class="lede">2026-12-08 時点・e-Gov 法令データ</p>
+<h1>日本の現行法令を Lean で形式化し、参照と字句の誤りを洗い出す</h1>
+<p class="lede">Lexifina が米国連邦法で行った手法を、日本の現行法令 8,999 件に当てた。条・項・号の木を Lean の値にし、参照の実在と不存在を定理として証明した。機械チェックの候補は Claude の読み手で判定し、誤りとしたものを 2 人目が読み直した。さらに Gemini・GPT・Claude Fable の 3 モデルのパネルで照合した。実装そのものも 4 つのモデルにレビューさせ、指摘された欠陥を直してから数え直している。</p>
+
+<div class="hero">
+<div class="tile"><div class="tl">法令</div><div class="tv">8,999</div><div class="ts">憲法・法律・政令・府省令・規則（勅令・太政官布告を含む）</div></div>
+<div class="tile"><div class="tl">条（本則）</div><div class="tv">242,639</div><div class="ts">項 504,014 ／ 号 464,862</div></div>
+<div class="tile"><div class="tl">実在を証明した参照</div><div class="tv">556,383</div><div class="ts">8,321 定理（native_decide）。別の読み方でだけ解決する 2,155 件は別の定理</div></div>
+<div class="tile"><div class="tl">不存在の定理</div><div class="tv">6,543</div><div class="ts">decide +kernel。誤りの候補</div></div>
+<div class="tile"><div class="tl">確定した誤り</div><div class="tv">113</div><div class="ts">strong 12 ／ slip 101。全体の推定 約 382</div></div>
+<div class="tile"><div class="tl">古い規定に残った参照</div><div class="tv">47</div><div class="ts">効力を終えた規定の古い条番号。誤りとは分けて数えた</div></div>
+</div>
+
+<section><h2>参照 136 万件から誤り 113 件まで</h2>
+<p class="lede">Lean が証明するのは「抽出器が出した参照先が木にあるか」まで。木に無い参照の多くは抽出の誤りで、誤りかどうかは読解で決めた。読解した候補には、不存在の定理から取った参照の候補のほか、字句・法令名・相対参照のチェックの候補も含む。</p>
+<div class="funnel"><div class="step"><div class="tl">抽出した参照</div><div class="tv">1,358,618</div></div><div class="step"><div class="tl">Lean で照合した参照</div><div class="tv">1,043,274</div></div><div class="step"><div class="tl">Lean で実在を証明（重複除去）</div><div class="tv">556,383</div></div><div class="step"><div class="tl">木に無い参照（不存在の定理）</div><div class="tv">6,543</div></div><div class="step"><div class="tl">読解した候補</div><div class="tv">739</div></div><div class="step"><div class="tl">確定した誤り</div><div class="tv">113</div></div></div>
+<h3>Lean の定理の形</h3>
+<pre>theorem refs_ok_340AC0000000034 :
+  checkGroupsT [(T_340AC0000000034, &quot;…&quot;), …] = true := by native_decide
+
+theorem fail_413M60000008104_470cf41e :
+  resolve T_413M60000008104 ⟨[3], some 1, some [11]⟩ = .missingItem := by decide +kernel</pre>
+</section>
+
+<section><h2>確定した誤りの内訳</h2>
+<p class="lede">Claude の二重読解と他社モデルのパネルがともに誤りと判定したもの（割れたものは裁定で決めた）。Lexifina の分類でいう Reference と Text に当たる。Semantic（数値や要件の矛盾）は扱えていない。古い規定に残った参照 47 件は含めていない。</p>
+<div class="legend"><span><span class="key" style="background:var(--s1)"></span>strong（規定が機能しない・要件効果が変わる）</span><span><span class="key" style="background:var(--s2)"></span>slip（字句の誤り、意味は明らか）</span></div>
+<div class="row" data-tip="参照先の条項が無い・削除済み: strong 9 件・slip 31 件"><span class="lab">参照｜参照先の条項が無い・削除済み</span><svg class="bar" width="430" height="20" role="img" aria-label="参照｜参照先の条項が無い・削除済み strong 9 slip 31"><path d="M0 4 H81 a0 0 0 0 1 0 0 V16 a0 0 0 0 1 -0 0 H0 Z" class="s1"/><path d="M83 4 H358 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H83 Z" class="s2"/><text x="368" y="15" class="val">40</text></svg></div>
+<div class="row" data-tip="前条・次項などの相手が無い: strong 1 件・slip 10 件"><span class="lab">参照｜前条・次項などの相手が無い</span><svg class="bar" width="430" height="20" role="img" aria-label="参照｜前条・次項などの相手が無い strong 1 slip 10"><path d="M0 4 H9 a0 0 0 0 1 0 0 V16 a0 0 0 0 1 -0 0 H0 Z" class="s1"/><path d="M11 4 H97 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H11 Z" class="s2"/><text x="107" y="15" class="val">11</text></svg></div>
+<div class="row" data-tip="「第」の脱字・「条」の衍字: strong 0 件・slip 35 件"><span class="lab">字句｜「第」の脱字・「条」の衍字</span><svg class="bar" width="430" height="20" role="img" aria-label="字句｜「第」の脱字・「条」の衍字 strong 0 slip 35"><path d="M0 4 H311 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s2"/><text x="321" y="15" class="val">35</text></svg></div>
+<div class="row" data-tip="法令名・法令番号の誤り: strong 2 件・slip 17 件"><span class="lab">字句｜法令名・法令番号の誤り</span><svg class="bar" width="430" height="20" role="img" aria-label="字句｜法令名・法令番号の誤り strong 2 slip 17"><path d="M0 4 H18 a0 0 0 0 1 0 0 V16 a0 0 0 0 1 -0 0 H0 Z" class="s1"/><path d="M20 4 H169 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H20 Z" class="s2"/><text x="179" y="15" class="val">19</text></svg></div>
+<div class="row" data-tip="括弧の不整合: strong 0 件・slip 4 件"><span class="lab">字句｜括弧の不整合</span><svg class="bar" width="430" height="20" role="img" aria-label="字句｜括弧の不整合 strong 0 slip 4"><path d="M0 4 H32 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s2"/><text x="42" y="15" class="val">4</text></svg></div>
+<div class="row" data-tip="語の重複: strong 0 件・slip 4 件"><span class="lab">字句｜語の重複</span><svg class="bar" width="430" height="20" role="img" aria-label="字句｜語の重複 strong 0 slip 4"><path d="M0 4 H32 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s2"/><text x="42" y="15" class="val">4</text></svg></div>
+<details><summary>表で見る</summary><table><tr><th>分類</th><th>strong</th><th>slip</th></tr>
+<tr><td>参照｜参照先の条項が無い・削除済み</td><td>9</td><td>31</td></tr><tr><td>参照｜前条・次項などの相手が無い</td><td>1</td><td>10</td></tr><tr><td>字句｜「第」の脱字・「条」の衍字</td><td>0</td><td>35</td></tr><tr><td>字句｜法令名・法令番号の誤り</td><td>2</td><td>17</td></tr><tr><td>字句｜括弧の不整合</td><td>0</td><td>4</td></tr><tr><td>字句｜語の重複</td><td>0</td><td>4</td></tr>
+</table></details>
+</section>
+
+<section><h2>検出手法ごとの精度</h2>
+<p class="lede">クラスごとに、判定した候補のうち誤りと確定した割合。点が割合、線が 95% 区間。語の重複と「第」の脱字は精度が高いが、括弧や法令名・番号は低い。参照の不存在は大半が抽出の誤りか、古い規定に残った参照だった。全件を判定したクラスは点だけを描き、線（95% 区間）は標本を取ったクラスの、判定した候補に対する割合の区間。母集団への推定は合計で約 382 件（古い規定に残った参照は別に約 638 件）。</p>
+<div class="row axis"><span class="lab"></span><svg width="430" height="18"><line x1="0" y1="0" x2="0" y2="18" class="grid"/><text x="2" y="12" class="tick">0%</text><line x1="90" y1="0" x2="90" y2="18" class="grid"/><text x="92" y="12" class="tick">25%</text><line x1="180" y1="0" x2="180" y2="18" class="grid"/><text x="182" y="12" class="tick">50%</text><line x1="270" y1="0" x2="270" y2="18" class="grid"/><text x="272" y="12" class="tick">75%</text><line x1="360" y1="0" x2="360" y2="18" class="grid"/><text x="362" y="12" class="tick">100%</text></svg></div>
+<div class="row" data-tip="語の重複：判定 4 件中 4 件が誤り。古い規定に残った参照は別に 0 件。母集団 4 件、4 件（全件判定）"><span class="lab">語の重複</span><svg width="430" height="20" role="img" aria-label="語の重複 4/4"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><circle cx="360" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">4/4</text></svg></div>
+<div class="row" data-tip="「第」「条」の脱字・衍字：判定 46 件中 35 件が誤り。古い規定に残った参照は別に 0 件。母集団 46 件、35 件（全件判定）"><span class="lab">「第」「条」の脱字・衍字</span><svg width="430" height="20" role="img" aria-label="「第」「条」の脱字・衍字 35/46"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><circle cx="274" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">35/46</text></svg></div>
+<div class="row" data-tip="前条・次項の相手が無い：判定 33 件中 11 件が誤り。古い規定に残った参照は別に 4 件。母集団 28 件、11 件（全件判定）"><span class="lab">前条・次項の相手が無い</span><svg width="430" height="20" role="img" aria-label="前条・次項の相手が無い 11/33"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><circle cx="120" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">11/33</text></svg></div>
+<div class="row" data-tip="法令名と法令番号の食い違い：判定 68 件中 19 件が誤り。古い規定に残った参照は別に 3 件。母集団 298 件、推定 76 件（95% 区間 50〜112）"><span class="lab">法令名と法令番号の食い違い</span><svg width="430" height="20" role="img" aria-label="法令名と法令番号の食い違い 19/68"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><line x1="67" y1="10" x2="142" y2="10" class="whisker"/><circle cx="101" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">19/68</text></svg></div>
+<div class="row" data-tip="自法令内の参照先が無い：判定 139 件中 22 件が誤り。古い規定に残った参照は別に 4 件。母集団 1,901 件、推定 93 件（95% 区間 47〜203）"><span class="lab">自法令内の参照先が無い</span><svg width="430" height="20" role="img" aria-label="自法令内の参照先が無い 22/139"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><line x1="38" y1="10" x2="82" y2="10" class="whisker"/><circle cx="57" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">22/139</text></svg></div>
+<div class="row" data-tip="括弧の不整合：判定 40 件中 4 件が誤り。古い規定に残った参照は別に 0 件。母集団 158 件、推定 16 件（95% 区間 6〜36）"><span class="lab">括弧の不整合</span><svg width="430" height="20" role="img" aria-label="括弧の不整合 4/40"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><line x1="14" y1="10" x2="83" y2="10" class="whisker"/><circle cx="36" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">4/40</text></svg></div>
+<div class="row" data-tip="他法令の参照先が無い：判定 279 件中 18 件が誤り。古い規定に残った参照は別に 36 件。母集団 3,917 件、推定 147 件（95% 区間 66〜342）"><span class="lab">他法令の参照先が無い</span><svg width="430" height="20" role="img" aria-label="他法令の参照先が無い 18/279"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><line x1="15" y1="10" x2="36" y2="10" class="whisker"/><circle cx="23" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">18/279</text></svg></div>
+<div class="row" data-tip="原始附則からの参照：判定 75 件中 0 件が誤り。古い規定に残った参照は別に 0 件。母集団 725 件、推定 0 件（95% 区間 0〜77）"><span class="lab">原始附則からの参照</span><svg width="430" height="20" role="img" aria-label="原始附則からの参照 0/75"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><line x1="0" y1="10" x2="18" y2="10" class="whisker"/><circle cx="0" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">0/75</text></svg></div>
+<div class="row" data-tip="条番号の重複・欠番：判定 30 件中 0 件が誤り。古い規定に残った参照は別に 0 件。母集団 630 件、推定 0 件（95% 区間 0〜72）"><span class="lab">条番号の重複・欠番</span><svg width="430" height="20" role="img" aria-label="条番号の重複・欠番 0/30"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><line x1="0" y1="10" x2="41" y2="10" class="whisker"/><circle cx="0" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">0/30</text></svg></div>
+<div class="row" data-tip="参照先の法令がデータに無い：判定 25 件中 0 件が誤り。古い規定に残った参照は別に 0 件。母集団 16,452 件、推定 0 件（95% 区間 0〜2,191）"><span class="lab">参照先の法令がデータに無い</span><svg width="430" height="20" role="img" aria-label="参照先の法令がデータに無い 0/25"><line x1="0" y1="0" x2="0" y2="20" class="grid"/><line x1="90" y1="0" x2="90" y2="20" class="grid"/><line x1="180" y1="0" x2="180" y2="20" class="grid"/><line x1="270" y1="0" x2="270" y2="20" class="grid"/><line x1="360" y1="0" x2="360" y2="20" class="grid"/><line x1="0" y1="10" x2="48" y2="10" class="whisker"/><circle cx="0" cy="10" r="5" class="dot"/><text x="366" y="15" class="val">0/25</text></svg></div>
+<details><summary>表で見る（母集団と推定件数）</summary><table><tr><th>クラス</th><th>母集団</th><th>判定</th><th>確定</th><th>推定件数</th></tr>
+<tr><td>語の重複</td><td>4</td><td>4</td><td>4</td><td>4（4〜4）</td></tr><tr><td>「第」「条」の脱字・衍字</td><td>46</td><td>46</td><td>35</td><td>35（35〜35）</td></tr><tr><td>前条・次項の相手が無い</td><td>28</td><td>33</td><td>11</td><td>11（11〜11）</td></tr><tr><td>法令名と法令番号の食い違い</td><td>298</td><td>68</td><td>19</td><td>76（50〜112）</td></tr><tr><td>自法令内の参照先が無い</td><td>1,901</td><td>139</td><td>22</td><td>93（47〜203）</td></tr><tr><td>括弧の不整合</td><td>158</td><td>40</td><td>4</td><td>16（6〜36）</td></tr><tr><td>他法令の参照先が無い</td><td>3,917</td><td>279</td><td>18</td><td>147（66〜342）</td></tr><tr><td>原始附則からの参照</td><td>725</td><td>75</td><td>0</td><td>0（0〜77）</td></tr><tr><td>条番号の重複・欠番</td><td>630</td><td>30</td><td>0</td><td>0（0〜72）</td></tr><tr><td>参照先の法令がデータに無い</td><td>16,452</td><td>25</td><td>0</td><td>0（0〜2,191）</td></tr>
+</table></details>
+</section>
+
+<section id="cross"><h2>他社モデルとの照合</h2>
+<p class="lede">Claude の読み手だけでは、同じ系統のモデルが同じ癖で誤るおそれがある。候補に機械チェックの主張と条文を添え、3 つのモデル（claude-fable-5.2、gemini-4-argon、gpt-6.2-astra。うち他社は 2 つ）に独立に判定させた。先の確定 98 件と棄却標本 60 件、修正で新たに出た候補 264 件が対象。</p>
+<div class="tiles">
+<div class="tile"><div class="tl">先の確定のうち過半数が誤りと認めた</div><div class="tv">90 / 98</div></div>
+<div class="tile"><div class="tl">棄却標本のうち過半数が誤りとした</div><div class="tv">2 / 60</div></div>
+<div class="tile"><div class="tl">新しい候補で Claude とパネルがともに誤り</div><div class="tv">45</div><div class="ts">Claude 48 件 ／ パネル過半数 62 件。読み直し後の内訳は誤り 35、古い規定 9、解析の誤り 1</div></div>
+</div>
+<h3>先の確定例のうち、各モデルが誤りと判定した割合</h3>
+<div class="row" data-tip="claude-fable-5.2：先の確定 98 件中 96 件で誤りと判定。棄却標本 60 件中 5 件を誤りと判定"><span class="lab">claude-fable-5.2</span><svg class="bar" width="430" height="20" role="img" aria-label="claude-fable-5.2 98%"><path d="M0 4 H349 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="359" y="15" class="val">98%</text></svg></div>
+<div class="row" data-tip="gemini-4-argon：先の確定 98 件中 88 件で誤りと判定。棄却標本 60 件中 3 件を誤りと判定"><span class="lab">gemini-4-argon</span><svg class="bar" width="430" height="20" role="img" aria-label="gemini-4-argon 90%"><path d="M0 4 H320 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="330" y="15" class="val">90%</text></svg></div>
+<div class="row" data-tip="gpt-6.2-astra：先の確定 98 件中 77 件で誤りと判定。棄却標本 60 件中 1 件を誤りと判定"><span class="lab">gpt-6.2-astra</span><svg class="bar" width="430" height="20" role="img" aria-label="gpt-6.2-astra 79%"><path d="M0 4 H280 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="290" y="15" class="val">79%</text></svg></div>
+<h3>判断が分かれた 30 件の裁定（Claude Opus と Claude Fable が同じ物差しで独立に判定）</h3>
+<p class="lede">分かれた理由の大半は、効力を終えた経過規定が古い条番号を引く場合に誤りと数えるかどうかだった。これを「古い規定に残った参照」として誤りと分けた。</p>
+<div class="row" data-tip="古い規定に残った参照：21 件"><span class="lab">古い規定に残った参照</span><svg class="bar" width="430" height="20" role="img" aria-label="古い規定に残った参照 21"><path d="M0 4 H356 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="366" y="15" class="val">21</text></svg></div>
+<div class="row" data-tip="誤り：5 件"><span class="lab">誤り</span><svg class="bar" width="430" height="20" role="img" aria-label="誤り 5"><path d="M0 4 H82 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="92" y="15" class="val">5</text></svg></div>
+<div class="row" data-tip="起草慣行上正しい：2 件"><span class="lab">起草慣行上正しい</span><svg class="bar" width="430" height="20" role="img" aria-label="起草慣行上正しい 2"><path d="M0 4 H30 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="40" y="15" class="val">2</text></svg></div>
+<div class="row" data-tip="e-Gov データの問題：2 件"><span class="lab">e-Gov データの問題</span><svg class="bar" width="430" height="20" role="img" aria-label="e-Gov データの問題 2"><path d="M0 4 H30 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="40" y="15" class="val">2</text></svg></div>
+<details><summary>表で見る</summary><table><tr><th>裁定</th><th>件数</th></tr><tr><td>古い規定に残った参照</td><td>21</td></tr><tr><td>誤り</td><td>5</td></tr><tr><td>起草慣行上正しい</td><td>2</td></tr><tr><td>e-Gov データの問題</td><td>2</td></tr></table></details>
+</section>
+<section><h2>いつ壊れたか</h2>
+<p class="lede">自法令内・他法令の参照切れ（R-INT・R-EXT）で確定した誤りと古い規定に残った参照のうち 79 件の改正履歴を、e-Gov API で二分探索した（1 件は参照先のキーが取れず追えなかった）。10 件は、参照側の文言が先にあり、参照先の改正で後から壊れた。4 件は書かれた時点ですでに誤っていた。49 件は履歴の始まり（法令により 1972〜2021 年。2016〜2017 年が最も多い）より前から壊れていた。残りは、条を置かない本則で参照元の文言を履歴から見つけられないか、API の取得に失敗した。</p>
+<div class="card"><svg viewBox="0 0 760 100" class="timeline" role="img" aria-label="後から壊れた参照の発生時点"><line x1="40" y1="60" x2="720" y2="60" class="axisline"/><line x1="40" y1="60" x2="40" y2="66" class="axisline"/><text x="40" y="80" class="tick" text-anchor="middle">2015</text><line x1="153" y1="60" x2="153" y2="66" class="axisline"/><text x="153" y="80" class="tick" text-anchor="middle">2017</text><line x1="267" y1="60" x2="267" y2="66" class="axisline"/><text x="267" y="80" class="tick" text-anchor="middle">2019</text><line x1="380" y1="60" x2="380" y2="66" class="axisline"/><text x="380" y="80" class="tick" text-anchor="middle">2021</text><line x1="493" y1="60" x2="493" y2="66" class="axisline"/><text x="493" y="80" class="tick" text-anchor="middle">2023</text><line x1="607" y1="60" x2="607" y2="66" class="axisline"/><text x="607" y="80" class="tick" text-anchor="middle">2025</text><line x1="720" y1="60" x2="720" y2="66" class="axisline"/><text x="720" y="80" class="tick" text-anchor="middle">2027</text><g data-tip="2018-06-01：銀行法施行令等の一部を改正する政令（平成三十年政令第百七十三号）。協同組合による金融事業に関する法律施行規則 → 協同組合による金融事業に関する法律施行令「第七条の二第四項」"><circle cx="234" cy="60" r="5" class="dot"/><text x="234" y="44" class="ann" text-anchor="middle">1</text></g><g data-tip="2019-12-16：情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令（令和元年経済産業省令第四十九号）。ガス事業生産動態統計調査規則 → 経済産業省の所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則「第三条第三項」"><circle cx="310" cy="60" r="5" class="dot"/><text x="310" y="44" class="ann" text-anchor="middle">2</text></g><g data-tip="2019-12-16：情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令（令和元年農林水産省令第四十七号）。入会林野等に係る権利関係の近代化の助長に関する法律施行規則 → 入会林野等に係る権利関係の近代化の助長に関する法律施行規則「第二十条」"><circle cx="328" cy="60" r="5" class="dot"/><text x="328" y="44" class="ann" text-anchor="middle">3</text></g><g data-tip="2022-04-01：所得税法等の一部を改正する法律（令和二年法律第八号）。阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行規則 → 租税特別措置法「第六十八条の七十一」 / 阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律 → 租税特別措置法「第六十八条の四十一」 / 阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令 → 租税特別措置法「第六十八条の七十九第九項」"><circle cx="442" cy="60" r="9" class="dot"/><text x="442" y="40" class="ann" text-anchor="middle">4</text></g><g data-tip="2022-04-01：電気事業法施行規則等の一部を改正する等の省令（令和四年経済産業省令第二十四号）。電気事業法等の一部を改正する等の法律附則第三条第一項の規定に基づき一般送配電事業者が定める託送供給等約款で設定する託送供給等約款料金の算定に関する省令 → みなし小売電気事業者特定小売供給約款料金算定規則「同項第三号」 / 電気事業法等の一部を改正する等の法律附則第三条第一項の規定に基づき一般送配電事業者が定める託送供給等約款で設定する託送供給等約款料金の算定に関する省令 → みなし小売電気事業者特定小売供給約款料金算定規則「同項第四号」 / 電気事業法等の一部を改正する等の法律附則第三条第一項の規定に基づき一般送配電事業者が定める託送供給等約款で設定する託送供給等約款料金の算定に関する省令 → みなし小売電気事業者特定小売供給約款料金算定規則「同項第五号」"><circle cx="460" cy="60" r="9" class="dot"/><text x="460" y="40" class="ann" text-anchor="middle">5</text></g><g data-tip="2025-10-01：電波法施行規則等の一部を改正する省令（令和七年総務省令第九十四号）。特定周波数変更対策業務及び特定周波数終了対策業務に関する規則 → 特定周波数変更対策業務及び特定周波数終了対策業務に関する規則「第十一号」"><circle cx="649" cy="60" r="5" class="dot"/><text x="649" y="44" class="ann" text-anchor="middle">6</text></g></svg><ol class="tl-list"><li><span class="tick">2018-06-01</span> 平成三十年政令第百七十三号（1 件）：協同組合による金融事業に関する法律施行規則</li><li><span class="tick">2019-12-16</span> 令和元年経済産業省令第四十九号（1 件）：ガス事業生産動態統計調査規則</li><li><span class="tick">2019-12-16</span> 令和元年農林水産省令第四十七号（1 件）：入会林野等に係る権利関係の近代化の助長に関する法律施行規則</li><li><span class="tick">2022-04-01</span> 令和二年法律第八号（3 件）：阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律、阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令、阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行規則</li><li><span class="tick">2022-04-01</span> 令和四年経済産業省令第二十四号（3 件）：電気事業法等の一部を改正する等の法律附則第三条第一項の規定に基づき一般送配電事業者が定める託送供給等約款で設定する託送供給等約款料金の算定に関する省令</li><li><span class="tick">2025-10-01</span> 令和七年総務省令第九十四号（1 件）：特定周波数変更対策業務及び特定周波数終了対策業務に関する規則</li></ol></div>
+</section>
+
+<section><h2>参照切れが集中する法令</h2>
+<p class="lede">他法令からの参照が解決できなかった件数（参照先の法令別、上位 12）。機械検出の候補で、判定した他法令の参照切れ 279 件のうち誤りは 18 件、古い規定に残った参照は 36 件だった。大改正や会社編の削除を経た法令に集まる。</p>
+<div class="row" data-tip="租税特別措置法：解決できなかった参照 443 件（機械検出の候補。誤りとは限らない）"><span class="lab">租税特別措置法</span><svg class="bar" width="430" height="20" role="img" aria-label="租税特別措置法 443"><path d="M0 4 H356 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="366" y="15" class="val">443</text></svg></div>
+<div class="row" data-tip="道路運送法：解決できなかった参照 390 件（機械検出の候補。誤りとは限らない）"><span class="lab">道路運送法</span><svg class="bar" width="430" height="20" role="img" aria-label="道路運送法 390"><path d="M0 4 H313 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="323" y="15" class="val">390</text></svg></div>
+<div class="row" data-tip="地方自治法：解決できなかった参照 377 件（機械検出の候補。誤りとは限らない）"><span class="lab">地方自治法</span><svg class="bar" width="430" height="20" role="img" aria-label="地方自治法 377"><path d="M0 4 H302 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="312" y="15" class="val">377</text></svg></div>
+<div class="row" data-tip="商法：解決できなかった参照 307 件（機械検出の候補。誤りとは限らない）"><span class="lab">商法</span><svg class="bar" width="430" height="20" role="img" aria-label="商法 307"><path d="M0 4 H245 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="255" y="15" class="val">307</text></svg></div>
+<div class="row" data-tip="国家公務員共済組合法の長期給付に関する施行法：解決できなかった参照 242 件（機械検出の候補。誤りとは限らない）"><span class="lab">国家公務員共済組合法の長期給付に関する施行法</span><svg class="bar" width="430" height="20" role="img" aria-label="国家公務員共済組合法の長期給付に関する施行法 242"><path d="M0 4 H193 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="203" y="15" class="val">242</text></svg></div>
+<div class="row" data-tip="大都市地域における特別区の設置に関する法律：解決できなかった参照 164 件（機械検出の候補。誤りとは限らない）"><span class="lab">大都市地域における特別区の設置に関する法律</span><svg class="bar" width="430" height="20" role="img" aria-label="大都市地域における特別区の設置に関する法律 164"><path d="M0 4 H129 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="139" y="15" class="val">164</text></svg></div>
+<div class="row" data-tip="市町村の合併の特例に関する法律：解決できなかった参照 150 件（機械検出の候補。誤りとは限らない）"><span class="lab">市町村の合併の特例に関する法律</span><svg class="bar" width="430" height="20" role="img" aria-label="市町村の合併の特例に関する法律 150"><path d="M0 4 H118 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="128" y="15" class="val">150</text></svg></div>
+<div class="row" data-tip="法人税法：解決できなかった参照 132 件（機械検出の候補。誤りとは限らない）"><span class="lab">法人税法</span><svg class="bar" width="430" height="20" role="img" aria-label="法人税法 132"><path d="M0 4 H103 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="113" y="15" class="val">132</text></svg></div>
+<div class="row" data-tip="行政手続における特定の個人を識別するための番号の利用等に関する法律施行令：解決できなかった参照 111 件（機械検出の候補。誤りとは限らない）"><span class="lab">行政手続における特定の個人を識別するための番号の利用等に関する法律施行令</span><svg class="bar" width="430" height="20" role="img" aria-label="行政手続における特定の個人を識別するための番号の利用等に関する法律施行令 111"><path d="M0 4 H86 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="96" y="15" class="val">111</text></svg></div>
+<div class="row" data-tip="会社法の施行に伴う関係法律の整備等に関する法律：解決できなかった参照 87 件（機械検出の候補。誤りとは限らない）"><span class="lab">会社法の施行に伴う関係法律の整備等に関する法律</span><svg class="bar" width="430" height="20" role="img" aria-label="会社法の施行に伴う関係法律の整備等に関する法律 87"><path d="M0 4 H67 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="77" y="15" class="val">87</text></svg></div>
+<div class="row" data-tip="健康保険法：解決できなかった参照 83 件（機械検出の候補。誤りとは限らない）"><span class="lab">健康保険法</span><svg class="bar" width="430" height="20" role="img" aria-label="健康保険法 83"><path d="M0 4 H63 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="73" y="15" class="val">83</text></svg></div>
+<div class="row" data-tip="地方公務員等共済組合法：解決できなかった参照 80 件（機械検出の候補。誤りとは限らない）"><span class="lab">地方公務員等共済組合法</span><svg class="bar" width="430" height="20" role="img" aria-label="地方公務員等共済組合法 80"><path d="M0 4 H61 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="71" y="15" class="val">80</text></svg></div>
+<details><summary>表で見る</summary><table><tr><th>参照先の法令</th><th>件数</th></tr><tr><td>租税特別措置法</td><td>443</td></tr><tr><td>道路運送法</td><td>390</td></tr><tr><td>地方自治法</td><td>377</td></tr><tr><td>商法</td><td>307</td></tr><tr><td>国家公務員共済組合法の長期給付に関する施行法</td><td>242</td></tr><tr><td>大都市地域における特別区の設置に関する法律</td><td>164</td></tr><tr><td>市町村の合併の特例に関する法律</td><td>150</td></tr><tr><td>法人税法</td><td>132</td></tr><tr><td>行政手続における特定の個人を識別するための番号の利用等に関する法律施行令</td><td>111</td></tr><tr><td>会社法の施行に伴う関係法律の整備等に関する法律</td><td>87</td></tr><tr><td>健康保険法</td><td>83</td></tr><tr><td>地方公務員等共済組合法</td><td>80</td></tr></table></details>
+</section>
+
+<section><h2>リンターの検出率</h2>
+<p class="lede">正しい法令に誤りを 1 つ入れ、リンターがその箇所で新しい指摘を出した割合（各 40 回）。人工的な誤りへの再現率で、実際の誤り全体の網羅率ではない。</p>
+<div class="row" data-tip="存在しない条番号に書き換え：40 回中 37 回検出"><span class="lab">存在しない条番号に書き換え</span><svg class="bar" width="430" height="20" role="img" aria-label="存在しない条番号に書き換え 92.5%"><path d="M0 4 H329 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="339" y="15" class="val">92.5%</text></svg></div>
+<div class="row" data-tip="参照先の条を「削除」に：40 回中 38 回検出"><span class="lab">参照先の条を「削除」に</span><svg class="bar" width="430" height="20" role="img" aria-label="参照先の条を「削除」に 95%"><path d="M0 4 H338 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="348" y="15" class="val">95%</text></svg></div>
+<div class="row" data-tip="第1項に「前項」を入れる：40 回中 40 回検出"><span class="lab">第1項に「前項」を入れる</span><svg class="bar" width="430" height="20" role="img" aria-label="第1項に「前項」を入れる 100%"><path d="M0 4 H356 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="366" y="15" class="val">100%</text></svg></div>
+<div class="row" data-tip="「を」を「をを」に：40 回中 40 回検出"><span class="lab">「を」を「をを」に</span><svg class="bar" width="430" height="20" role="img" aria-label="「を」を「をを」に 100%"><path d="M0 4 H356 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="366" y="15" class="val">100%</text></svg></div>
+<div class="row" data-tip="「第」を1つ落とす：40 回中 39 回検出"><span class="lab">「第」を1つ落とす</span><svg class="bar" width="430" height="20" role="img" aria-label="「第」を1つ落とす 97.5%"><path d="M0 4 H347 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="357" y="15" class="val">97.5%</text></svg></div>
+<div class="row" data-tip="閉じ括弧を1つ消す：40 回中 40 回検出"><span class="lab">閉じ括弧を1つ消す</span><svg class="bar" width="430" height="20" role="img" aria-label="閉じ括弧を1つ消す 100%"><path d="M0 4 H356 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="366" y="15" class="val">100%</text></svg></div>
+</section>
+
+<section><h2>確定した誤りの例</h2>
+<div class="ex"><div class="card"><span class="badge">strong</span><h4>特定周波数変更対策業務及び特定周波数終了対策業務に関する規則 第3条第2号</h4><p>「第十一号に掲げる範囲の無線局に該当するものを除く」とあるが、第3条の号は第八号まで。e-Gov の版では令和7年総務省令第94号で号が 13 から 8 に減り、引く側が残った。</p></div><div class="card"><span class="badge">strong</span><h4>コンビナート等保安規則 第49条の9第4号</h4><p>「第六条第一項第十一号から第十三号まで」に適合することを求めるが、同規則の第6条第1項は3号まで。一般高圧ガス保安規則の文言を写したまま残ったとみられ、技術基準の参照先が無い。</p></div><div class="card"><span class="badge">strong</span><h4>水質汚濁防止法施行規則 第9条第1号・第4号</h4><p>「法第二十三条第一項第一号、第四号又は第七号に規定する特定施設」。番号は法第23条第1項の表の行を指す。表の行が増えて特定施設の行は一・五・九に移ったが、引く側が古い行番号のまま。電気工作物と廃油処理施設が外れて読める。</p></div><div class="card"><span class="badge">strong</span><h4>船舶消防設備規則 第64条第7項</h4><p>「第五十七条の二第二項若しくは第三項」を準用の対象にしているが、第57条の2は1項だけ。</p></div><div class="card"><span class="badge">slip</span><h4>児童福祉法施行令 第44条の12第1項第3号</h4><p>「第四十四条の八第二項第二号、第三号又は第七号」。第2項に号は無く、指定拒否の事由は第3項にある。同じ構造の障害者総合支援法施行令は正しく「第三項」と書いている。</p></div><div class="card"><span class="badge">slip</span><h4>マンションの管理の適正化の推進に関する法律施行規則 第70条第5項</h4><p>「登録を受けようとする者にに対し」：「に」が重複。修正前のチェックは許可リストでこれを消していた。</p></div><div class="card"><span class="badge">slip</span><h4>児童福祉法施行規則 第36条の30の6の8第2項</h4><p>「法第第三十三条の二十三の三第二項」：「第」が重複。</p></div><div class="card"><span class="badge">slip</span><h4>住民基本台帳法別表の事務を定める省令 第1条</h4><p>「特別Ｂ型肝炎ウイルス感染者給付金等の支給に関する特別措置法」：正しくは「特定」。</p></div></div>
+<h3>古い規定に残った参照の例（誤りとは分けて数えた）</h3>
+<div class="ex"><div class="card"><span class="badge">古い規定</span><h4>阪神・淡路大震災の国税特例法・施行規則</h4><p>租税特別措置法の連結納税の条（第68条の41 など）を引いたまま。連結納税は令和2年改正で廃止された。割増償却の適用期間（平成7〜12年の取得分）も終わっており、実際には働かない。</p></div><div class="card"><span class="badge">古い規定</span><h4>企業再建整備法施行令 第27条第3項</h4><p>平成17年に削除された商法 第125条を準用したまま。戦後の企業整備のための一回限りの手続。</p></div><div class="card"><span class="badge">古い規定</span><h4>独立行政法人造幣局法・国立印刷局法の整備政令</h4><p>改題され条を置かなくなった昭和25年政令の「第一条」を準用したまま。両法人が成立した平成15年より前の退職者に関わる納付の経過措置。</p></div></div>
+</section>
+
+<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定はすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を 25 件だけ標本判定した。前条・次項の母集団は修正後に数え直した値で、判定した候補の一部は修正後の母集団に含まれない。手法と限界の詳細は REPORT.md。</p>
+</main>
+<div id="tip" role="tooltip"></div>
+<script>
+const tip=document.getElementById('tip');
+document.querySelectorAll('[data-tip]').forEach(el=>{
+  el.addEventListener('mousemove',e=>{tip.textContent=el.dataset.tip;tip.style.display='block';
+    const x=Math.min(e.clientX+14,innerWidth-380);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px';});
+  el.addEventListener('mouseleave',()=>tip.style.display='none');
+});
+</script>
+</body></html>
