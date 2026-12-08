@@ -35,7 +35,7 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 ## 再現手順
 
 1. e-Gov 法令検索から法令 XML を一括ダウンロードし、`data/xml/<法令ID_版>/<法令ID_版>.xml` の形に展開する
-2. 参照を抽出する: `python3 py/extract.py`
+2. 参照を抽出する: `python3 py/extract.py`、続けて他の法令への参照を解決する: `python3 py/resolve.py` (`data/extracted/` を書き換える。飛ばすと他法令への参照が Lean に入らない)
 3. Lean を生成して検証する: `python3 py/gen_lean.py`、続けて `cd lean && lake build` (toolchain は `lean/lean-toolchain`)
 4. 字句を検査する: `python3 py/textchecks.py`
 5. 集計と可視化: `python3 py/finalize.py`、`python3 viz/precompute.py && python3 viz/build.py`
