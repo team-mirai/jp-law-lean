@@ -5,5 +5,4 @@
 /data/*.zip
 .lake/
 __pycache__/
-.env.local
 .env*.local
