@@ -676,13 +676,12 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
                 for lawv in seen_ext[-3:]:
                     if lawv != (val if cls == "external" else None):
                         alts.append([lawv, key_str(full)])
-            if item_key is not None and not g["para"] and not g["art"]:
+            if item_key is not None and not g["para"] and not g["art"] and (paren_origin or not (explicit_art or ext_chain)):
                 src = recent["para"]
                 if src is not None and src["full"] is not None and src is not entry:
                     sc = src["ctx"]
                     alts.append(["internal" if sc[0] == "internal" else sc[1], key_str((src["full"][0], src["full"][1], item_key))])
-                if paren_origin or not (explicit_art or ext_chain):
-                    alts.append(["internal", key_str((u.a.lo, u.pnum, item_key))])
+                alts.append(["internal", key_str((u.a.lo, u.pnum, item_key))])
         rec["alts"] = alts
         if cls == "external" and val not in seen_ext:
             seen_ext.append(val)
