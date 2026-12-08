@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "py"))
-from finalize import GONE
+from finalize import CENSUS, GONE
 
 CLASS_LABEL = {
     "R-INT": "自法令内の参照先が無い",
@@ -213,9 +213,14 @@ def main():
         e = est[cls]
         n = sum(1 for r in final if r["cls"] == cls)
         k = e["final"]["k"]
-        span = f"推定 {e['final']['est']:,} 件（95% 区間 {e['final']['lo']:,}〜{e['final']['hi']:,}）" if e["final"]["lo"] != e["final"]["hi"] else f"{k} 件（全件判定）"
+        if cls not in CENSUS:
+            span = f"推定 {e['final']['est']:,} 件（95% 区間 {e['final']['lo']:,}〜{e['final']['hi']:,}）"
+        elif e["unjudged"]:
+            span = f"{k} 件（ほかに {e['unjudged']} 件が未判定）"
+        else:
+            span = f"{k} 件（全件判定）"
         tip = f"{CLASS_LABEL[cls]}：判定 {n} 件中 {k} 件が誤り。古い規定に残った参照は別に {e['stale']['k']} 件。母集団 {e['population']:,} 件、{span}"
-        prec_rows.append((CLASS_LABEL[cls], k, n, tip, e["final"]["lo"] == e["final"]["hi"] and cls in ("R-REL", "TXT-DAI", "TXT-REP")))
+        prec_rows.append((CLASS_LABEL[cls], k, n, tip, cls in CENSUS))
     est_real = sum(e["final"]["est"] for e in est.values())
     est_stale = sum(e["stale"]["est"] for e in est.values())
 

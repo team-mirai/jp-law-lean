@@ -87,17 +87,21 @@ def wilson(k, n, z=1.96):
 
 def estimates(rs):
     from candidates import build_pools, load_laws
-    pools = {k: len(v) for k, v in build_pools(load_laws()).items()}
+    key = lambda c: (c["cls"], c["src_law"], json.dumps(c["loc"], sort_keys=True), c["raw"])
+    judged = {key(r) for r in rs}
     out = {}
-    for cls, pop in pools.items():
+    for cls, pool in build_pools(load_laws()).items():
+        pop = len(pool)
         samp = [r for r in rs if r["set"] == "sample" and r["cls"] == cls]
         new = [r for r in rs if r["set"] == "new" and r["cls"] == cls]
         row = {"population": pop, "sampled": len(samp), "new_census": len(new)}
+        if cls in CENSUS:
+            row["unjudged"] = sum(key(c) not in judged for c in pool)
         for cat in ("final", "stale"):
             k = sum(r[cat] for r in samp)
             kn = sum(r[cat] for r in new)
             if cls in CENSUS:
-                row[cat] = {"k": k + kn, "est": k + kn, "lo": k + kn, "hi": k + kn}
+                row[cat] = {"k": k + kn, "est": k + kn, "lo": k + kn, "hi": k + kn + row["unjudged"]}
                 continue
             rest = pop - len(new)
             lo, hi = wilson(k, len(samp))
