@@ -247,7 +247,7 @@ def main():
         ("slip", "住民基本台帳法別表の事務を定める省令 第1条", "「特別Ｂ型肝炎ウイルス感染者給付金等の支給に関する特別措置法」：正しくは「特定」。"),
     ]
     stale_examples = [
-        ("阪神・淡路大震災の国税特例法・施行規則", "租税特別措置法の連結納税の条（第68条の41 など）を引いたまま。連結納税は令和2年改正で廃止された。割増償却の適用期間（平成7〜12年の取得分）も終わっており、実際には働かない。"),
+        ("阪神・淡路大震災の国税特例法・施行令・施行規則","租税特別措置法の連結納税の条（第68条の41 など）を引いたまま。連結納税は令和2年改正で廃止された。割増償却の適用期間（平成7〜12年の取得分）も終わっており、実際には働かない。"),
         ("企業再建整備法施行令 第27条第3項", "平成17年に削除された商法 第125条を準用したまま。戦後の企業整備のための一回限りの手続。"),
         ("独立行政法人造幣局法・国立印刷局法の整備政令", "改題され条を置かなくなった昭和25年政令の「第一条」を準用したまま。両法人が成立した平成15年より前の退職者に関わる納付の経過措置。"),
     ]
@@ -259,7 +259,7 @@ def main():
     if cj:
         ms = cj["models"]
         c, n = cj["confirmed"], cj["rejected"]
-        new = [r for r in final if r["set"] == "new"]
+        new = [r for r in final if r["set"] == "new" and r["panel_judged"]]
         nb = {"claude": sum(r["claude"] for r in new), "panel": sum(r["panel_real"] * 2 > r["panel_n"] for r in new),
               "both": sum(r["claude"] and r["panel_real"] * 2 > r["panel_n"] for r in new)}
         adj = collections.Counter(r["category"] for r in final if r["basis"] == "adjudicated")
