@@ -1,6 +1,5 @@
 import json
 import sys
-import glob
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -36,7 +35,7 @@ def stored_law(law_id):
     return _LAWS[law_id]
 
 
-def lint(xml_path, self_tree_override=True):
+def lint(xml_path):
     titles, lawnums = index()
     res = E.process_law((str(xml_path), (titles, lawnums)))
     own = {False: load_tree(res["tree"]), True: load_tree(res["suppl_tree"]), "suppl_extract": res.get("suppl_extract", False)}
@@ -68,8 +67,9 @@ def lint(xml_path, self_tree_override=True):
 
 
 def main():
-    path = sys.argv[1]
-    res, issues = lint(path)
+    if len(sys.argv) < 2:
+        sys.exit("usage: lint.py LAW_XML")
+    res, issues = lint(sys.argv[1])
     info = [i for i in issues if i["type"] == "not_yet_in_force"]
     issues = [i for i in issues if i["type"] != "not_yet_in_force"]
     print(f"# {res['title']} ({res['lawnum']}): 参照 {len(res['refs'])} 件を検査、指摘 {len(issues)} 件（未施行条への参照 {len(info)} 件は除外）")
