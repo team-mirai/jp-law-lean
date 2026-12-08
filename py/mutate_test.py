@@ -12,8 +12,7 @@ from lint import lint
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "mutants"
-TRIALS = int(sys.argv[2]) if len(sys.argv) > 2 else 60
-OUT.mkdir(parents=True, exist_ok=True)
+TRIALS = int(sys.argv[2]) if len(sys.argv) > 2 else 40
 random.seed(42)
 
 DIG = "〇一二三四五六七八九"
@@ -134,6 +133,7 @@ def mutate(kind, path, res):
 
 
 def main():
+    OUT.mkdir(parents=True, exist_ok=True)
     files = [ROOT / "data" / "xml" / l.strip() for l in (ROOT / "data" / "current.txt").read_text().splitlines() if l.strip()]
     big = []
     for f in random.sample(files, 1500):
@@ -141,8 +141,6 @@ def main():
             big.append(f)
     kinds = ["dangling_internal", "deleted_target", "no_antecedent", "repeat", "missing_dai", "bracket"]
     stats = collections.defaultdict(lambda: {"trials": 0, "detected": 0, "extra_new_issues": 0})
-    baseline_issues = 0
-    baseline_refs = 0
     examples = collections.defaultdict(list)
     pool = big[:]
     random.shuffle(pool)
@@ -150,7 +148,9 @@ def main():
     for kind in kinds:
         n = 0
         while n < TRIALS:
-            f = next(it)
+            f = next(it, None)
+            if f is None:
+                raise SystemExit(f"{kind}: 変異を入れられる法令が足りない（{n}/{TRIALS} 回）")
             res0, iss0 = lint(f)
             m = mutate(kind, f, res0)
             if not m:
@@ -162,16 +162,14 @@ def main():
             before = collections.Counter(issue_sig(i) for i in iss0)
             after = collections.Counter(issue_sig(i) for i in iss1)
             new = after - before
-            hit = any(sig[0] in info["expect"] and sig[1] == info["art"] for sig in new.elements())
+            targeted = lambda sig: sig[0] in info["expect"] and sig[1] == info["art"] and info["raw"] in sig[2]
+            hit = any(targeted(sig) for sig in new.elements())
             st = stats[kind]
             st["trials"] += 1
             st["detected"] += int(hit)
-            st["extra_new_issues"] += sum(1 for sig in new.elements() if not (sig[0] in info["expect"] and sig[1] == info["art"]))
+            st["extra_new_issues"] += sum(1 for sig in new.elements() if not targeted(sig))
             if len(examples[kind]) < 3:
                 examples[kind].append({"law": res0["title"], "art": info["art"], "raw": info["raw"], "detected": hit, "new": [list(s) for s in new.elements()][:5]})
-            if kind == kinds[0]:
-                baseline_issues += len(iss0)
-                baseline_refs += len(res0["refs"])
             mp.unlink()
             n += 1
     out = {"per_kind": {k: dict(v, recall=round(v["detected"] / v["trials"], 3)) for k, v in stats.items()}, "examples": examples}
