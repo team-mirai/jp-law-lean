@@ -1,7 +1,11 @@
-/data/xml/
-/data/extracted/
+/data/xml
+/data/extracted
 /data/revcache/
 /data/dl/
 /data/*.zip
 .lake/
 __pycache__/
+.env
+.env.local
+.env.*.local
+/data/pilot/tmp/

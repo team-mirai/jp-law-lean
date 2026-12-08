@@ -1,0 +1,21 @@
+{
+ "units": {
+  "n": 1438,
+  "text_mismatch": []
+ },
+ "refs": {
+  "n": 1201,
+  "target_not_found": []
+ },
+ "broken_refs": {
+  "n": 5,
+  "actually_present": []
+ },
+ "quotes": {
+  "n": 1565,
+  "not_found": []
+ },
+ "norm_cover": {
+  "uncovered": []
+ }
+}

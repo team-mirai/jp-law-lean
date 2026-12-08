@@ -1,18 +1,41 @@
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
 import urllib.request
+from pathlib import Path
 
 API = "https://openrouter.ai/api/v1"
 MAX_ATTEMPTS = 2
 
 
+def env_files():
+    """リポジトリ直下と、worktree の場合は本体のチェックアウト直下の .env.local"""
+    root = Path(__file__).resolve().parent.parent
+    yield root / ".env.local"
+    try:
+        common = subprocess.run(["git", "-C", str(root), "rev-parse", "--path-format=absolute", "--git-common-dir"],
+                                capture_output=True, text=True, check=True).stdout.strip()
+        yield Path(common).parent / ".env.local"
+    except (OSError, subprocess.CalledProcessError):
+        pass
+
+
 def load_key():
     key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    for f in ([] if key else env_files()):
+        if f.is_file():
+            for line in f.read_text().splitlines():
+                k, _, v = line.partition("=")
+                if k.strip() == "OPENROUTER_API_KEY" and v.strip():
+                    key = v.strip().strip('"').strip("'")
+                    break
+        if key:
+            break
     if not key:
-        sys.exit("環境変数 OPENROUTER_API_KEY を設定してください")
+        sys.exit("OPENROUTER_API_KEY を環境変数か .env.local に設定してください")
     return key
 
 

@@ -1,0 +1,116 @@
+{
+ "cases": 363,
+ "controls": 82,
+ "mutants": 281,
+ "by_operator": {
+  "control:ref": {
+   "n": 40,
+   "as_expected": 40
+  },
+  "tree:article_number": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "tree:article_deleted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "tree:paragraph_deleted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "tree:paragraph_number": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "tree:paragraph_removed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "text:char_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "text:truncated": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "ref:offset_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "ref:position_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "ref:key_article_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "ref:key_paragraph_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "tree:item_deleted": {
+   "n": 11,
+   "as_expected": 11
+  },
+  "tree:item_number": {
+   "n": 11,
+   "as_expected": 11
+  },
+  "control:norm": {
+   "n": 30,
+   "as_expected": 30
+  },
+  "norm:text_char_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "norm:quote_char_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "norm:offset_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "norm:quote_extended": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "control:cover": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cover:unit_dropped": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cover:extra_unit": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "control:fault": {
+   "n": 11,
+   "as_expected": 11
+  },
+  "fault:missing_target_added": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "fault:text_char_changed": {
+   "n": 11,
+   "as_expected": 11
+  },
+  "fault:status_changed": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "fault:bracket_on_balanced": {
+   "n": 6,
+   "as_expected": 6
+  }
+ },
+ "unexpected": []
+}
