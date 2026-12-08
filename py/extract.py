@@ -108,9 +108,17 @@ def lawnum_from_text(s):
     return f"{m.group(1)}{y}年{m.group(3)}第{kanji_num(m.group(4))}号"
 
 
+def own_articles(el):
+    for c in el:
+        if c.tag == "Article":
+            yield c
+        elif c.tag not in ("AmendProvision", "NewProvision"):
+            yield from own_articles(c)
+
+
 def build_articles(provision_el):
     arts = []
-    for art in provision_el.iter("Article"):
+    for art in own_articles(provision_el):
         lo, hi = parse_num_range(art.get("Num", "0"))
         n = Node(lo, hi, "article", text_of(art.find("ArticleTitle")))
         paras = art.findall("Paragraph")
