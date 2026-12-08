@@ -16,6 +16,7 @@ REPEAT_RE = re.compile(r"((?<![もかたこそあどがでの])のの|をを|に
 REPEAT_OK = re.compile(r"(内でできる|でできる限り|負ののれん|ゆでがに|ででき|ががん|ががけ|がが床|ながが|ののしる|のの字|ないない尽|もものふ|ももの節)")
 DEF_RE = re.compile(r"(この(?:法律|政令|省令|府令|規則|命令|章|節|款|条)(?:及び[^、。]{1,40}?)?)において(?:、)?「([^」]{1,40})」とは、(.{1,300}?)をいう。")
 DEF_ITEM_RE = re.compile(r"^([^　]{1,40})　(.{1,300}?)をいう。")
+CTX_WINDOW = 25
 
 
 def units(main):
@@ -59,7 +60,7 @@ def check(path):
         for m in REPEAT_RE.finditer(txt):
             if allowed_repeat(txt, m):
                 continue
-            win = txt[max(0, m.start() - 25):m.end() + 25]
+            win = txt[max(0, m.start() - CTX_WINDOW):m.end() + CTX_WINDOW]
             out["repeats"].append({"art": a, "para": pn, "item": inum, "hit": m.group(0), "ctx": win})
         for m in DEF_RE.finditer(txt):
             scope = m.group(1)
@@ -90,7 +91,7 @@ def main():
     files = [str(XML_DIR / l.strip()) for l in (ROOT / "data" / "current.txt").read_text().splitlines() if l.strip()]
     res = []
     with Pool(14) as pool:
-        for r in pool.imap_unordered(check, files, chunksize=8):
+        for r in pool.imap(check, files, chunksize=8):
             if r["brackets"] or r["repeats"] or r["defs"]:
                 res.append(r)
     (ROOT / "data" / "textchecks.json").write_text(json.dumps(res, ensure_ascii=False))

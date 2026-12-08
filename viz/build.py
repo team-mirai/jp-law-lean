@@ -2,11 +2,13 @@ import collections
 import html
 import json
 import math
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
-GONE = {"C0012", "C0144", "C0146", "C0151", "C0157", "C0184", "C0200", "C0203"}
+sys.path.insert(0, str(ROOT / "py"))
+from finalize import CENSUS, GONE
 
 CLASS_LABEL = {
     "R-INT": "自法令内の参照先が無い",
@@ -211,9 +213,14 @@ def main():
         e = est[cls]
         n = sum(1 for r in final if r["cls"] == cls)
         k = e["final"]["k"]
-        span = f"推定 {e['final']['est']:,} 件（95% 区間 {e['final']['lo']:,}〜{e['final']['hi']:,}）" if e["final"]["lo"] != e["final"]["hi"] else f"{k} 件（全件判定）"
+        if cls not in CENSUS:
+            span = f"推定 {e['final']['est']:,} 件（95% 区間 {e['final']['lo']:,}〜{e['final']['hi']:,}）"
+        elif e["unjudged"]:
+            span = f"{k} 件（ほかに {e['unjudged']} 件が未判定）"
+        else:
+            span = f"{k} 件（全件判定）"
         tip = f"{CLASS_LABEL[cls]}：判定 {n} 件中 {k} 件が誤り。古い規定に残った参照は別に {e['stale']['k']} 件。母集団 {e['population']:,} 件、{span}"
-        prec_rows.append((CLASS_LABEL[cls], k, n, tip, e["final"]["lo"] == e["final"]["hi"] and cls in ("R-REL", "TXT-DAI", "TXT-REP")))
+        prec_rows.append((CLASS_LABEL[cls], k, n, tip, cls in CENSUS))
     est_real = sum(e["final"]["est"] for e in est.values())
     est_stale = sum(e["stale"]["est"] for e in est.values())
 
@@ -245,7 +252,7 @@ def main():
         ("slip", "住民基本台帳法別表の事務を定める省令 第1条", "「特別Ｂ型肝炎ウイルス感染者給付金等の支給に関する特別措置法」：正しくは「特定」。"),
     ]
     stale_examples = [
-        ("阪神・淡路大震災の国税特例法・施行規則", "租税特別措置法の連結納税の条（第68条の41 など）を引いたまま。連結納税は令和2年改正で廃止された。割増償却の適用期間（平成7〜12年の取得分）も終わっており、実際には働かない。"),
+        ("阪神・淡路大震災の国税特例法・施行令・施行規則", "租税特別措置法の連結納税の条（第68条の41 など）を引いたまま。連結納税は令和2年改正で廃止された。割増償却の適用期間（平成7〜12年の取得分）も終わっており、実際には働かない。"),
         ("企業再建整備法施行令 第27条第3項", "平成17年に削除された商法 第125条を準用したまま。戦後の企業整備のための一回限りの手続。"),
         ("独立行政法人造幣局法・国立印刷局法の整備政令", "改題され条を置かなくなった昭和25年政令の「第一条」を準用したまま。両法人が成立した平成15年より前の退職者に関わる納付の経過措置。"),
     ]
@@ -257,7 +264,7 @@ def main():
     if cj:
         ms = cj["models"]
         c, n = cj["confirmed"], cj["rejected"]
-        new = [r for r in final if r["set"] == "new"]
+        new = [r for r in final if r["set"] == "new" and r["panel_judged"]]
         nb = {"claude": sum(r["claude"] for r in new), "panel": sum(r["panel_real"] * 2 > r["panel_n"] for r in new),
               "both": sum(r["claude"] and r["panel_real"] * 2 > r["panel_n"] for r in new)}
         adj = collections.Counter(r["category"] for r in final if r["basis"] == "adjudicated")

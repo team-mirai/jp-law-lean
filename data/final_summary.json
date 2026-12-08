@@ -81,20 +81,21 @@
    }
   },
   "R-REL": {
-   "population": 28,
+   "population": 43,
    "sampled": 29,
    "new_census": 4,
+   "unjudged": 9,
    "final": {
     "k": 11,
     "est": 11,
     "lo": 11,
-    "hi": 11
+    "hi": 20
    },
    "stale": {
     "k": 4,
     "est": 4,
     "lo": 4,
-    "hi": 4
+    "hi": 13
    }
   },
   "LNIF": {
@@ -135,6 +136,7 @@
    "population": 46,
    "sampled": 46,
    "new_census": 0,
+   "unjudged": 0,
    "final": {
     "k": 35,
     "est": 35,
@@ -186,6 +188,7 @@
    "population": 4,
    "sampled": 3,
    "new_census": 1,
+   "unjudged": 0,
    "final": {
     "k": 4,
     "est": 4,

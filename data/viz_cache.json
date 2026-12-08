@@ -13,21 +13,21 @@
  "status": {
   "ok": 1263974,
   "law_unresolved": 52859,
-  "law_not_in_force_dataset": 16452,
-  "missing_article": 3888,
-  "suppl_extract_skip": 3913,
-  "pending_appdx": 9875,
   "missing_paragraph": 1371,
+  "missing_article": 3888,
   "deleted_article": 1200,
-  "ok_ambiguous": 39,
   "ok_alt": 2972,
+  "pending_appdx": 9875,
   "missing_item": 2029,
+  "law_not_in_force_dataset": 16452,
+  "suppl_extract_skip": 3913,
   "no_antecedent": 30,
-  "deleted_item": 16
+  "deleted_item": 16,
+  "ok_ambiguous": 39
  },
  "kinds": {
-  "internal": 510907,
   "relative": 227786,
+  "internal": 510907,
   "external": 540591,
   "unknown_external": 52859,
   "suppl_to_main": 11276,
@@ -78,7 +78,7 @@
   },
   {
    "law": "健康保険法",
-   "n": 83
+   "n": 85
   },
   {
    "law": "地方公務員等共済組合法",
