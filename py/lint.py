@@ -51,7 +51,7 @@ def lint(xml_path, self_tree_override=True):
         st = resolve_ref(r, res["law_id"], tree_of, suppl_extract)
         if st in BAD and r["kind"] in CHECKED_KINDS:
             tl = {"external": r.get("law"), "internal": res["law_id"], "suppl_to_main": res["law_id"]}.get(r["kind"])
-            future = tl is not None and st.startswith("missing_") and resolves_in_future(tl, r["target"])
+            future = tl is not None and st.startswith("missing_") and resolves_in_future(tl, r["target"], bool(r.get("suppl")))
             issues.append({"type": "not_yet_in_force" if future else st, "ref": r})
         if r["kind"] == "relative" and st in ("no_antecedent", "deleted_article", "deleted_paragraph", "deleted_item"):
             issues.append({"type": "relative_" + st, "ref": r})
