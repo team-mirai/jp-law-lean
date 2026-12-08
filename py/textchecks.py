@@ -90,7 +90,7 @@ def main():
     files = [str(XML_DIR / l.strip()) for l in (ROOT / "data" / "current.txt").read_text().splitlines() if l.strip()]
     res = []
     with Pool(14) as pool:
-        for r in pool.imap_unordered(check, files, chunksize=8):
+        for r in pool.imap(check, files, chunksize=8):
             if r["brackets"] or r["repeats"] or r["defs"]:
                 res.append(r)
     (ROOT / "data" / "textchecks.json").write_text(json.dumps(res, ensure_ascii=False))
