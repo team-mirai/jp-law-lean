@@ -570,6 +570,8 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
             rel = g["rel"]
             if rel.startswith("同"):
                 src = {"同条": recent["art"], "同項": recent["para"], "同号": recent["item"]}[rel]
+                if inherit is not None and rel in inherit.get("same", ()) and "（" in text[inherit["end"]:s]:
+                    src = inherit
                 if src is None:
                     last_by_gid[my_gid] = {"end": cm.end(), "full": None, "ctx": ("unknown_external", "同"), "suppl": False}
                     continue
@@ -642,16 +644,14 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
         self_ref = cls == "internal" and (scope_note or explicit_internal(text, s) or bool(inherit and inherit.get("self")))
         ext_chain = inherit is not None and inherit["ctx"][0] != "internal"
         paren_origin = inherit is not None and (inherit_paren or inherit.get("paren", False))
+        same = {"同条": explicit_art, "同項": explicit_para or (explicit_art and para_key is not None), "同号": item_key is not None}
         entry = {"end": cm.end(), "full": full, "ctx": (cls, val), "suppl": suppl, "xart": explicit_art, "main": main_flag,
-                 "self": self_ref, "paren": paren_origin}
+                 "self": self_ref, "paren": paren_origin, "same": [k for k, v in same.items() if v]}
         last_by_gid[my_gid] = entry
         recent["any"] = entry
-        if explicit_art:
-            recent["art"] = entry
-        if explicit_para or (explicit_art and para_key is not None):
-            recent["para"] = entry
-        if item_key is not None:
-            recent["item"] = entry
+        for k, slot in (("同条", "art"), ("同項", "para"), ("同号", "item")):
+            if same[k]:
+                recent[slot] = entry
         if g["rel"] and only_rel:
             continue
         if relative_only:
