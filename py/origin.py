@@ -12,7 +12,6 @@ from resolve import parse_key, BAD
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "data" / "revcache"
-CACHE.mkdir(parents=True, exist_ok=True)
 API = "https://laws.e-gov.go.jp/api/2"
 
 
@@ -44,18 +43,25 @@ def revision_root(rid):
 
 def main_arts(root):
     m = root.find(".//MainProvision")
-    return E.build_articles(m) if m is not None else []
+    return E.provision_articles(m) if m is not None else ([], False)
 
 
 def target_status(rid, key):
-    arts = main_arts(revision_root(rid))
+    arts, _ = main_arts(revision_root(rid))
     return E.resolve_in_tree([a for a, _ in arts], key)
 
 
-def source_has(rid, art_key, raw):
-    for a, el in main_arts(revision_root(rid)):
-        if E.key_str((a.lo, None, None)).split("/")[0] == art_key:
-            return raw in E.strip_quotes(E.text_of(el))
+def source_has(rid, loc, raw):
+    arts, no_article = main_arts(revision_root(rid))
+    for a, el in arts:
+        if ("-" if no_article else E.key_str((a.lo, None, None)).split("/")[0]) != loc["art"]:
+            continue
+        for p in el.findall("Paragraph"):
+            if E.parse_num_range(p.get("Num", "1"))[0][0] != loc["para"]:
+                continue
+            unit = p if not loc.get("item") else next(
+                (it for it in p.findall("Item") if "_".join(map(str, E.parse_num_range(it.get("Num", "1"))[0])) == loc["item"]), None)
+            return unit is not None and raw in E.strip_quotes(E.text_of(unit))
     return False
 
 
@@ -77,7 +83,7 @@ def trace(c, target_key):
     if not trevs or not srevs:
         return {"origin": "no_history"}
     t_bad = lambda r: target_status(r["law_revision_id"], key) in BAD
-    s_has = lambda r: source_has(r["law_revision_id"], c["loc"]["art"], c["raw"])
+    s_has = lambda r: source_has(r["law_revision_id"], c["loc"], c["raw"])
     if not t_bad(trevs[-1]):
         return {"origin": "target_ok_in_latest_revision"}
     if not s_has(srevs[-1]):
@@ -117,6 +123,9 @@ def lookup_key(c):
 
 
 def main():
+    if len(sys.argv) < 2:
+        sys.exit("usage: origin.py CONFIRMED_JSON [OUT_JSON]")
+    CACHE.mkdir(parents=True, exist_ok=True)
     confirmed = json.loads(Path(sys.argv[1]).read_text())
     out = []
     for c in confirmed:
