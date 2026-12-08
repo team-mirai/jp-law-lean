@@ -256,7 +256,7 @@ def classify_prefix(text, start, ctx):
         return ("unknown_external", seg[-12:])
     for tok in ("同法", "同令", "同規則", "同条約", "同省令", "同政令", "同府令", "同協定", "同告示", "同訓令"):
         if seg.endswith(tok) and not (len(seg) > len(tok) and is_ideograph(seg[-len(tok) - 1])):
-            return ("same_external", None)
+            return ("same_external", tok)
     for tok in ("この法律", "この政令", "この省令", "この府令", "この規則", "この命令", "本法", "この条約", "この告示", "この訓令"):
         if seg.endswith(tok) and not (tok == "本法" and len(seg) > 2 and is_ideograph(seg[-3])):
             return ("internal", None)
@@ -484,6 +484,7 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
     gid, parent, open_pos = paren_groups(text)
     last_by_gid = {}
     recent = {"art": None, "para": None, "item": None, "any": None, "struct": None}
+    xart_hist = []
     seen_ext = []
     loc = {"scope": u.scope, "art": "-" if u.no_article else key_str((u.a.lo, None, None)).split("/")[0],
            "para": u.pnum, "item": "_".join(map(str, u.item_num)) if u.item_num else None, "unit": u.tag}
@@ -553,6 +554,7 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
         inherit = None
         inherit_paren = False
         ctx_only = None
+        same_law = None
         L = last_by_gid.get(my_gid)
         if L is not None and L["end"] <= s:
             btw = remove_parens(text[L["end"]:s])
@@ -637,7 +639,8 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
                 if cls == "internal" and ctx_only is not None and not explicit_internal(text, s):
                     cls, val = ctx_only
                 if cls == "same_external":
-                    src = recent["art"] or recent["any"]
+                    same_law = val
+                    src = same_law_antecedent(xart_hist, recent["any"], val, ctx)
                     if src is not None and src["ctx"][0] == "external":
                         cls, val = src["ctx"]
                     else:
@@ -670,6 +673,8 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
         for k, slot in (("同条", "art"), ("同項", "para"), ("同号", "item")):
             if same[k]:
                 recent[slot] = entry
+        if same["同条"]:
+            xart_hist.append(entry)
         if g["rel"] and only_rel:
             continue
         if relative_only:
@@ -685,14 +690,14 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
                                    "status": st, "implicit": implicit})
             continue
         rec = {"loc": loc, "raw": raw_s, "ctx": ctx_s, "kind": cls, "target": key_str(full), "implicit": implicit, "suppl": suppl}
-        direct = implicit is None and inherit is None and ctx_only is None
+        direct = implicit is None and inherit is None and ctx_only is None and same_law is None
         alts = []
         if not direct or cls == "internal":
-            if cls != "internal":
+            if cls != "internal" and same_law is None:
                 alts.append(["internal", key_str(full)])
             if not self_ref:
                 for lawv in seen_ext[-3:]:
-                    if lawv != (val if cls == "external" else None):
+                    if lawv != (val if cls == "external" else None) and (same_law is None or same_kind(same_law, lawv, ctx)):
                         alts.append([lawv, key_str(full)])
             if item_key is not None and not g["para"] and not g["art"] and (paren_origin or not (explicit_art or ext_chain)):
                 src = recent["para"]
@@ -720,6 +725,23 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
         else:
             continue
         result["refs"].append(rec)
+
+
+SAME_LAW_KIND = {"同法": "法", "同令": "令", "同政令": "令", "同省令": "令", "同府令": "令", "同規則": "令"}
+
+
+def same_kind(tok, law, ctx):
+    """False when 同法/同令 cannot name this law: 同令 never names an Act, 同法 never names an order."""
+    title = ctx["title_of"].get(law) or ""
+    kind = "法" if title.endswith(("法", "法律")) else "令" if title.endswith(("令", "規則")) else None
+    return kind is None or SAME_LAW_KIND.get(tok, kind) == kind
+
+
+def same_law_antecedent(xart_hist, latest, tok, ctx):
+    for e in reversed(xart_hist):
+        if e["ctx"][0] != "external" or same_kind(tok, e["ctx"][1], ctx):
+            return e
+    return None if xart_hist else latest
 
 
 def explicit_internal(text, s):
@@ -807,7 +829,8 @@ def process_law(args):
     body_text = text_of(root.find("LawBody"))
     abbrev = law_abbrevs(body_text, title, law_id, titles, lawnums)
     result["abbrev"] = abbrev
-    ctx = {"abbrev": abbrev, "titles": titles, "lawnums": lawnums, "max_title": max(map(len, titles), default=0)}
+    ctx = {"abbrev": abbrev, "titles": titles, "lawnums": lawnums, "max_title": max(map(len, titles), default=0),
+           "title_of": {v: k for k, v in titles.items()}}
 
     arts, main_no_article = provision_articles(main)
     art_nodes = [a for a, _ in arts]
