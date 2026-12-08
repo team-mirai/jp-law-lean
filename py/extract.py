@@ -685,7 +685,10 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
         if cls == "internal":
             if suppl:
                 rec["kind"] = "suppl_internal"
-                rec["status"] = resolve_in_tree(suppl_arts, full) if suppl_arts else "no_original_suppl"
+                if result.get("suppl_extract"):
+                    rec["status"] = "suppl_extract_skip"
+                else:
+                    rec["status"] = resolve_in_tree(suppl_arts, full) if suppl_arts else "no_original_suppl"
             else:
                 rec["status"] = resolve_in_tree(u.art_nodes, full)
         elif cls == "external":
