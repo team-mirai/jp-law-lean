@@ -87,41 +87,6 @@ def parseNat (s : String) : Nat := s.toNat!
 
 def parseBr (s : String) : List Nat := (s.splitOn ".").map parseNat
 
-def parseRange (s : String) : List Nat × List Nat × Bool :=
-  let del := s.contains (Char.ofNat 42)
-  let s := s.replace "*" ""
-  match s.splitOn "-" with
-  | [a] => (parseBr a, parseBr a, del)
-  | a :: b :: _ => (parseBr a, parseBr b, del)
-  | [] => ([], [], del)
-
-def parseItem (s : String) : Item :=
-  let (lo, hi, d) := parseRange s
-  { lo := lo, hi := hi, del := d }
-
-def parsePara (s : String) : Para :=
-  match s.splitOn "/" with
-  | [h] =>
-    let (lo, hi, d) := parseRange h
-    { lo := lo.headD 0, hi := hi.headD 0, del := d, items := [] }
-  | h :: is :: _ =>
-    let (lo, hi, d) := parseRange h
-    { lo := lo.headD 0, hi := hi.headD 0, del := d, items := (is.splitOn " ").map parseItem }
-  | [] => { lo := 0, hi := 0, del := false, items := [] }
-
-def parseArt (s : String) : Art :=
-  match s.splitOn ":" with
-  | [h] =>
-    let (lo, hi, d) := parseRange h
-    { lo := lo, hi := hi, del := d, paras := [] }
-  | h :: ps :: _ =>
-    let (lo, hi, d) := parseRange h
-    { lo := lo, hi := hi, del := d, paras := (ps.splitOn ",").map parsePara }
-  | [] => { lo := [], hi := [], del := false, paras := [] }
-
-def parseTree (s : String) : Tree :=
-  if s.isEmpty then [] else (s.splitOn ";").map parseArt
-
 def parseKey (s : String) : Key :=
   match s.splitOn "|" with
   | [a, p, i] =>
@@ -133,13 +98,8 @@ def parseKey (s : String) : Key :=
 def checkKeys (t : Tree) (keys : String) : Bool :=
   if keys.isEmpty then true else (keys.splitOn ";").all (fun k => (resolve t (parseKey k)).resolved)
 
-def checkGroups (gs : List (String × String)) : Bool :=
-  gs.all (fun (tree, keys) => checkKeys (parseTree tree) keys)
-
 def checkGroupsT (gs : List (Tree × String)) : Bool :=
   gs.all (fun (t, keys) => checkKeys t keys)
-
-def countKeys (keys : String) : Nat := if keys.isEmpty then 0 else (keys.splitOn ";").length
 
 def artIndex (t : Tree) (k : List Nat) : Option Nat :=
   t.findIdx? (fun a => lexLe a.lo k && lexLe k a.hi)
