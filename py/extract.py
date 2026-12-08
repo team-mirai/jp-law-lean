@@ -197,7 +197,6 @@ BARE_LAWNUM_TAIL = re.compile(r"(法律|政令|勅令|省令|府令|規則|告�
 JUNYO_RE = re.compile(r"^(?:の規定)?(?:において|により|によって)(?:読み替えて|読替えて)?(?:準用|適用)(?:する|される)$")
 APPX_PREFIX = re.compile(r"(別表|様式|別記|別紙|備考|付表|附表|別図|書式|別添|別冊|表|図)(第?" + K + r"(?:[のノ]" + K + r")*)?(?:の" + K + r")?$")
 EXT_NUMBERED = re.compile(r"(規則|告示|訓令|通達|規程|指令)[〇一二三四五六七八九十百千]+[―－\-][〇一二三四五六七八九十百千―－\-]+$")
-STALE_MARK = re.compile(r"(旧|改正前の|廃止前の|改正前|廃止前|削除前の|失効前の|新)$")
 STALE_ANY = re.compile(r"(改正前|廃止前|失効前|削除前|改正する前|廃止される前)")
 SCOPE_NOTE = re.compile(r"(?:(?:及び|又は|並びに|、|から|まで|ただし書|本文|前段|後段|各号列記以外の部分|[イロハニホヘトチリヌルヲワカヨタレソツネナラム]|（[０-９0-9一二三四五六七八九十]+）|第" + K + r"(?:条|項|号)(?:[のノ]" + K + r")*)*)(?:において|に限り|を除き)(?:単に)?(?:「|〓|同じ)")
 PAREN_LEAD = re.compile(r"^(?:及び|又は|並びに|若しくは|、|から|まで|ただし書|本文|前段|後段|各号列記以外の部分|各号|の規定|各号に掲げる[^、。（）]{0,20}|に規定する[^、。（）]{0,20}|に掲げる[^、。（）]{0,20})*(?:の規定)?$")
@@ -267,7 +266,7 @@ def classify_prefix(text, start, ctx):
             break
     if best:
         kind, name, L = best
-        if STALE_MARK.search(seg[:-L]) or STALE_ANY.search(seg[:-L]):
+        if STALE_ANY.search(seg[:-L]):
             return ("unknown_external", seg[-L - 6:])
         val = ctx["abbrev"][name] if kind == "abbrev" else ctx["titles"][name]
         return ("external", val)
@@ -573,7 +572,7 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
                 main_flag = src.get("main", False)
             else:
                 rec, base = relative_base(u, rel, g["reln"], g["relu"])
-                if rec is not None and not relative_only_skip(u):
+                if rec is not None:
                     result["refs"].append({"loc": loc, "raw": raw_s, "ctx": ctx_s, "kind": "relative", "rel": rel, **rec})
                 if base is None:
                     last_by_gid[my_gid] = {"end": cm.end(), "full": None, "ctx": ("internal", None), "suppl": False}
@@ -696,10 +695,6 @@ def explicit_internal(text, s):
     return seg.endswith(("この法律", "この政令", "この省令", "この府令", "この規則", "この命令"))
 
 
-def relative_only_skip(u):
-    return False
-
-
 def iter_units(scope, arts, art_nodes, no_article=False):
     for idx, (a, art_el) in enumerate(arts):
         for pi, p in enumerate(art_el.findall("Paragraph")):
@@ -777,7 +772,7 @@ def process_law(args):
     main = root.find(".//MainProvision")
     if main is None:
         return result
-    body_text = strip_quotes_light(text_of(root.find("LawBody")))
+    body_text = text_of(root.find("LawBody"))
     abbrev = law_abbrevs(body_text, title, law_id, titles, lawnums)
     result["abbrev"] = abbrev
     ctx = {"abbrev": abbrev, "titles": titles, "lawnums": lawnums, "max_title": max(map(len, titles), default=0)}
@@ -815,10 +810,6 @@ def process_law(args):
     return result
 
 
-def strip_quotes_light(s):
-    return s
-
-
 def build_index(files):
     titles, lawnums, dup = {}, {}, set()
     for f in files:
@@ -830,22 +821,15 @@ def build_index(files):
             ln = lawnum_from_text(m.group(1))
             if ln:
                 lawnums[ln] = law_id
-        t = re.search(r"<LawTitle([^>]*)>(.*?)</LawTitle>", head, re.S)
+        t = re.search(r"<LawTitle[^>]*>(.*?)</LawTitle>", head, re.S)
         if t:
-            title = re.sub(r"<Rt>.*?</Rt>", "", t.group(2))
+            title = re.sub(r"<Rt>.*?</Rt>", "", t.group(1))
             title = re.sub(r"<[^>]+>|\s", "", title)
             if title in titles and titles[title] != law_id:
                 dup.add(title)
             titles[title] = law_id
-            ab = re.search(r'Abbrev="([^"]+)"', t.group(1))
-            if ab:
-                for a in ab.group(1).split(","):
-                    a = a.strip()
-                    if len(a) >= 3 and a not in titles:
-                        titles.setdefault("ABBR:" + a, law_id)
     for d in dup:
         titles.pop(d, None)
-    titles = {k: v for k, v in titles.items() if not k.startswith("ABBR:")}
     return titles, lawnums, sorted(dup)
 
 

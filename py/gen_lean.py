@@ -15,7 +15,7 @@ CHUNK = 400
 OK = {"ok", "ok_ambiguous"}
 BAD = {"missing_article": "missingArticle", "deleted_article": "deletedArticle", "missing_paragraph": "missingPara",
        "deleted_paragraph": "deletedPara", "missing_item": "missingItem", "deleted_item": "deletedItem"}
-TREE_KINDS = {"internal": "main", "suppl_to_main": "main", "external": "main", "suppl_internal": "suppl", "suppl_local": "suppl-self"}
+TREE_KINDS = {"internal", "suppl_to_main", "external", "suppl_internal", "suppl_local"}
 
 
 def lst(xs):
@@ -73,10 +73,6 @@ def span(lo, hi):
     return 1
 
 
-def lean_list(xs):
-    return "[" + ",".join(str(x) for x in xs) + "]"
-
-
 def noante_claim(tree, tname_, r):
     loc, tgt = r["loc"], r["target"]
     if loc["scope"] != "main":
@@ -86,7 +82,7 @@ def noante_claim(tree, tname_, r):
     if ai is None:
         return None, "source article not found in the main tree"
     a = tree[ai]
-    ak = lean_list(art)
+    ak = lst(art)
     pn = loc["para"]
     pi = next((n for n, p in enumerate(a["p"]) if p["lo"] <= pn <= p["hi"]), None)
     if tgt.startswith("prev-"):
@@ -119,7 +115,7 @@ def noante_claim(tree, tname_, r):
             ii = find_idx(items, ik)
             if ii is None:
                 return None, "source item not found by number in the main tree"
-            ikl = lean_list(ik)
+            ikl = lst(ik)
             if need is None:
                 holds = ii + 1 == len(items)
                 stmt = f"(itemIndex {tname_} {ak} {pn} {ikl}).any (fun i => i + 1 == itemCount {tname_} {ak} {pn}) = true"
