@@ -9,7 +9,7 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 
 手法・結果・限界は [REPORT.md](REPORT.md) にまとめています。
 
-判定は LLM と人の読みによるもので、法的な見解ではありません。
+判定はすべて LLM によるもので、法的な見解ではありません。
 
 ## 構成
 
@@ -85,7 +85,7 @@ Lean
 2. 基準日時点の版を選ぶ: `python3 py/select_versions.py`
 3. 参照を抽出する: `python3 py/extract.py`、続けて他の法令への参照を解決する: `python3 py/resolve.py` (`data/extracted/` を書き換える。飛ばすと他法令への参照が Lean に入らない)
 4. 未施行条への参照を将来施行版と照合する: `python3 py/future.py`
-5. Lean を生成して検証する: `python3 py/gen_lean.py`、続けて `cd lean && lake build` (toolchain は `lean/lean-toolchain`)
+5. Lean を生成して検証する: `python3 py/gen_lean.py`、続けて `cd lean && lake build` (toolchain は `lean/lean-toolchain`。同梱の `data/lean_build.log` は `lean/.lake` を消してからのクリーンビルドのもの)
 6. 字句を検査する: `python3 py/textchecks.py`
 7. 候補を作って判定する (下の注意を参照。同梱のラベルを使うなら飛ばす)
 8. 集計する: `python3 py/finalize.py`
@@ -94,7 +94,7 @@ Lean
 11. 可視化: `python3 viz/precompute.py && python3 viz/build.py`
 12. 文書の数を照合する: `python3 py/check_docs.py`
 
-`py/finalize.py` と `viz/precompute.py` は母集団の大きさを数えるのに抽出結果を使うので、3 を先に済ませてください。
+`py/finalize.py` と `viz/precompute.py` は、抽出結果 (3)、`data/lean_index.json` (5)、`data/textchecks.json` (6) から母集団を数えるので、3〜6 を先に済ませてください。
 可視化だけなら、同梱の `data/viz_cache.json` から `python3 viz/build.py` で作り直せます。
 
 `py/check_docs.py` は、README・REPORT・`viz/index.html` に書いた数を `data/` と `lean/` から数え直して照合し、一つでも合わなければ 0 以外で終わります。

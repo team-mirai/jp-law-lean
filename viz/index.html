@@ -69,7 +69,7 @@ td,th{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}
 <div class="funnel"><div class="step"><div class="tl">抽出した参照</div><div class="tv">1,358,708</div></div><div class="step"><div class="tl">Lean で照合した参照</div><div class="tv">1,042,577</div></div><div class="step"><div class="tl">Lean で実在を証明したキー</div><div class="tv">556,355</div></div><div class="step"><div class="tl">不存在の定理</div><div class="tv">5,839</div></div><div class="step"><div class="tl">判定した候補</div><div class="tv">789</div></div><div class="step"><div class="tl">母集団に残る候補</div><div class="tv">700</div></div><div class="step"><div class="tl">確定した誤り</div><div class="tv">119</div></div></div>
 <h3>Lean の定理の形</h3>
 <pre>theorem refs_ok_340AC0000000034 :
-  checkGroupsT [(T_340AC0000000034, &quot;…&quot;), …] = true := by native_decide
+  checkGroupsT [(T_140AC0000000045, &quot;198||&quot;), …, (T_340AC0000000034, &quot;12||;…&quot;), …] = true := by native_decide
 
 theorem fail_413M60000008104_470cf41e :
   resolve T_413M60000008104 ⟨[3], some 1, some [11]⟩ = .missingItem := by decide +kernel</pre>
@@ -112,7 +112,7 @@ theorem fail_413M60000008104_470cf41e :
 <div class="tiles">
 <div class="tile"><div class="tl">先の確定のうち過半数が誤りと認めた</div><div class="tv">90 / 98</div></div>
 <div class="tile"><div class="tl">棄却標本のうち過半数が誤りとした</div><div class="tv">2 / 60</div></div>
-<div class="tile"><div class="tl">新しい候補で Claude とパネルがともに誤り</div><div class="tv">56</div><div class="ts">Claude 87 件（2 回目の修正で出た候補は古い規定とした分を含む） ／ パネル過半数 74 件。最終の内訳は誤り 41、古い規定 14、解析の誤り 1</div></div>
+<div class="tile"><div class="tl">新しい候補で Claude とパネルがともに誤り（2 回目は古い規定を含む）</div><div class="tv">56</div><div class="ts">Claude 87 件（2 回目の修正で出た候補は古い規定とした分を含む） ／ パネル過半数 74 件。最終の内訳は誤り 41、古い規定 14、解析の誤り 1</div></div>
 </div>
 <h3>先の確定例のうち、各モデルが誤りと判定した割合</h3>
 <div class="row" data-tip="claude-fable-5.2：先の確定 98 件中 96 件で誤りと判定。棄却標本 60 件中 5 件を誤りと判定"><span class="lab">claude-fable-5.2</span><svg class="bar" width="430" height="20" role="img" aria-label="claude-fable-5.2 98%"><path d="M0 4 H349 a4 4 0 0 1 4 4 V12 a4 4 0 0 1 -4 4 H0 Z" class="s1"/><text x="359" y="15" class="val">98%</text></svg></div>
@@ -164,7 +164,7 @@ theorem fail_413M60000008104_470cf41e :
 <div class="ex"><div class="card"><span class="badge">古い規定</span><h4>阪神・淡路大震災の国税特例法・施行令・施行規則</h4><p>租税特別措置法の連結納税の条（第68条の41 など）を引いたまま。連結納税は令和2年改正で廃止された。割増償却の適用期間（平成7〜12年の取得分）も終わっており、実際には働かない。</p></div><div class="card"><span class="badge">古い規定</span><h4>企業再建整備法施行令 第27条第3項</h4><p>平成17年に削除された商法 第125条を準用したまま。戦後の企業整備のための一回限りの手続。</p></div><div class="card"><span class="badge">古い規定</span><h4>独立行政法人造幣局法・国立印刷局法の整備政令</h4><p>改題され条を置かなくなった昭和25年政令の「第一条」を準用したまま。両法人が成立した平成15年より前の退職者に関わる納付の経過措置。</p></div></div>
 </section>
 
-<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定は、略称の修正で出た 5 件を私が読んだほかはすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を 25 件だけ標本判定した。判定した候補のうち 89 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
+<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定はすべて LLM によるもので、裁定も Claude の 2 モデルが行った。略称の修正で出た 5 件を私が読んだ。この報告の「私」は作業を進めた Claude のエージェントを指す。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を 25 件だけ標本判定した。判定した候補のうち 89 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
 </main>
 <div id="tip" role="tooltip"></div>
 <script>

@@ -261,7 +261,7 @@ def main():
         ("独立行政法人造幣局法・国立印刷局法の整備政令", "改題され条を置かなくなった昭和25年政令の「第一条」を準用したまま。両法人が成立した平成15年より前の退職者に関わる納付の経過措置。"),
     ]
 
-    lean_ok = "theorem refs_ok_340AC0000000034 :\n  checkGroupsT [(T_340AC0000000034, \"…\"), …] = true := by native_decide"
+    lean_ok = "theorem refs_ok_340AC0000000034 :\n  checkGroupsT [(T_140AC0000000045, \"198||\"), …, (T_340AC0000000034, \"12||;…\"), …] = true := by native_decide"
     lean_fail = "theorem fail_413M60000008104_470cf41e :\n  resolve T_413M60000008104 ⟨[3], some 1, some [11]⟩ = .missingItem := by decide +kernel"
 
     cj_html = ""
@@ -283,7 +283,7 @@ def main():
 <div class="tiles">
 <div class="tile"><div class="tl">先の確定のうち過半数が誤りと認めた</div><div class="tv">{c['majority_real']} / {c['n']}</div></div>
 <div class="tile"><div class="tl">棄却標本のうち過半数が誤りとした</div><div class="tv">{n['majority_real']} / {n['n']}</div></div>
-<div class="tile"><div class="tl">新しい候補で Claude とパネルがともに誤り</div><div class="tv">{nb['both']}</div><div class="ts">Claude {nb['claude']} 件（2 回目の修正で出た候補は古い規定とした分を含む） ／ パネル過半数 {nb['panel']} 件。最終の内訳は誤り {nb_split['real_error']}、古い規定 {nb_split['stale_in_spent_provision']}、解析の誤り {nb_split['false_positive_parser']}</div></div>
+<div class="tile"><div class="tl">新しい候補で Claude とパネルがともに誤り（2 回目は古い規定を含む）</div><div class="tv">{nb['both']}</div><div class="ts">Claude {nb['claude']} 件（2 回目の修正で出た候補は古い規定とした分を含む） ／ パネル過半数 {nb['panel']} 件。最終の内訳は誤り {nb_split['real_error']}、古い規定 {nb_split['stale_in_spent_provision']}、解析の誤り {nb_split['false_positive_parser']}</div></div>
 </div>
 <h3>先の確定例のうち、各モデルが誤りと判定した割合</h3>
 {bar_rows(model_rows, 100, fmt=lambda v: f"{v}%")}
@@ -419,7 +419,7 @@ td,th{{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}}
 <div class="ex">{"".join(f'<div class="card"><span class="badge">古い規定</span><h4>{esc(t)}</h4><p>{esc(d)}</p></div>' for t, d in stale_examples)}</div>
 </section>
 
-<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定は、略称の修正で出た {n_manual} 件を私が読んだほかはすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を {est["LNIF"]["sampled"]} 件だけ標本判定した。判定した候補のうち {n_left} 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
+<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定はすべて LLM によるもので、裁定も Claude の 2 モデルが行った。略称の修正で出た {n_manual} 件を私が読んだ。この報告の「私」は作業を進めた Claude のエージェントを指す。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を {est["LNIF"]["sampled"]} 件だけ標本判定した。判定した候補のうち {n_left} 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
 </main>
 <div id="tip" role="tooltip"></div>
 <script>
