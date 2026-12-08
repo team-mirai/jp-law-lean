@@ -179,7 +179,12 @@ def main():
             if which == "suppl" and (st in OK or st in BAD):
                 need_suppl.add(law)
         groups[lid] = g
-        alt_groups[lid] = ga
+        alt_groups[lid] = {}
+        for lw, keys in ga.items():
+            proved = set(g.get(lw, ()))
+            rest = [k for k in keys if k not in proved]
+            if rest:
+                alt_groups[lid][lw] = rest
 
     if (LEAN / "Data").exists():
         shutil.rmtree(LEAN / "Data")
