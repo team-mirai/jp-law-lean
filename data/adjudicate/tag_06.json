@@ -1,0 +1,173 @@
+[
+ {
+  "id": "C0359",
+  "cls": "TXT-DAI",
+  "src_law": "416M60000200107",
+  "src_title": "動物用医薬品等取締規則",
+  "loc": {
+   "scope": "main",
+   "art": "150_11_2",
+   "para": 2,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "四十条の七第一項",
+  "ctx": "法四十条の七第一項において準用する法第八条第二項の規定によ",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「四十条の七第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0361",
+  "cls": "TXT-DAI",
+  "src_law": "506M60004008009",
+  "src_title": "行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令",
+  "loc": {
+   "scope": "main",
+   "art": "54",
+   "para": 1,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "二十三条の二第一項",
+  "ctx": "船舶職員及び小型船舶操縦者法二十三条の二第一項の小型船舶操縦士の免許の申請に係る事実に",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「二十三条の二第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0362",
+  "cls": "TXT-DAI",
+  "src_law": "332M50000040015",
+  "src_title": "租税特別措置法施行規則",
+  "loc": {
+   "scope": "main",
+   "art": "23_12_2",
+   "para": 34,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "七十条の七第三十項",
+  "ctx": "までの規定は、法第七十条の七の五第二十五項において準用する法七十条の七第三十項から第三十四項までの規定の適用がある場合",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「七十条の七第三十項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0364",
+  "cls": "TXT-DAI",
+  "src_law": "505M60000100080",
+  "src_title": "新型インフルエンザ等対策特別措置法第三十一条第二項に規定する検体採取及び同法第三十一条の三第一項に規定する厚生労働省令で定める者を定める省令",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "三十一条の三第一項",
+  "ctx": "法三十一条の三第一項に規定する厚生労働省令で定める診療放射線",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「三十一条の三第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0365",
+  "cls": "TXT-DAI",
+  "src_law": "351M50002000038",
+  "src_title": "障害者の雇用の促進等に関する法律施行規則",
+  "loc": {
+   "scope": "main",
+   "art": "20",
+   "para": 2,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "七十四条第一項",
+  "ctx": "職場適応援助者助成金は、法第七十三条及び七十四条第一項の規定により、法第四十九条第一項第四号の",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「七十四条第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0366",
+  "cls": "TXT-DAI",
+  "src_law": "416M60000200107",
+  "src_title": "動物用医薬品等取締規則",
+  "loc": {
+   "scope": "main",
+   "art": "91_131",
+   "para": 2,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "三十四条第七項",
+  "ctx": "法第二十三条の三十四条第七項の規定により製造業者に対して述べる意見を",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「三十四条第七項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0368",
+  "cls": "TXT-DAI",
+  "src_law": "416M60000200107",
+  "src_title": "動物用医薬品等取締規則",
+  "loc": {
+   "scope": "main",
+   "art": "121_2",
+   "para": 2,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "四十条第一項",
+  "ctx": "法四十条第一項において準用する法第八条第二項の規定によ",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「四十条第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0370",
+  "cls": "TXT-DAI",
+  "src_law": "407M50000400077",
+  "src_title": "電気事業法施行規則",
+  "loc": {
+   "scope": "main",
+   "art": "132_21",
+   "para": 1,
+   "item": "6",
+   "unit": "Item"
+  },
+  "raw": "十八条第七号",
+  "ctx": "第百三十二条の十八条第七号の措置",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「十八条第七号」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0372",
+  "cls": "TXT-DAI",
+  "src_law": "416M60000200107",
+  "src_title": "動物用医薬品等取締規則",
+  "loc": {
+   "scope": "main",
+   "art": "91_88",
+   "para": 2,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "二十二条第三項第五号",
+  "ctx": "法第二十三の二十二条第三項第五号の農林水産省令で定める事項は、次のとおり",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「二十二条第三項第五号」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ }
+]

@@ -26,6 +26,8 @@ def load_laws():
     for f in glob.glob(str(ROOT / "data/extracted/*.json")):
         d = json.load(open(f))
         laws[d["law_id"]] = d
+    if not laws:
+        raise SystemExit("data/extracted/ が空です。先に python3 py/extract.py を実行してください")
     return laws
 
 

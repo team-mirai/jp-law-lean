@@ -1,0 +1,2498 @@
+[
+ {
+  "src_law": "321AC0000000040",
+  "loc": {
+   "scope": "main",
+   "art": "6",
+   "para": 1,
+   "item": "7",
+   "unit": "Item"
+  },
+  "raw": "第八号",
+  "ctx": "にその資産を出資若しくは譲渡する場合には、その会社について商法第百六十六条第一項第一号乃至第八号に掲げる事項、役員の氏名及びその任期、経営を委任する営業の範",
+  "kind": "external",
+  "law": "132AC0000000048",
+  "target": "166/1/8",
+  "status": "deleted_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "132AC0000000048",
+  "before_target": "166/1/8",
+  "before_alt_used": [
+   "internal",
+   "6/1/8"
+  ]
+ },
+ {
+  "src_law": "321AC0000000040",
+  "loc": {
+   "scope": "main",
+   "art": "6",
+   "para": 1,
+   "item": "6",
+   "unit": "Item"
+  },
+  "raw": "第八号",
+  "ctx": "合併に因り会社を設立する場合には、その会社について商法第百六十六条第一項第一号乃至第八号に掲げる事項",
+  "kind": "external",
+  "law": "132AC0000000048",
+  "target": "166/1/8",
+  "status": "deleted_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "132AC0000000048",
+  "before_target": "166/1/8",
+  "before_alt_used": [
+   "internal",
+   "6/1/8"
+  ]
+ },
+ {
+  "src_law": "323CO0000000074",
+  "loc": {
+   "scope": "main",
+   "art": "44_12",
+   "para": 1,
+   "item": "3",
+   "unit": "Item"
+  },
+  "raw": "第七号",
+  "ctx": "指定事務受託法人が、第四十四条の八第二項第二号、第三号又は第七号のいずれかに該当するに至つたとき。",
+  "kind": "internal",
+  "law": null,
+  "target": "44_8/2/7",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "44_8/2/7",
+  "before_alt_used": [
+   "internal",
+   "44_12/1/7"
+  ]
+ },
+ {
+  "src_law": "323CO0000000074",
+  "loc": {
+   "scope": "main",
+   "art": "44_12",
+   "para": 1,
+   "item": "3",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "指定事務受託法人が、第四十四条の八第二項第二号、第三号又は第七号のいずれかに該当するに至つたとき。",
+  "kind": "internal",
+  "law": null,
+  "target": "44_8/2/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "44_8/2/3",
+  "before_alt_used": [
+   "internal",
+   "44_12/1/3"
+  ]
+ },
+ {
+  "src_law": "324M50004000014",
+  "loc": {
+   "scope": "main",
+   "art": "13_2",
+   "para": 7,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "人に係る第四条第一項第三号から第十一号まで及び第十三号から第十六号まで並びに第一項第一号、第二号、第四号及び第五号に掲げる書類。ただし、第四条第一項第三号か",
+  "kind": "internal",
+  "law": null,
+  "target": "4/1/2",
+  "status": "deleted_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "4/1/2",
+  "before_alt_used": [
+   "internal",
+   "13_2/7/2"
+  ]
+ },
+ {
+  "src_law": "324M50004000014",
+  "loc": {
+   "scope": "main",
+   "art": "13_2",
+   "para": 7,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "る第四条第一項第三号から第八号まで、第十号及び第十三号から第十六号まで並びに第二項第二号、第三号、第五号及び第六号に掲げる書類。ただし、第四条第一項第三号か",
+  "kind": "internal",
+  "law": null,
+  "target": "4/2/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "4/2/3",
+  "before_alt_used": [
+   "internal",
+   "13_2/7/3"
+  ]
+ },
+ {
+  "src_law": "324M50004000014",
+  "loc": {
+   "scope": "main",
+   "art": "13_2",
+   "para": 7,
+   "item": "3",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "る第四条第一項第三号から第八号まで、第十号及び第十三号から第十六号まで並びに第三項第二号、第三号、第五号及び第六号に掲げる書類。ただし、第四条第一項第三号か",
+  "kind": "internal",
+  "law": null,
+  "target": "4/3/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "4/3/3",
+  "before_alt_used": [
+   "internal",
+   "13_2/7/3"
+  ]
+ },
+ {
+  "src_law": "325AC0000000110",
+  "loc": {
+   "scope": "main",
+   "art": "101",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第百十二条",
+  "ctx": "ととされる場合を含む。）の規定による延滞加算税額を除く。以下この条、第百七条、第百九条及び第百十二条において同じ。）を控除した金額の範囲内において、その再評価差",
+  "kind": "internal",
+  "law": null,
+  "target": "112//",
+  "status": "deleted_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "112//",
+  "before_alt_used": [
+   "337AC0000000066",
+   "112//"
+  ]
+ },
+ {
+  "src_law": "331CO0000000290",
+  "loc": {
+   "scope": "main",
+   "art": "10_2",
+   "para": 1,
+   "item": "11",
+   "unit": "Item"
+  },
+  "raw": "第四号",
+  "ctx": "都市再生特別措置法第四十六条第十七項（同項第三号及び第四号に係る部分に限る。）の規定により、都市再生整備計画（同条第一",
+  "kind": "external",
+  "law": "414AC0000000022",
+  "target": "46/17/4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "414AC0000000022",
+  "before_target": "46/17/4",
+  "before_alt_used": [
+   "internal",
+   "10_2/1/4"
+  ]
+ },
+ {
+  "src_law": "331CO0000000290",
+  "loc": {
+   "scope": "main",
+   "art": "10_2",
+   "para": 1,
+   "item": "11",
+   "unit": "Item"
+  },
+  "raw": "同項第三号",
+  "ctx": "都市再生特別措置法第四十六条第十七項（同項第三号及び第四号に係る部分に限る。）の規定により、都市再生整備計画",
+  "kind": "external",
+  "law": "414AC0000000022",
+  "target": "46/17/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "414AC0000000022",
+  "before_target": "46/17/3",
+  "before_alt_used": [
+   "internal",
+   "10_2/1/3"
+  ]
+ },
+ {
+  "src_law": "332CO0000000043",
+  "loc": {
+   "scope": "main",
+   "art": "26_15",
+   "para": 1,
+   "item": "3",
+   "unit": "Subitem1"
+  },
+  "raw": "第三号",
+  "ctx": "法人税法第百四十一条第二号又は第三号に掲げる外国法人が国外において発行する債券の社債発行差金の全",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//3",
+  "before_alt_used": [
+   "internal",
+   "26_15/1/3"
+  ]
+ },
+ {
+  "src_law": "332M50000800030",
+  "loc": {
+   "scope": "main",
+   "art": "395",
+   "para": 1,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "同項第一号",
+  "ctx": "第二十七条（第三十五条第一項において準用する場合を含む。）の規定に違反して危険物と同項第一号の危険物を同一のコンテナに収納して運送したとき。",
+  "kind": "internal",
+  "law": null,
+  "target": "35/1/1",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "35/1/1",
+  "before_alt_used": [
+   "internal",
+   "395/1/1"
+  ]
+ },
+ {
+  "src_law": "338AC0000000081",
+  "loc": {
+   "scope": "main",
+   "art": "5",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第十五条",
+  "ctx": "が行なう場合においては、国土交通大臣。以下この条、次条から第八条まで、第十二条、第十四条、第十五条及び第二十三条において同じ。）は、当該道路に共同溝を建設する",
+  "kind": "internal",
+  "law": null,
+  "target": "15//",
+  "status": "deleted_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "15//",
+  "before_alt_used": [
+   "327AC1000000180",
+   "15//"
+  ]
+ },
+ {
+  "src_law": "340CO0000000096",
+  "loc": {
+   "scope": "main",
+   "art": "326",
+   "para": 2,
+   "item": "7",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "法第七十七条第二項第二号及び第三号から前号までに掲げる契約のほか、法律の規定に基づく共済に関す",
+  "kind": "external",
+  "law": "340AC0000000033",
+  "target": "77/2/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000033",
+  "before_target": "77/2/3",
+  "before_alt_used": [
+   "internal",
+   "326/2/3"
+  ]
+ },
+ {
+  "src_law": "340CO0000000096",
+  "loc": {
+   "scope": "main",
+   "art": "61",
+   "para": 6,
+   "item": "11",
+   "unit": "Subitem1"
+  },
+  "raw": "同項第二号",
+  "ctx": "告書に係る法人税法第七十二条第一項に規定する期間（第二項第三号イの規定により当該株式分配を同項第二号イの分割型分割とみなして同号イに掲げる金額を計算する場合にお",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "72/2/2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "72/2/2",
+  "before_alt_used": [
+   "internal",
+   "61/6/2"
+  ]
+ },
+ {
+  "src_law": "340M50000040011",
+  "loc": {
+   "scope": "main",
+   "art": "4",
+   "para": 1,
+   "item": "20",
+   "unit": "Item"
+  },
+  "raw": "同条第六号",
+  "ctx": "傷病補償年金若しくは同条第四号イに掲げる障害補償年金を受けている者又は同項において準用する同条第六号イに掲げる遺族補償年金を受けている同法第十六条第一項（遺族補",
+  "kind": "external",
+  "law": "327AC0000000266",
+  "target": "27//6",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "327AC0000000266",
+  "before_target": "27//6",
+  "before_alt_used": [
+   "internal",
+   "4/1/6"
+  ]
+ },
+ {
+  "src_law": "341AC0000000101",
+  "loc": {
+   "scope": "main",
+   "art": "8",
+   "para": 4,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第六項",
+  "ctx": "う。）の区域内に存する場合にあつては、当該指定都市の長。次項において準用する前条第二項及び第六項において同じ。）に届け出なければならない。ただし、都県が当該",
+  "kind": "internal",
+  "law": null,
+  "target": "7/6/",
+  "status": "missing_paragraph",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "7/6/",
+  "before_alt_used": [
+   "322AC0000000067",
+   "7/6/"
+  ]
+ },
+ {
+  "src_law": "341M50010000043",
+  "loc": {
+   "scope": "main",
+   "art": "17",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第二十条",
+  "ctx": "合には、審理関係人（準用行政不服審査法第二十八条に規定する審理関係人をいう。以下この条及び第二十条において同じ。）の意見を聴いて、当該審理に必要な装置が設置さ",
+  "kind": "internal",
+  "law": null,
+  "target": "20//",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "20//",
+  "before_alt_used": [
+   "427CO0000000391",
+   "20//"
+  ]
+ },
+ {
+  "src_law": "342AC0000000104",
+  "loc": {
+   "scope": "main",
+   "art": "10_8",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "同条第二号",
+  "ctx": "条の十一第一号に規定する旧公企体共済法をいう。以下同じ。）の退職をした旧公企体長期組合員（同条第二号に規定する旧公企体長期組合員をいう。以下同じ。）及び同年四月",
+  "kind": "external",
+  "law": "333AC0000000129",
+  "target": "51_11//2",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "333AC0000000129",
+  "before_target": "51_11//2",
+  "before_alt_used": [
+   "internal",
+   "10_8/1/2"
+  ]
+ },
+ {
+  "src_law": "344M50004000049",
+  "loc": {
+   "scope": "main",
+   "art": "47",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "同項第三号",
+  "ctx": "書にあつては正本一部並びに事業地の存する都道府県及び市町村の数の合計に相当する部数の写し、同項第三号から第五号までに掲げる図書にあつては正本一部を提出するものと",
+  "kind": "external",
+  "law": "343AC0000000100",
+  "target": "63/3/3",
+  "status": "missing_paragraph",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "343AC0000000100",
+  "before_target": "63/3/3",
+  "before_alt_used": [
+   "internal",
+   "47/1/3"
+  ]
+ },
+ {
+  "src_law": "344M50004000049",
+  "loc": {
+   "scope": "main",
+   "art": "47",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第二号",
+  "ctx": "申請書に添附すべき書類は、それぞれ次の各号に定めるところにより作成し、同条第三項第一号及び第二号に掲げる図書にあつては正本一部並びに事業地の存する都道府県及",
+  "kind": "external",
+  "law": "343AC0000000100",
+  "target": "63/3/2",
+  "status": "missing_paragraph",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "343AC0000000100",
+  "before_target": "63/3/2",
+  "before_alt_used": [
+   "internal",
+   "47/1/2"
+  ]
+ },
+ {
+  "src_law": "346M50000100035",
+  "loc": {
+   "scope": "main",
+   "art": "10_4",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "じ。）の面積及び埋立容量。第十二条の十二の二十五第一項第八号並びに第十七条第二項第一号及び第二号を除き、以下同じ。）",
+  "kind": "internal",
+  "law": null,
+  "target": "17/2/2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "17/2/2",
+  "before_alt_used": [
+   "internal",
+   "10_4/1/2"
+  ]
+ },
+ {
+  "src_law": "346M50000100035",
+  "loc": {
+   "scope": "main",
+   "art": "9_2",
+   "para": 2,
+   "item": "15",
+   "unit": "Item"
+  },
+  "raw": "第八号",
+  "ctx": "には、次条第一号に掲げる基準に適合することを誓約する書面並びに同条第二号から第四号まで及び第八号に掲げる基準に適合することを証する書類",
+  "kind": "internal",
+  "law": null,
+  "target": "9_2_2//8",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "9_2_2//8",
+  "before_alt_used": [
+   "internal",
+   "9_2/2/8"
+  ]
+ },
+ {
+  "src_law": "346M50000402002",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第四号",
+  "ctx": "害の防止に関する法律（昭和四十五年法律第百三十六号）の規定による法第二十三条第一項第一号、第四号又は第七号に規定する特定施設に係る許可若しくは認可を受け、又",
+  "kind": "external",
+  "law": "345AC0000000138",
+  "target": "23/1/4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "345AC0000000138",
+  "before_target": "23/1/4",
+  "before_alt_used": [
+   "internal",
+   "9/1/4"
+  ]
+ },
+ {
+  "src_law": "346M50000402002",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第七号",
+  "ctx": "は海洋汚染等及び海上災害の防止に関する法律の規定による法第二十三条第一項第一号、第四号又は第七号に規定する特定施設に係る許可若しくは認可を受け、又は届出をし",
+  "kind": "external",
+  "law": "345AC0000000138",
+  "target": "23/1/7",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "345AC0000000138",
+  "before_target": "23/1/7",
+  "before_alt_used": [
+   "internal",
+   "9/1/7"
+  ]
+ },
+ {
+  "src_law": "346M50000402002",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第七号",
+  "ctx": "関する法律（昭和四十五年法律第百三十六号）の規定による法第二十三条第一項第一号、第四号又は第七号に規定する特定施設に係る許可若しくは認可を受け、又は届出をし",
+  "kind": "external",
+  "law": "345AC0000000138",
+  "target": "23/1/7",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "345AC0000000138",
+  "before_target": "23/1/7",
+  "before_alt_used": [
+   "internal",
+   "9/1/7"
+  ]
+ },
+ {
+  "src_law": "346M50000402002",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第四号",
+  "ctx": "気事業法又は海洋汚染等及び海上災害の防止に関する法律の規定による法第二十三条第一項第一号、第四号又は第七号に規定する特定施設に係る許可若しくは認可を受け、又",
+  "kind": "external",
+  "law": "345AC0000000138",
+  "target": "23/1/4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "345AC0000000138",
+  "before_target": "23/1/4",
+  "before_alt_used": [
+   "internal",
+   "9/1/4"
+  ]
+ },
+ {
+  "src_law": "346M50002000027",
+  "loc": {
+   "scope": "main",
+   "art": "1_3",
+   "para": 1,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第十四条の三",
+  "ctx": "以下同じ。）の預入等（同号（イからハまでを除く。）に規定する預入等をいう。第三号、次条及び第十四条の三において同じ。）に関する契約である場合にあつては、当該年金支",
+  "kind": "internal",
+  "law": null,
+  "target": "14_3//",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "14_3//",
+  "before_alt_used": [
+   "346CO0000000332",
+   "14_3//"
+  ]
+ },
+ {
+  "src_law": "347CO0000000151",
+  "loc": {
+   "scope": "main",
+   "art": "57",
+   "para": 3,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "同項第一号",
+  "ctx": "租税特別措置法第五十四条第二項第八号に掲げる取引で当該取引に係る同項第一号に規定する対外支払手段による同項第八号の対価が沖縄若しくは本",
+  "kind": "external",
+  "law": "332AC0000000026",
+  "target": "54/2/1",
+  "status": "deleted_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "332AC0000000026",
+  "before_target": "54/2/1",
+  "before_alt_used": [
+   "internal",
+   "57/3/1"
+  ]
+ },
+ {
+  "src_law": "347CO0000000151",
+  "loc": {
+   "scope": "main",
+   "art": "29",
+   "para": 2,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "同項第一号",
+  "ctx": "租税特別措置法第二十条第二項第八号に掲げる取引で当該取引に係る同項第一号に規定する対外支払手段による同項第八号の対価が沖縄若しくは本",
+  "kind": "external",
+  "law": "332AC0000000026",
+  "target": "20/2/1",
+  "status": "deleted_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "332AC0000000026",
+  "before_target": "20/2/1",
+  "before_alt_used": [
+   "internal",
+   "29/2/1"
+  ]
+ },
+ {
+  "src_law": "347CO0000000158",
+  "loc": {
+   "scope": "main",
+   "art": "77",
+   "para": 6,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "前項の規定により漁業法第五十九条第一号若しくは第二号又は第五十九条の二第一項に規定する許可の申請とみなされる申請",
+  "kind": "external",
+  "law": "324AC0000000267",
+  "target": "59//2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "324AC0000000267",
+  "before_target": "59//2",
+  "before_alt_used": [
+   "internal",
+   "77/6/2"
+  ]
+ },
+ {
+  "src_law": "347CO0000000158",
+  "loc": {
+   "scope": "main",
+   "art": "77",
+   "para": 6,
+   "item": "2",
+   "unit": "Subitem1"
+  },
+  "raw": "第二号",
+  "ctx": "前項の規定により漁業法第五十九条第一号若しくは第二号又は第五十九条の二第一項に規定する起業の認可の申請とみなされ",
+  "kind": "external",
+  "law": "324AC0000000267",
+  "target": "59//2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "324AC0000000267",
+  "before_target": "59//2",
+  "before_alt_used": [
+   "internal",
+   "77/6/2"
+  ]
+ },
+ {
+  "src_law": "347CO0000000176",
+  "loc": {
+   "scope": "main",
+   "art": "1",
+   "para": 3,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第七条",
+  "ctx": "等の特別措置に関する法律施行令（昭和二十八年政令第三百二十二号）第二条に掲げる機関を含む。第七条において同じ。）に所属する者のうち、常時勤務に服することを要",
+  "kind": "internal",
+  "law": null,
+  "target": "7//",
+  "status": "deleted_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "7//",
+  "before_alt_used": [
+   "328CO0000000322",
+   "7//"
+  ]
+ },
+ {
+  "src_law": "347M50000008013",
+  "loc": {
+   "scope": "main",
+   "art": "1",
+   "para": 3,
+   "item": "3",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "規則（昭和二十九年総理府令第二十三号。以下「施行規則」という。）第二条の三第一項第二号及び第三号並びに第二項第五号及び第六号の規定は、適用しない。",
+  "kind": "external",
+  "law": "329M50000002023",
+  "target": "2_3/1/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "329M50000002023",
+  "before_target": "2_3/1/3",
+  "before_alt_used": [
+   "internal",
+   "1/3/3"
+  ]
+ },
+ {
+  "src_law": "351M50002000029",
+  "loc": {
+   "scope": "main",
+   "art": "26",
+   "para": 5,
+   "item": "3",
+   "unit": "Item"
+  },
+  "raw": "同条第五号",
+  "ctx": "以外の日に同条第二号に規定する送出就業（以下「送出就業」という。）をさせることができ、又は同条第五号に掲げる送出就業の開始の時刻から終了の時刻までの時間を延長す",
+  "kind": "external",
+  "law": "360AC0000000088",
+  "target": "43//5",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "360AC0000000088",
+  "before_target": "43//5",
+  "before_alt_used": [
+   "internal",
+   "26/5/5"
+  ]
+ },
+ {
+  "src_law": "351M50002000029",
+  "loc": {
+   "scope": "main",
+   "art": "26",
+   "para": 5,
+   "item": "3",
+   "unit": "Item"
+  },
+  "raw": "同条第二号",
+  "ctx": "の就業機会確保の役務の提供を受ける者が法第四十三条第四号に掲げる送出就業をする日以外の日に同条第二号に規定する送出就業（以下「送出就業」という。）をさせることが",
+  "kind": "external",
+  "law": "360AC0000000088",
+  "target": "43//2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "360AC0000000088",
+  "before_target": "43//2",
+  "before_alt_used": [
+   "internal",
+   "26/5/2"
+  ]
+ },
+ {
+  "src_law": "361M50000400088",
+  "loc": {
+   "scope": "main",
+   "art": "5",
+   "para": 1,
+   "item": "38",
+   "unit": "Subitem1"
+  },
+  "raw": "第三十七号",
+  "ctx": "第六号の規定により適用される液化石油ガス保安規則第六条第一項第三号又は第三十七号の規定により地盤面下に埋設することとなる貯槽は、その頂部が、",
+  "kind": "external",
+  "law": "341M50000400052",
+  "target": "6/1/37",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "341M50000400052",
+  "before_target": "6/1/37",
+  "before_alt_used": [
+   "internal",
+   "5/1/37"
+  ]
+ },
+ {
+  "src_law": "361M50000400088",
+  "loc": {
+   "scope": "main",
+   "art": "49_9",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第十三号",
+  "ctx": "の凝縮器及び熱交換器並びに蒸発器を除く。）の設計強度及び形状等は、第六条第一項第十一号から第十三号までに適合するものであること。",
+  "kind": "internal",
+  "law": null,
+  "target": "6/1/13",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "6/1/13",
+  "before_alt_used": [
+   "internal",
+   "49_9/1/13"
+  ]
+ },
+ {
+  "src_law": "403AC0000000002",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 2,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//3",
+  "before_alt_used": [
+   "internal",
+   "9/2/3"
+  ]
+ },
+ {
+  "src_law": "403AC0000000002",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 2,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "同条第四号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又はロに掲げる国内源泉所得を有するも",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//4",
+  "before_alt_used": [
+   "internal",
+   "9/2/4"
+  ]
+ },
+ {
+  "src_law": "403CO0000000035",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "同条第四号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又はロに掲げる国内源泉所得を有するも",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//4",
+  "before_alt_used": [
+   "internal",
+   "2/1/4"
+  ]
+ },
+ {
+  "src_law": "403CO0000000035",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//3",
+  "before_alt_used": [
+   "internal",
+   "2/1/3"
+  ]
+ },
+ {
+  "src_law": "403M50000040031",
+  "loc": {
+   "scope": "main",
+   "art": "3",
+   "para": 7,
+   "item": "14",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "十二年法律第三十号）第七条第二号（受験資格）に規定する養成施設又は同法第三十九条第一号から第三号まで（介護福祉士の資格）の規定に規定する養成施設",
+  "kind": "external",
+  "law": "362AC0000000030",
+  "target": "39//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "362AC0000000030",
+  "before_target": "39//3",
+  "before_alt_used": [
+   "internal",
+   "3/7/3"
+  ]
+ },
+ {
+  "src_law": "403M50000040031",
+  "loc": {
+   "scope": "main",
+   "art": "3",
+   "para": 10,
+   "item": "4",
+   "unit": "Subitem1"
+  },
+  "raw": "同項第四号",
+  "ctx": "送事業法（平成元年法律第八十二号）第二十一条第一項第二号（許可の申請）に掲げる事業計画又は同項第四号に掲げる集配事業計画（鉄道事業法等の一部を改正する法律（平成",
+  "kind": "external",
+  "law": "401AC0000000082",
+  "target": "21/1/4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "401AC0000000082",
+  "before_target": "21/1/4",
+  "before_alt_used": [
+   "internal",
+   "3/10/4"
+  ]
+ },
+ {
+  "src_law": "404AC0000000015",
+  "loc": {
+   "scope": "main",
+   "art": "7",
+   "para": 2,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "同条第四号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又はロに掲げる国内源泉所得を有するも",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//4",
+  "before_alt_used": [
+   "internal",
+   "7/2/4"
+  ]
+ },
+ {
+  "src_law": "404AC0000000015",
+  "loc": {
+   "scope": "main",
+   "art": "7",
+   "para": 2,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//3",
+  "before_alt_used": [
+   "internal",
+   "7/2/3"
+  ]
+ },
+ {
+  "src_law": "404CO0000000089",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "同条第四号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又はロに掲げる国内源泉所得を有するも",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//4",
+  "before_alt_used": [
+   "internal",
+   "2/1/4"
+  ]
+ },
+ {
+  "src_law": "404CO0000000089",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//3",
+  "before_alt_used": [
+   "internal",
+   "2/1/3"
+  ]
+ },
+ {
+  "src_law": "404M50000100054",
+  "loc": {
+   "scope": "main",
+   "art": "3",
+   "para": 1,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "物の処理及び清掃に関する法律施行規則（昭和四十六年厚生省令第三十五号）第十条の三第一号から第三号までに掲げる者（海洋汚染等及び海上災害の防止に関する法律（昭",
+  "kind": "external",
+  "law": "346M50000100035",
+  "target": "10_3//3",
+  "status": "deleted_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "346M50000100035",
+  "before_target": "10_3//3",
+  "before_alt_used": [
+   "internal",
+   "3/1/3"
+  ]
+ },
+ {
+  "src_law": "405CO0000000398",
+  "loc": {
+   "scope": "main",
+   "art": "7",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第二十条第二項",
+  "ctx": "号に規定する政令で定めるやむを得ない事情があるときとは、法第二条第二項に規定する連合会等（第二十条第二項において「連合会等」という。）が合併又は事業の全部の譲受けに",
+  "kind": "internal",
+  "law": null,
+  "target": "20/2/",
+  "status": "missing_paragraph",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "20/2/",
+  "before_alt_used": [
+   "405AC0000000044",
+   "20/2/"
+  ]
+ },
+ {
+  "src_law": "406M50000040016",
+  "loc": {
+   "scope": "main",
+   "art": "11",
+   "para": 1,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "信用金庫法施行規則（昭和五十七年大蔵省令第十五号）第七十七条第二号及び第三号（剰余金の配当における控除額）に掲げる額",
+  "kind": "external",
+  "law": "357M50000040015",
+  "target": "77//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "357M50000040015",
+  "before_target": "77//3",
+  "before_alt_used": [
+   "internal",
+   "11/1/3"
+  ]
+ },
+ {
+  "src_law": "407AC0000000016",
+  "loc": {
+   "scope": "main",
+   "art": "41",
+   "para": 1,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "同項第一号",
+  "ctx": "一項第一号から第五号までに掲げる療養（食事療養を除く。）を受ける場合又は保険医療機関等から同項第一号から第五号までに掲げる療養（食事療養を除く。）であって選定療",
+  "kind": "external",
+  "law": "314AC0000000073",
+  "target": "28/1/1",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "314AC0000000073",
+  "before_target": "28/1/1",
+  "before_alt_used": [
+   "internal",
+   "41/1/1"
+  ]
+ },
+ {
+  "src_law": "407AC0000000016",
+  "loc": {
+   "scope": "main",
+   "art": "41",
+   "para": 1,
+   "item": "3",
+   "unit": "Item"
+  },
+  "raw": "同項第一号",
+  "ctx": "保険法第二十八条第一項第一号から第五号までに掲げる療養（食事療養及び選定療養を除く。）及び同項第一号から第五号までに掲げる療養（食事療養を除く。）であって選定療",
+  "kind": "external",
+  "law": "314AC0000000073",
+  "target": "28/1/1",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "314AC0000000073",
+  "before_target": "28/1/1",
+  "before_alt_used": [
+   "internal",
+   "41/1/1"
+  ]
+ },
+ {
+  "src_law": "407AC0000000016",
+  "loc": {
+   "scope": "main",
+   "art": "33",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第二号",
+  "ctx": "での間に被災日雇特例被保険者又は被災健保被扶養者が健康保険法第四十三条第三項第一号若しくは第二号に掲げる病院若しくは診療所若しくは薬局又は特定承認保険医療機",
+  "kind": "external",
+  "law": "211AC0000000070",
+  "target": "43/3/2",
+  "status": "missing_paragraph",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "211AC0000000070",
+  "before_target": "43/3/2",
+  "before_alt_used": [
+   "internal",
+   "33/1/2"
+  ]
+ },
+ {
+  "src_law": "407CO0000000098",
+  "loc": {
+   "scope": "main",
+   "art": "10",
+   "para": 1,
+   "item": "7",
+   "unit": "Item"
+  },
+  "raw": "第六号",
+  "ctx": "施に伴う外国為替令等の臨時特例に関する政令（昭和二十七年政令第百二十七号）第九条第四号から第六号までの規定（日本国における国際連合の軍隊の地位に関する協定の",
+  "kind": "external",
+  "law": "327CO0000000127",
+  "target": "9//6",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "327CO0000000127",
+  "before_target": "9//6",
+  "before_alt_used": [
+   "internal",
+   "10/1/6"
+  ]
+ },
+ {
+  "src_law": "409AC0000000109",
+  "loc": {
+   "scope": "main",
+   "art": "10",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第四号",
+  "ctx": "、国民年金法（昭和三十四年法律第百四十一号）及び共済各法（国民年金法第五条第一項第二号から第四号までに掲げる法律をいう。）（以下「厚生年金保険法等」という。",
+  "kind": "external",
+  "law": "334AC0000000141",
+  "target": "5/1/4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "334AC0000000141",
+  "before_target": "5/1/4",
+  "before_alt_used": [
+   "internal",
+   "10/1/4"
+  ]
+ },
+ {
+  "src_law": "411M50000042031",
+  "loc": {
+   "scope": "main",
+   "art": "13",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第十五条",
+  "ctx": "定金融会社等（法第三条の規定による金融庁長官の登録を受けようとする者を含む。以下この条及び第十五条において同じ。）が法第四条第一項の登録申請書その他法及びこの",
+  "kind": "internal",
+  "law": null,
+  "target": "15//",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "15//",
+  "before_alt_used": [
+   "411AC0000000032",
+   "15//"
+  ]
+ },
+ {
+  "src_law": "413M60000800021",
+  "loc": {
+   "scope": "main",
+   "art": "6",
+   "para": 1,
+   "item": "16",
+   "unit": "Item"
+  },
+  "raw": "第十八号",
+  "ctx": "直轄事業の土木工事（第四条の六第二項第一号、第十八号、第五十五条の三第二項第三号、第七十五条第一号、第七十八条及",
+  "kind": "internal",
+  "law": null,
+  "target": "4_6/2/18",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "4_6/2/18",
+  "before_alt_used": [
+   "internal",
+   "6/1/18"
+  ]
+ },
+ {
+  "src_law": "414M60000002088",
+  "loc": {
+   "scope": "main",
+   "art": "4",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第十条第二項第二号",
+  "ctx": "行法第十三条の二第二項に規定する子会社をいい、銀行又は長期信用銀行に限る。第六条第三号及び第十条第二項第二号において同じ。）の経営管理に関する事項",
+  "kind": "internal",
+  "law": null,
+  "target": "10/2/2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "10/2/2",
+  "before_alt_used": [
+   "356AC0000000059",
+   "10/2/2"
+  ]
+ },
+ {
+  "src_law": "414M60000002088",
+  "loc": {
+   "scope": "main",
+   "art": "4",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第六条第三号",
+  "ctx": "項及び長期信用銀行法第十三条の二第二項に規定する子会社をいい、銀行又は長期信用銀行に限る。第六条第三号及び第十条第二項第二号において同じ。）の経営管理に関する事項",
+  "kind": "internal",
+  "law": null,
+  "target": "6//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "6//3",
+  "before_alt_used": [
+   "327AC0000000187",
+   "6//3"
+  ]
+ },
+ {
+  "src_law": "414M60000100158",
+  "loc": {
+   "scope": "main",
+   "art": "6",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第七号",
+  "ctx": "とし、研修協力施設と共同して臨床研修を行おうとする場合にあっては、同項第二号並びに第四号、第七号、第十号及び第十四号に掲げる事項については、これらの号に係る",
+  "kind": "external",
+  "law": "323AC0000000201",
+  "target": "16_2/3/7",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "323AC0000000201",
+  "before_target": "16_2/3/7",
+  "before_alt_used": [
+   "internal",
+   "6/1/7"
+  ]
+ },
+ {
+  "src_law": "414M60000100158",
+  "loc": {
+   "scope": "main",
+   "art": "6",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第十号",
+  "ctx": "修協力施設と共同して臨床研修を行おうとする場合にあっては、同項第二号並びに第四号、第七号、第十号及び第十四号に掲げる事項については、これらの号に係る当該研修",
+  "kind": "external",
+  "law": "323AC0000000201",
+  "target": "16_2/3/10",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "323AC0000000201",
+  "before_target": "16_2/3/10",
+  "before_alt_used": [
+   "internal",
+   "6/1/10"
+  ]
+ },
+ {
+  "src_law": "414M60000100158",
+  "loc": {
+   "scope": "main",
+   "art": "6",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第十四号",
+  "ctx": "と共同して臨床研修を行おうとする場合にあっては、同項第二号並びに第四号、第七号、第十号及び第十四号に掲げる事項については、これらの号に係る当該研修協力施設の状",
+  "kind": "external",
+  "law": "323AC0000000201",
+  "target": "16_2/3/14",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "323AC0000000201",
+  "before_target": "16_2/3/14",
+  "before_alt_used": [
+   "internal",
+   "6/1/14"
+  ]
+ },
+ {
+  "src_law": "414M60000100158",
+  "loc": {
+   "scope": "main",
+   "art": "6",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第九号",
+  "ctx": "力型臨床研修病院と共同して臨床研修を行おうとする場合にあっては、同項第一号並びに第四号及び第九号に掲げる事項については、当該協力型臨床研修病院の状況を併せて",
+  "kind": "external",
+  "law": "323AC0000000201",
+  "target": "16_2/3/9",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "323AC0000000201",
+  "before_target": "16_2/3/9",
+  "before_alt_used": [
+   "internal",
+   "6/1/9"
+  ]
+ },
+ {
+  "src_law": "414M60000402004",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 2,
+   "item": "4",
+   "unit": "Subitem1"
+  },
+  "raw": "第二号",
+  "ctx": "当該法人が設置する第四条の二第一項第一号及び第二号に規定する施設又は設備の内容",
+  "kind": "internal",
+  "law": null,
+  "target": "4_2/1/2",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "4_2/1/2",
+  "before_alt_used": [
+   "internal",
+   "9/2/2"
+  ]
+ },
+ {
+  "src_law": "417AC0000000087",
+  "loc": {
+   "scope": "main",
+   "art": "19",
+   "para": 2,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第九十四条第二項",
+  "ctx": "る法律（平成十八年法律第六十六号）第二百五条の規定による改正前の会社法（第五十八条第二項、第九十四条第二項並びに第二百十一条第三項及び第六項において「旧会社法」という",
+  "kind": "internal",
+  "law": null,
+  "target": "94/2/",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "94/2/",
+  "before_alt_used": [
+   "417AC0000000086",
+   "94/2/"
+  ]
+ },
+ {
+  "src_law": "418CO0000000175",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 1,
+   "item": "1",
+   "unit": "Subitem1"
+  },
+  "raw": "同項第一号",
+  "ctx": "法第二百三十条第三項第二号に掲げる指名金銭債権（同項第一号に掲げる不動産の取得に必要な資金の貸付けに係る金銭債権を除く",
+  "kind": "external",
+  "law": "417AC0000000087",
+  "target": "230/3/1",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "417AC0000000087",
+  "before_target": "230/3/1",
+  "before_alt_used": [
+   "internal",
+   "2/1/1"
+  ]
+ },
+ {
+  "src_law": "419AC0000000023",
+  "loc": {
+   "scope": "main",
+   "art": "114",
+   "para": 1,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "同項第四号",
+  "ctx": "を除く。）（年金給付遅延加算金支給法第七条第一項において適用する場合を含む。）に掲げる額（同項第四号に規定する者に係る寡婦年金の給付に要する費用の額に同号イに掲",
+  "kind": "external",
+  "law": "421AC1000000037",
+  "target": "7/1/4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "421AC1000000037",
+  "before_target": "7/1/4",
+  "before_alt_used": [
+   "internal",
+   "114/1/4"
+  ]
+ },
+ {
+  "src_law": "419M60000010028",
+  "loc": {
+   "scope": "main",
+   "art": "4",
+   "para": 1,
+   "item": "3",
+   "unit": "Subitem1"
+  },
+  "raw": "第五十八条第二号",
+  "ctx": "役員等の報酬等（法第八十九条に規定する報酬等をいう。第五十八条第二号において同じ。）",
+  "kind": "internal",
+  "law": null,
+  "target": "58//2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "58//2",
+  "before_alt_used": [
+   "418AC0000000048",
+   "58//2"
+  ]
+ },
+ {
+  "src_law": "419M60000800080",
+  "loc": {
+   "scope": "main",
+   "art": "36_8_2",
+   "para": 1,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "法第二十七条の六第二項第一号、第二号又は第四号から第六号までに掲げる事項の変更のうち、地番区域の",
+  "kind": "external",
+  "law": "326AC0000000183",
+  "target": "27_6/2/2",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "326AC0000000183",
+  "before_target": "27_6/2/2",
+  "before_alt_used": [
+   "internal",
+   "36_8_2/1/2"
+  ]
+ },
+ {
+  "src_law": "419M60000800080",
+  "loc": {
+   "scope": "main",
+   "art": "22_2",
+   "para": 1,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "法第十八条第二項第一号、第二号又は第四号から第六号までに掲げる事項の変更のうち、地番区域の",
+  "kind": "external",
+  "law": "326AC0000000183",
+  "target": "18/2/2",
+  "status": "missing_paragraph",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "326AC0000000183",
+  "before_target": "18/2/2",
+  "before_alt_used": [
+   "internal",
+   "22_2/1/2"
+  ]
+ },
+ {
+  "src_law": "419M60000800080",
+  "loc": {
+   "scope": "main",
+   "art": "32_14",
+   "para": 1,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "法第二十六条の七第二項第一号及び第二号又は第四号から第八号までに掲げる事項の変更のうち、地番区域の",
+  "kind": "external",
+  "law": "326AC0000000183",
+  "target": "26_7/2/2",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "326AC0000000183",
+  "before_target": "26_7/2/2",
+  "before_alt_used": [
+   "internal",
+   "32_14/1/2"
+  ]
+ },
+ {
+  "src_law": "419M60000F40001",
+  "loc": {
+   "scope": "main",
+   "art": "79",
+   "para": 3,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "法第四十七条第二項において準用する場合を含む。）の規定による定款の定めに従い同項第二号又は第三号に掲げる公告方法によってした場合にあっては、これらの方法によ",
+  "kind": "external",
+  "law": "332AC0000000185",
+  "target": "47/2/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "332AC0000000185",
+  "before_target": "47/2/3",
+  "before_alt_used": [
+   "internal",
+   "79/3/3"
+  ]
+ },
+ {
+  "src_law": "419M60000F40001",
+  "loc": {
+   "scope": "main",
+   "art": "79",
+   "para": 3,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "同項第二号",
+  "ctx": "十三条第四項（法第四十七条第二項において準用する場合を含む。）の規定による定款の定めに従い同項第二号又は第三号に掲げる公告方法によってした場合にあっては、これら",
+  "kind": "external",
+  "law": "332AC0000000185",
+  "target": "47/2/2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "332AC0000000185",
+  "before_target": "47/2/2",
+  "before_alt_used": [
+   "internal",
+   "79/3/2"
+  ]
+ },
+ {
+  "src_law": "420CO0000000337",
+  "loc": {
+   "scope": "main",
+   "art": "7",
+   "para": 1,
+   "item": "10",
+   "unit": "Item"
+  },
+  "raw": "第四号",
+  "ctx": "都市再生特別措置法（平成十四年法律第二十二号）第四十六条第十七項（同項第三号及び第四号に係る部分に限る。）の規定により、同条第一項に規定する都市再",
+  "kind": "external",
+  "law": "414AC0000000022",
+  "target": "46/17/4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "414AC0000000022",
+  "before_target": "46/17/4",
+  "before_alt_used": [
+   "internal",
+   "7/1/4"
+  ]
+ },
+ {
+  "src_law": "420CO0000000337",
+  "loc": {
+   "scope": "main",
+   "art": "7",
+   "para": 1,
+   "item": "10",
+   "unit": "Item"
+  },
+  "raw": "同項第三号",
+  "ctx": "都市再生特別措置法（平成十四年法律第二十二号）第四十六条第十七項（同項第三号及び第四号に係る部分に限る。）の規定により、同条第一項に規定",
+  "kind": "external",
+  "law": "414AC0000000022",
+  "target": "46/17/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "414AC0000000022",
+  "before_target": "46/17/3",
+  "before_alt_used": [
+   "internal",
+   "7/1/3"
+  ]
+ },
+ {
+  "src_law": "423AC0000000117",
+  "loc": {
+   "scope": "main",
+   "art": "45",
+   "para": 2,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第三号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//3",
+  "before_alt_used": [
+   "internal",
+   "45/2/3"
+  ]
+ },
+ {
+  "src_law": "423AC0000000117",
+  "loc": {
+   "scope": "main",
+   "art": "45",
+   "para": 2,
+   "item": "5",
+   "unit": "Subitem2"
+  },
+  "raw": "同条第四号",
+  "ctx": "ととなったもの及び指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又はロに掲げる国内源泉所得を有するも",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//4",
+  "before_alt_used": [
+   "internal",
+   "45/2/4"
+  ]
+ },
+ {
+  "src_law": "423AC0000000117",
+  "loc": {
+   "scope": "main",
+   "art": "45",
+   "para": 2,
+   "item": "5",
+   "unit": "Subitem2"
+  },
+  "raw": "第三号",
+  "ctx": "期間内に普通法人等に該当することとなったもの及び指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//3",
+  "before_alt_used": [
+   "internal",
+   "45/2/3"
+  ]
+ },
+ {
+  "src_law": "423AC0000000117",
+  "loc": {
+   "scope": "main",
+   "art": "45",
+   "para": 2,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "同条第四号",
+  "ctx": "指定期間内に法人税法第百四十一条第一号から第三号までに掲げる外国法人又は同条第四号に掲げる外国法人（同号イ又はロに掲げる国内源泉所得を有するも",
+  "kind": "external",
+  "law": "340AC0000000034",
+  "target": "141//4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "340AC0000000034",
+  "before_target": "141//4",
+  "before_alt_used": [
+   "internal",
+   "45/2/4"
+  ]
+ },
+ {
+  "src_law": "423M60000040020",
+  "loc": {
+   "scope": "main",
+   "art": "13",
+   "para": 4,
+   "item": "1",
+   "unit": "Subitem2"
+  },
+  "raw": "同項第一号",
+  "ctx": "ことが当該登記事項証明書に記載された事項によって明らかでないときは、当該登記事項証明書及び同項第一号又は第二号に掲げる家屋に該当することを明らかにする書類）",
+  "kind": "external",
+  "law": "332CO0000000043",
+  "target": "40_4_2/1/1",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "332CO0000000043",
+  "before_target": "40_4_2/1/1",
+  "before_alt_used": [
+   "internal",
+   "13/4/1"
+  ]
+ },
+ {
+  "src_law": "423M60000040020",
+  "loc": {
+   "scope": "main",
+   "art": "13",
+   "para": 4,
+   "item": "1",
+   "unit": "Subitem2"
+  },
+  "raw": "第二号",
+  "ctx": "事項証明書に記載された事項によって明らかでないときは、当該登記事項証明書及び同項第一号又は第二号に掲げる家屋に該当することを明らかにする書類）",
+  "kind": "external",
+  "law": "332CO0000000043",
+  "target": "40_4_2/1/2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "332CO0000000043",
+  "before_target": "40_4_2/1/2",
+  "before_alt_used": [
+   "internal",
+   "13/4/2"
+  ]
+ },
+ {
+  "src_law": "423M60000040020",
+  "loc": {
+   "scope": "main",
+   "art": "13",
+   "para": 4,
+   "item": "1",
+   "unit": "Subitem2"
+  },
+  "raw": "第二号",
+  "ctx": "関する登記事項証明書（当該住宅用家屋が租税特別措置法施行令第四十条の四の二第一項第一号又は第二号に掲げる家屋に該当することが当該登記事項証明書に記載された事",
+  "kind": "external",
+  "law": "332CO0000000043",
+  "target": "40_4_2/1/2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "332CO0000000043",
+  "before_target": "40_4_2/1/2",
+  "before_alt_used": [
+   "internal",
+   "13/4/2"
+  ]
+ },
+ {
+  "src_law": "424M60000400046",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "7",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "認定発電設備（第三条第一号及び第二号に掲げる設備に限る。）が供給する再生可能エネルギー電気の供給",
+  "kind": "internal",
+  "law": null,
+  "target": "3//2",
+  "status": "deleted_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "3//2",
+  "before_alt_used": [
+   "internal",
+   "9/1/2"
+  ]
+ },
+ {
+  "src_law": "424M60000400046",
+  "loc": {
+   "scope": "main",
+   "art": "5",
+   "para": 1,
+   "item": "9_3",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "営む者からの認定の申請である場合に限る。）については、当該太陽光発電設備が第三条第一号又は第二号に掲げる設備の区分等（複数太陽光発電設備設置事業の用に供する",
+  "kind": "internal",
+  "law": null,
+  "target": "3//2",
+  "status": "deleted_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "3//2",
+  "before_alt_used": [
+   "internal",
+   "5/1/2"
+  ]
+ },
+ {
+  "src_law": "424M60000400046",
+  "loc": {
+   "scope": "main",
+   "art": "14",
+   "para": 1,
+   "item": "8",
+   "unit": "Subitem1"
+  },
+  "raw": "第二号",
+  "ctx": "めの電気の供給量がその需要量を上回ることが見込まれる場合（特定契約申込者が第三条第一号又は第二号に掲げる太陽光発電設備を用いる者である場合にあっては、特定契",
+  "kind": "internal",
+  "law": null,
+  "target": "3//2",
+  "status": "deleted_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "3//2",
+  "before_alt_used": [
+   "internal",
+   "14/1/2"
+  ]
+ },
+ {
+  "src_law": "424M60000400046",
+  "loc": {
+   "scope": "main",
+   "art": "5",
+   "para": 1,
+   "item": "9_4",
+   "unit": "Item"
+  },
+  "raw": "第二号",
+  "ctx": "者からの認定の申請である場合を除く。）については、当該太陽光発電設備が第三条第一号若しくは第二号に掲げる設備の区分等（複数太陽光発電設備設置事業の用に供する",
+  "kind": "internal",
+  "law": null,
+  "target": "3//2",
+  "status": "deleted_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "3//2",
+  "before_alt_used": [
+   "internal",
+   "5/1/2"
+  ]
+ },
+ {
+  "src_law": "424M60000400046",
+  "loc": {
+   "scope": "main",
+   "art": "5",
+   "para": 1,
+   "item": "8_4",
+   "unit": "Subitem1"
+  },
+  "raw": "同項第十二号",
+  "ctx": "をいう。以下この号並びに第十四条第一項第四号及び第八号において同じ。）又は特定送配電事業（同項第十二号に規定する特定送配電事業をいう。以下この号並びに第十四条第一",
+  "kind": "internal",
+  "law": null,
+  "target": "14/1/12",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "14/1/12",
+  "before_alt_used": [
+   "internal",
+   "5/1/12"
+  ]
+ },
+ {
+  "src_law": "426M60000400001",
+  "loc": {
+   "scope": "main",
+   "art": "22",
+   "para": 3,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "第四十一条第二項",
+  "ctx": "公認会計士法（昭和二十三年法律第百三号）第十六条の二第五項に規定する外国公認会計士を含む。第四十一条第二項及び第六十六条第二項第二号において同じ。）がそれぞれ一人以上",
+  "kind": "internal",
+  "law": null,
+  "target": "41/2/",
+  "status": "deleted_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "41/2/",
+  "before_alt_used": [
+   "323AC0000000103",
+   "41/2/"
+  ]
+ },
+ {
+  "src_law": "426M60000800033",
+  "loc": {
+   "scope": "main",
+   "art": "5",
+   "para": 1,
+   "item": "3",
+   "unit": "Item"
+  },
+  "raw": "第四号",
+  "ctx": "二の二第一項の規定により道路運送法を適用する場合における同法第七十九条の四第一項第一号から第四号までのいずれにも該当しない旨を証する書類",
+  "kind": "external",
+  "law": "425AC0000000107",
+  "target": "79_4/1/4",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "425AC0000000107",
+  "before_target": "79_4/1/4",
+  "before_alt_used": [
+   "internal",
+   "5/1/4"
+  ]
+ },
+ {
+  "src_law": "427CO0000000138",
+  "loc": {
+   "scope": "main",
+   "art": "26",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "附則第四条",
+  "ctx": "規定（附則第一条第一号に掲げる改正規定を除く。）による改正前の介護保険法施行令（第四項及び附則第四条において「旧介護保険法施行令」という。）第三条の規定、第六条",
+  "kind": "suppl_internal",
+  "law": null,
+  "target": "4//",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "suppl_internal",
+  "before_law": null,
+  "before_target": "4//",
+  "before_alt_used": [
+   "410CO0000000412",
+   "4//"
+  ]
+ },
+ {
+  "src_law": "428M60000400101",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "5",
+   "unit": "Item"
+  },
+  "raw": "同項第三号",
+  "ctx": "理原価（特定小売料金算定規則第六条第四項第二号の規定により、離島供給費に整理されたもの及び同項第三号の規定により、整理されたものをいう。以下「給電費」という。）",
+  "kind": "external",
+  "law": "428M60000400023",
+  "target": "6/4/3",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "428M60000400023",
+  "before_target": "6/4/3",
+  "before_alt_used": [
+   "internal",
+   "9/1/3"
+  ]
+ },
+ {
+  "src_law": "428M60000400101",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "5",
+   "unit": "Item"
+  },
+  "raw": "同項第五号",
+  "ctx": "をいう。以下同じ。）及び一般販売費（同項第二号の規定により、離島供給費に整理されたもの及び同項第五号の規定により、整理されたものをいう。以下同じ。）に配分するこ",
+  "kind": "external",
+  "law": "428M60000400023",
+  "target": "6/4/5",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "428M60000400023",
+  "before_target": "6/4/5",
+  "before_alt_used": [
+   "internal",
+   "9/1/5"
+  ]
+ },
+ {
+  "src_law": "428M60000400101",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "5",
+   "unit": "Item"
+  },
+  "raw": "同項第二号",
+  "ctx": "理されたものであって、調定及び集金に係る第一次整理原価をいう。以下同じ。）及び一般販売費（同項第二号の規定により、離島供給費に整理されたもの及び同項第五号の規定",
+  "kind": "external",
+  "law": "428M60000400023",
+  "target": "6/4/2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "428M60000400023",
+  "before_target": "6/4/2",
+  "before_alt_used": [
+   "internal",
+   "9/1/2"
+  ]
+ },
+ {
+  "src_law": "428M60000400101",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "5",
+   "unit": "Item"
+  },
+  "raw": "同項第二号",
+  "ctx": "及び同項第三号の規定により、整理されたものをいう。以下「給電費」という。）、販売需要家費（同項第二号の規定により、離島供給費に整理されたもの及び同項第四号の規定",
+  "kind": "external",
+  "law": "428M60000400023",
+  "target": "6/4/2",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "428M60000400023",
+  "before_target": "6/4/2",
+  "before_alt_used": [
+   "internal",
+   "9/1/2"
+  ]
+ },
+ {
+  "src_law": "428M60000400101",
+  "loc": {
+   "scope": "main",
+   "art": "9",
+   "para": 1,
+   "item": "5",
+   "unit": "Item"
+  },
+  "raw": "同項第四号",
+  "ctx": "「給電費」という。）、販売需要家費（同項第二号の規定により、離島供給費に整理されたもの及び同項第四号の規定により、整理されたものであって、調定及び集金に係る第一",
+  "kind": "external",
+  "law": "428M60000400023",
+  "target": "6/4/4",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "428M60000400023",
+  "before_target": "6/4/4",
+  "before_alt_used": [
+   "internal",
+   "9/1/4"
+  ]
+ },
+ {
+  "src_law": "430M60000100017",
+  "loc": {
+   "scope": "main",
+   "art": "53",
+   "para": 2,
+   "item": "4",
+   "unit": "Item"
+  },
+  "raw": "第一号",
+  "ctx": "原資料等（法第十二条及び第一号に掲げるものを除く。）",
+  "kind": "external",
+  "law": "429AC0000000016",
+  "target": "12//1",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "external",
+  "before_law": "429AC0000000016",
+  "before_target": "12//1",
+  "before_alt_used": [
+   "internal",
+   "53/2/1"
+  ]
+ },
+ {
+  "src_law": "503M60000002035",
+  "loc": {
+   "scope": "main",
+   "art": "92",
+   "para": 1,
+   "item": "16",
+   "unit": "Item"
+  },
+  "raw": "次条第十一号",
+  "ctx": "対象事業者（金融商品取引法第七十九条の十一第一項に規定する対象事業者をいう。以下この号及び次条第十一号において同じ。）となっている認定投資者保護団体（当該特定金融",
+  "kind": "internal",
+  "law": null,
+  "target": "93//11",
+  "status": "missing_item",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "93//11",
+  "before_alt_used": [
+   "internal",
+   "92/1/11"
+  ]
+ },
+ {
+  "src_law": "504CO0000000128",
+  "loc": {
+   "scope": "main",
+   "art": "11",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "附則第三条",
+  "ctx": "暫定再任用職員等」という。）である組合員（国家公務員共済組合の組合員をいう。以下この条及び附則第三条において同じ。）又は組合員であった者に対する国家公務員共済組",
+  "kind": "suppl_internal",
+  "law": null,
+  "target": "3//",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "suppl_internal",
+  "before_law": null,
+  "before_target": "3//",
+  "before_alt_used": [
+   "333AC0000000128",
+   "3//"
+  ]
+ },
+ {
+  "src_law": "504CO0000000128",
+  "loc": {
+   "scope": "main",
+   "art": "12",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "附則第四条",
+  "ctx": "一項若しくは第二項の規定により職員（国家公務員法第二条に規定する一般職に属する職員をいう。附則第四条において同じ。）として採用された場合又は改正法附則第九条第一",
+  "kind": "suppl_internal",
+  "law": null,
+  "target": "4//",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "suppl_internal",
+  "before_law": null,
+  "before_target": "4//",
+  "before_alt_used": [
+   "322AC0000000120",
+   "4//"
+  ]
+ },
+ {
+  "src_law": "507AC0000000042",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 6,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "第十三条",
+  "ctx": "う。以下同じ。）の通信履歴に係る情報であって、当該通信の当事者が管理しているもの（次号及び第十三条において「当事者管理通信情報」という。）",
+  "kind": "internal",
+  "law": null,
+  "target": "13//",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "13//",
+  "before_alt_used": [
+   "359AC0000000086",
+   "13//"
+  ]
+ },
+ {
+  "src_law": "507AC0000000042",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 8,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第十一条第一項",
+  "ctx": "ー・アドレス（電気通信事業法第百六十四条第二項第三号に規定するアイ・ピー・アドレスをいう。第十一条第一項において同じ。）、通信日時その他の通信履歴に係る情報",
+  "kind": "internal",
+  "law": null,
+  "target": "11/1/",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "11/1/",
+  "before_alt_used": [
+   "359AC0000000086",
+   "11/1/"
+  ]
+ },
+ {
+  "src_law": "507AC0000000042",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 6,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第十七条第一項",
+  "ctx": "信が行われる情報であって、当該電気通信事業者が管理しているもの（第三号、第十一条第三項及び第十七条第一項において「媒介中通信情報」という。）",
+  "kind": "internal",
+  "law": null,
+  "target": "17/1/",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "17/1/",
+  "before_alt_used": [
+   "359AC0000000086",
+   "17/1/"
+  ]
+ },
+ {
+  "src_law": "507AC0000000042",
+  "loc": {
+   "scope": "main",
+   "art": "2",
+   "para": 6,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "第十七条第一項",
+  "ctx": "通信事業者をいう。以下同じ。）が営む電気通信事業（同条第四号に規定する電気通信事業をいう。第十七条第一項において同じ。）により提供される同法第二条第三号に規定する電",
+  "kind": "internal",
+  "law": null,
+  "target": "17/1/",
+  "status": "missing_article",
+  "before_status": "ok_alt",
+  "before_kind": "internal",
+  "before_law": null,
+  "before_target": "17/1/",
+  "before_alt_used": [
+   "359AC0000000086",
+   "17/1/"
+  ]
+ }
+]

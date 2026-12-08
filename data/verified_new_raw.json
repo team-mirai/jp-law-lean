@@ -1,0 +1,2131 @@
+{
+ "result": [
+  {
+   "batch": "NB00",
+   "r1": [
+    {
+     "id": "N0000",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "本文は「監獄則第一条ニ依リ」と別法令である監獄則の第一条を引用しており、条のない本法自体の第1条を指すという解析は引用先の法令を取り違えている。"
+    },
+    {
+     "id": "N0001",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第44条の8は第2項が申請書の提出を定めるだけで号がなく、申請拒否事由の各号は第3項にある（第3項第2号は障害児通所支援の提供、第3号は罰金刑、第7号は役員等）。同じ構造の障害者総合支援法施行令が「第三条の二第三項第二号、第三号又は第七号」としていることから、第44条の12第1項第3号の「第二項」は「第三項」の誤りと解され、意図は明らか。"
+    },
+    {
+     "id": "N0002",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "N0001と同じ箇所で、「第四十四条の八第二項…第七号」も号のない第2項を指している。役員等の欠格を定める第7号は第3項にあり、第3項とすべき項番号の誤りである。"
+    },
+    {
+     "id": "N0003",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第13条の2第7項第1号の「並びに第一項第一号、第二号、第四号及び第五号」は本条第1項（工事経歴書等）の各号を指しており、削除済みの第4条第1項第2号を指すものではない。"
+    },
+    {
+     "id": "N0004",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第13条の2第7項第2号の「第二項第二号、第三号、第五号及び第六号」は本条第2項（合併）の各号を指しており、いずれも存在する。号のない第4条第2項と解したのは誤り。"
+    },
+    {
+     "id": "N0005",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第13条の2第7項第3号の「第三項第二号、第三号…」は本条第3項（分割）の各号を指しており、いずれも存在する。第4条第3項と解したのは誤り。"
+    },
+    {
+     "id": "N0006",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第12項の「第四条を除き」は直前に掲げた昭和二十二年政令第十一号の第4条を指しており、条のない本規則の第4条を指すものではない。"
+    },
+    {
+     "id": "N0007",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第101条第1項は「以下この条、第百七条、第百九条及び第百十二条において同じ」とするが、第111条から第113条までは「削除」となっており、第112条への言及は削除に合わせて整理されないまま残った死文である。定義の適用範囲に実害はない。"
+    },
+    {
+     "id": "N0008",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第3項の「附則（第十条、第十四条及び第二十七条を除く。）」は民法の一部を改正する法律（昭和二十二年法律第二百二十二号）附則の条を指しており、条のない本政令の第10条を指すものではない。"
+    },
+    {
+     "id": "N0009",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "N0008と同じく、「第十四条」は民法の一部を改正する法律附則第14条を指しており、本政令の第14条と解したのは引用先の取り違えである。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0001",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "I tried to refute this and could not. The parser read the right law: 第44条の12第1項第3号 cites 「第四十四条の八第二項第二号、第三号又は第七号」 in its own 施行令. In the current text, 第44条の8第2項 is only the application-filing paragraph and has no items. The refusal grounds are items 1 to 7 of 第3項 (2 = providing 障害児通所支援, 3 = fine, 7 = officers). The parallel 障害者総合支援法施行令 第3条の6第1項第3号 correctly says 「第三条の二第三項第二号、第三号又は第七号」. The 2027-02-01 version still says 第二項, so this is neither a parser error nor a one-off e-Gov rendering problem. 「第二項」 should read 「第三項」. The intent is obvious, so I rate it a slip."
+    },
+    {
+     "id": "N0002",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "This is the same phrase as N0001. 第44条の8第2項 has no items, and the officer-disqualification ground (役員等) is 第3項第7号. The analogous 障害者総合支援法施行令 provision cites 第三項第七号. This is a paragraph-number slip (第二項 for 第三項), not a parser misreading or a drafting convention."
+    },
+    {
+     "id": "N0007",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "The parser read the right law: 「以下この条、第百七条、第百九条及び第百十二条において同じ」 is in 資産再評価法 itself, in main provision 第101条第1項, not a 附則. In the current text, 第111条から第113条まで are 削除. So 第112条 is a deleted article, and the amendment that deleted it did not update this scope clause. No convention such as 原始附則, 改正前の or なお従前の例 applies. The leftover reference has no practical effect, so I rate it a slip."
+    }
+   ]
+  },
+  {
+   "batch": "NB01",
+   "r1": [
+    {
+     "id": "N0010",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第3項の「附則（第十条、第十四条及び第二十七条を除く。）」は民法の一部を改正する法律（昭和22年法律第222号）附則の条を指しており、本政令（条のない政令）の条を指すものではない。引用先の法令を機械が取り違えている。"
+    },
+    {
+     "id": "N0011",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「附則（第百三十四条及び第百三十五条を除く。）」は戸籍法（昭和22年法律第224号）附則の条を指しており、本政令の条ではない。引用先の法令を取り違えている。"
+    },
+    {
+     "id": "N0012",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "N0011と同じで、「第百三十五条」は戸籍法（昭和22年法律第224号）附則の条を指しており、本政令自身の条ではない。"
+    },
+    {
+     "id": "N0013",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同規則第三条中…並びに第八条及び別表中」は準用元の警察官の服制に関する規則の第8条を指す。同規則第8条には「長官又は警察本部長の定めるところにより」の語があり、引用は正しい。"
+    },
+    {
+     "id": "N0014",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第395条第1号の「同項第一号」は、内容から第27条第1号（第21条第1項により隔離が必要な危険物）を指すと読める。しかし第27条は項が1つしかないので「同条第一号」とすべきで、直前にある項は括弧内の第35条第1項（号なし）だけ。文言の不整合だが、意味は明らか。"
+    },
+    {
+     "id": "N0015",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第5条第1項の括弧書が、道路管理者の読替え範囲として「第十五条」を挙げているが、現行の第15条は「削除」になっている。削除時に引用を整理し忘れたもの。実質的な影響はない。"
+    },
+    {
+     "id": "N0016",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第8条第4項の「次項において準用する前条第二項及び第六項において同じ」の「第六項」は、都県知事との協議を定める本条（第8条）第6項を指す。前条（第7条、4項まで）の第6項ではない。"
+    },
+    {
+     "id": "N0017",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第17条で審理関係人の定義の及ぶ範囲を「以下この条及び第二十条において同じ」としているが、本規則は第19条で終わり、第20条はない。審理関係人の語を実際に使っているのは第19条なので、条ずれが残ったものと考えられる。"
+    },
+    {
+     "id": "N0018",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "第9条の2の2から第9条の2の8（指定制度）が挿入された結果、第9条の2第2項第15号の「次条第一号…同条第二号から第四号まで及び第八号」は文字どおりには第9条の2の2（指定要件、4号まで）を指すことになった。本来の引用先は優良業者基準の第9条の3なのに追従していない。同条第4項・第6項の「次条」も同じ状態。"
+    },
+    {
+     "id": "N0019",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第10条の4第1項第4号は「第十七条第二項第一号及び第二号を除き」としているが、現行の第17条第2項には号がなく、埋立容量の語も使っていない。第17条を改正した際に引用を整理し忘れたもの。除外規定なので実害は小さい。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0014",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第395条第1号は「第二十七条（第三十五条第一項において準用する場合を含む。）…同項第一号の危険物」と書いている。この「同項」の前に出てくる項は第35条第1項だけで、同項は号を持たない準用規定である。第27条は項が1つしかなく、項として引用されていない。したがって正しくは「同条第一号」(第27条第1号、第21条第1項の隔離対象危険物)となるはずだ。条文の誤読でも準用・読替えでもなく、文言の誤りである。意味は明らかなので slip とする。"
+    },
+    {
+     "id": "N0015",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "共同溝法第5条第1項の括弧書は、道路管理者の定義が及ぶ範囲として「第十五条」を挙げている。しかし現行の第15条は「削除」である。引用されている法律は同じ法律で、解析の誤りではない。原始附則でも経過規定でもなく本則なので、削除された条を引用したまま残っている。実害はなく、slip とする。"
+    },
+    {
+     "id": "N0017",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "本規則は第19条で終わり、第20条はない。第17条は審理関係人を「以下この条及び第二十条において同じ」と定めているが、同じ条の審理員の定義は「第十九条において同じ」となっている。実際に第19条第1号・第2号で審理関係人が使われているので、本来は第19条を指すはずで、条番号がずれている。本則の条文であり、規定の慣行として説明することはできない。"
+    },
+    {
+     "id": "N0018",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第9条の2と第9条の3の間に、第9条の2の2から第9条の2の8(指定制度)が入っている。第9条の2の2は「前条第四項の規定による指定」と書いているので、この配置自体は正しい。それでも第9条の2第2項第15号・第4項・第6項は「次条」のままで、文字どおりには第9条の2の2(号は4つまでの指定要件)を指してしまう。第15号が挙げる「第八号」も、第9条の2の2には存在しない。並行する処分業の第10条の4では、「次条」が直後の第10条の4の2(優良基準)を正しく指しており、第9条の2だけ追従していない。2027年施行の将来版2本でも同じ文言なので、本文の誤りと判断した。改正省令の原文は手元に無く、e-Gov の溶け込み漏れの可能性は否定しきれない。本来の引用先は第9条の3だと明白に読めるので、強度は strong ではなく slip とする。"
+    },
+    {
+     "id": "N0019",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第10条の4第1項第4号は、埋立容量の定義の適用除外として「第十七条第二項第一号及び第二号」を挙げている。しかし現行の第17条第2項は号の無い1文(基準は前項の資格を有する者であること)で、埋立容量の語も使っていない。第12条の12の25第1項第8号は実在し、そこでは実際に埋立容量を使っている。引用先は同じ規則の第17条で、解析の誤りではない。第17条を改正したときに引用を整理し忘れたものと考えられる。除外規定なので実害は小さく、slip とする。"
+    }
+   ]
+  },
+  {
+   "batch": "NB02",
+   "r1": [
+    {
+     "id": "N0020",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第一条の三第一項第一号は「預入等」の定義範囲として「第三号、次条及び第十四条の三において同じ」と書くが、現行規則には第十四条の後が第十五条から第二十条まで（削除）で、第十四条の三が存在しない（附則に旧第十四条の三への言及があり、削除後に修正されていない）。定義範囲の宙に浮いた引用であり、意味への影響は小さい。"
+    },
+    {
+     "id": "N0021",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第一条第三項は「琉球政府（…を含む。第七条において同じ。）」とするが、現行政令の第七条は「第六条及び第七条　削除」となっており、削除された条を指したまま残っている。定義範囲の引用が空振りしているだけで、意味は明らか。"
+    },
+    {
+     "id": "N0022",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "第四十九条の九第四号は「第六条第一項第十一号から第十三号まで」に適合することを求めるが、本規則の第六条第一項（特定液化石油ガススタンド）には三号しかない。一般高圧ガス保安規則第九十四条の九の文言（同規則第六条第一項第十一〜十三号＝耐圧・気密・強度）をそのまま写したもので、本規則で対応するのは第五条第一項第十七〜十九号。技術基準の参照先が存在しないため、この規定は書かれたとおりには働かない。"
+    },
+    {
+     "id": "N0023",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "本文は「爆発物取締罰則第三条に規定する罪」で、他の法令（爆発物取締罰則）の条を引いているのに、機械が本規則自身の第三条と解析した。"
+    },
+    {
+     "id": "N0024",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第七条は「連合会等（第二十条第二項において「連合会等」という。）」と定義するが、現行の第二十条は第一項しかなく、「連合会等」の語はほかのどこにも使われていない。定義範囲が存在しない項を指している。"
+    },
+    {
+     "id": "N0025",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第十三条は「特定金融会社等（…以下この条及び第十五条において同じ。）」とするが、現行の府令は第十四条で終わり、第十五条は存在しない（削除の表示もない）。定義範囲の引用が空振りしている。"
+    },
+    {
+     "id": "N0026",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第六条第十六号の「第四条の六第二項第一号、第十八号、…」の「第十八号」は、本条（第六条）の第十八号「直轄事業の土木工事の統計及び報告に関すること」を指すと読める。機械はこれを第四条の六第二項の号と誤って解析した（第四条の六第二項は三号まで）。"
+    },
+    {
+     "id": "N0027",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第四条第四号は子会社の定義範囲を「第六条第三号及び第十条第二項第二号において同じ」とするが、現行の第六条は第一項から第六項までの項だけで号がなく、「第六条第三号」は存在しない。府令の中で「子会社」がそこで使われてもいない。"
+    },
+    {
+     "id": "N0028",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "同じ定義範囲に挙がる「第十条第二項第二号」も、現行の第十条第二項は経由官庁を定める一文だけで号がなく、存在しない。定義範囲の引用が空振りしている。"
+    },
+    {
+     "id": "N0029",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第九条第二項第四号ロは「第四条の二第一項第一号及び第二号に規定する施設又は設備」とするが、本命令に第四条の二はなく、令第四条の二も施設ではなく業種を列挙した規定である。施設・設備を定めているのは本命令第八条第一項第一号・第二号（第五号ロの「第四条の二第二項」は第八条第二項に当たる）で、条番号の付け替えに追従していない。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0020",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "本規則に第十四条の三は存在しない。現行の条立ては第十四条の次が第十五条から第二十条まで(削除)で、枝番条もない。「第十四条の三」の文字列はこの1か所だけで、ほかは「令第十四条の三」として令を明示している。本条の引用は令ではなく本規則自身を指すと読むほかなく、解析器の誤認ではない。定義範囲の引用が空振りしている形式上の誤りである。"
+    },
+    {
+     "id": "N0021",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "現行政令の第六条と第七条はまとめて削除されている。それでも第一条第三項の括弧書きは「第七条において同じ。」と削除済みの条を指したまま残る。引用先は同じ政令の第七条で、改正前の規定を意図的に引く書き方でもない。削除のときに定義範囲を直さなかった誤りで、意味への影響は小さい。"
+    },
+    {
+     "id": "N0022",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "コンビナート等保安規則の第六条第一項(特定液化石油ガススタンド)には第一号から第三号までしかない。一般高圧ガス保安規則第九十四条の九第四号と第十二号イの文言(同規則第六条第一項第十一〜十三号＝耐圧・気密・強度)とまったく同じで、そこから写したとみられる。本規則で同じ内容を定めているのは第五条第一項第十七〜十九号である。第四十九条の九に他の規則を準用・読み替える規定はなく、法令名も付いていないので本規則内の引用と読むほかない。このため技術基準の参照先が存在しない。"
+    },
+    {
+     "id": "N0024",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第七条は「(第二十条第二項において「連合会等」という。)」と定義するが、現行の第二十条は第一項だけである。「連合会等」の語も政令中のほかのどこにも使われていない。定義範囲として挙げた項が存在しない。解析器の誤読や経過規定の慣行では説明がつかない。"
+    },
+    {
+     "id": "N0025",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "府令は第十四条(標準処理期間)で終わり、第十五条は削除表示も含めて存在しない。第十三条の「以下この条及び第十五条において同じ。」は本府令の条を指していて、ほかの法令とは読めない。末尾の条を削除したときに引用を直さなかったとみられる。定義範囲の引用が空振りしている。"
+    },
+    {
+     "id": "N0027",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "現行の第六条は第一項から第六項まで項だけで構成され、号はない。また「子会社」の語も使われていない。第四条第四号の定義範囲「第六条第三号」は存在しない号を指している。準用や読替え、表の項番号と読む余地もない。"
+    },
+    {
+     "id": "N0028",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "現行の第十条第二項は経由官庁を定める一文だけで号を持たず、「子会社」の語もない。同じ定義範囲に挙がる「第十条第二項第二号」は存在しない。改正に追従しなかった引用の空振りである。"
+    },
+    {
+     "id": "N0029",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "本命令には第四条の二がない。引用には「令」が付いていないので本命令の条と読むことになる。仮に令第四条の二と読んでも、同号ほかで業種を列挙した号として引かれている規定で、施設・設備を定める項はない。「施設又は設備」を定めているのは本命令第八条第一項第一号・第二号と同条第二項で、内容(販売の申込み受付・修理)も第九条第二項第四号・第五号と一致する。条番号の付け替えに追従していない誤りで、意味は推測できる。"
+    }
+   ]
+  },
+  {
+   "batch": "NB03",
+   "r1": [
+    {
+     "id": "N0030",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "e-Govのデータは第2章（法務省関係）から第11章（環境省関係）までを章名だけ残して本文ごと落としており、第64条から第526条までが収録されていない。第94条第2項はこの欠落部分にある経過措置と考えられる。同じ定義の及ぶ先のうち収録されている第58条第2項では、実際に「旧会社法」が使われている。"
+    },
+    {
+     "id": "N0031",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "現行の第58条は号のない一項だけの条文で（評議員会の議案の概要を定める）、「報酬等」という語も使っていない。第4条第3号ロの「第五十八条第二号において同じ」は存在しない号を指しており、改正への追随漏れと見られる。定義の効力が及ぶ先が空振りになるだけで、意味は明らか。"
+    },
+    {
+     "id": "N0032",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第1号リは「令同第五十一条第一項第二十四号」と書かれており、「同」が余分に入った誤記。第2号リでは同じ箇所を「令第五十一条第一項第二十四号」と正しく書いている。機械がこの省令自身を引用先と誤解した原因はこの誤記で、「令第五十一条」を指すことは明らか。"
+    },
+    {
+     "id": "N0033",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同項第十二号」の「同項」は、直前の「電気事業法第二条第一項第十一号の三」を受けた電気事業法第2条第1項を指し、その第12号は特定送配電事業なので正しい。機械が本省令の第14条第1項と取り違えた。"
+    },
+    {
+     "id": "N0034",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "第3条第2号は現在「削除」になっているが、第5条第1項第9号の3は「第三条第一号又は第二号に掲げる設備の区分等に該当していたものでないこと」と過去形で書かれている。過去の設備区分に当たっていた設備を排除する趣旨であり、旧第2号を意図して引いていると読める（削除後も番号は空欄として残っている）。"
+    },
+    {
+     "id": "N0035",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第41条（第37条から第56条まで）と第66条はどちらも「削除」だが、第22条第3項はなお「第四十一条第二項及び第六十六条第二項第二号において同じ」と書いている。削除に追随しなかった残骸で、定義の効力が及ぶ先が存在しない。公認会計士の定義そのものは機能する。"
+    },
+    {
+     "id": "N0036",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "次条にあたる第93条は号のない一項だけの特則で、第11号がない。対象事業者・認定投資者保護団体を実際に使っているのは第94条第11号なので、第93条が後から挿入された際に「次条」が更新されなかった誤りと見られる。定義の効力が第94条第11号に及ばないが、意味は推測できる。"
+    },
+    {
+     "id": "N0037",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "この版（2026年10月1日時点）のXMLには第11条から第36条まで、第63条から第70条まで、第79条から第81条までが収録されていない。未施行の条文が省かれていると見られる。第17条第1項は制定された法律には存在するはずで、データ上の欠落である。"
+    },
+    {
+     "id": "N0038",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "第13条は、未施行部分として欠けている第11条から第36条までの範囲にある。第2条第6項第2号の定義（当事者管理通信情報）自体は整っており、e-Govの時点版で未施行の条文が省かれていることによる見かけ上の不存在である。"
+    },
+    {
+     "id": "N0039",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "第11条第1項も、XMLから欠けている第11条から第36条までの範囲にある（未施行のため省かれていると見られる）。第2条第6項第1号も同じく「第十一条第三項」を引いており、制定された法律には存在する条文である。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0031",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "引用先の取り違えはない。第4条第3号ロの「第五十八条第二号」はこの省令自身の第58条を指している（「法第」が付いていない）。現行の第58条（評議員会の招集の決定事項）は号のない一項だけの条文で、「報酬等」という語も使っていないため、この定義の及ぶ先が存在しない。原始附則でも改正前規定の引用でもなく、改正への追随漏れと判断した。定義そのものは機能するので slip。"
+    },
+    {
+     "id": "N0032",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "機械はこの省令自身の第51条を引用先と解析しており、その点は誤り。ただし誤解析の原因は本文の「令同第五十一条第一項第二十四号」という表記で、「令」と「同」が重なっている。第2号リでは同じ箇所を「令第五十一条第一項第二十四号」と書いている。第1号の他の細目もすべて「令第五十一条」の形なので、現行の本文に誤記があることは客観的に言える。e-Gov が改正を溶け込ませたときに生じた可能性は否定できないが、本文から確かめる手段がない。令第51条を指すことは明らかなので slip。"
+    },
+    {
+     "id": "N0035",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "引用先の取り違えはなく、自省令の条番号を指している。現行版（20260731）では第41条（第37条から第56条まで）も第66条も「削除」になっている。それでも第22条第3項の定義括弧は「第四十一条第二項及び第六十六条第二項第二号において同じ」と残っている。原始附則でも経過規定でもない本則の定義規定なので、削除への追随漏れ。公認会計士の定義自体は第22条第3項で機能するので slip。"
+    },
+    {
+     "id": "N0036",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第92条第16号の「以下この号及び次条第十一号において同じ」と、それを受けた「同号において同じ」は、次条である第93条の第11号を前提にしている。しかし現行の第93条は号のない一項だけの特則で、第11号がない。第93条も「前条」の号を引用するだけで、対象事業者・認定投資者保護団体という語を自分では使っていない。同じ語を使っているのは第94条第11号なので、「次条」が更新されなかった（または誤った）参照と判断した。読替えや準用にも当たらない。意味は推測できるので slip。"
+    }
+   ]
+  },
+  {
+   "batch": "NB04",
+   "r1": [
+    {
+     "id": "N0040",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "企業再建整備法第6条第1項第6号・第7号は「商法第百六十六条第一項第一号乃至第八号に掲げる事項」を引くが、現行商法は第32条から第500条までが「削除」で第166条は存在しない。令和4年改正まで手が入った現行本則なのに、会社法への移行に合わせた改正がされておらず、記載事項の中身を現行法から特定できない。"
+    },
+    {
+     "id": "N0041",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本法は昭和25年制定以来改正されていない一回限りの身分措置法で、「この法律施行の際現に」在職する職員を対象に、当時の恩給法第22条(教育職員)を引いている。恩給法第22条はその後「第二十一条及第二十二条 削除」となったが、引用は制定時の規定を指しており、経過的な身分措置としての引用と解される。"
+    },
+    {
+     "id": "N0042",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本法第10号は除外対象として「第四十条から第四十三条まで」と範囲で引いている。範囲の始点の第40条が後に削除されても、第41条から第43条は現存するため除外範囲は機能する。範囲の中に削除条が入るのはよくある形で、誤りではない。"
+    },
+    {
+     "id": "N0043",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "昭和22年政令第52号のXMLでは、本則は抄録で空だが、附則に第6条・第7条(未復員者の身分)が通し番号の条として収録されている。引用されている「第七条」は実在するので、本則しか見ていない解析の誤検出である。"
+    },
+    {
+     "id": "N0044",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "引用先の昭和27年政令第57号のe-Gov XMLは MainProvision Extract=\"true\" の抄録で、第6条しか収録されていない。第2条が無いのは抄録だからで、本文から削除されたとは確認できない。"
+    },
+    {
+     "id": "N0045",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "昭和27年政令第57号のe-Gov XMLは抄録(Extract=\"true\")で第6条しか収録されておらず、第7条の欠落はデータ表現の問題と考えられる。引用元の政令第446号第7号の「第二条から第七条まで」は制定時の条番号として自然である。"
+    },
+    {
+     "id": "N0046",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "昭和27年政令第57号のe-Gov XMLは抄録で第6条しか収録されていないため、第10条が見つからない。条が実在しないことを示すものではなく、e-Gov データ側の問題である。"
+    },
+    {
+     "id": "N0047",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "引用先の昭和27年政令第105号のe-Gov XMLは本則が抄録(Extract=\"true\")で、第2条・第3条しか収録されていない。第4条の欠落は抄録によるもので、引用元の「第二条から第四条まで」が誤りとはいえない。"
+    },
+    {
+     "id": "N0048",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "現行の都市再生特別措置法第46条(令和8年法律第23号で2026-11-24施行)では、公園管理者との協議を定める号付きの項が旧第17項から第19項へ繰り下がり、第17項は号の無い縦覧規定になった。都市公園法施行令(2025-10-01版)の「第十七項(同項第三号及び第四号…)」は旧番号のままだが、同法施行規則も旧番号(第15項・第19項第1号)のまま更新されていない。整合のための政令改正がe-Govに未反映である可能性が高い(未改正であれば項番号ずれの実誤り)。"
+    },
+    {
+     "id": "N0049",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "N0048と同じ箇所で、旧第17項第4号(意見書提出を受けた場合の協議)は改正後の第19項第4号にあたり、現行第17項には号が無い。都市公園法施行令・同法施行規則のどちらも2026-11-24の項繰下げに合わせて更新されていないので、整備政令・省令のe-Gov未反映の可能性が高い。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0040",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "I tried to refute this and could not. The parser read it correctly: the text says 「商法第百六十六条第一項第一号乃至第八号」 outright, with no 同法 anaphora, 準用, 読替え or table row involved. 企業再建整備法第6条第1項第6号・第7号 are 本則, not 原始附則. The text does not say 改正前 or なお従前の例, so there is no sign it means to cite the old 商法. The current 商法 (2026-12-02 version) has 第三十二条から第五百条まで as 削除, so 第166条 does not exist. The 2005 会社法整備法 (平成17年法律第87号) never names 企業再建整備法, so it was never updated for the move to 会社法. Other provisions show the same staleness: 第29条の6 cites 商法第254条, 第257条 and 第280条, and 第6条第1項第2号 cites 商法の会社の整理. The best counter-argument is that the law is effectively dead and was left unamended on purpose. Even so, it is in force, and the file is the 2025-06-01 version (last amended 令和4年). The current text cites a deleted provision. I rate it strong: the required content of the 整備計画 depends on that provision and cannot be identified from current law."
+    }
+   ]
+  },
+  {
+   "batch": "NB05",
+   "r1": [
+    {
+     "id": "N0050",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "27条4項の「附則第六条の七」は直前の「地方税法施行令（昭和二十五年政令第二百四十五号）附則第六条の七」を指す。同令附則6条の7(譲渡割に係る納付委託適状)は現存する。機械は相互主義法の附則と取り違えている。"
+    },
+    {
+     "id": "N0051",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "現行の森林法施行令4条の3には2項しかない。伐採年度の定義(毎年4月1日から翌年3月31日まで)は4条の2第3項に移っており、1962年制定のまま改正されていない本省令は、条番号の移動に追従していない。古い移行措置のための省令で、伐採年度の意味も明白なため軽微な誤り。"
+    },
+    {
+     "id": "N0052",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "61条6項11号イの「同項第二号イ」は、直前の「第二項第三号イ」を受けて本条(所得税法施行令61条)第2項第2号イを指す。法人税法72条2項を指すという解析は誤り。"
+    },
+    {
+     "id": "N0053",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "326条2項7号の「第三号から前号まで」は、「前号」との対で本項(326条2項)の3号〜6号を指す。所得税法77条2項の号ではないので、77条2項に3号が無くても誤りにはならない。"
+    },
+    {
+     "id": "N0054",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "規則4条1項20号の「同条第六号イ」は、防衛省給与法27条1項で準用する国家公務員災害補償法9条(補償の種類)を受けたもので、同法9条6号イ(遺族補償年金)を指す。防衛省給与法27条の号と解析したのは誤り。"
+    },
+    {
+     "id": "N0055",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "現行の国家公務員退職手当法施行令の附則は1〜7項までで、第8項は存在しない。現存する附則3・4・7項も定年関係など別の内容に置き換わっている。1990年以降改正されていない本府令の準用規定は、引用先の改正に追従しておらず、書かれたとおりには機能しない。"
+    },
+    {
+     "id": "N0056",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "同じ箇所の「附則第七項及び第九項」のうち附則第9項は、現行の国家公務員退職手当法施行令(附則は1〜7項)に存在しない。準用先が消えているため、本府令2条は書かれたとおりには機能しない。"
+    },
+    {
+     "id": "N0057",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "10条の8は旧公企体共済法と旧公企体長期組合員を「施行法第五十一条の十一」第1号・第2号で定義している。しかし現行の長期給付施行法は51条の次が52条で、51条の11は削除済み。1985年版のまま改正されていない、昭和59年度の年金改定という使い終わった規定で、用語の意味も明白なため軽微な誤り。"
+    },
+    {
+     "id": "N0058",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "規則47条の「同条第三項第一号及び第二号」の同条は、直前の「法第六十条」(同条第一項の申請書)を指し、法60条3項1号・2号(事業地を表示する図面・設計の概要を表示する図書)は現存する。63条と解析したのは誤り。"
+    },
+    {
+     "id": "N0059",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同項第三号から第五号まで」は法60条3項3号〜5号(資金計画書、処分の証明書類等、その他の図書)を指し、いずれも現存する。63条3項と解析したのは誤り。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0051",
+     "agree": false,
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "It is true that the current 森林法施行令4条の3 has only 2 paragraphs and that the 伐採年度 definition now sits in 4条の2第3項. But this 省令 exists only to set the standard for 改正令附則第5項 (the 1962 transitional measure, which also relies on 改正法附則7条・8条) and has never been amended since its 1962 enactment. The cited number was correct when it was drafted. Once the transitional measure was spent, the drafters did not make a consequential amendment when the 政令 was renumbered. This is the usual handling of a spent one-time transitional provision, and the meaning of 伐採年度 is clear, so it is not treated as an objective error in the current text."
+    },
+    {
+     "id": "N0055",
+     "agree": false,
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "The current 国家公務員退職手当法施行令 附則 runs only from 項1 to 項7, and its 3, 4 and 7 now cover 定年 matters. However, the delegating provisions of this whole 府令, 防衛(省)職員給与法施行令 附則第11項・第12項 (former military service and the 自衛官 service-period calculation), have also been replaced with entirely different content. The 府令 as a whole has lost its basis and is effectively spent (it concerns 昭和28年 service of former military personnel). The citation was correct as of the last amendment in 1990, and the gap comes from not tidying up a spent 府令, not from a drafting slip in the citing provision. I cannot confirm it as an error that needs fixing as an individual reference."
+    },
+    {
+     "id": "N0056",
+     "agree": false,
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "Same as N0055. 附則第9項 does not exist in the current 施行令, but this 府令's own delegating provisions (防衛省給与法施行令附則11・12項) have also lost their content, so the whole 府令 is spent. The citation reflects the provision numbers at the last amendment (1990). This is the usual result of not tidying up a spent ministerial ordinance, so it is not judged an individual citation error."
+    },
+    {
+     "id": "N0057",
+     "agree": false,
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "The definitions of 旧公企体共済法 and 旧公企体長期組合員 do now sit in 施行法40条1号・2号 (renumbered from the former 51条の11), and 51条の11 is gone. However, 10条の8 is a one-time transitional provision on the 昭和59年度 pension revision, and the whole law has not been amended since 1985. When the cited law was renumbered, the drafters left this spent revision provision without a consequential amendment, which is the usual handling. The terms correspond clearly to 40条, so it is judged a spent provision deliberately left with its old citation rather than an objective error."
+    }
+   ]
+  },
+  {
+   "batch": "NB06",
+   "r1": [
+    {
+     "id": "N0060",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "水質汚濁防止法第23条第1項は現在は表の形で、特定施設の行は第1号（鉱山）、第5号（電気工作物）、第9号（廃油処理施設）。第4号は鉱山の貯油施設等で特定施設ではない。施行規則第9条第1号・第4号の「第一号、第四号又は第七号に規定する特定施設」は、表が組み替えられた改正に追随していない。"
+    },
+    {
+     "id": "N0061",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "現行の表第7号は「電気工作物である指定施設」で特定施設ではなく、電気工作物の特定施設は第5号、廃油処理施設の特定施設は第9号。施行規則第9条の「第七号に規定する特定施設」は旧い号番号のまま残っており、文字どおりに読むと対象が外れてしまう。"
+    },
+    {
+     "id": "N0062",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "現行の徴収法施行令は労災保険率の一項だけで、第二条（権限委任）はもう無い。ただ整備政令第26条は整備法第13条の認可権限に関する一回限りの経過措置で、「労働大臣」の語も直されておらず、効力を失ったまま放置された規定とみられる。"
+    },
+    {
+     "id": "N0063",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "引用元は「沖縄の理容師法（千九百六十三年立法第百一号）附則第五項」で、琉球政府の立法を指している。本土の理容師法（昭和22年法律第234号）と解析したのは誤り。"
+    },
+    {
+     "id": "N0064",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "国保法の原始附則は現在、第二条〜第四条という条の形に改められていて、「附則第二項」は残っていない。ただ第39条の2は「昭和四十九年四月一日」を基準日とする沖縄復帰時の一回限りの経過措置で、効力を失った規定が旧い引用のまま残っているものとみられる。"
+    },
+    {
+     "id": "N0065",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "N0064と同じ。国保法の附則第三項は現在は附則第三条に改められているが、引用元の第39条の2は昭和49年を期限とする沖縄復帰時の経過措置で、効力を失っているため改正に追随していないとみられる。"
+    },
+    {
+     "id": "N0066",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "引用元は「沖縄の信用金庫法附則第七項」で、前項で定義された沖縄の信用金庫法（千九百七十年立法第三十五号）を指している。本土の信用金庫法（昭和26年法律第238号）と解析したのは誤り。"
+    },
+    {
+     "id": "N0067",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「第十六項」は「沖縄の信用金庫法附則第七項又は第十六項から第十八項まで」の一部で、琉球立法の附則を指している。本土の信用金庫法と解析したのは誤り。"
+    },
+    {
+     "id": "N0068",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「第十八項」も沖縄の信用金庫法（千九百七十年立法第三十五号）の附則を指しており、本土の信用金庫法の附則とする解析は誤り。"
+    },
+    {
+     "id": "N0069",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "現行の徴収法施行令には第二条（権限委任）が無い。ただ沖縄労働省関係政令第5条は「労働省令で定める日までの間」「失業保険に係る保険関係」という復帰時の経過措置で、失業保険が廃止された後も文言が直されていない。効力を失った規定が旧い引用のまま残っているものとみられる。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0060",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "機械が「号が存在しない」とした点自体は表の行番号を号として解析したことによるもので、表行を号と読めば行は存在する。それでも誤りは実在する。水質汚濁防止法第23条第1項の表は現在13行で、特定施設の行は一（鉱山）、五（電気工作物）、九（廃油処理施設）。四は鉱山の貯油施設等の行で、特定施設を含まない。同法第23条第5項自身も鉱山・電気工作物の特定施設設置者を「表第一号又は第五号」と引いており、この読み方と合う。施行規則第9条第1号・第4号の「第一号、第四号又は第七号に規定する特定施設」は、1分野3行（特定施設・浸透・指定施設）だった頃の番号のままで、貯油施設等の行が加わって番号が1・5・9にずれた改正に追随していない。同じ引用は施行規則内でこの2か所だけで、どちらも直っていない。準用・読替え・附則・従前の例のいずれにも当たらない。"
+    },
+    {
+     "id": "N0061",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "N0060と同じ箇所。現行表の七は「電気工作物である指定施設」の行で、特定施設の行ではない。電気工作物の特定施設は五、廃油処理施設の特定施設は九。施行規則第9条第1号・第4号の「第七号に規定する特定施設」は旧い行番号のまま残っている。文字どおりに読むと電気工作物・廃油処理施設の特定施設が外れるか、引用先に特定施設が存在しないことになり、書類記載事項で代える扱いの対象がずれる。表行を号として扱った解析のずれはあるが、改正への追随漏れは本物であり、引用元・引用先の法令の取り違えはない。"
+    }
+   ]
+  },
+  {
+   "batch": "NB07",
+   "r1": [
+    {
+     "id": "N0070",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "第1条第3項第3号は昭和47年度分の住民税だけに適用される一回限りの経過措置で、制定当時の地方税法施行規則第2条の3第1項第2号・第3号を指している。現行の第2条の3第1項は号を持たない形に改められているが、効力を終えた経過規定の旧条項引用にすぎない。"
+    },
+    {
+     "id": "N0071",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "第6条第2項は学校図書館司書教諭講習規程附則第5項(職務経験期間の特例)を引いている。現行の講習規程の原始附則は「公布の日から施行する」の1項だけで第5項は削られているが、この経過措置は特例とともに役目を終えており、効力を終えた経過規定の旧引用として扱う。"
+    },
+    {
+     "id": "N0072",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "第21条は学校法人会計基準附則第2項ただし書の「昭和四十七年度」を「昭和四十九年度」と読み替える一回限りの経過措置である。現行の原始附則は項番号のない1項(公布日施行)だけで第2項は削られているが、効力を終えた規定の旧引用である。"
+    },
+    {
+     "id": "N0073",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "船舶安全法第32条(「第二条第一項ノ規定ハ政令ヲ以テ定ムル総噸数二十噸未満ノ漁船ニハ当分ノ内之ヲ適用セズ」)は、同法附則の中に通し番号の条として現に存在する。機械が本則だけを探して見つけられなかった誤検出である。"
+    },
+    {
+     "id": "N0074",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同条第二号」の同条は直前の「法第四十三条」、つまり建設労働者の雇用の改善等に関する法律第43条を指す。同条第2号は送出就業を定義しており、引用は正しい。機械が労働者派遣法と取り違えた。"
+    },
+    {
+     "id": "N0075",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同条第五号」は建設労働者の雇用の改善等に関する法律第43条第5号(送出就業の開始及び終了の時刻並びに休憩時間)を指しており、内容も合っている。機械が引用先を労働者派遣法と誤って特定した。"
+    },
+    {
+     "id": "N0076",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "第10条第3号は昭和57年の行革関連特例法に伴う臨時の特例で、当時は項建てだった土地改良法施行令附則第18項から第21項を引いている。現行の同令附則は第1条から第8条の条建てに改められているが、効力を終えた臨時特例の旧引用である。"
+    },
+    {
+     "id": "N0077",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "N0076と同じ箇所で、範囲の終点「第二十一項」(附則第21項の表)を引いている。現行の土地改良法施行令附則は条建てで項番号の附則は無いが、効力を終えた昭和57年の臨時特例による制定当時の引用である。"
+    },
+    {
+     "id": "N0078",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "手形法第87条(「本法ニ於テ休日トハ…政令ヲ以テ定ムル日ヲ謂フ」)は、同法附則の第79条以下に通し番号の条として存在する。政令の引用は正しく、機械が附則内の条を見落とした。"
+    },
+    {
+     "id": "N0079",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "小切手法第75条(休日の定義、政令で定める日を含む)は、同法附則の第63条以下に通し番号の条として存在する。機械が本則だけを探した誤検出である。"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "batch": "NB08",
+   "r1": [
+    {
+     "id": "N0080",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "本法第2条第2号で「会社法」は旅客鉄道株式会社及び日本貨物鉄道株式会社に関する法律(昭和61年法律第88号)の略称と定義されている。同法附則第6条(財産の出資)は実在するのに、機械が平成17年の会社法と取り違えた。"
+    },
+    {
+     "id": "N0081",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第2条第2号の定義により「会社法」はJR会社法(昭和61年法律第88号)を指し、その附則第10条(設立の登記)は実在する。平成17年会社法への解決は誤り。"
+    },
+    {
+     "id": "N0082",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「第三十七号」は液化石油ガス保安規則ではなく、本条第1項第37号(特定液化石油ガスの貯槽を指定地域で地盤面下に埋設)を指す。直後の「地盤面下に埋設することとなる貯槽」と内容が一致し、引用先は実在する(LPG規則第6条第1項は第36号まで)。"
+    },
+    {
+     "id": "N0083",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "地方財政法第32条(当せん金付証票の発売)は、XML上「附則」の見出しの下に置かれているが、本則から続く条番号の条として実在し、附則を付けずに引用するのが通例である。総務省令で定める事業という内容も一致しており、本則ツリーだけを探索した解析の誤り。"
+    },
+    {
+     "id": "N0084",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同法附則第九条の二」の同法は直前の国民年金法を指す(基金令は「同令」と表記されている)。国民年金法附則第9条の2(老齢基礎年金の支給の繰上げ)は実在する。国民年金基金令への解決は誤り。"
+    },
+    {
+     "id": "N0085",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "法人税法第141条は平成26年改正で2号建てに再編されたため、旧第3号は現存しない。しかし本法は平成3年の法人臨時特別税(指定期間内の課税事業年度に限る)を定める失効済みの臨時措置で、制定当時の号番号を引いたまま残っているにすぎない。"
+    },
+    {
+     "id": "N0086",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "現行の法人税法第141条に第4号はないが、本法第9条第2項第4号は平成3年の指定期間に限る臨時特別税の規定で、適用は完結している。旧第4号(同号イ・ロ)を引いた当時の引用が残っているだけである。"
+    },
+    {
+     "id": "N0087",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "法人臨時特別税に関する政令第2条第1項第4号は、平成3年の指定期間内の合併に限る失効済みの経過的規定である。平成26年改正前の法人税法第141条第1号から第3号までをそのまま引いている。"
+    },
+    {
+     "id": "N0088",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "同上である。指定期間内に限る臨時特別税の政令が、平成26年改正で再編される前の法人税法第141条第4号を引いており、適用が完結した旧規定への引用である。"
+    },
+    {
+     "id": "N0089",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "平成3年改正法による新法第39条の「施行の際現に」旧法の登録を受けている者をみなし扱う、一回限りの経過措置である。現行の国民健康保険法第39条は削除されているが、適用はすでに完結しており、当時の条番号を引くのは意図どおりである。"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "batch": "NB09",
+   "r1": [
+    {
+     "id": "N0090",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本文は「改正法による改正前の国民健康保険法（以下「旧法」という。）第三十九条第一項」と明記し、改正前の条文を意図的に引いている。現行の第37条から第39条までが削除済みであっても誤りではない。"
+    },
+    {
+     "id": "N0091",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "「新法第三十九条第一項又は第二項」は、平成4年4月1日の施行時に旧登録者を新法の登録者とみなす一回限りの経過措置である。その後に第39条が削除されても、施行時点の条文を引いた書き方として正しい。"
+    },
+    {
+     "id": "N0092",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "船舶安全法は附則の条番号が本則から続く形式で、第三十二条ノ二は附則にある（第4条第1項を当分の間、政令で定める船舶に適用しない旨の規定）。本則だけを探して「存在しない」とした誤検出である。"
+    },
+    {
+     "id": "N0093",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "現行の社会福祉士及び介護福祉士法第39条は「介護福祉士試験に合格した者は…資格を有する」の1文だけで、号はない。養成施設は第40条第2項各号に移っており、2026年版の地価税法施行規則第3条第7項第14号の「同法第三十九条第一号から第三号まで」はこの改正に追従していない。"
+    },
+    {
+     "id": "N0094",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "現行の貨物利用運送事業法第21条第1項は第一号から第三号までで、集配事業計画は第三号にある。地価税法施行規則第3条第10項第4号イの「同項第四号に掲げる集配事業計画」は号のずれに追従していない。"
+    },
+    {
+     "id": "N0095",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "省令の題名中の「船舶安全法第三十二条ノ二」は、船舶安全法の附則第三十二条ノ二（附則も本則から続く条番号）を指し、実在する。本則だけを探して「存在しない」とした誤検出である。"
+    },
+    {
+     "id": "N0096",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "法人特別税法は指定期間（平成4年4月1日〜平成6年3月31日）に限って課す失効済みの臨時税法で、2001年版のまま改正されていない。第7条第2項第4号の「法人税法第百四十一条第一号から第三号まで」は当時の第141条の号構成を前提とした適用済みの規定であり、現行の第141条が2号しかなくても意図した引用と解される。"
+    },
+    {
+     "id": "N0097",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "N0096と同じく、適用期間が平成6年3月に終わった法人特別税法の規定で、「同条第四号…（同号イ又はロ…）」は当時の法人税法第141条第4号を指す。現行の第141条（2号のみ）と合わないのは、失効済み規定が後の改正に追従しなかったためである。"
+    },
+    {
+     "id": "N0098",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "法人特別税法施行令第2条第1項第4号（2001年版のまま）は、指定期間（平成4〜6年）の合併法人の課税事業年度を定める失効済みの規定である。「法人税法第百四十一条第一号から第三号まで」は当時の号構成を引いたものと解される。"
+    },
+    {
+     "id": "N0099",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "N0098と同じく、指定期間が終わった法人特別税法施行令の規定で、「同条第四号」は当時の法人税法第141条第4号を指す。現行の第141条が2号構成になったのは後の改正で、失効済みの臨時税法令は追従していない。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0093",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "Parser check: 「同法」 does refer back to 社会福祉士及び介護福祉士法 (昭和62年法律第30号), which is cited earlier in the same item. Current version (20260625) of that law: 第39条 is one sentence, 「介護福祉士試験に合格した者は…資格を有する」, with no items. The training facilities (養成施設) are now in 第40条第2項第1号〜第3号・第5号. The citing provision is the main text of 地価税法施行規則 第3条第7項第14号, not an original supplementary provision (原始附則), and has no 「改正前の」 or similar wording, so no convention excuses it. 「同法第三十九条第一号から第三号まで」 still cites the items as they stood before the amendment, and it is broken as of the reference date. The intended facilities are clear, so slip."
+    },
+    {
+     "id": "N0094",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "「同項」 correctly refers back to 貨物利用運送事業法 第21条第1項, cited just before it. Current version (20250601) of 第21条第1項 has only items 一 to 三: 二 is 事業計画, 三 is 集配事業計画, and there is no 第四号. The citing text is in the main body of 地価税法施行規則 第3条第10項第4号イ. Its 「第二号…事業計画」 part is still correct, but 「同項第四号に掲げる集配事業計画」 did not follow the renumbering, so the cited item does not exist. The meaning (集配事業計画, now item 3) is obvious, so slip."
+    }
+   ]
+  },
+  {
+   "batch": "NB10",
+   "r1": [
+    {
+     "id": "N0100",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "廃棄物処理法施行規則第10条の3は第3号が「削除」になっているのに、引用元の第3条第2号は「第十条の三第一号から第三号まで」のままで、改正に追従していない。範囲の終点が削除号になっているだけで、実際に対象となる第1号・第2号は読み取れるので文言上の誤りにとどまる。"
+    },
+    {
+     "id": "N0101",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "地方財政法第33条の2は附則に通し番号の条として現存し、第2項に「自治省令で定めるところにより算定した額」と規定されている。本則だけを探して「条が存在しない」とした解析の誤り。"
+    },
+    {
+     "id": "N0102",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "信用金庫法施行規則の現行第77条は「合併の場合の再評価差額金の承継」で、号が一つもない。見出し「剰余金の配当における控除額」の規定は第78条（第1号〜第3号）に移っており、引用元の第11条第2号「第七十七条第二号及び第三号」は条ずれに追従しておらず、控除額の規定が文字どおりには働かない。"
+    },
+    {
+     "id": "N0103",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同法第十八条第二項の規定による供用開始の公示」の「同法」は道路法を指す。道路法第18条第2項は供用開始の公示を定めて現存しており、直前に出てくる道路法施行令に解決したのは解析の誤り。"
+    },
+    {
+     "id": "N0104",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "外為令等臨時特例令（昭和27年政令第127号）の現行第9条（役務取引等）は号のない1項だけで、合衆国軍隊などによる貨物の輸出を掲げる第4号〜第6号は第10条（貨物の輸出入）にある。主要食糧法施行令第10条第7号の「第九条第四号から第六号まで」は条番号の移動に追従しておらず、輸出届出が不要な米穀の範囲を正しく特定できない。"
+    },
+    {
+     "id": "N0105",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "地方財政法第33条の2第2項は附則に現存し、平成7年度分の算定を自治省令に委任している。本則に条がないとしたのは、附則の通し番号の条を見落とした解析の誤り。"
+    },
+    {
+     "id": "N0106",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "排他的経済水域法適用整理令の現行第3条は1項だけで、第2項がない。表の第三号も「排出方法は、限定しない」とあるのみで「下欄ロの粉砕装置」がない。省令の題名と本文が引く「第三条第二項の表の第三号下欄ロ」は存在せず、委任元を失って規定が働かない。"
+    },
+    {
+     "id": "N0107",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "地方財政法第33条の2第2項は附則に現存し、平成8年度については平成8年改正後の地方税法附則第3条の4を適用しない場合の額を定めていて、省令本文と一致する。附則の条を見落とした解析の誤り。"
+    },
+    {
+     "id": "N0108",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "地方財政法第33条の3（特別減税に伴う地方債の特例）は附則に現存し、第2項で平成8年度の額の算定を自治省令に委任している。本則だけを探した解析の誤り。"
+    },
+    {
+     "id": "N0109",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "国民年金法第5条第1項は現在、号のない定義規定に変わっているが、引用元の財政構造改革法第10条は集中改革期間中の最初の財政再計算での検討を求める一回限りの規定で、すでに役目を終えている。制定時には同項第2号〜第4号に共済各法が掲げられていたので、終わった規定に旧番号が残っているだけと判断した。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0100",
+     "agree": false,
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "廃棄物処理法施行規則第10条の3第3号は「削除」だが、号番号自体は削除の形で残っている。「第一号から第三号まで」は範囲指定にすぎず、削除号を含んでも対象は第1号・第2号と一義に定まり、規定の働きにも影響しない。範囲内に削除号が残るのは改正の付随で普通に生じることで、引用規定が無いとも誤記とも断定しにくい。終点が削除号である点はせいぜい体裁の問題で、疑わしいので同意しない。"
+    },
+    {
+     "id": "N0102",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "信用金庫法施行規則の現行第77条(2026年9月30日・12月11日・2027年4月1日の各版とも)は「合併の場合の再評価差額金の承継」で号がない。見出し「剰余金の配当における控除額」の規定は第78条にあり、第2号(その他有価証券評価差額金)と第3号(土地再評価差額金)を持つ。引用元が添えている見出しとも一致するのは第78条なので、構文解析の誤りではなく条ずれへの追従漏れ。ただし括弧の見出しから第78条を指すことが明らかなので、程度は文言上の誤り(slip)とする。"
+    },
+    {
+     "id": "N0104",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "特例政令(昭和27年政令第127号)の現行第9条(役務取引等)は1項だけで号がない。合衆国軍隊、軍人用販売機関等、軍事郵便局が行う貨物の輸出(輸出貿易管理令の義務の免除)は第10条第4号〜第6号にある。主要食糧法施行令第10条第7号は2027年4月1日施行の版でも「第九条第四号から第六号まで」のままで、条番号の移動に追従していない。見出しの手がかりもなく、文字どおりに読むと対象が特定できない。"
+    },
+    {
+     "id": "N0106",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "排他的経済水域法適用整理令(平成8年政令第200号、2025年1月1日版)の第3条は1項だけで、表の第三号(令別表第四第四号の廃棄物)も「排出海域は、限定しない」「排出方法は、限定しない」だけで、粉砕装置を定める下欄ロがない。省令(2007年版のまま)は題名も本文も「第三条第二項の表の第三号下欄ロ」を委任元にしており、該当規定が存在しない。引用している法令の特定も正しく、構文解析の誤りではない。委任元を失った省令が廃止されずに残っている状態で、規定は働かない。"
+    }
+   ]
+  },
+  {
+   "batch": "NB11",
+   "r1": [
+    {
+     "id": "N0110",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "平成9年改正令の施行に伴う一回限りの経過措置省令(版19980401のまま)が、平成10年1月1日前の移動について当時の令第4条第1項第1号(移動時特定業種掛金月額)を引いている。現行令第4条は過去勤務掛金の率の規定に変わっているが、効力を終えた経過規定が当時の条番号を引いているだけなので、慣行上の問題はない。"
+    },
+    {
+     "id": "N0111",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "同じ経過措置省令第1号の「令第四条第一項第一号又は第二号」は平成9年当時の令第4条第1項の各号を指している。現行令第4条(過去勤務掛金の率、1項のみ)とずれているのは、効力を終えた一回限りの経過規定だからで、意図された旧条番号の引用である。"
+    },
+    {
+     "id": "N0112",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "第2号の「令第四条第一項第三号」も、平成10年前の特定業種間移動についての当時の繰入金額規定を指している。現行令では移動の通算は第13条に移り、第4条は別内容になっているが、効力を終えた経過措置なので慣行上の問題はない。"
+    },
+    {
+     "id": "N0113",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "労働基準法第135条は本則ではなく附則にある条(附則第135条:年次有給休暇の日数の読替えに関する経過措置、第1項〜第3項)で、現行版にも存在する。機械は本則だけを探して「条が存在しない」と誤判定している。"
+    },
+    {
+     "id": "N0114",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「第二項」は新法第135条第2項で、労働基準法附則第135条第2項として現行版に存在する(平成12年度の継続勤務年数の読替え)。本則だけを探索したための誤検出である。"
+    },
+    {
+     "id": "N0115",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本文は「改正法第一条の規定による改正後の職業能力開発促進法第十五条の六第一項第三号」と、平成11年改正時点の条文であることを明示して引いており、施行の際の一回限りの移行規定である。現在この施設の列挙は第15条の7第1項第3号(職業能力開発大学校)に移っているが、当時の条番号を引くのは意図どおりである。"
+    },
+    {
+     "id": "N0116",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "「同項第二号」は平成11年改正後の第15条の6第1項第2号(職業能力開発短期大学校)を指しており、現行では第15条の7第1項第2号に当たる。施行時に一度だけ働く移行規定が改正当時の条番号を引いているだけである。"
+    },
+    {
+     "id": "N0117",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "行政不服審査法施行規則第2条は令和7年総務省令第104号(2026-05-21施行)で「削除」になっているのに、手数料納付特例省令(版20230401)の第5号は今も同規則「第二条第一項第二号」を引いている。引用側が被引用規則の改正に追随しておらず、第5号は空振りで働かない。"
+    },
+    {
+     "id": "N0118",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "第5号かっこ書きの「同条第二項」も、削除済みの行政不服審査法施行規則第2条を指している。現行規則に該当する規定がなく、改正に追随していない引用である。"
+    },
+    {
+     "id": "N0119",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "題名・本文の「歯科衛生士法(昭和二十三年法律第二百三号)」の法令番号が誤っている。歯科衛生士法は昭和23年法律第204号で、第203号は保健師助産師看護師法である。歯科衛生士法第8条の2第1項・第12条の4第1項は実在し、題名から指す法律は明らかなので法令番号の誤記にとどまる。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0117",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "引用先の法令は正しく特定されている(同省令の第5号は行政不服審査法施行規則(平成28年総務省令第5号)を法令番号つきで明示)。e-Gov 上の同規則(版20260521)では第2条が「削除」で、令和7年11月28日総務省令第104号の附則によれば、令和5年法律第63号附則第1条第2号の施行日から施行されている。手数料の納付方法の定めは、施行令第12条第2項(版20260401)でも収入印紙・官報公示・現金の各方法だけに整理されている。一方、財務省令(版20230401が唯一の版)の第5号は今も削除済みの規則第2条第1項第2号を引いており、追随する改正は見当たらない。この改正は原始附則でも経過規定でもなく、なお従前の例による趣旨もない本則の号なので、慣行による説明はつかない。第5号は対象がなく働かない。財務省令側の改正を e-Gov が取り込み損ねている可能性は否定しきれないが、データ上その形跡はない。"
+    },
+    {
+     "id": "N0118",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "「同条第二項」は直前の「行政不服審査法施行規則…第二条」を受けるもので、照応の解析は正しい。その規則第2条は現行版で丸ごと「削除」なので、第2項も存在しない。N0117 と同じ一つの追随漏れが、第5号のかっこ書きにも出ている。"
+    },
+    {
+     "id": "N0119",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "同じ省令の XML のなかで、制定文は「歯科衛生士法(昭和二十三年法律第二百四号)」、本則は「歯科衛生士法(昭和二十三年法律第二百三号)」と書いており、食い違っている。歯科衛生士法は 323AC0000000204 で第204号、第203号は保健師助産師看護師法である。題名の「歯科衛生士法第八条の二第一項及び第十二条の四第一項」と制定文から指す法律は明らかで、本則の法令番号だけが誤っている。なお、第一読者は題名に法令番号の誤りがあるとしたが、題名に法令番号はなく、誤りは本則の1箇所だけである。官報原文の誤りか e-Gov の入力ミスかは確かめられないが、現行の掲載テキストに客観的な誤記がある。"
+    }
+   ]
+  },
+  {
+   "batch": "NB12",
+   "r1": [
+    {
+     "id": "N0120",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "本文は「歯科衛生士法（昭和二十三年法律第二百三号）」としているが、歯科衛生士法は昭和二十三年法律第二百四号であり、第二百三号は保健師助産師看護師法。題名と法律番号が食い違っている。歯科衛生士法には第8条の2・第12条の4（指定登録機関・指定試験機関）が実在するので、意味は明らか。"
+    },
+    {
+     "id": "N0121",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "現行の廃掃法第14条第3項は号を持たず、役員の規定は第5項第2号ニにある。同じ省令の第6号・第10号から第14号は「法第十四条第五項第二号」に改められているのに、第7号だけ「第三項」のまま残っている。改正への追従漏れ。"
+    },
+    {
+     "id": "N0122",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "平成14年の整備・経過措置政令が、造幣局法附則による国庫納付金という一回限りの経過措置で、当時の題名（「特別会計等からする一般会計への繰入れ及び納付に関する政令」）の第1条を準用している。準用先はその後改題され、条のない本則だけの形になったが、引用は制定時点のもの。準用先の内容は現行本則の第1項・第2項にそのまま残っている。"
+    },
+    {
+     "id": "N0123",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "N0122と同じ第20条の読替え部分。「同条第二項」の読替え対象の文言（「翌翌四半期…までに、予算の範囲内で」）は、条のない現行本則の第2項にそのままある。制定時の条建てを引用した、一回限りの経過措置規定。"
+    },
+    {
+     "id": "N0124",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "国立印刷局の整備・経過措置政令第22条が、法附則の国庫納付金の納付について、旧題名の昭和25年政令第64号第1条を準用している。この経過措置は制定時点の条建てを引用したもので、準用先は後に改題され条のない形になったが、該当内容は本則第1項にある。"
+    },
+    {
+     "id": "N0125",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "N0124と同じ第22条の読替え。「同条第二項」の対象文言は、現行の条のない本則の第2項に存在する。制定時の引用を維持した経過措置規定。"
+    },
+    {
+     "id": "N0126",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第6条第1項ただし書の「同項第一号並びに第四号及び第九号」は、同項に列挙された基準（第1号 研修プログラム、第4号 症例、第9号 プログラム責任者）を指す。号が4つしかない医師法第16条の2第3項に結び付けたのは解析の誤り。"
+    },
+    {
+     "id": "N0127",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同項第二号並びに第四号、第七号…」は第6条第1項の各号（第7号 安全管理体制）を指し、研修協力施設の状況を併せて考慮する対象として意味が通る。医師法第16条の2第3項（4号まで）と解したのは誤り。"
+    },
+    {
+     "id": "N0128",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第6条第1項第10号（適切な指導体制）は実在し、ただし書の「同項」は本項の各号を指す。医師法第16条の2第3項に結び付けたのは誤り。"
+    },
+    {
+     "id": "N0129",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第6条第1項第14号（研修医の処遇）は実在する。号が4つしかない医師法第16条の2第3項を参照先としたのは解析の誤り。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0120",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "The parser read the citation correctly. The provision says 「歯科衛生士法（昭和二十三年法律第二百三号）」, and the machine resolved it by the number to 保健師助産師看護師法 (323AC0000000203). The title and the number really disagree: 歯科衛生士法 is 323AC0000000204, i.e. 昭和23年法律第204号. The ordinance's own title names 歯科衛生士法第八条の二・第十二条の四, so the intended law is clear and only the law number is wrong."
+    },
+    {
+     "id": "N0121",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "Current 廃掃法 第14条第3項 is the provision on keeping a permit in effect during renewal, and it has no items. The 役員 rule is now in 第14条第5項第2号ニ. In the same ordinance, 第1項第6号 and 第2項第10号から第14号 all cite 「法第十四条第五項第二号」, so the earlier renumbering amendment was applied there. Only 第1項第7号 still says 「第三項第二号ニ」. This is not an intentional old-version citation such as 「改正前の」, and the e-Gov text is the latest version (20191214). The amendment was not carried through to item 7. The intended provision (ニ, the 役員 rule) is obvious."
+    }
+   ]
+  },
+  {
+   "batch": "NB13",
+   "r1": [
+    {
+     "id": "N0130",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "平成15年4月〜16年3月分だけに適用する単年度の政令(平成15年施行版のまま改正なし)で、特例年金給付等に関する政令第32条第3項は制定当時に存在した。同政令はその後「特例一時金等」に改題され、第10条までに整理されて第32条は無くなったが、適用期間が終わった一回限りの規定が当時の条項・旧題名を引いているだけである。"
+    },
+    {
+     "id": "N0131",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同法（…読替え後の同法。以下同じ。）附則第四十五条第二項」の同法は平成十三年法律第百一号(統合法)を指し、特例障害農林年金を定めた同法附則第45条第1項・第2項のこと。括弧内に出てくる平成14年政令第45号を引用先と取り違えている。"
+    },
+    {
+     "id": "N0132",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「附則第四十五条第二項及び第四十六条第二項」は統合法(平成十三年法律第百一号)の附則で、特例遺族農林年金を定めた規定。機械は括弧内の政令(平成14年政令第45号)を引用先と誤認している。"
+    },
+    {
+     "id": "N0133",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "「改正前の補助金等適正化法施行令第二条第十六号に規定する」障害者雇用促進法第64条の4の交付金について「なお従前の例による」とした経過措置で、改正前の時点の条番号をわざと引いている。"
+    },
+    {
+     "id": "N0134",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "地方財政法第33条の5の4(平成15年法律第9号等による減収を埋める地方債の特例)は、本則から条番号が続く附則の条として現行版にもある。本則だけを探したため「存在しない」と誤って判定している。"
+    },
+    {
+     "id": "N0135",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同令第十二条第一項中」の同令は国家公務員共済組合法施行令(昭和33年政令第207号)を指す。題名に出てくる平成16年度公債特例法を引用先と誤認している。"
+    },
+    {
+     "id": "N0136",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同条第二項」は直前の「同令第十二条」、つまり国家公務員共済組合法施行令第12条第2項を指す。平成16年度公債特例法の第12条と取り違えている。"
+    },
+    {
+     "id": "N0137",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "本文は「同令附則第三十四条中」で、国家公務員共済組合法施行令の附則第34条を指している。平成16年度公債特例法の附則と誤認している。"
+    },
+    {
+     "id": "N0138",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "N0134と同じで、地方財政法第33条の5の4は附則の条(条番号が本則から続く)として現行版にもある。本則だけを探して存在しないと誤判定している。"
+    },
+    {
+     "id": "N0139",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第1条の「同令附則第三十四条第二項中」の同令は国家公務員共済組合法施行令を指す。平成17年度公債特例法(平成十七年法律第十九号)の附則と取り違えている。"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "batch": "NB14",
+   "r1": [
+    {
+     "id": "N0140",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "地方財政法は附則に本則から続く条番号を付けており、第三十三条の五の四(地方税法等の改正に伴う地方債の特例)は附則に実在する。総務省令で算定額を定めるとする内容も引用と合っている。機械が本則だけを探したための誤検出。"
+    },
+    {
+     "id": "N0141",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同令附則第三十五条」の同令は、直前に出てくる独立行政法人日本原子力研究開発機構法施行令を指す。機械は環境情報促進法の附則と読み違えている。"
+    },
+    {
+     "id": "N0142",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同令附則第二項」の同令は、国立大学法人法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令を指す。機械は環境情報促進法の附則と読み違えている。"
+    },
+    {
+     "id": "N0143",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第一条の「同令附則第三十四条第二項」は、読替えの対象である国家公務員共済組合法施行令の附則を指す。機械は平成十八年度公債特例法の附則と誤って解決している。"
+    },
+    {
+     "id": "N0144",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "e-Gov の会社法整備法 XML には第一条〜第六十三条と第五百二十七条・第五百二十八条しか入っておらず、第六十四条〜第五百二十六条が収録されていない。そのため第二百三十条を確認できない。引用元の政令は題名からして同条第一項を前提としており、本来は条文があるとみられる。e-Gov の収録範囲の問題。"
+    },
+    {
+     "id": "N0145",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同法第五条の三第六項」の同法は地方財政法を指す。同法第五条の三第六項は協議不要対象団体の届出の規定として実在する。機械は地方財政法施行令と取り違えている。"
+    },
+    {
+     "id": "N0146",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同法第五条の四第一項」の同法は地方財政法を指す。同法第五条の四(地方債についての関与の特例)第一項は許可の規定として実在する。機械は施行令と取り違えている。"
+    },
+    {
+     "id": "N0147",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同令第十八条の二で定める公的資金」の同令は地方財政法施行令を指す。同令第十八条の二(公的資金の種類)は実在する。機械は地方公共団体の財政の健全化に関する法律(法律本体)と誤って解決している。"
+    },
+    {
+     "id": "N0148",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "命令は「法第八条第二項の事業」と引くが、現行の特措法第八条は地方債の規定で一項しかない。交付金の規定は現在第七条第二項にあり、委任元の施行令第八条第二項も「法第七条第二項」と改められている。命令だけが法の条番号の変更に追従していない。"
+    },
+    {
+     "id": "N0149",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第百十四条第四号の「同項第四号」は、同じ号の冒頭にある昭和六十年国民年金等改正法附則第三十四条第一項の第四号を指す。機械は年金給付遅延加算金支給法第七条第一項と読み違えている。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0148",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "反証を試みたが崩せなかった。まず「法」は命令自身が「原子力発電施設等立地地域の振興に関する特別措置法（平成十二年法律第百四十八号。以下「法」という。）」と定義しており、解析器が引用先の法律を取り違えた事情はない。読替え・準用・表の行でもない。現行法(20240401版)では、第七条第二項が特定事業の交付金額の算定を定め、第八条は地方債の規定で一項しかない。命令は施行令第八条第二項の委任を受けたものだが、その施行令第八条第二項(20210401版、令和三年政令第百九号で改正)はすでに「法第七条第二項」と改められている。法の附則には令和三年法律第十六号による改正が載っており、この時期に条が繰り上がり施行令が追従したとみられる。一方、この命令は平成十八年の制定時版(20060426、改正履歴なし)のまま「法第八条第二項の事業」を引いている。この命令は原始附則でも経過規定でもない本則で、現在も効力を持つ算定ルールを定めているので、旧条番号を意図して引く慣行には当たらない。e-Gov がこの命令の改正を反映していない可能性もゼロではないが、施行令は追従済みでこの命令だけ版が古い状態は、追従漏れとみるのが自然。対象が「交付金の事業」であることは文脈から明らかなので、程度は slip とした。"
+    }
+   ]
+  },
+  {
+   "batch": "NB15",
+   "r1": [
+    {
+     "id": "N0150",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "省令第8条の2第3項の「同法附則第二十項」の「同法」は私立学校教職員共済法を指し、算定政令ではない。私学共済法の原始附則第20項は健康保険法による保険給付のみを受ける者について定めており、引用は正しい。"
+    },
+    {
+     "id": "N0151",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「法」は地域公共交通の活性化及び再生に関する法律で、道路運送法ではない。同法第18条第2項には第1号から第6号まであり(第2号=海上運送高度化事業の内容)、引用は成立する。"
+    },
+    {
+     "id": "N0152",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「法第二十六条の七第二項」は地域公共交通活性化再生法の規定で、同項には第1号から第8号まである。道路運送法と解析したのは誤り。"
+    },
+    {
+     "id": "N0153",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「法第二十七条の六第二項」は地域公共交通活性化再生法の規定で、同項には第1号から第6号まである。道路運送法と解析したのは誤り。"
+    },
+    {
+     "id": "N0154",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "規則第79条第3項第2号の「同項第二号」は、直前の「協同組合法第三十三条第四項」を受ける。中小企業等協同組合法第33条第4項第2号(日刊新聞紙に掲載する方法)は存在するので、括弧内の法第47条第2項を指すと解析したのは誤り。"
+    },
+    {
+     "id": "N0155",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「第三号」も中小企業等協同組合法第33条第4項の号を指す。同項第3号(電子公告)は存在するので、中小企業団体法第47条第2項と解析したのは誤り。"
+    },
+    {
+     "id": "N0156",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "現行の都市再生特別措置法(令和8年法律第23号改正後)第46条第17項は縦覧の規定で号を持たない。公園管理者への協議・同意で第3号・第4号を持つ規定は第19項に移っている。施行令第7条第10号(2020年版)は改正に追随しておらず、委任から除く権限の特定が成り立たない。"
+    },
+    {
+     "id": "N0157",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "N0156と同じ箇所。現行の第46条第17項に第4号はなく、該当する規定(第17項により縦覧した案のとおり記載するときの協議)は第19項第4号に移っている。施行令が条ずれに追随していない。"
+    },
+    {
+     "id": "N0158",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "現行の外為法第25条第1項は号を持たない単一の許可規定で、第1号は存在しない。親令の施行令第1条第5項第1号もすでに「第二十五条第一項」と改められているが、この省令(2008年版のまま)だけが旧規定の「第一項第一号」を引用し続けており、限定の範囲を定める引用が成り立たない。"
+    },
+    {
+     "id": "N0159",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "平成20年度限りの地方道路整備臨時交付金に関する一回限りの特例法で、制定時の財特法第5条第2項・第3項(臨時交付金の規定)を引用している。現行の第5条は自動運行補助施設の貸付けに置き換わっているが、効力を終えた時限規定が当時の条項を引用しているにすぎない。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0156",
+     "agree": false,
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "The paragraph shift in Art. 46 is real. Para 17 is now the public-inspection rule and the park-manager consultation items 3 and 4 are now para 19. But the shift comes from 令和8年法律第23号, whose main part took effect only on 2026-11-24, two weeks before the base date. The parent statute's own enforcement order (414CO0000000190, version 20250416) is equally stale: it still cites 46条14項1号 for the signboards, now item 2, and 14項2号ロ(2), now 14項3号ロ(2). So the 政令 delegated under the shifted items has not been updated either. The government would have had to issue a companion amending order (整備政令) taking effect the same day, so the likely cause is that e-Gov has not yet incorporated it. This cabinet order is still the 20200907 version. The stale text is better read as e-Gov data lag than as a confirmed error in the current law."
+    },
+    {
+     "id": "N0157",
+     "agree": false,
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "Same spot and same cause as N0156. Para 17 item 4 moved to para 19 item 4 under 令和8年法律第23号, in force from 2026-11-24. The enforcement order of 都市再生特別措置法 itself, and other implementing orders, have not been updated for that amendment in the e-Gov data either. That points to an amending order e-Gov has not yet incorporated, not a confirmed error in the current text."
+    },
+    {
+     "id": "N0158",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "Confirmed. Current 外為法 Art. 25(1) is a single licensing rule with no items. The 2009 restructuring removed items from Art. 25(1), and the old item 1 (providing specified technology to a specified country) became the current Art. 25(1). The parent order (352CO0000000220 Art. 1(5)(1)) has already been updated to cite 「第二十五条第一項」. This ministerial order is still the 20081001 version and was never amended, so it cites a nonexistent 「第二十五条第一項第一号」. This is not e-Gov lag (17 years have passed) and not a transitional provision. It is an operative clause, and the citation was not updated after the amendment. The successor provision is clear, so the meaning can be recovered, which makes it a slip rather than strong."
+    }
+   ]
+  },
+  {
+   "batch": "NB16",
+   "r1": [
+    {
+     "id": "N0160",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "本令第1項第2号ロは「法人税法第八十一条の九第一項」(連結欠損金) を引くが、現行法人税法には第81条の9が無い (令和2年のグループ通算制度移行で連結納税規定が削除)。本令は502CO207で改正されたのに連結関係の引用 (項6の表も含む) が追従しておらず、旧法の規定を指すことは明らか。"
+    },
+    {
+     "id": "N0161",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第5項第8号は「租税特別措置法第二条第二項第二十七号の二」(連結確定申告書等) を引くが、現行租特法第2条第2項第27号は法人課税信託、第28号が確定申告書等で、第27号の2は存在しない。連結納税廃止の改正に追従していない。"
+    },
+    {
+     "id": "N0162",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第7項は「法人税法第八十一条の十八第一項」(個別所得金額・個別帰属損金額) を引くが、現行法人税法の第81条には枝番条が無く、第81条の18は連結納税廃止で削除済み。親法の第30条も同じく未改正で、旧法の規定を指す趣旨は明らか。"
+    },
+    {
+     "id": "N0163",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "本省令第6条は「株式会社日本政策投資銀行法施行規則…附則第二項に規定する登録の請求」を引く。しかし同規則の原始附則は現行では条建て (第1条 施行期日、第2条 国債の登録) になっており、附則第2項は無い。国債登録の規定は附則第2条で、本省令は2009年制定以来改正されておらず追従していない。"
+    },
+    {
+     "id": "N0164",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "第45条第2項第4号は「法人税法第百四十一条第一号から第三号まで」を引き、現行第141条は2号しかない。ただし本章の復興特別法人税は指定期間 (平成24〜26年度) にだけ課された税で、その期間当時の旧第141条 (4号構成) を指す。課税期間が終わった規定なので、旧条番号のまま残っていると判断した。"
+    },
+    {
+     "id": "N0165",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "「同条第四号に掲げる外国法人(同号イ又はロ…)」は、指定期間当時の旧法人税法第141条第4号を指す。現行第141条は平成26年改正で2号に再編されたが、課税期間が終わった復興特別法人税の規定なので、当時の条番号を引いたまま残っているものと判断した。"
+    },
+    {
+     "id": "N0166",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本政令は「放送法等の一部を改正する法律第一条の規定による改正後の放送法…第三条の四第七項」と、改正途中の段階の放送法を明示して引いている。現行放送法では番組審議機関の規定が第6条に移っているが、適用開始日を定めるだけの1回限りの経過措置で、旧条番号を引くのは意図的である。"
+    },
+    {
+     "id": "N0167",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "「同条第五項」は、平成22年改正法第1条による改正後 (第2条で全面改正される前) の放送法第3条の4第5項を指す。経過措置を定める政令が当時の条番号を意図して引いたもので、現行条文の不在は誤りではない。"
+    },
+    {
+     "id": "N0168",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "「第六項」も、同じく改正法第1条による改正後の放送法第3条の4第6項を明示して引いている。平成23年7月1日からの適用を定めた経過措置で、役目は既に終わっており、旧条番号を引くのは意図的である。"
+    },
+    {
+     "id": "N0169",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同令第三十四条第三項」の「同令」は、冒頭の母子及び父子並びに寡婦福祉法施行令を指す。機械は口蹄疫臨時特例法 (平成22年法律第49号) と解したが、これは解析の誤り。同施行令の第34条第3項 (第4号を読み替える規定) は現行版に存在する。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0160",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "The parser read the right law: 「法人税法第八十一条の九第一項」 is an explicit citation of 法人税法. The current 法人税法 has no 第81条 branch articles, because the 令和2年 group-taxation reform deleted 連結納税. The decree's latest version (20220401, amended by 502CO207) and its parent 法第30条 still assume the 連結 regime. This is a main provision, not a 原始附則 or a 従前の例 transitional clause, and nothing shows the old citation is intentional. The regime is effectively spent (one-time 事業譲渡), so the meaning is obvious and it is a slip, but the text was not updated after the cited law changed."
+    },
+    {
+     "id": "N0161",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "In the current 租税特別措置法 第2条第2項, 第27号 is 法人課税信託 and 第28号 is 確定申告書等. There is no 第27号の2 (連結確定申告書等). The citation is explicit, so the parser did not misread it, and it sits in a main definition, not a transitional provision. The text did not follow the 連結 abolition. The neighboring 号7 number is also stale."
+    },
+    {
+     "id": "N0162",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "法人税法 第81条の18 (個別所得金額/個別帰属損金額) was deleted with the 連結納税 abolition, and the current 法人税法 has no 第81条 branch articles. The citation is explicit, there is no 準用, 読替え or anaphora, and it appears in the operative 第7項, not a 原始附則. The parent 法第30条第2項第5号 is equally un-updated, so this is a stale citation in a spent regime. Its meaning is obvious, so it is a slip."
+    },
+    {
+     "id": "N0163",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "The citing ordinance (平成21年財務省令52号, version 20090703, never amended) cites 「施行規則附則第二項に規定する登録の請求」. The current 施行規則 附則 is in article form: 第1条 施行期日, 第2条 国債の登録 (the matching provision), then 第3条 onward on 危機対応業務 and 特定投資業務. Its 附則 was evidently restructured from paragraphs into articles when later provisions were added, and this citation was not updated. It is the cited law's own 附則, not an amending act's 附則, so no 原始附則 convention applies. The intended target (附則第2条) is obvious, so it is a slip."
+    }
+   ]
+  },
+  {
+   "batch": "NB17",
+   "r1": [
+    {
+     "id": "N0170",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本政令は東日本大震災による提出義務不履行の免責期限を平成23年9月30日と定めた一回限りの政令で、制定時(2011年)の金融商品取引法第24条の4の7第1項(四半期報告書)を引用している。同条はその後の四半期報告書制度廃止で削られたが、効果を使い終えた政令が制定当時の条番号を引いているだけである。"
+    },
+    {
+     "id": "N0171",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "N0170と同じ号の「同条第三項」で、制定時に存在した金商法第24条の4の7第3項を指す。同条の削除後も改正されずに残った一回限りの免責期限政令であり、引用は当時として正しい。"
+    },
+    {
+     "id": "N0172",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本政令は満了日を平成24年3月31日に延長した一回限りの政令で、制定時の特許法第184条の12第3項(要約書の補正)を引用している。現行の第184条の12は2項しかないが、これは後の改正による変化で、使い終えた政令の当時の引用である。"
+    },
+    {
+     "id": "N0173",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "現行の特許法第43条の2は2項構成で、第2項が前条を準用しているため第3項は無い。一方、本政令は平成23年当時の条文構成(第43条の2第3項による準用)に基づく一回限りの延長政令であり、引用は制定時点として正しい。"
+    },
+    {
+     "id": "N0174",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "現行の特許法には第67条の2の2が無い(第67条の2の次は第67条の3)。本政令は平成24年3月31日を満了日とする一回限りの延長政令で、制定時に存在した条を引用したまま残っているだけである。"
+    },
+    {
+     "id": "N0175",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "引用先の政令は題名が「特例一時金等に関する政令」に変わり、条文も全面的に組み替えられて第25条の2は無い。本政令は平成23年の東日本大震災に係る一回限りの満了日延長政令で、旧題名(特例年金給付等)と制定時の条番号を意図的に用いており、改正を追う必要のないものである。"
+    },
+    {
+     "id": "N0176",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "「整備法第三十八条の規定による改正前の民法第三十四条」は、旧民法の規定を定型どおりに引く書き方である。整備法自体も第40条で同じ表現を使っている。第38条が見当たらないのは、施行済みの民法改正規定がe-Govデータに収録されていないためで、引用そのものは正しい。"
+    },
+    {
+     "id": "N0177",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "現行の租特令第40条の4の2は先頭に規模要件の第1項が挿入されていて、家屋の号は第2項各号に繰り下がっているため、「第一項第二号」は現行条文と合わない。ただし施行規則第13条第4項は法第37条第3項による平成23年分の贈与だけに適用される使い終えた規定であり、当時の項番号で引いたまま残っているものと判断した。"
+    },
+    {
+     "id": "N0178",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "現行の給与令第10条は2項構成で第3項は無い。本政令は、給与令第10条第3項各号に定める日が平成23年4月1日から給与改定法施行日の前日までにある職員だけを対象に、平成24年に定めた読替えの特例である。対象者の範囲が過去に閉じているため、給与令のその後の組替えを追わずに残っているものである。"
+    },
+    {
+     "id": "N0179",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同法附則第七条」の「同法」は直前の「国家公務員の給与の改定及び臨時特例に関する法律(平成二十四年法律第二号)」を指している。機械はこれを防衛省の職員の給与等に関する法律施行令の附則と誤って解析した。"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "batch": "NB18",
+   "r1": [
+    {
+     "id": "N0180",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "本文は「国家公務員の給与の改定及び臨時特例に関する法律（平成二十四年法律第二号）…同法附則第七条…同法附則第六条第一項第一号」と書いており、「同法」は給与改定法を指す。機械は給与令（防衛省の職員の給与等に関する法律施行令）に解決しており、引用先の法令を取り違えている。"
+    },
+    {
+     "id": "N0181",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "現行の銀行法施行規則第34条の32第1項には第1号と第2号しかなく、第3号は無い。ただしこの府令は郵政民営化法第89条の6（平成24年改正法の施行日から2月以内にする届出の特例）の対象事項を定めるだけの一回限りの経過的規定で、効力はすでに尽きている。制定時の号番号がそのまま残っているにとどまる。"
+    },
+    {
+     "id": "N0182",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "防衛省職員の災害補償に関する省令の原始附則は現在1項しかなく、附則第二項は削られている。ただし引用元の第1条第2項は平成24年4月から平成26年3月までの「特例期間」に限った読替え規定で効力が尽きており、当時の附則第二項を引いたまま残っているもの（なお第2条も同じ附則第二項を引いている点は別途気になる）。"
+    },
+    {
+     "id": "N0183",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "現行の個人情報保護法施行令では、第26条は「開示の実施の方法等の申出」、第29条は1項だけの準用規定で、第29条第3項第1号は無い。特許庁などを挙げる手数料納付の規定は現在の第27条第3項第1号と第31条第3項第1号にある。2022年版のまま、その後の条ずれに追従しておらず、「行政機関等」の定義が引用先を失っている。"
+    },
+    {
+     "id": "N0184",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "本文は「同法第七十九条の四第一項第一号から第四号まで」と書いており、「同法」は直前の道路運送法を指す。道路運送法第79条の4第1項には第1号から第6号まであり、引用は成り立っている。機械は国家戦略特別区域法に誤って解決している。"
+    },
+    {
+     "id": "N0185",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "国家公務員宿舎法施行規則の現行条名に第19条の2は無い。ただしこの省令は施行日（平成27年4月1日）から平成30年3月31日までの使用料調整を定める期間限定の経過措置で、制定以来改正されておらず効力も尽きている。制定時の条番号を引いたまま残っているもの。"
+    },
+    {
+     "id": "N0186",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同法附則第十三条の五第一項」の「同法」は、冒頭の厚生年金保険法を指す。厚生年金保険法の附則第13条の5第1項は繰上げ調整額を定めており、現行でもある。機械は経過措置政令に誤って解決している。"
+    },
+    {
+     "id": "N0187",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「同法附則第八条の二第三項」の「同法」も厚生年金保険法を指し、同法附則第8条の2第3項（坑内員・船員の支給開始年齢の特例）は現行でもある。機械は経過措置政令に誤って解決している。"
+    },
+    {
+     "id": "N0188",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "引用元の第9条第5号は「特定小売料金算定規則第六条第四項第二号…同項第三号」を引くが、現行（令和8年版）のみなし小売電気事業者特定小売供給約款料金算定規則の第6条第4項には号が無い。第6条第1項からも送電費・変電費・配電費の号が消えている。2016年制定のまま一度も改正されておらず、引用先の改正に追従していないため、「給電費」の定義が成り立たない。"
+    },
+    {
+     "id": "N0189",
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "N0188と同じく第9条第5号が「同項第四号」（特定小売料金算定規則第6条第4項第4号）を引くが、現行の同項は号の無い一つの文になっている。引用先の改正に追従しておらず、「販売需要家費」の定義が成り立たない。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0183",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "strong",
+     "reason": "Checked the source (e-Gov version 20220401, last amended by 令和4年経産省令34) and the current order. Current 第26条第3項第1号 lists what a requester states about the method of disclosure. Current 第29条 has only one paragraph. The rule that names 特許庁 and other offices where the fee need not be paid by stamp is now at 第27条第3項第1号 and 第31条第3項第1号. The ordinance is not spent: it still governs how fees are paid. So its title and the 行政機関等 definition did not follow the order's renumbering. I found no parser misreading: the order is cited by its law number, so the target law is right. No drafting convention explains the stale reference either."
+    },
+    {
+     "id": "N0188",
+     "agree": false,
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "The source ordinance (平成28年経産省令101, never amended, in force from promulgation on 2016-10-12) only sets how to calculate the 託送供給等約款 that 附則第3条第1項 of the 改正法 required as a one-time filing. 平成28年政令317 fixed the deadline for that application at 2016-10-31. In 2016, 第6条第4項 of the 特定小売料金算定規則 still had its items, so the cross-reference was correct when made. The ordinance was used up within weeks. Leaving such a spent one-time ordinance unamended when the cited rule changes later is normal practice. It is not a citation that fails to follow an amendment in a provision still in use."
+    },
+    {
+     "id": "N0189",
+     "agree": false,
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "Same as N0188. 「同項第四号」 points to 第6条第4項第4号 of the 特定小売料金算定規則 as it stood in October 2016. The citing ordinance served only the one-time 附則第3条第1項 filing (deadline 2016-10-31) and is spent. The later loss of items in the cited paragraph was deliberately not carried over into this spent ordinance. This is not a live error."
+    }
+   ]
+  },
+  {
+   "batch": "NB19",
+   "r1": [
+    {
+     "id": "N0190",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本省令(平成28年、以後未改正)第9条第1項第5号は特定小売料金算定規則第6条第4項の各号を引くが、現行の同規則第6条第4項は号のない一文に改められている。ただし本省令は改正法附則第3条第1項に基づく託送供給等約款の一回限りの設定のための経過的省令で既に役目を終えており、制定時の条項番号のまま残っているにすぎないと判断した。"
+    },
+    {
+     "id": "N0191",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第53条第2項第4号の「法第十二条及び第一号に掲げるもの」の「第一号」は同項第1号(研究計画書等)を指しており、臨床研究法第12条の号ではない。機械が直前の「法第十二条」に結び付けて誤って解析したもの。"
+    },
+    {
+     "id": "N0192",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "本文は「米穀等の取引等に係る情報の記録に関する省令（平成二十年財務省・農林水産省令第一号）第八条」と書くが、同省令の法令番号は平成二十一年財務省・農林水産省令第一号である(第8条は身分証明書の様式で存在する)。平成二十年同令第一号は中小漁業融資保証法関係の省令で、題名と法令番号が食い違っている。題名から引用先は明らかなので slip とした。"
+    },
+    {
+     "id": "N0193",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "引用先は中小企業団体の組織に関する法律施行規則(419M60000F40001)で、その第91条(身分を示す証明書、様式第十八)は存在し、法令番号も一致する。機械が地域経済牽引事業関係の省令と取り違えたもの。"
+    },
+    {
+     "id": "N0194",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "引用しているのは自然公園法施行令(昭和32年政令第298号)の附則第2項第5号で、同号(法第35条第1項の報告徴収・第2項の立入検査等の事務)は現に存在する。機械が自然公園法本体の附則と取り違えたもの。"
+    },
+    {
+     "id": "N0195",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "手形法第83条(「第三十八条第二項…ノ手形交換所ハ法務大臣之ヲ指定ス」)は、e-Govでは本則に続く通し番号の附則部分に収録されており、存在する。機械が本則しか探さなかったための誤検出で、引用は正しい。"
+    },
+    {
+     "id": "N0196",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "小切手法第69条(「第三十一条ノ手形交換所ハ法務大臣之ヲ指定ス」)は、通し番号の附則部分に存在する。機械が本則しか探さなかったための誤検出で、引用は正しい。"
+    },
+    {
+     "id": "N0197",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "児童対象性暴力等防止法の基準日版(20261001)は、本則が空の抜粋データになっている。2026-12-25施行版では第2条第2項に「児童対象性暴力等」の定義があり、引用は正しい。施行前の法律の e-Gov 上の表し方による問題。"
+    },
+    {
+     "id": "N0198",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "同法の20261001版は本則を収録しない抜粋だが、2026-12-25施行版の第4条第1項には学校設置者等の犯罪事実確認義務があり、引用は正しい。施行前の版の e-Gov 上の表し方による問題。"
+    },
+    {
+     "id": "N0199",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "重要電子計算機不正行為被害防止法の現行版(20261001)は未施行の条を含まない。2027-11-22施行版には第63条(検査)の第1項・第2項があり、組織規則はこれを先取りして正しく引いている。段階施行に伴う e-Gov データ上の欠落。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0192",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "I tried to refute this and could not. The parser did pick the wrong target law (420M60000240001, the 中小漁業融資保証法 ministerial ordinance), but only because the source text itself carries that law number. The source (令和三年財務省・農林水産省令第二号) cites 「米穀等の取引等に係る情報の記録に関する省令（平成二十年財務省・農林水産省令第一号）第八条」. The ordinance with that title is 421M60000240001, and its law number is 平成二十一年財務省・農林水産省令第一号. Its 第八条 exists and is the provision on the identification certificate form (身分を示す証明書の様式), which matches what the source refers to. 平成二十年財務省・農林水産省令第一号 is a different ordinance, about 中小漁業融資保証法. So the title and the law number in the citation do not match. No convention explains this: the source is a 2021 ordinance, it is not citing an old provision or an old title, and it has no transitional purpose. I found nothing showing this is an e-Gov transcription problem. The title makes the intended target obvious, so this is a wording slip."
+    }
+   ]
+  },
+  {
+   "batch": "NB20",
+   "r1": [
+    {
+     "id": "N0200",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "引用先の法第63条(検査)は第十章第二節に属し、附則第1条第4号により段階施行で未施行のため、現行版(20261001)に無いだけ。施行予定版(20271122)には第63条第1項・第2項の検査規定があり、府令が先行して引用しているにすぎない。"
+    },
+    {
+     "id": "N0201",
+     "verdict": "unclear",
+     "severity": "none",
+     "reason": "第23条第6号は「第二十六条第一号及び附則第三項において同じ」と定めるが、e-Govの原始附則は「この規則は、公布の日から施行する。」の1項だけで、本則中の附則への言及もこの1箇所しかない。後の改正で附則第3項が追加された後に削除された消し忘れなのか、データ上の欠落なのか、改正履歴が無いため本文からは判断できない。"
+    },
+    {
+     "id": "N0202",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第2条第1号の「法第三条第一項、…、附則第四項、附則第八項または附則第九項」は「法」が全体にかかり、工業用水道事業法の附則を指す。同法の附則には第9項の届出が実在する(附則第11項第3号の罰則が引用している)。施行規則自身の附則を指すとした解析が誤り。"
+    },
+    {
+     "id": "N0203",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "行政相談委員法の原始附則はe-Gov XMLで Extract=\"true\"(抄)となっており、収録されているのは第1項(施行期日)だけ。第2条第2項が引く附則第2項は抄録で省かれただけとみられる。"
+    },
+    {
+     "id": "N0204",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "原始附則は Extract=\"true\"(抄)で、項番号が第2項から第5項へ飛んでいる。第1条が引く「附則第三項の規定による改正後の法律第百四十号」の第3項は法律第百四十号を改正する規定で、抄録で省かれたとみられる。附則第7項にも「附則第三項の規定による改正前の法律第百四十号」とあり、第3項の実在を裏付ける。"
+    },
+    {
+     "id": "N0205",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第102条第5項の「立法第百四十九号附則第十三条第二項」は琉球政府の公衆衛生看護婦助産婦看護婦法(千九百六十八年立法第百四十九号)の附則を指す。本法自身の附則と解析したのが誤り。"
+    },
+    {
+     "id": "N0206",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第35条第1項の「附則第十二条の三」は改正前準用国共済法(改正前国家公務員共済組合法)の附則を指す。条文冒頭の「改正前準用国共済法…第七十六条、附則第十二条の三」の流れから明らか。政令自身の附則と解析したのが誤り。"
+    },
+    {
+     "id": "N0207",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "N0206と同じ並び(「第七十六条、附則第十二条の三又は附則第十二条の八」)で、改正前準用国共済法の附則第12条の8を指しており、政令自身の附則ではない。"
+    },
+    {
+     "id": "N0208",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第52条第1項第1号の「立法第五十六号附則第二条第三項第二号」は琉球政府の千九百七十年立法第五十六号(通算年金制度を創設するための関係立法の一部を改正する立法)の附則を指す。条見出しと柱書の定義からも明らか。"
+    },
+    {
+     "id": "N0209",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第4条第2項の「同附則第三項」は、直前の「同令附則第二項」を受けて理容師法施行規則及び美容師法施行規則の一部を改正する省令(昭和43年厚生省令第39号)の附則第3項を指す。本省令自身の附則ではない。"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "batch": "NB21",
+   "r1": [
+    {
+     "id": "N0210",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "第2条第2項は自法の「附則第二項の規定による改正前の」昭和47年労働省令第18号を引用しているが、e-Govの原始附則はExtract=\"true\"(抄)で施行期日の第1項しか収録されていない。附則第2項は労働省令第18号を改正した改正規定と考えられ、抄録で省かれたために見えないだけとみられる。"
+    },
+    {
+     "id": "N0211",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第2条第5項の「同附則第五項」は「漁船特殊規則の一部を改正する規則(千九百六十六年規則第三十九号)附則」を指しており、本省令の附則ではない。機械が引用先の法令を取り違えている。"
+    },
+    {
+     "id": "N0212",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「第十項」は「同附則第五項から第十項まで」の一部で、千九百六十六年規則第三十九号の附則を指す。本省令の附則として解析したのは誤り。"
+    },
+    {
+     "id": "N0213",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「第十二項」も千九百六十六年規則第三十九号の附則第12項を指しており、本省令の附則ではない。機械が引用先の法令を取り違えている。"
+    },
+    {
+     "id": "N0214",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第93条第2項の「附則第五条第二項の部分」は、前項の読替表のうち「改正前の法律第九十二号の項」に掲げられた法律の附則を指しており、本政令の附則ではない。表の行で読み替える対象の規定を自法の附則として誤って解析している。"
+    },
+    {
+     "id": "N0215",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「附則第三十五条第二号」は、読替表の「改正前の法律第六十三号」(昭和51年法律第63号)の項に掲げられた同法の附則を指す。本政令の附則として解析したのは誤り。"
+    },
+    {
+     "id": "N0216",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第116条第2項の「附則第十条第二項」は、読替表の「改正前の法律第九十二号の項」に掲げられた法律の附則を指しており、本政令の附則ではない。"
+    },
+    {
+     "id": "N0217",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第116条の2第1項の「附則第十九条第一項」は、前条の読替表の「改正前の法律第七十八号の項」に掲げられた法律の附則を指しており、本政令の附則ではない。"
+    },
+    {
+     "id": "N0218",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「附則第十九条第二項」も前条の読替表の「改正前の法律第七十八号」の附則の規定で、本政令の附則を指すものではない。"
+    },
+    {
+     "id": "N0219",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「附則第三十二条第二項」は前条の読替表の「改正前の法律第七十八号の項」に掲げられた法律の附則を指しており、本政令の附則として解析したのは誤り。"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "batch": "NB22",
+   "r1": [
+    {
+     "id": "N0220",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第116条の2第1項の「附則第八条第五項」は、前条の表のうち「改正前の法律第九十二号の項」の範囲を示す部分で、法律第九十二号の附則を指す。本政令の附則を指すと読んだのは解析の誤り。"
+    },
+    {
+     "id": "N0221",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "本文は「財政構造改革の推進に関する特別措置法（平成九年法律第百九号。附則第十条…の規定を除く。）」と書いており、引用先は平成9年法律第109号の附則である。停止法自身の附則と読んだのは引用法令の取り違え。"
+    },
+    {
+     "id": "N0222",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「附則第十条、第十三条…」と並べた中の第十三条で、平成9年法律第109号の附則第13条を指す。停止法(平成10年法律第150号)自身の条と読んだのは解析の誤り。"
+    },
+    {
+     "id": "N0223",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "同じかっこ書き内の第十五条で、財政構造改革法(平成9年法律第109号)の附則の条を指す。引用元の法律自身を指すと読んだのは誤り。"
+    },
+    {
+     "id": "N0224",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "同じかっこ書き内の第十七条で、財政構造改革法(平成9年法律第109号)の附則の条を指す。停止法自身を指すと読んだのは誤り。"
+    },
+    {
+     "id": "N0225",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "同じかっこ書き内の第十九条で、財政構造改革法(平成9年法律第109号)の附則の条を指す。停止法自身を指すと読んだのは誤り。"
+    },
+    {
+     "id": "N0226",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第4条の「改正接続料規則附則第十五項」は、改正接続料規則という別の省令の附則を指す。本省令の附則と読んだのは引用法令の取り違え。"
+    },
+    {
+     "id": "N0227",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第12条第4項の「附則第十二条の五第四項、第五項及び第六項並びに第十二条の六の項」は、平成十四年経過措置政令第14条第1項の表の行の名前である。本政令の附則の条を指すものではない。"
+    },
+    {
+     "id": "N0228",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "平成十四年経過措置政令第14条第1項の表の行「附則第十二条の五第四項、第五項及び第六項並びに第十二条の六の項」の一部である。本政令の附則第12条の5第5項と読んだのは解析の誤り。"
+    },
+    {
+     "id": "N0229",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "平成十四年経過措置政令第14条第1項の表の行の名前の一部(第六項)であり、本政令の附則の条を指すものではない。解析の誤り。"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "batch": "NB23",
+   "r1": [
+    {
+     "id": "N0230",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第13条第3項の「附則第四十八条第一項第二号の項」は、平成十四年経過措置政令第十五条・第十七条にある表の行(項)の名称を指している。本政令の附則を引いているのではない。"
+    },
+    {
+     "id": "N0231",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第19条第3項の「同項の表平成十八年度（附則第一条第四号に掲げる規定の施行の日…）の項」は、平成十六年改正法附則第五十六条第一項の表の行名をそのまま引用したもの。附則第一条第四号は平成十六年改正法の附則を指し、本政令の附則ではない。"
+    },
+    {
+     "id": "N0232",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "第6条第1項第1号は「附則第二項において「新令」という」と定めるが、e-Govの附則は第1項(施行期日)しかない。附則も本則も Extract=\"true\" の抄録なので、附則第二項は原文にはあり収録が省略されたと考えられる。"
+    },
+    {
+     "id": "N0233",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "第12条は「次条及び附則第二項において「旧基金法」という」と定めるが、e-Govの原始附則は施行期日の1項のみで、Extract=\"true\"(抄録)。附則第二項が収録から抜けたデータ上の問題とみられる。"
+    },
+    {
+     "id": "N0234",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "第26条は附則第三条・第四条や附則第一条第一号を引くが、e-Govの原始附則は第1条(号なしの1項)しかなく、Extract=\"true\"(抄録)。附則第四条は原文にあり、収録が省略されたとみられる。"
+    },
+    {
+     "id": "N0235",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "本則第1項は「附則第三項において同じ」とするが、e-Govの原始附則は施行期日の1項のみで Extract=\"true\"。令和5年改正附則第2項が「旧令附則第三項の規定により…みなされた場合」と引いているので、附則第三項は原文に実在し、収録から抜けている。"
+    },
+    {
+     "id": "N0236",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "第12条第1項は「附則第二項及び第三項において「旧センター法」という」と定めるが、e-Govの附則は第1項・第2項しかなく、Extract=\"true\"(抄録)。附則第三項が収録から抜けたとみられる。"
+    },
+    {
+     "id": "N0237",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「適用する改正後厚生年金保険法（…をいう。以下第十五条までにおいて同じ。）附則第十一条の二第一項」は、長い括弧書きの後に続く厚生年金保険法附則第11条の2第1項(障害者・長期加入者の特例)を指す。本政令の附則と取り違えた誤解析。"
+    },
+    {
+     "id": "N0238",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第2条第2項の読替え後の字句「働き方改革推進法（附則第七条第一項前段の規定に限る。）」は、働き方改革推進法(整備法、平成30年法律第71号)の附則第7条を指す。本政令の附則ではない。"
+    },
+    {
+     "id": "N0239",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "第3条第2項の読替え後の字句「働き方改革推進法（附則第八条第一項前段の規定に限る。）」は、整備法の附則第8条第1項前段(第1項で適用されるとしている規定)を指す。本政令の附則と取り違えた誤解析。"
+    }
+   ],
+   "r2": []
+  },
+  {
+   "batch": "NB24",
+   "r1": [
+    {
+     "id": "N0240",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "e-Gov XMLの原始附則は Extract=\"true\"（抄）で、施行期日の第1項しか収録されていない。本則第9条が引用する附則第3項は抄録で省かれた部分であり、条文自体の誤りとは言えない。"
+    },
+    {
+     "id": "N0241",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "原始附則は Extract=\"true\"（抄）で、第1項（令和三年一月一日施行）だけが収録されている。第5条がいう「附則第二項」は抄録で省かれた項を指していると考えられ、データの収録範囲の問題である。"
+    },
+    {
+     "id": "N0242",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "原始附則は Extract=\"true\"（抄）で、施行期日の第1項だけが収録されている。第2条第1号の定義「附則第二項において『平成三十年民法改正法』」に対応する附則第2項は抄録で省かれたとみられ、e-Govの収録範囲の問題である。"
+    },
+    {
+     "id": "N0243",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "原始附則は Extract=\"true\"（抄）で、第一条（施行期日）しか収録されていない。第11条第1項・第2項は附則第三条で使う用語（組合員・旧再任用職員等）を定義しており、附則第三条は実在するが抄録で省かれたとみられる。"
+    },
+    {
+     "id": "N0244",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "原始附則は Extract=\"true\"（抄）で、附則第一条しか収録されていない。第12条は職員・管理職職員・行政執行法人の定義を「附則第四条（第一号・第二号）において同じ」として附則第四条の存在を前提にしており、同条は抄録で省かれたとみられる。"
+    },
+    {
+     "id": "N0245",
+     "verdict": "data_issue_egov",
+     "severity": "none",
+     "reason": "原始附則は Extract=\"true\"（抄）で、第1項（令和六年十月一日施行）だけが収録されている。第12条が定義する「市町村長等」「旧特例給付事務」を使う附則第二項は抄録で省かれたとみられる。"
+    },
+    {
+     "id": "N0246",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本則は第2〜5項と第7項だけで、第1項・第6項がない（削除記号もない）。第1項を繰り上げずに削った結果とみられる。第2項は「この政令施行の際」（昭和27年）に一度だけ働くみなし規定で、第4項も「従前第一項に規定する区域」と書いているので、削除前の第1項を意図的に指している経過的な引用と考えられる。"
+    },
+    {
+     "id": "N0247",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第314条の各号は第1号〜第5号で、第5号の前には4号しかないのに「前五号に掲げる事務のほか」と書かれている。正しくは「前四号」（または「前各号」）で、号を削ったときに直し忘れたとみられる。意味は明らかなので slip とした。"
+    },
+    {
+     "id": "N0248",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "柱書は令第十七条の十二第一項第六号の「前号に掲げる者と密接な関係を有する者」をそのまま引いており、第1号の「当該前号に掲げる者」は施行令側の前号を指す。府令内の前号を指すものではない。"
+    },
+    {
+     "id": "N0249",
+     "verdict": "false_positive_parser",
+     "severity": "none",
+     "reason": "「四前項に規定する道府県民税につき…」は、母子及び父子並びに寡婦福祉法施行令第34条第3項の文言を読替えのために括弧書きで引用した部分である。この政令自身の前項を指すものではない。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0247",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "I read the raw e-Gov XML for 経済産業省組織規則 (version 20260805). 第314条第1項 has exactly five items, Item Num 1 to 5. 第五号 begins 「前五号に掲げる事務のほか」, but only four items come before it, so 「前五号」 has no antecedent. It should say 「前四号」. I tried to refute the error and could not. No other law is cited, so the parser did not resolve the wrong law. There is no 準用 or 読替え, no table and no 附則 involved. The item numbers in the XML are continuous, so no item is missing from the data. The likely cause is that an item was deleted or merged in an amendment and this reference was not updated. Only one version of the XML is available, so I cannot rule out that e-Gov failed to apply a 前五号→前四号 change during consolidation. Either way, the current text is objectively wrong. The meaning is obvious (it is a catch-all for the items above), so the severity is slip."
+    }
+   ]
+  },
+  {
+   "batch": "NB25",
+   "r1": [
+    {
+     "id": "N0250",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "平成14年法律第151号は令和元年に「情報通信技術を活用した行政の推進等に関する法律」へ改題され、電子申請の規定も第六条に移っている（現第三条は定義規定）。本規則は2025年改正版でもなお旧題名・旧条番号「第三条第一項」を引いており、改正への追従漏れ。"
+    },
+    {
+     "id": "N0251",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "昭和24年法律第173号の題名は「在外公館等借入金の確認に関する法律」で、本省令と同時期の昭和27年法律第44号第二条もすでにこの題名を用いている。本省令（昭和27年3月31日版・未改正）は旧称「在外公館等借入金整理準備審査会法」のままで、題名と法令番号が一致しない。"
+    },
+    {
+     "id": "N0252",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本政令は平成15年4月〜16年3月の月分に限る一回限りの特例で、すでに効力を終えている。平成14年政令第45号が「特例一時金等」へ改題され第32条も削除されたのは後年の改正（2023年版）によるもので、制定時の題名で引用したまま残っているにすぎない。"
+    },
+    {
+     "id": "N0253",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "歯科衛生士法の法令番号は昭和23年法律第204号（323AC0000000204）であり、第203号は保健師助産師看護師法。本省令は「歯科衛生士法（昭和二十三年法律第二百三号）」と番号を誤記している。"
+    },
+    {
+     "id": "N0254",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "平成18年国土交通省令第116号の現行題名は「移動等円滑化のために必要な道路の構造及び旅客特定車両停留施設を使用した役務の提供の方法に関する基準を定める省令」である。本省令は令和3年改正版でもなお旧題名を引いており、追従漏れ。ただし第四条・附則第三項の内容は対応しているため、意味は明らか。"
+    },
+    {
+     "id": "N0255",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "「米穀等の取引等に係る情報の記録に関する省令」は平成21年財務省・農林水産省令第1号（421M60000240001）で、その第八条が身分証明書の様式を定めている。本省令の「平成二十年」は年の誤記。"
+    },
+    {
+     "id": "N0256",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本政令（平成23年、未改正）は東日本大震災に係る満了日を平成24年2月29日に延長する一回限りの措置で、すでに効力を終えている。制定当時の題名「薬事法」で引用しており、平成26年の改題は制定後のことである。"
+    },
+    {
+     "id": "N0257",
+     "verdict": "not_error_convention",
+     "severity": "none",
+     "reason": "本政令は平成23年制定の一回限りの満了日延長措置で、同号では平成21年政令第268号を「特例年金給付等に関する政令の一部を改正する政令」と当時の題名どおりに引いている。平成14年政令第45号の「特例一時金等」への改題・第25条の2削除は後年（2023年版）の改正によるもので、効力を終えた規定が当時の題名のまま残っているにすぎない。"
+    },
+    {
+     "id": "N0258",
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "第七十条第五項に「登録を受けようとする者にに対し」とあり、助詞「に」が重複した誤記である（第四項は「その者に対し」）。"
+    }
+   ],
+   "r2": [
+    {
+     "id": "N0250",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "Checked the 2025-06-06 text of the source (424M60000400072). It still cites 「行政手続等における情報通信の技術の利用に関する法律（平成十四年法律第百五十一号）第三条第一項」. That number's current title is 「情報通信技術を活用した行政の推進等に関する法律」, and its electronic-application provision is no longer Art. 3(1). The parser read the correct law, and this is an operative main provision, not a transitional one. The source missed the retitle and renumbering."
+    },
+    {
+     "id": "N0251",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "The source (327M50000040035, 1952 text, never amended) cites 「在外公館等借入金整理準備審査会法（昭和二十四年法律第百七十三号）第六条」. That number's title is 「在外公館等借入金の確認に関する法律」. 昭和27年法律第44号, the act this ordinance implements, calls it by the new title as 「確認法」 and also refers to its Art. 6. It is an operative provision, not a deliberate old citation, so the title and number do not match."
+    },
+    {
+     "id": "N0253",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "歯科衛生士法 is 昭和二十三年法律第二百四号 (323AC0000000204). All 95 other citations in the dataset use 第二百四号. Only this ordinance (413M60000100089) writes 第二百三号, which is the number of 保健師助産師看護師法. The number is miswritten. Whether it began in the official gazette or in e-Gov's transcription cannot be told from the text, but the current text is wrong."
+    },
+    {
+     "id": "N0254",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "The machine's raw string wrongly includes 「歩行者又は自転車が通行することができる部分の幅員が」 as part of the title. The actual cited title, 「移動等円滑化のために必要な道路の構造に関する基準を定める省令（平成十八年国土交通省令第百十六号）」, still does not match that ordinance's current title (…道路の構造及び旅客特定車両停留施設を使用した役務の提供の方法に関する基準を定める省令). Another citing law already uses the new title. The source's 2021-04-01 version was not updated. The cited Art. 4 and 附則 第2項・第3項 still exist, so the meaning is clear."
+    },
+    {
+     "id": "N0255",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "「米穀等の取引等に係る情報の記録に関する省令」 is 平成二十一年財務省・農林水産省令第一号 (421M60000240001), and its Art. 8 sets the ID-card form. The 平成二十年 number belongs to an unrelated ordinance (中小漁業融資保証法第六十九条第三項の要件を定める省令). The year in the source is wrong."
+    },
+    {
+     "id": "N0258",
+     "agree": true,
+     "verdict": "real_error",
+     "severity": "slip",
+     "reason": "The raw XML of both the 2026-10-01 and the 2027-04-01 versions of 413M60000800110 Art. 70(5) reads 「登録を受けようとする者にに対し」. The duplicated particle に is a wording slip. Paragraph 4 uses the parallel 「その者に対し」. There is no markup or table structure that could explain it."
+    }
+   ]
+  }
+ ]
+}

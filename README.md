@@ -17,19 +17,40 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 - `lean/` Lean 4 プロジェクト。`lean/JpLaw/Data/` と `lean/JpLaw/Check/` は `py/gen_lean.py` が生成したもの
 - `viz/` 可視化。`viz/index.html` は生成済みのページ
 
-## 再現手順
+## data/ に含めたもの
 
-`data/` はリポジトリに含めていません (約 4GB)。REPORT.md に出てくる `data/` のファイルは、次の手順で作り直します。
+判定の結果と中間データ (約 19MB) は `data/` に入れています。一括 XML からは作り直せないものが中心です。
+
+- 判定した 739 件の候補とラベル: `candidates.json` (標本)、`newcands.json`・`newcands2.json` (修正後に新しく出た候補)
+- Claude の判定: `verified.json`、`verified_new_raw.json`
+- 3 モデルのパネル: `crossjudge/`、`crossjudge_new/`
+- 裁定と読み直し: `adjudicate/`
+- 最終の集計: `final.json`、`final_summary.json`
+- 発生時点の追跡: `origins.json`、`origins_new.json`
+- 実装レビューと修正の記録: `codereview/`
+- Lean の索引とビルドログ、変異テストの結果、修正前の状態 (`before_*.json`)
+
+一括 XML (`data/xml/`)、抽出結果 (`data/extracted/`)、e-Gov API のキャッシュ (`data/revcache/`) は重いので含めていません。
+
+## 再現手順
 
 1. e-Gov 法令検索から法令 XML を一括ダウンロードし、`data/xml/<法令ID_版>/<法令ID_版>.xml` の形に展開する
 2. 参照を抽出する: `python3 py/extract.py`
 3. Lean を生成して検証する: `python3 py/gen_lean.py`、続けて `cd lean && lake build` (toolchain は `lean/lean-toolchain`)
-4. 字句の検査と候補の作成: `python3 py/textchecks.py`、`python3 py/candidates.py`
-5. 3 モデルのパネル判定: `OPENROUTER_API_KEY=... python3 py/crossjudge.py`
-6. 集計と可視化: `python3 py/finalize.py`、`python3 viz/precompute.py && python3 viz/build.py`
+4. 字句を検査する: `python3 py/textchecks.py`
+5. 集計と可視化: `python3 py/finalize.py`、`python3 viz/precompute.py && python3 viz/build.py`
+
+`py/finalize.py` と `viz/precompute.py` は母集団の大きさを数えるのに抽出結果を使うので、2 を先に済ませてください。
+可視化だけなら、同梱の `data/viz_cache.json` から `python3 viz/build.py` で作り直せます。
+
+次のスクリプトは同梱のラベルファイルを上書きします。ラベルを残したまま再実行するときは、先に退避してください。
+
+- `py/candidates.py` は `data/candidates.json` を作り直す (標本を引き直す)
+- `py/newcands.py` は `data/newcands.json` を作り直す。現在の抽出結果で動かすと、判定済みの 259 件に `newcands2.json` の 5 件が混ざって 264 件になり、番号がずれる
+- `py/crossjudge.py` は `data/crossjudge/` を書き換える (実行には `OPENROUTER_API_KEY` が要る)
 
 Claude による読み取り判定と裁定はエージェントのワークフローで行ったため、スクリプトとしては含まれていません。
-その結果は `data/` 以下の JSON として集計に使っています。
+その結果は上記の JSON として同梱しています。
 
 ## ライセンス
 

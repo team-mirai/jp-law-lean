@@ -1,0 +1,200 @@
+{
+ "R-INT": {
+  "population": 1902,
+  "judged": 99,
+  "r1_error": 6,
+  "confirmed": 6,
+  "precision": 0.061,
+  "estimate": 115,
+  "verdicts": {
+   "false_positive_parser": 86,
+   "data_issue_egov": 3,
+   "real_error": 6,
+   "not_error_convention": 4
+  },
+  "severity": {
+   "strong": 2,
+   "slip": 4
+  },
+  "fp_types": {
+   "参照先法令の取り違え": 26,
+   "別表番号の誤認": 7,
+   "表の行番号の誤認": 7,
+   "参照先法令・別表の取り違え": 6,
+   "読替え表の行の誤認": 4,
+   "参照先条の取り違え": 4
+  }
+ },
+ "R-EXT": {
+  "population": 3912,
+  "judged": 113,
+  "r1_error": 20,
+  "confirmed": 20,
+  "precision": 0.177,
+  "estimate": 692,
+  "verdicts": {
+   "false_positive_parser": 52,
+   "real_error": 20,
+   "not_error_convention": 39,
+   "data_issue_egov": 1,
+   "unclear": 1
+  },
+  "severity": {
+   "strong": 11,
+   "slip": 9
+  },
+  "fp_types": {
+   "参照先法令の取り違え": 40,
+   "参照先法令の取り違え（旧法）": 5,
+   "自条内参照の取り違え": 1,
+   "読替え中の参照先取り違え": 1,
+   "表形式の号の未認識": 1,
+   "参照先法令の取り違え（沖縄法令）": 1
+  }
+ },
+ "R-SUP": {
+  "population": 725,
+  "judged": 30,
+  "r1_error": 0,
+  "confirmed": 0,
+  "precision": 0.0,
+  "estimate": 0,
+  "verdicts": {
+   "not_error_convention": 24,
+   "false_positive_parser": 6
+  },
+  "severity": {},
+  "fp_types": {
+   "参照先法令の取り違え": 5,
+   "施行前版との照合": 1
+  }
+ },
+ "R-REL": {
+  "population": 28,
+  "judged": 29,
+  "r1_error": 14,
+  "confirmed": 14,
+  "precision": 0.483,
+  "estimate": 14,
+  "verdicts": {
+   "real_error": 14,
+   "false_positive_parser": 9,
+   "not_error_convention": 3,
+   "data_issue_egov": 3
+  },
+  "severity": {
+   "slip": 13,
+   "strong": 1
+  },
+  "fp_types": {
+   "他法令の表の引用の誤認": 5,
+   "読替え文言内の参照の誤認": 3,
+   "読替え表内の語の誤認": 1
+  }
+ },
+ "LNIF": {
+  "population": 16452,
+  "judged": 25,
+  "r1_error": 0,
+  "confirmed": 0,
+  "precision": 0.0,
+  "estimate": 0,
+  "verdicts": {
+   "not_error_convention": 17,
+   "false_positive_parser": 8
+  },
+  "severity": {},
+  "fp_types": {
+   "「法」の参照先取り違え": 6,
+   "法令番号の取り違え": 2
+  }
+ },
+ "STRUCT": {
+  "population": 630,
+  "judged": 30,
+  "r1_error": 0,
+  "confirmed": 0,
+  "precision": 0.0,
+  "estimate": 0,
+  "verdicts": {
+   "false_positive_parser": 16,
+   "data_issue_egov": 14
+  },
+  "severity": {},
+  "fp_types": {
+   "旧表記「ノ」の誤認": 12,
+   "構造表記誤り(誤検出)": 4
+  }
+ },
+ "TXT-DAI": {
+  "population": 46,
+  "judged": 46,
+  "r1_error": 35,
+  "confirmed": 35,
+  "precision": 0.761,
+  "estimate": 35,
+  "verdicts": {
+   "real_error": 35,
+   "false_positive_parser": 11
+  },
+  "severity": {
+   "slip": 35
+  },
+  "fp_types": {
+   "条約条番号の誤認": 9,
+   "協定条番号の誤認": 2
+  }
+ },
+ "CITE": {
+  "population": 298,
+  "judged": 60,
+  "r1_error": 16,
+  "confirmed": 16,
+  "precision": 0.267,
+  "estimate": 79,
+  "verdicts": {
+   "not_error_convention": 43,
+   "real_error": 16,
+   "false_positive_parser": 1
+  },
+  "severity": {
+   "slip": 14,
+   "strong": 2
+  },
+  "fp_types": {
+   "法令番号の位置の変則": 1
+  }
+ },
+ "TXT-BR": {
+  "population": 158,
+  "judged": 40,
+  "r1_error": 4,
+  "confirmed": 4,
+  "precision": 0.1,
+  "estimate": 16,
+  "verdicts": {
+   "not_error_convention": 35,
+   "data_issue_egov": 1,
+   "real_error": 4
+  },
+  "severity": {
+   "slip": 4
+  },
+  "fp_types": {}
+ },
+ "TXT-REP": {
+  "population": 4,
+  "judged": 3,
+  "r1_error": 3,
+  "confirmed": 3,
+  "precision": 1.0,
+  "estimate": 4,
+  "verdicts": {
+   "real_error": 3
+  },
+  "severity": {
+   "slip": 3
+  },
+  "fp_types": {}
+ }
+}

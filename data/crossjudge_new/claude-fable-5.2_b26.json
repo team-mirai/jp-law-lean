@@ -1,0 +1,59 @@
+{
+ "model": "anthropic/claude-fable-5.2",
+ "batch": "b26",
+ "usage": {
+  "prompt_tokens": 10466,
+  "completion_tokens": 1829,
+  "cost": 0.156888
+ },
+ "results": {
+  "N0208": {
+   "id": "N0208",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「立法第五十六号附則第二条第三項第二号」は琉球政府の立法（千九百七十年立法第五十六号）の附則を指しており、本政令自身の附則への参照ではない。"
+  },
+  "N0209": {
+   "id": "N0209",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同令附則第二項」「同附則第三項」は昭和四十三年厚生省令第三十九号の附則を指しており、本省令の附則への参照ではない。"
+  },
+  "N0210": {
+   "id": "N0210",
+   "verdict": "data_issue_egov",
+   "severity": "none",
+   "reason": "本省令の附則第二項は制定時に旧特別措置省令を改正した規定とみられ、e-Govでは附則の改正規定が省略（抄録）されているため存在しないように見えるだけの可能性が高い。"
+  },
+  "N0211": {
+   "id": "N0211",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第五項」は琉球政府の漁船特殊規則の一部を改正する規則（千九百六十六年規則第三十九号）の附則を指しており、本省令の附則ではない。"
+  },
+  "N0212": {
+   "id": "N0212",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十項」は千九百六十六年規則第三十九号の附則第五項から第十項までの範囲の一部であり、本省令の附則を指すものではない。"
+  },
+  "N0213": {
+   "id": "N0213",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十二項」も千九百六十六年規則第三十九号の附則の項を指しており、本省令の附則への参照ではない。"
+  },
+  "N0214": {
+   "id": "N0214",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第五条第二項の部分」は前項の読替え表のうち改正前の法律第九十二号の項に掲げる同法附則の規定を指しており、本政令の附則ではない。"
+  },
+  "N0215": {
+   "id": "N0215",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第三十五条第二号」は読替え表の改正前の法律第六十三号（昭和五十一年法律第六十三号）の項に係る同法附則の規定を指しており、本政令の附則ではない。"
+  }
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "per_kind": {
+  "dangling_internal": {
+   "trials": 40,
+   "detected": 36,
+   "extra_new_issues": 0,
+   "recall": 0.9
+  },
+  "deleted_target": {
+   "trials": 40,
+   "detected": 37,
+   "extra_new_issues": 62,
+   "recall": 0.925
+  },
+  "no_antecedent": {
+   "trials": 40,
+   "detected": 40,
+   "extra_new_issues": 0,
+   "recall": 1.0
+  },
+  "repeat": {
+   "trials": 40,
+   "detected": 39,
+   "extra_new_issues": 0,
+   "recall": 0.975
+  },
+  "missing_dai": {
+   "trials": 40,
+   "detected": 39,
+   "extra_new_issues": 0,
+   "recall": 0.975
+  },
+  "bracket": {
+   "trials": 40,
+   "detected": 39,
+   "extra_new_issues": 3,
+   "recall": 0.975
+  }
+ },
+ "examples": {
+  "dangling_internal": [
+   {
+    "law": "医療情報基盤・診療報酬審査支払機構の介護保険関係業務に係る財務及び会計に関する省令",
+    "art": "8",
+    "raw": "第五十五条",
+    "detected": true,
+    "new": [
+     [
+      "missing_article",
+      "8",
+      "第五十五条"
+     ]
+    ]
+   },
+   {
+    "law": "労働金庫及び労働金庫連合会の金融機能の強化のための特別措置に関する命令",
+    "art": "96_4",
+    "raw": "第百三十五条",
+    "detected": true,
+    "new": [
+     [
+      "missing_article",
+      "96_4",
+      "第百三十五条"
+     ]
+    ]
+   },
+   {
+    "law": "資金移動業履行保証金規則",
+    "art": "4",
+    "raw": "第五十七条",
+    "detected": true,
+    "new": [
+     [
+      "missing_article",
+      "4",
+      "第五十七条"
+     ]
+    ]
+   }
+  ],
+  "deleted_target": [
+   {
+    "law": "信託計算規則",
+    "art": "31",
+    "raw": "第三十三条",
+    "detected": false,
+    "new": []
+   },
+   {
+    "law": "法人税法",
+    "art": "89",
+    "raw": "第八十八条",
+    "detected": true,
+    "new": [
+     [
+      "deleted_article",
+      "2",
+      "第八十八条"
+     ],
+     [
+      "relative_deleted_article",
+      "88_2",
+      "前条"
+     ],
+     [
+      "relative_deleted_article",
+      "88_2",
+      "前条"
+     ],
+     [
+      "deleted_article",
+      "89",
+      "第八十八条"
+     ],
+     [
+      "deleted_article",
+      "90",
+      "第八十八条"
+     ]
+    ]
+   },
+   {
+    "law": "国土交通省関係東日本大震災復興特別区域法施行規則",
+    "art": "4",
+    "raw": "第十一条",
+    "detected": true,
+    "new": [
+     [
+      "deleted_article",
+      "4",
+      "第十一条"
+     ]
+    ]
+   }
+  ],
+  "no_antecedent": [
+   {
+    "law": "再生医療等の安全性の確保等に関する法律施行規則",
+    "art": "64_2",
+    "raw": "前項",
+    "detected": true,
+    "new": [
+     [
+      "relative_no_antecedent",
+      "64_2",
+      "前項"
+     ]
+    ]
+   },
+   {
+    "law": "理学療法士及び作業療法士法施行規則",
+    "art": "1_3",
+    "raw": "前項",
+    "detected": true,
+    "new": [
+     [
+      "relative_no_antecedent",
+      "1_3",
+      "前項"
+     ]
+    ]
+   },
+   {
+    "law": "特定住宅瑕疵担保責任の履行の確保等に関する法律施行規則",
+    "art": "14",
+    "raw": "前項",
+    "detected": true,
+    "new": [
+     [
+      "relative_no_antecedent",
+      "14",
+      "前項"
+     ]
+    ]
+   }
+  ],
+  "repeat": [
+   {
+    "law": "土地改良登記規則",
+    "art": "6",
+    "raw": "をを",
+    "detected": true,
+    "new": [
+     [
+      "repeat",
+      "6",
+      "をを"
+     ]
+    ]
+   },
+   {
+    "law": "事業用電気通信設備規則",
+    "art": "35_2_5",
+    "raw": "をを",
+    "detected": true,
+    "new": [
+     [
+      "repeat",
+      "35_2_5",
+      "をを"
+     ]
+    ]
+   },
+   {
+    "law": "犯罪被害財産等による被害回復給付金の支給に関する法律",
+    "art": "38",
+    "raw": "をを",
+    "detected": true,
+    "new": [
+     [
+      "repeat",
+      "38",
+      "をを"
+     ]
+    ]
+   }
+  ],
+  "missing_dai": [
+   {
+    "law": "令和七年に開催される国際博覧会の準備及び運営のために必要な特別措置に関する法律",
+    "art": "25",
+    "raw": "二十七条",
+    "detected": true,
+    "new": [
+     [
+      "missing_dai",
+      "25",
+      "二十七条第一項"
+     ]
+    ]
+   },
+   {
+    "law": "工業団地造成事業が都市計画に定められる場合における当該工業団地造成事業に係る環境影響評価の項目並びに当該項目に係る調査、予測及び評価を合理的に行うための手法を選定するための指針、環境の保全のための措置に関する指針等を定める省令",
+    "art": "9",
+    "raw": "四十条",
+    "detected": true,
+    "new": [
+     [
+      "missing_dai",
+      "9",
+      "四十条第二項"
+     ]
+    ]
+   },
+   {
+    "law": "金融機能の再生のための緊急措置に関する法律",
+    "art": "53",
+    "raw": "十条",
+    "detected": true,
+    "new": [
+     [
+      "missing_dai",
+      "53",
+      "十条第一項第三号"
+     ]
+    ]
+   }
+  ],
+  "bracket": [
+   {
+    "law": "核燃料物質又は核燃料物質によつて汚染された物の廃棄物管理の事業に関する規則",
+    "art": "7",
+    "raw": "",
+    "detected": true,
+    "new": [
+     [
+      "bracket",
+      "7",
+      ""
+     ]
+    ]
+   },
+   {
+    "law": "地方公務員災害補償法施行規則",
+    "art": "48",
+    "raw": "",
+    "detected": true,
+    "new": [
+     [
+      "bracket",
+      "48",
+      ""
+     ]
+    ]
+   },
+   {
+    "law": "平成二十三年度における子ども手当の支給等に関する特別措置法施行規則",
+    "art": "4",
+    "raw": "",
+    "detected": true,
+    "new": [
+     [
+      "bracket",
+      "4",
+      ""
+     ]
+    ]
+   }
+  ]
+ }
+}

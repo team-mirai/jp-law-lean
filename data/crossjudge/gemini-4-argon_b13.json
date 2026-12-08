@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b13",
+ "usage": {
+  "prompt_tokens": 11462,
+  "completion_tokens": 563,
+  "cost": 0.057108
+ },
+ "results": {
+  "C0058": {
+   "id": "C0058",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第六項」は第9条第6項ではなく、自条（第48条）第6項を指しており、当該項は存在する。"
+  },
+  "C0067": {
+   "id": "C0067",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「様式は、第九号のとおり」は別記様式第九号を指すものであり、同条第1項第9号を指すものではない。"
+  },
+  "C0077": {
+   "id": "C0077",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "柱書に「優先出資法中、次に掲げる規定」とあるため、自法令ではなく協同組織金融機関の優先出資に関する法律の第39条第4項を指している。"
+  },
+  "C0088": {
+   "id": "C0088",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "第4項冒頭に「第二項第四号の規定にかかわらず」とあり、「同項第四号」は第1項第4号ではなく第2項第4号を指している。"
+  },
+  "C0100": {
+   "id": "C0100",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同法第八条第二項第三号」は政令ではなく、過疎地域の持続的発展の支援に関する特別措置法の第8条第2項第3号を指している。"
+  },
+  "C0105": {
+   "id": "C0105",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "奄美群島復帰に伴う経過措置を定めた政令であり、復帰当時の未帰還者留守家族等援護法第18条第1項を指しているため法制執務上問題ない。"
+  },
+  "C0110": {
+   "id": "C0110",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "「平成十三年四月一日前の農林水産省組織令…第百八十三条」として過去の時点における旧規定を明示して引用しており、問題ない。"
+  },
+  "C0114": {
+   "id": "C0114",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「法第二十六条第五項」の「法」は道路運送法ではなく、委任元の都市の低炭素化の促進に関する法律を指している。"
+  }
+ }
+}

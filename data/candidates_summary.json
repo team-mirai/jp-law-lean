@@ -1,0 +1,42 @@
+{
+ "R-INT": {
+  "population": 1905,
+  "sampled": 100
+ },
+ "R-EXT": {
+  "population": 4020,
+  "sampled": 120
+ },
+ "R-SUP": {
+  "population": 692,
+  "sampled": 30
+ },
+ "R-REL": {
+  "population": 29,
+  "sampled": 29
+ },
+ "LNIF": {
+  "population": 16013,
+  "sampled": 25
+ },
+ "STRUCT": {
+  "population": 626,
+  "sampled": 30
+ },
+ "TXT-DAI": {
+  "population": 46,
+  "sampled": 46
+ },
+ "CITE": {
+  "population": 290,
+  "sampled": 60
+ },
+ "TXT-BR": {
+  "population": 149,
+  "sampled": 40
+ },
+ "TXT-REP": {
+  "population": 3,
+  "sampled": 3
+ }
+}

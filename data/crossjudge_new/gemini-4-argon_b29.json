@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b29",
+ "usage": {
+  "prompt_tokens": 9934,
+  "completion_tokens": 615,
+  "cost": 0.052036
+ },
+ "results": {
+  "N0232": {
+   "id": "N0232",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "原始附則第2項は他の法令の改正規定（いわゆる「ハネ改正」）であったため、施行後にe-Govデータから消去（溶け込み）されたものであり、制定時の規定としては正しい。"
+  },
+  "N0233": {
+   "id": "N0233",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "原始附則第2項は他法令の改正規定等であり、施行による溶け込み等で現行のe-Govデータ上は省略されているものと考えられるため、起草慣行上問題ない。"
+  },
+  "N0234": {
+   "id": "N0234",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "原始附則第4条は他法令の改正規定等であり、施行による溶け込み等で現行のe-Govデータ上は省略されているものと考えられるため、起草慣行上問題ない。"
+  },
+  "N0235": {
+   "id": "N0235",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "原始附則第3項は他法令の改正規定又は経過措置等であり、施行後の溶け込みや改正により現行データ上存在しないだけであり、起草慣行上問題ない。"
+  },
+  "N0236": {
+   "id": "N0236",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "原始附則第3項は他法令の改正規定であり、施行による溶け込みのため現行のe-Govデータ上は省略されているものであって、起草慣行上問題ない。"
+  },
+  "N0237": {
+   "id": "N0237",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第十一条の二第一項」は、この政令の附則ではなく、直前に定義された「適用する改正後厚生年金保険法」の附則を指している。"
+  },
+  "N0238": {
+   "id": "N0238",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "読替え規定中にある「働き方改革推進法（…）附則第七条第一項前段」であり、この政令の附則ではなく働き方改革推進法（整備法）の附則を指している。"
+  },
+  "N0239": {
+   "id": "N0239",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "読替え規定中にある「働き方改革推進法（…）附則第八条第一項前段」であり、この政令の附則ではなく働き方改革推進法（整備法）の附則を指している。"
+  }
+ }
+}

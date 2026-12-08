@@ -1,0 +1,59 @@
+{
+ "model": "anthropic/claude-fable-5.2",
+ "batch": "b27",
+ "usage": {
+  "prompt_tokens": 6937,
+  "completion_tokens": 834,
+  "cost": 0.088856
+ },
+ "results": {
+  "N0216": {
+   "id": "N0216",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第十条第二項」は前条第1項の読替え表のうち「改正前の法律第九十二号の項」に掲げられた他法令の附則規定を特定する字句であり、本政令自身の附則を指すものではない。"
+  },
+  "N0217": {
+   "id": "N0217",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第十九条第一項」は前条の読替え表の「改正前の法律第七十八号の項」中の行（他法令の附則規定）を特定する記述であり、本政令の附則への参照ではない。"
+  },
+  "N0218": {
+   "id": "N0218",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第十九条第二項」は読替え表の「改正前の法律第七十八号の項」に掲げる他法令の附則規定を指しており、本政令の附則と解析したのは機械側の取り違えである。"
+  },
+  "N0219": {
+   "id": "N0219",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第三十二条第二項」も読替え表の「改正前の法律第七十八号の項」に係る他法令の附則規定を指す字句で、本政令の附則第32条を参照するものではない。"
+  },
+  "N0220": {
+   "id": "N0220",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第八条第五項」は読替え表の「改正前の法律第九十二号の項」に係る他法令の附則規定を特定するもので、本政令の附則を指すものではない。"
+  },
+  "N0221": {
+   "id": "N0221",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "括弧内の「附則第十条」は直前に掲げた財政構造改革の推進に関する特別措置法（平成九年法律第百九号）の附則を指しており、停止法自身の附則と解析したのは誤りである。"
+  },
+  "N0222": {
+   "id": "N0222",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十三条」は「附則第十条、第十三条…」と続く列挙の一部で、財政構造改革の推進に関する特別措置法の附則第13条を指す。停止法自身の附則への参照ではない。"
+  },
+  "N0223": {
+   "id": "N0223",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十五条」も同じ列挙の一部で、財政構造改革の推進に関する特別措置法の附則第15条を指す。停止法自身の附則への参照ではない。"
+  }
+ }
+}

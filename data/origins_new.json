@@ -1,0 +1,535 @@
+[
+ {
+  "target_revisions": 58,
+  "source_revisions": 58,
+  "history_from": "2017-04-01",
+  "written_by": {
+   "date": "2018-04-01",
+   "law": "障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
+   "num": "平成三十年政令第五十四号"
+  },
+  "origin": "wrong_when_written",
+  "id": "N0001",
+  "src_title": "児童福祉法施行令",
+  "raw": "第三号",
+  "tgt_title": "児童福祉法施行令"
+ },
+ {
+  "target_revisions": 58,
+  "source_revisions": 58,
+  "history_from": "2017-04-01",
+  "written_by": {
+   "date": "2018-04-01",
+   "law": "障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
+   "num": "平成三十年政令第五十四号"
+  },
+  "origin": "wrong_when_written",
+  "id": "N0002",
+  "src_title": "児童福祉法施行令",
+  "raw": "第七号",
+  "tgt_title": "児童福祉法施行令"
+ },
+ {
+  "target_revisions": 3,
+  "source_revisions": 3,
+  "history_from": "2008-10-01",
+  "origin": "before_history",
+  "id": "N0007",
+  "src_title": "資産再評価法",
+  "raw": "第百十二条",
+  "tgt_title": "資産再評価法"
+ },
+ {
+  "target_revisions": 11,
+  "source_revisions": 11,
+  "history_from": "2017-01-01",
+  "origin": "before_history",
+  "id": "N0014",
+  "src_title": "危険物船舶運送及び貯蔵規則",
+  "raw": "同項第一号",
+  "tgt_title": "危険物船舶運送及び貯蔵規則"
+ },
+ {
+  "target_revisions": 3,
+  "source_revisions": 3,
+  "history_from": "2017-04-01",
+  "origin": "before_history",
+  "id": "N0015",
+  "src_title": "共同溝の整備等に関する特別措置法",
+  "raw": "第十五条",
+  "tgt_title": "共同溝の整備等に関する特別措置法"
+ },
+ {
+  "target_revisions": 5,
+  "source_revisions": 5,
+  "history_from": "2016-04-01",
+  "broken_by": {
+   "date": "2019-12-16",
+   "law": "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令",
+   "num": "令和元年農林水産省令第四十七号"
+  },
+  "origin": "broke_later",
+  "id": "N0017",
+  "src_title": "入会林野等に係る権利関係の近代化の助長に関する法律施行規則",
+  "raw": "第二十条",
+  "tgt_title": "入会林野等に係る権利関係の近代化の助長に関する法律施行規則"
+ },
+ {
+  "target_revisions": 44,
+  "source_revisions": 44,
+  "history_from": "2016-09-15",
+  "origin": "before_history",
+  "id": "N0018",
+  "src_title": "廃棄物の処理及び清掃に関する法律施行規則",
+  "raw": "第八号",
+  "tgt_title": "廃棄物の処理及び清掃に関する法律施行規則"
+ },
+ {
+  "target_revisions": 44,
+  "source_revisions": 44,
+  "history_from": "2016-09-15",
+  "origin": "before_history",
+  "id": "N0019",
+  "src_title": "廃棄物の処理及び清掃に関する法律施行規則",
+  "raw": "第二号",
+  "tgt_title": "廃棄物の処理及び清掃に関する法律施行規則"
+ },
+ {
+  "target_revisions": 6,
+  "source_revisions": 6,
+  "history_from": "2014-04-01",
+  "origin": "before_history",
+  "id": "N0020",
+  "src_title": "勤労者財産形成促進法施行規則",
+  "raw": "第十四条の三",
+  "tgt_title": "勤労者財産形成促進法施行規則"
+ },
+ {
+  "target_revisions": 1,
+  "source_revisions": 1,
+  "history_from": "2014-05-30",
+  "origin": "before_history",
+  "id": "N0021",
+  "src_title": "沖縄の復帰に伴う国家公務員退職手当法の適用の特別措置等に関する政令",
+  "raw": "第七条",
+  "tgt_title": "沖縄の復帰に伴う国家公務員退職手当法の適用の特別措置等に関する政令"
+ },
+ {
+  "target_revisions": 31,
+  "source_revisions": 31,
+  "history_from": "2017-04-01",
+  "origin": "before_history",
+  "id": "N0022",
+  "src_title": "コンビナート等保安規則",
+  "raw": "第十三号",
+  "tgt_title": "コンビナート等保安規則"
+ },
+ {
+  "target_revisions": 4,
+  "source_revisions": 4,
+  "history_from": "2016-04-01",
+  "origin": "before_history",
+  "id": "N0024",
+  "src_title": "協同組織金融機関の優先出資に関する法律施行令",
+  "raw": "第二十条第二項",
+  "tgt_title": "協同組織金融機関の優先出資に関する法律施行令"
+ },
+ {
+  "target_revisions": 5,
+  "source_revisions": 5,
+  "history_from": "2017-04-01",
+  "origin": "before_history",
+  "id": "N0025",
+  "src_title": "金融業者の貸付業務のための社債の発行等に関する法律施行規則",
+  "raw": "第十五条",
+  "tgt_title": "金融業者の貸付業務のための社債の発行等に関する法律施行規則"
+ },
+ {
+  "target_revisions": 11,
+  "source_revisions": 11,
+  "history_from": "2016-04-01",
+  "origin": "before_history",
+  "id": "N0027",
+  "src_title": "金融機関等の組織再編成の促進のための特別措置に関する内閣府令",
+  "raw": "第六条第三号",
+  "tgt_title": "金融機関等の組織再編成の促進のための特別措置に関する内閣府令"
+ },
+ {
+  "target_revisions": 11,
+  "source_revisions": 11,
+  "history_from": "2016-04-01",
+  "origin": "before_history",
+  "id": "N0028",
+  "src_title": "金融機関等の組織再編成の促進のための特別措置に関する内閣府令",
+  "raw": "第十条第二項第二号",
+  "tgt_title": "金融機関等の組織再編成の促進のための特別措置に関する内閣府令"
+ },
+ {
+  "target_revisions": 2,
+  "source_revisions": 2,
+  "history_from": "2014-04-01",
+  "broken_by": {
+   "date": "2022-04-01",
+   "law": "国際物流拠点産業集積地域の区域内における事業の認定申請等に関する命令の一部を改正する命令",
+   "num": "令和四年内閣府・経済産業省令第四号"
+  },
+  "written_by": {
+   "date": "2022-04-01",
+   "law": "国際物流拠点産業集積地域の区域内における事業の認定申請等に関する命令の一部を改正する命令",
+   "num": "令和四年内閣府・経済産業省令第四号"
+  },
+  "origin": "wrong_when_written",
+  "id": "N0029",
+  "src_title": "国際物流拠点産業集積措置実施計画及び特定国際物流拠点事業の認定申請及び実施状況の報告等に関する命令",
+  "raw": "第二号",
+  "tgt_title": "国際物流拠点産業集積措置実施計画及び特定国際物流拠点事業の認定申請及び実施状況の報告等に関する命令"
+ },
+ {
+  "target_revisions": 5,
+  "source_revisions": 5,
+  "history_from": "2016-03-01",
+  "origin": "before_history",
+  "id": "N0031",
+  "src_title": "一般社団法人及び一般財団法人に関する法律施行規則",
+  "raw": "第五十八条第二号",
+  "tgt_title": "一般社団法人及び一般財団法人に関する法律施行規則"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0032",
+  "src_title": "特別会計に関する法律施行令第五十二条第一項第六号に規定する事務の区分を定める省令",
+  "raw": "第五十一条第一項第二十四号",
+  "tgt_title": "特別会計に関する法律施行令第五十二条第一項第六号に規定する事務の区分を定める省令"
+ },
+ {
+  "origin": "error",
+  "error": "https://laws.e-gov.go.jp/api/2/law_data/426M60000400001_20261120_508M60000400083?law_full_text_format=xml",
+  "id": "N0035",
+  "src_title": "経済産業省関係産業競争力強化法施行規則",
+  "raw": "第四十一条第二項",
+  "tgt_title": "経済産業省関係産業競争力強化法施行規則"
+ },
+ {
+  "target_revisions": 22,
+  "source_revisions": 22,
+  "history_from": "2021-06-30",
+  "broken_by": {
+   "date": "2025-04-01",
+   "law": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
+   "num": "令和七年内閣府令第八号"
+  },
+  "written_by": {
+   "date": "2025-04-01",
+   "law": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
+   "num": "令和七年内閣府令第八号"
+  },
+  "origin": "wrong_when_written",
+  "id": "N0036",
+  "src_title": "金融サービス仲介業者等に関する内閣府令",
+  "raw": "次条第十一号",
+  "tgt_title": "金融サービス仲介業者等に関する内閣府令"
+ },
+ {
+  "target_revisions": 7,
+  "source_revisions": 8,
+  "history_from": "2007-09-30",
+  "origin": "before_history",
+  "id": "N0040",
+  "src_title": "企業再建整備法",
+  "raw": "第八号",
+  "tgt_title": "商法"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0051",
+  "src_title": "森林法施行令の一部を改正する政令附則第五項の規定により都道府県知事が期日を定める場合の基準を定める省令",
+  "raw": "第四条の三第三項",
+  "tgt_title": "森林法施行令"
+ },
+ {
+  "target_revisions": 31,
+  "source_revisions": 1,
+  "history_from": "1990-10-01",
+  "origin": "before_history",
+  "id": "N0055",
+  "src_title": "旧軍人であつた自衛官の退職手当に係る在職期間の計算に関する総理府令",
+  "raw": "附則第八項",
+  "tgt_title": "国家公務員退職手当法施行令"
+ },
+ {
+  "target_revisions": 31,
+  "source_revisions": 1,
+  "history_from": "1990-10-01",
+  "origin": "before_history",
+  "id": "N0056",
+  "src_title": "旧軍人であつた自衛官の退職手当に係る在職期間の計算に関する総理府令",
+  "raw": "第九項",
+  "tgt_title": "国家公務員退職手当法施行令"
+ },
+ {
+  "target_revisions": 5,
+  "source_revisions": 1,
+  "history_from": "1985-06-07",
+  "origin": "before_history",
+  "id": "N0057",
+  "src_title": "昭和四十二年度以後における国家公務員等共済組合等からの年金の額の改定に関する法律",
+  "raw": "同条第二号",
+  "tgt_title": "国家公務員共済組合法の長期給付に関する施行法"
+ },
+ {
+  "target_revisions": 6,
+  "source_revisions": 7,
+  "history_from": "2015-10-21",
+  "origin": "before_history",
+  "id": "N0060",
+  "src_title": "水質汚濁防止法施行規則",
+  "raw": "第四号",
+  "tgt_title": "水質汚濁防止法"
+ },
+ {
+  "target_revisions": 6,
+  "source_revisions": 7,
+  "history_from": "2015-10-21",
+  "origin": "before_history",
+  "id": "N0061",
+  "src_title": "水質汚濁防止法施行規則",
+  "raw": "第七号",
+  "tgt_title": "水質汚濁防止法"
+ },
+ {
+  "target_revisions": 13,
+  "source_revisions": 6,
+  "history_from": "2017-04-01",
+  "origin": "before_history",
+  "id": "N0093",
+  "src_title": "地価税法施行規則",
+  "raw": "第三号",
+  "tgt_title": "社会福祉士及び介護福祉士法"
+ },
+ {
+  "target_revisions": 6,
+  "source_revisions": 6,
+  "history_from": "2008-06-18",
+  "origin": "before_history",
+  "id": "N0094",
+  "src_title": "地価税法施行規則",
+  "raw": "同項第四号",
+  "tgt_title": "貨物利用運送事業法"
+ },
+ {
+  "target_revisions": 44,
+  "source_revisions": 1,
+  "history_from": "2008-12-01",
+  "origin": "before_history",
+  "id": "N0100",
+  "src_title": "産業廃棄物の処理に係る特定施設の整備の促進に関する法律施行規則",
+  "raw": "第三号",
+  "tgt_title": "廃棄物の処理及び清掃に関する法律施行規則"
+ },
+ {
+  "target_revisions": 60,
+  "source_revisions": 5,
+  "history_from": "2015-05-01",
+  "origin": "before_history",
+  "id": "N0102",
+  "src_title": "信用金庫及び信用金庫連合会の優先出資に関する内閣府令",
+  "raw": "第三号",
+  "tgt_title": "信用金庫法施行規則"
+ },
+ {
+  "target_revisions": 2,
+  "source_revisions": 1,
+  "history_from": "2009-11-01",
+  "origin": "before_history",
+  "id": "N0104",
+  "src_title": "主要食糧の需給及び価格の安定に関する法律施行令",
+  "raw": "第六号",
+  "tgt_title": "日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う外国為替令等の臨時特例に関する政令"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0106",
+  "src_title": "排他的経済水域における海洋汚染等及び海上災害の防止に関する法律等の適用関係の整理に関する政令第三条第二項の表の第三号に規定する粉砕装置の技術上の基準を定める省令",
+  "raw": "第三条第二項",
+  "tgt_title": "排他的経済水域における海洋汚染等及び海上災害の防止に関する法律等の適用関係の整理に関する政令"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0117",
+  "src_title": "行政機関の保有する情報の公開に関する法律等に基づく手数料の納付手続の特例に関する省令",
+  "raw": "第二条第一項第二号",
+  "tgt_title": "行政不服審査法施行規則"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0118",
+  "src_title": "行政機関の保有する情報の公開に関する法律等に基づく手数料の納付手続の特例に関する省令",
+  "raw": "同条第二項",
+  "tgt_title": "行政不服審査法施行規則"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0119",
+  "src_title": "歯科衛生士法第八条の二第一項及び第十二条の四第一項に規定する指定登録機関及び指定試験機関を指定する省令",
+  "raw": "第八条の二第一項",
+  "tgt_title": "保健師助産師看護師法"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0120",
+  "src_title": "歯科衛生士法第八条の二第一項及び第十二条の四第一項に規定する指定登録機関及び指定試験機関を指定する省令",
+  "raw": "第十二条の四第一項",
+  "tgt_title": "保健師助産師看護師法"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0121",
+  "src_title": "廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令附則第二条第三項の規定による届出に関する省令",
+  "raw": "第十四条第三項第二号",
+  "tgt_title": "廃棄物の処理及び清掃に関する法律"
+ },
+ {
+  "target_revisions": 2,
+  "source_revisions": 1,
+  "history_from": "2003-04-01",
+  "origin": "before_history",
+  "id": "N0122",
+  "src_title": "独立行政法人造幣局法の施行に伴う関係政令の整備及び経過措置に関する政令",
+  "raw": "第一条",
+  "tgt_title": "退職職員に支給する退職手当支給の財源に充てるための特別会計からする一般会計への繰入れに関する政令"
+ },
+ {
+  "target_revisions": 2,
+  "source_revisions": 1,
+  "history_from": "2003-04-01",
+  "origin": "before_history",
+  "id": "N0123",
+  "src_title": "独立行政法人造幣局法の施行に伴う関係政令の整備及び経過措置に関する政令",
+  "raw": "同条第二項",
+  "tgt_title": "退職職員に支給する退職手当支給の財源に充てるための特別会計からする一般会計への繰入れに関する政令"
+ },
+ {
+  "target_revisions": 2,
+  "source_revisions": 1,
+  "history_from": "2003-04-01",
+  "origin": "before_history",
+  "id": "N0124",
+  "src_title": "独立行政法人国立印刷局法の施行に伴う関係政令の整備及び経過措置に関する政令",
+  "raw": "第一条",
+  "tgt_title": "退職職員に支給する退職手当支給の財源に充てるための特別会計からする一般会計への繰入れに関する政令"
+ },
+ {
+  "target_revisions": 2,
+  "source_revisions": 1,
+  "history_from": "2003-04-01",
+  "origin": "before_history",
+  "id": "N0125",
+  "src_title": "独立行政法人国立印刷局法の施行に伴う関係政令の整備及び経過措置に関する政令",
+  "raw": "同条第二項",
+  "tgt_title": "退職職員に支給する退職手当支給の財源に充てるための特別会計からする一般会計への繰入れに関する政令"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0148",
+  "src_title": "原子力発電施設等立地地域の振興に関する特別措置法施行令第八条第二項の額の算定に関する命令",
+  "raw": "第八条第二項",
+  "tgt_title": "原子力発電施設等立地地域の振興に関する特別措置法"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0158",
+  "src_title": "電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令第一条第五項第一号の申請等又は処分通知等を定める省令",
+  "raw": "第二十五条第一項第一号",
+  "tgt_title": "外国為替及び外国貿易法"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0160",
+  "src_title": "水俣病被害者の救済及び水俣病問題の解決に関する特別措置法施行令",
+  "raw": "第八十一条の九第一項",
+  "tgt_title": "法人税法"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0161",
+  "src_title": "水俣病被害者の救済及び水俣病問題の解決に関する特別措置法施行令",
+  "raw": "第二条第二項第二十七号の二",
+  "tgt_title": "租税特別措置法"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0162",
+  "src_title": "水俣病被害者の救済及び水俣病問題の解決に関する特別措置法施行令",
+  "raw": "第八十一条の十八第一項",
+  "tgt_title": "法人税法"
+ },
+ {
+  "target_revisions": 1,
+  "source_revisions": 1,
+  "history_from": "2009-07-03",
+  "origin": "before_history",
+  "id": "N0163",
+  "src_title": "株式会社日本政策投資銀行に交付される国債の発行等に関する省令",
+  "raw": "附則第二項",
+  "tgt_title": "株式会社日本政策投資銀行法施行規則"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0181",
+  "src_title": "簡易郵便局法第四条第一項に規定する受託者の銀行法第五十二条の三十九第一項又は第二項の規定による届出に関する内閣府令",
+  "raw": "第三十四条の三十二第一項第三号",
+  "tgt_title": "銀行法施行規則"
+ },
+ {
+  "origin": "source_text_not_found",
+  "id": "N0183",
+  "src_title": "個人情報の保護に関する法律施行令第二十六条第三項第一号及び第二十九条第三項第一号に掲げる行政機関等が保有する保有個人情報に係る開示請求及び行政機関等匿名加工情報の利用の手続に関する省令",
+  "raw": "第二十九条第三項第一号",
+  "tgt_title": "個人情報の保護に関する法律施行令"
+ },
+ {
+  "target_revisions": 18,
+  "source_revisions": 1,
+  "history_from": "2016-10-12",
+  "broken_by": {
+   "date": "2022-04-01",
+   "law": "電気事業法施行規則等の一部を改正する等の省令",
+   "num": "令和四年経済産業省令第二十四号"
+  },
+  "origin": "broke_later",
+  "id": "N0188",
+  "src_title": "電気事業法等の一部を改正する等の法律附則第三条第一項の規定に基づき一般送配電事業者が定める託送供給等約款で設定する託送供給等約款料金の算定に関する省令",
+  "raw": "同項第三号",
+  "tgt_title": "みなし小売電気事業者特定小売供給約款料金算定規則"
+ },
+ {
+  "target_revisions": 18,
+  "source_revisions": 1,
+  "history_from": "2016-10-12",
+  "broken_by": {
+   "date": "2022-04-01",
+   "law": "電気事業法施行規則等の一部を改正する等の省令",
+   "num": "令和四年経済産業省令第二十四号"
+  },
+  "origin": "broke_later",
+  "id": "N0189",
+  "src_title": "電気事業法等の一部を改正する等の法律附則第三条第一項の規定に基づき一般送配電事業者が定める託送供給等約款で設定する託送供給等約款料金の算定に関する省令",
+  "raw": "同項第四号",
+  "tgt_title": "みなし小売電気事業者特定小売供給約款料金算定規則"
+ },
+ {
+  "target_revisions": 18,
+  "source_revisions": 1,
+  "history_from": "2016-10-12",
+  "broken_by": {
+   "date": "2022-04-01",
+   "law": "電気事業法施行規則等の一部を改正する等の省令",
+   "num": "令和四年経済産業省令第二十四号"
+  },
+  "origin": "broke_later",
+  "id": "N0190",
+  "src_title": "電気事業法等の一部を改正する等の法律附則第三条第一項の規定に基づき一般送配電事業者が定める託送供給等約款で設定する託送供給等約款料金の算定に関する省令",
+  "raw": "同項第五号",
+  "tgt_title": "みなし小売電気事業者特定小売供給約款料金算定規則"
+ }
+]

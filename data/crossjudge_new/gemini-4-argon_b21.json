@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b21",
+ "usage": {
+  "prompt_tokens": 14740,
+  "completion_tokens": 622,
+  "cost": 0.0714
+ },
+ "results": {
+  "N0168": {
+   "id": "N0168",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "一部施行に伴う経過措置政令であり、当時の放送法等改正法第1条による改正後の放送法第3条の4（その後の全面施行で移動・削除）を指しているため、起草慣行上正しい。"
+  },
+  "N0169": {
+   "id": "N0169",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同令第三十四条第三項」の「同令」は括弧書きの前にある「母子及び父子並びに寡婦福祉法施行令」を指しており、括弧内の法律を参照先とした機械解析の誤りである。"
+  },
+  "N0170": {
+   "id": "N0170",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "平成23年の特例期限を定めた事実上失効済みの政令であり、制定当時の金融商品取引法第24条の4の7（後の改正で四半期報告書制度廃止に伴い削除）を指しているため誤りではない。"
+  },
+  "N0171": {
+   "id": "N0171",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "平成23年の特例期限を定めた事実上失効済みの政令であり、制定当時の金融商品取引法第24条の4の7第3項を指しているため誤りではない。"
+  },
+  "N0172": {
+   "id": "N0172",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "平成24年までの満了日延長を定めた事実上失効済みの政令であり、制定当時の特許法第184条の12第3項を指しているため誤りではない。"
+  },
+  "N0173": {
+   "id": "N0173",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "平成24年までの満了日延長を定めた事実上失効済みの政令であり、制定当時の特許法第43条の2第3項を指しているため誤りではない。"
+  },
+  "N0174": {
+   "id": "N0174",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "平成24年までの満了日延長を定めた事実上失効済みの政令であり、制定当時の特許法第67条の2の2第1項を指しているため誤りではない。"
+  },
+  "N0175": {
+   "id": "N0175",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "平成24年までの満了日延長を定めた事実上失効済みの政令であり、制定当時の政令第25条の2第1項を指しているため誤りではない。"
+  }
+ }
+}

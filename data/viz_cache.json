@@ -1,0 +1,88 @@
+{
+ "refs_total": 1358618,
+ "tree_refs": 1043274,
+ "lean": {
+  "positive_keys": 556383,
+  "positive_thms": 8321,
+  "alt_keys": 2155,
+  "alt_thms": 642,
+  "negative": 6543,
+  "noante": 17,
+  "noante_unproven": 7
+ },
+ "status": {
+  "ok": 1263974,
+  "law_unresolved": 52859,
+  "law_not_in_force_dataset": 16452,
+  "missing_article": 3888,
+  "suppl_extract_skip": 3913,
+  "pending_appdx": 9875,
+  "missing_paragraph": 1371,
+  "deleted_article": 1200,
+  "ok_ambiguous": 39,
+  "ok_alt": 2972,
+  "missing_item": 2029,
+  "no_antecedent": 30,
+  "deleted_item": 16
+ },
+ "kinds": {
+  "internal": 510907,
+  "relative": 227786,
+  "external": 540591,
+  "unknown_external": 52859,
+  "suppl_to_main": 11276,
+  "appdx": 9875,
+  "suppl_local": 4459,
+  "suppl_internal": 865
+ },
+ "hotspots": [
+  {
+   "law": "租税特別措置法",
+   "n": 443
+  },
+  {
+   "law": "道路運送法",
+   "n": 390
+  },
+  {
+   "law": "地方自治法",
+   "n": 377
+  },
+  {
+   "law": "商法",
+   "n": 307
+  },
+  {
+   "law": "国家公務員共済組合法の長期給付に関する施行法",
+   "n": 242
+  },
+  {
+   "law": "大都市地域における特別区の設置に関する法律",
+   "n": 164
+  },
+  {
+   "law": "市町村の合併の特例に関する法律",
+   "n": 150
+  },
+  {
+   "law": "法人税法",
+   "n": 132
+  },
+  {
+   "law": "行政手続における特定の個人を識別するための番号の利用等に関する法律施行令",
+   "n": 111
+  },
+  {
+   "law": "会社法の施行に伴う関係法律の整備等に関する法律",
+   "n": 87
+  },
+  {
+   "law": "健康保険法",
+   "n": 83
+  },
+  {
+   "law": "地方公務員等共済組合法",
+   "n": 80
+  }
+ ]
+}

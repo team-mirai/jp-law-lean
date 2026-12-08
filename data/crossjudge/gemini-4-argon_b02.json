@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b02",
+ "usage": {
+  "prompt_tokens": 10569,
+  "completion_tokens": 602,
+  "cost": 0.054316
+ },
+ "results": {
+  "C0162": {
+   "id": "C0162",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "協同組合による金融事業に関する法律施行令の改正により旧第7条の2が移動・削除されているが、施行規則側の参照条番号が更新されていない。"
+  },
+  "C0168": {
+   "id": "C0168",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "沖縄復帰に伴う経過措置政令であり、復帰当時の道路交通法第88条第1項の号番号を前提として規定されたものである。"
+  },
+  "C0170": {
+   "id": "C0170",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "平成8年改正法に伴う存続組合及び指定基金（旧厚生年金基金）に関する特例省令であり、廃止前の旧厚生年金保険法第115条（基金の規約）を指している。"
+  },
+  "C0173": {
+   "id": "C0173",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "平成22年の日本年金機構設立に伴う経過措置省令であり、制定当時の厚生年金保険法施行規則第33条第1項第5号（番号法施行に伴う改正で第4号に繰り上がる前のもの）を指している。"
+  },
+  "C0177": {
+   "id": "C0177",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "戦後の企業再建整備における指定時（昭和21年）の貸借対照表の計算に関する規定であり、会社法制定前の旧商法第291条第4項（建設利息の配当）を当時の規定として参照している。"
+  },
+  "C0199": {
+   "id": "C0199",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "戦後の企業再建整備における未払込株金の徴収・相殺手続に関する規定であり、会社法制定前の旧商法第125条を当時の規定として準用している。"
+  },
+  "C0201": {
+   "id": "C0201",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "第1項および第2項後段にある「厚生年金保険法第百条の五」を「第百五条の五」と誤記したものであり、厚生年金保険法に第105条の5は存在しない。"
+  },
+  "C0206": {
+   "id": "C0206",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "沖縄復帰に伴う経過措置政令であり、復帰当時の自転車競技法第12条の10第1号を前提として規定されたものである。"
+  }
+ }
+}

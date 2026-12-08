@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b12",
+ "usage": {
+  "prompt_tokens": 7835,
+  "completion_tokens": 668,
+  "cost": 0.0447
+ },
+ "results": {
+  "C0481": {
+   "id": "C0481",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "「搬出された場合場合にあっては」と「場合」が重複している明らかな誤字であるが、意味は一義的に明らかである。"
+  },
+  "C0482": {
+   "id": "C0482",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "「法第第三十三条の二十三の三第二項」と「第」が重複している明らかな誤字であるが、意味は一義的に明らかである。"
+  },
+  "C0000": {
+   "id": "C0000",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第八五号の四」は第1条第1項の号ではなく、冒頭の「別表」の号（別表第八五号の四）を指している。"
+  },
+  "C0009": {
+   "id": "C0009",
+   "verdict": "data_issue_egov",
+   "severity": "none",
+   "reason": "地方税法第448条第1項の各号はe-GovのXMLデータ上、Item要素ではなく表（TableStruct）として構造化されているため、機械解析で号が存在しないと誤判定されたものである。"
+  },
+  "C0020": {
+   "id": "C0020",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同条第三項」は括弧書き内の「第八条」ではなく、第2項冒頭の「前条」（第4条）の第3項を指している。"
+  },
+  "C0030": {
+   "id": "C0030",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十号」は第35条の2第1項の号ではなく、直前に引用されている「第三十一条」（同条）の第10号を指している。"
+  },
+  "C0040": {
+   "id": "C0040",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同法（第二条第七項を除く。）」の「第二条第七項」は、この法律ではなく「同法」（補助金等に係る予算の執行の適正化に関する法律）の第2条第7項を指している。"
+  },
+  "C0049": {
+   "id": "C0049",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第二号」は第54条第1項の号ではなく、「令別表第二」（森林法施行令別表第二）の第二号を指している。"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "model": "anthropic/claude-fable-5.2",
+ "batch": "b01",
+ "usage": {
+  "prompt_tokens": 8709,
+  "completion_tokens": 2467,
+  "cost": 0.168352
+ },
+ "results": {
+  "N0008": {
+   "id": "N0008",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十条」は直前の「民法の一部を改正する法律（昭和二十二年法律第二百二十二号）附則」の条を指す括弧書であり、本政令自身の条ではない。"
+  },
+  "N0009": {
+   "id": "N0009",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十四条」は民法の一部を改正する法律附則の条を指しており、参照先法令を取り違えた誤検出である。"
+  },
+  "N0010": {
+   "id": "N0010",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第二十七条」は民法の一部を改正する法律附則の条を指しており、本政令内の参照ではない。"
+  },
+  "N0011": {
+   "id": "N0011",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第百三十四条」は戸籍法（昭和二十二年法律第二百二十四号）附則の条を指す括弧書であり、本政令の条として解析したのは誤りである。"
+  },
+  "N0012": {
+   "id": "N0012",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第百三十五条」は戸籍法附則の条を指しており、参照先法令を取り違えた誤検出である。"
+  },
+  "N0013": {
+   "id": "N0013",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第八条」は準用する警察官の服制に関する規則（「同規則第三条中…並びに第八条及び別表中」）の条を指す読替規定であり、本規則の条ではない。"
+  },
+  "N0014": {
+   "id": "N0014",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "「同項第一号」の直前にある「項」は第三十五条第一項だけだが、同項に号はなく、本来は第二十七条の号（同条第一号）を指す趣旨と解される。意味は推測できるものの、字句として不整合である（第二十七条の条文は添付されておらず、その構造は未確認）。"
+  },
+  "N0015": {
+   "id": "N0015",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "第五条第一項の定義の適用範囲に挙げられた「第十五条」は現行版では「削除」となっており、削除時に参照が整理されず残ったものである。実質的な効果には影響しない。"
+  }
+ }
+}

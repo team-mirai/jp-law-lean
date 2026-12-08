@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b08",
+ "usage": {
+  "prompt_tokens": 9069,
+  "completion_tokens": 625,
+  "cost": 0.048776
+ },
+ "results": {
+  "N0064": {
+   "id": "N0064",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "沖縄復帰に伴う経過措置を定めた規定であり、制定当時の国民健康保険法附則第2項の規定の例によることとしたものであるため、起草慣行上問題はない。"
+  },
+  "N0065": {
+   "id": "N0065",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "沖縄復帰に伴う経過措置を定めた規定であり、制定当時の国民健康保険法附則第3項の規定の例によることとしたものであるため、起草慣行上問題はない。"
+  },
+  "N0066": {
+   "id": "N0066",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "参照先は日本の信用金庫法ではなく、復帰前の琉球政府立法院が制定した「沖縄の信用金庫法（千九百七十年立法第三十五号）」であり、パーサーの参照先法令取り違えである。"
+  },
+  "N0067": {
+   "id": "N0067",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "参照先は日本の信用金庫法ではなく「沖縄の信用金庫法（千九百七十年立法第三十五号）」であり、パーサーの参照先法令取り違えである。"
+  },
+  "N0068": {
+   "id": "N0068",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "参照先は日本の信用金庫法ではなく「沖縄の信用金庫法（千九百七十年立法第三十五号）」であり、パーサーの参照先法令取り違えである。"
+  },
+  "N0069": {
+   "id": "N0069",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "沖縄復帰時の労働省令で定める日までの間の暫定的な経過措置であり、制定当時の労働保険の保険料の徴収等に関する法律施行令第2条を指すものとして起草慣行上妥当である。"
+  },
+  "N0070": {
+   "id": "N0070",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "昭和47年度分の個人の道府県民税及び市町村民税に限った経過措置であり、昭和47年当時の地方税法施行規則第2条の3第1項第3号を指しているため、後の改正に追随しないのは起草慣行上当然である。"
+  },
+  "N0071": {
+   "id": "N0071",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "沖縄復帰前の学校における在職期間に関する経過措置であり、制定当時の学校図書館司書教諭講習規程附則第5項（現在は削除）を指すものとして起草慣行上問題はない。"
+  }
+ }
+}

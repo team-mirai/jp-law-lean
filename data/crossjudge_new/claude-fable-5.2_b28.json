@@ -1,0 +1,59 @@
+{
+ "model": "anthropic/claude-fable-5.2",
+ "batch": "b28",
+ "usage": {
+  "prompt_tokens": 13513,
+  "completion_tokens": 1289,
+  "cost": 0.159664
+ },
+ "results": {
+  "N0224": {
+   "id": "N0224",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第十条、第十三条、第十五条、第十七条及び第十九条」は、括弧の直前に掲げられた財政構造改革の推進に関する特別措置法（平成九年法律第百九号）の附則の条を指す。停止法自身の附則を参照先とした解析の取り違えである。"
+  },
+  "N0225": {
+   "id": "N0225",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十九条」も財政構造改革の推進に関する特別措置法の附則第十九条を指す。停止法自身の附則への参照ではなく、参照先法令の取り違えである。"
+  },
+  "N0226": {
+   "id": "N0226",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「改正接続料規則附則第十五項」は、別法令である改正接続料規則の附則の項を指す。本省令の附則を参照先とした解析の誤りである。"
+  },
+  "N0227": {
+   "id": "N0227",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第十二条の五第四項…の項」は、平成十六年改正政令第七条による改正前の平成十四年経過措置政令第十四条第一項の読替え表の行名である。本政令の附則への参照ではない。"
+  },
+  "N0228": {
+   "id": "N0228",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第五項」は、平成十四年経過措置政令第十四条第一項の表の行名「附則第十二条の五第四項、第五項及び第六項並びに第十二条の六の項」の一部である。本政令の附則の項を指すものではない。"
+  },
+  "N0229": {
+   "id": "N0229",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第六項」も同じ読替え表の行名の一部である。本政令の附則第十二条の五を参照するものではなく、解析の誤りである。"
+  },
+  "N0230": {
+   "id": "N0230",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第四十八条第一項第二号の項」は、改正前の平成十四年経過措置政令第十五条・第十七条の読替え表の行名である。本政令の附則への参照ではない。"
+  },
+  "N0231": {
+   "id": "N0231",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第一条第四号」は、平成十六年改正法の附則を指すか、同法附則第五十六条第一項の表の行名の引用である。いずれにしても本政令の附則への参照ではない。"
+  }
+ }
+}

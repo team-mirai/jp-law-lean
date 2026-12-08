@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b26",
+ "usage": {
+  "prompt_tokens": 7348,
+  "completion_tokens": 676,
+  "cost": 0.042912
+ },
+ "results": {
+  "N0208": {
+   "id": "N0208",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第二条第三項第二号」は、直前の「立法第五十六号（千九百七十年立法第五十六号）」の附則を指しており、本政令の附則ではないため。"
+  },
+  "N0209": {
+   "id": "N0209",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同附則第三項」は、前段の「理容師法施行規則及び美容師法施行規則の一部を改正する省令（昭和四十三年厚生省令第三十九号）」の附則を指しており、本省令の附則ではないため。"
+  },
+  "N0210": {
+   "id": "N0210",
+   "verdict": "data_issue_egov",
+   "severity": "none",
+   "reason": "「附則第二項」は本省令の原始附則第2項（他省令の一部改正規定）を指しており、起草上は正当であるが、e-Govデータにおいて他法令改正の附則項が収録省略されているため。"
+  },
+  "N0211": {
+   "id": "N0211",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同附則第五項」は、直前の「漁船特殊規則の一部を改正する規則（千九百六十六年規則第三十九号）」の附則を指しており、本省令の附則ではないため。"
+  },
+  "N0212": {
+   "id": "N0212",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十項」は、「漁船特殊規則の一部を改正する規則（千九百六十六年規則第三十九号）」の附則第10項を指しており、本省令の附則ではないため。"
+  },
+  "N0213": {
+   "id": "N0213",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十二項」は、「漁船特殊規則の一部を改正する規則（千九百六十六年規則第三十九号）」の附則第12項を指しており、本省令の附則ではないため。"
+  },
+  "N0214": {
+   "id": "N0214",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第五条第二項」は、第1項の読替え表における「改正前の法律第九十二号」の項の中の部分（同法律の附則第5条第2項）を指しており、本政令の附則ではないため。"
+  },
+  "N0215": {
+   "id": "N0215",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「附則第三十五条第二号」は、第1項の読替え表における「改正前の法律第六十三号」の項の中の部分（同法律の附則第35条第2号）を指しており、本政令の附則ではないため。"
+  }
+ }
+}

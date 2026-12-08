@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b00",
+ "usage": {
+  "prompt_tokens": 21638,
+  "completion_tokens": 624,
+  "cost": 0.099032
+ },
+ "results": {
+  "N0000": {
+   "id": "N0000",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「監獄則第一条」は外部法令である監獄則の第1条を指しており、本法令の第1条を指すものではない。"
+  },
+  "N0001": {
+   "id": "N0001",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "第44条の8の改正により旧第2項が第3項に繰り下がった際、第44条の12第1項第3号における「第四十四条の八第二項」を「第四十四条の八第三項」に改める改正が漏れている。"
+  },
+  "N0002": {
+   "id": "N0002",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "N0001と同様、第44条の8の項番号繰り下げに伴う引用箇所の改正漏れであり、本来は第44条の8第3項第7号を指すべきものである。"
+  },
+  "N0003": {
+   "id": "N0003",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第一項第一号、第二号…」は同条（第13条の2）第1項の各号を指しており、第4条第1項第2号を指すものではない。"
+  },
+  "N0004": {
+   "id": "N0004",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第二項第二号、第三号…」は同条（第13条の2）第2項の各号を指しており、第4条第2項第3号を指すものではない。"
+  },
+  "N0005": {
+   "id": "N0005",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第三項第二号、第三号…」は同条（第13条の2）第3項の各号を指しており、第4条第3項第3号を指すものではない。"
+  },
+  "N0006": {
+   "id": "N0006",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第四条」は直前に引用されている「官吏の任免・叙級・休職・復職その他の官吏の身分上の事項に関する手続に関する政令」の第4条を指しており、本規則の第4条ではない。"
+  },
+  "N0007": {
+   "id": "N0007",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "第112条は既に削除されているにもかかわらず、第101条第1項の定義適用範囲（「以下この条、第百七条、第百九条及び第百十二条において同じ。」）から削り忘れられている。"
+  }
+ }
+}

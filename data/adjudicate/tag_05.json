@@ -1,0 +1,173 @@
+[
+ {
+  "id": "C0349",
+  "cls": "TXT-DAI",
+  "src_law": "411M50000200083",
+  "src_title": "感染症の病原体を媒介するおそれのある動物の輸入に関する規則",
+  "loc": {
+   "scope": "main",
+   "art": "10",
+   "para": 3,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "七条第一項",
+  "ctx": "情報処理組織（情報通信技術を活用した行政の推進等に関する法律七条第一項に規定する電子情報処理組織をいう。）を使",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「七条第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0350",
+  "cls": "TXT-DAI",
+  "src_law": "333M50000040054",
+  "src_title": "国家公務員共済組合法施行規則",
+  "loc": {
+   "scope": "main",
+   "art": "119_14",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "九十八条第一項第一号",
+  "ctx": "百五十七号）第二条各号に掲げる項目に関する記録の写しその他法九十八条第一項第一号の規定により組合員等の健康の保持増進のた",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「九十八条第一項第一号」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0351",
+  "cls": "TXT-DAI",
+  "src_law": "363M50000002047",
+  "src_title": "核燃料物質又は核燃料物質によつて汚染された物の廃棄物管理の事業に関する規則",
+  "loc": {
+   "scope": "main",
+   "art": "2_2",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "四条第三号",
+  "ctx": "法第五十一条の四条第三号の原子力規制委員会規則で定める者は、精神",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「四条第三号」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0352",
+  "cls": "TXT-DAI",
+  "src_law": "419M60000800080",
+  "src_title": "地域公共交通の活性化及び再生に関する法律施行規則",
+  "loc": {
+   "scope": "main",
+   "art": "36_17_2",
+   "para": 1,
+   "item": "2",
+   "unit": "Item"
+  },
+  "raw": "十四条第二項第四号",
+  "ctx": "法第二十七条の十四条第二項第四号に掲げる事項の変更のうち、実施予定期間の",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「十四条第二項第四号」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0353",
+  "cls": "TXT-DAI",
+  "src_law": "402M50000040038",
+  "src_title": "発行者以外の者による株券等の公開買付けの開示に関する内閣府令",
+  "loc": {
+   "scope": "main",
+   "art": "20",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "二十七条の十第五項",
+  "ctx": "用する場合を含む。）、法第二十七条の八第八項及び第十一項、法二十七条の十第五項及び第六項並びに法第二十七条の十一第二項",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「二十七条の十第五項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0354",
+  "cls": "TXT-DAI",
+  "src_law": "420M60000040060",
+  "src_title": "株式会社日本政策投資銀行の会計に関する省令",
+  "loc": {
+   "scope": "suppl:original",
+   "art": "8",
+   "para": 2,
+   "item": "1",
+   "unit": "Item"
+  },
+  "raw": "二十六条第一項",
+  "ctx": "法附則第二条の二十六条第一項の規定により特定投資準備金の額を減少する",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「二十六条第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0355",
+  "cls": "TXT-DAI",
+  "src_law": "324M50004000014",
+  "src_title": "建設業法施行規則",
+  "loc": {
+   "scope": "main",
+   "art": "17_38",
+   "para": 4,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "三十六条第一項",
+  "ctx": "第十七条の三十六条第一項から第四項までの規定は、第一項の交付申請",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「三十六条第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0356",
+  "cls": "TXT-DAI",
+  "src_law": "416M60000012005",
+  "src_title": "保険会社等営業保証金規則",
+  "loc": {
+   "scope": "main",
+   "art": "3",
+   "para": 1,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "二百十九条第一項",
+  "ctx": "（法第二百四十条の規定により外国生命保険会社等とみなされる法二百十九条第一項の免許を受けた特定法人の引受社員を含む。",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「二百十九条第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ },
+ {
+  "id": "C0357",
+  "cls": "TXT-DAI",
+  "src_law": "416M60000200107",
+  "src_title": "動物用医薬品等取締規則",
+  "loc": {
+   "scope": "main",
+   "art": "184_4",
+   "para": 2,
+   "item": null,
+   "unit": "Paragraph"
+  },
+  "raw": "三条第一項",
+  "ctx": "法第六十五条の三条第一項ただし書の規定により、次に掲げる場合にお",
+  "tgt_law": null,
+  "tgt_title": null,
+  "claim": "「三条第一項」で条番号の前の「第」が欠落（又は条番号の表記が崩れている）疑い",
+  "severity": "slip"
+ }
+]

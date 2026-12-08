@@ -1,0 +1,292 @@
+[
+ {
+  "target_revisions": 4,
+  "source_revisions": 4,
+  "history_from": "2016-05-21",
+  "broken_by": {
+   "date": "2025-10-01",
+   "law": "電波法施行規則等の一部を改正する省令",
+   "num": "令和七年総務省令第九十四号"
+  },
+  "origin": "broke_later",
+  "id": "C0018",
+  "src_title": "特定周波数変更対策業務及び特定周波数終了対策業務に関する規則",
+  "raw": "第十一号",
+  "tgt_title": "特定周波数変更対策業務及び特定周波数終了対策業務に関する規則"
+ },
+ {
+  "target_revisions": 2,
+  "source_revisions": 2,
+  "history_from": "2011-07-14",
+  "origin": "before_history",
+  "id": "C0022",
+  "src_title": "産業廃棄物の処理に係る特定施設の整備の促進に関する法律",
+  "raw": "第二十五条",
+  "tgt_title": "産業廃棄物の処理に係る特定施設の整備の促進に関する法律"
+ },
+ {
+  "target_revisions": 16,
+  "source_revisions": 16,
+  "history_from": "2017-04-01",
+  "origin": "before_history",
+  "id": "C0036",
+  "src_title": "郵政民営化法",
+  "raw": "第七十条第七項",
+  "tgt_title": "郵政民営化法"
+ },
+ {
+  "target_revisions": 86,
+  "source_revisions": 86,
+  "history_from": "2017-03-01",
+  "origin": "before_history",
+  "id": "C0074",
+  "src_title": "無線設備規則",
+  "raw": "第三十七条の二十七の十二",
+  "tgt_title": "無線設備規則"
+ },
+ {
+  "target_revisions": 1,
+  "source_revisions": 1,
+  "history_from": "1996-04-01",
+  "origin": "before_history",
+  "id": "C0081",
+  "src_title": "金融機関再建整備法施行規則",
+  "raw": "第三十七条の二第一項",
+  "tgt_title": "金融機関再建整備法施行規則"
+ },
+ {
+  "target_revisions": 6,
+  "source_revisions": 6,
+  "history_from": "2017-01-01",
+  "origin": "before_history",
+  "id": "C0083",
+  "src_title": "船舶消防設備規則",
+  "raw": "第五十七条の二第二項",
+  "tgt_title": "船舶消防設備規則"
+ },
+ {
+  "target_revisions": 166,
+  "source_revisions": 1,
+  "history_from": "2009-04-01",
+  "broken_by": {
+   "date": "2022-04-01",
+   "law": "所得税法等の一部を改正する法律",
+   "num": "令和二年法律第八号"
+  },
+  "origin": "broke_later",
+  "id": "C0101",
+  "src_title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行規則",
+  "raw": "第六十八条の七十一",
+  "tgt_title": "租税特別措置法"
+ },
+ {
+  "target_revisions": 89,
+  "source_revisions": 1,
+  "history_from": "1995-03-03",
+  "origin": "before_history",
+  "id": "C0109",
+  "src_title": "阪神・淡路大震災に対処するための厚生省関係の特例に関する省令",
+  "raw": "第四十八条ノ二第一項",
+  "tgt_title": "船員保険法施行規則"
+ },
+ {
+  "target_revisions": 89,
+  "source_revisions": 1,
+  "history_from": "1995-03-03",
+  "origin": "before_history",
+  "id": "C0116",
+  "src_title": "阪神・淡路大震災に対処するための厚生省関係の特例に関する省令",
+  "raw": "第十七条ノ七第二項",
+  "tgt_title": "船員保険法施行規則"
+ },
+ {
+  "target_revisions": 166,
+  "source_revisions": 2,
+  "history_from": "2011-01-01",
+  "broken_by": {
+   "date": "2022-04-01",
+   "law": "所得税法等の一部を改正する法律",
+   "num": "令和二年法律第八号"
+  },
+  "origin": "broke_later",
+  "id": "C0121",
+  "src_title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+  "raw": "第六十八条の四十一",
+  "tgt_title": "租税特別措置法"
+ },
+ {
+  "target_revisions": 166,
+  "source_revisions": 1,
+  "history_from": "2011-01-01",
+  "broken_by": {
+   "date": "2022-04-01",
+   "law": "所得税法等の一部を改正する法律",
+   "num": "令和二年法律第八号"
+  },
+  "origin": "broke_later",
+  "id": "C0124",
+  "src_title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令",
+  "raw": "第六十八条の七十九第九項",
+  "tgt_title": "租税特別措置法"
+ },
+ {
+  "target_revisions": 5,
+  "source_revisions": 1,
+  "history_from": "2006-05-01",
+  "broken_by": {
+   "date": "2019-12-16",
+   "law": "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令",
+   "num": "令和元年経済産業省令第四十九号"
+  },
+  "origin": "broke_later",
+  "id": "C0137",
+  "src_title": "ガス事業生産動態統計調査規則",
+  "raw": "第三条第三項",
+  "tgt_title": "経済産業省の所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則"
+ },
+ {
+  "target_revisions": 7,
+  "source_revisions": 1,
+  "history_from": "2001-01-06",
+  "origin": "before_history",
+  "id": "C0152",
+  "src_title": "ドイツ財産管理令",
+  "raw": "第百四十五条第一項",
+  "tgt_title": "商法"
+ },
+ {
+  "target_revisions": 46,
+  "source_revisions": 1,
+  "history_from": "1972-05-15",
+  "origin": "before_history",
+  "id": "C0154",
+  "src_title": "沖縄の復帰に伴う公務員等共済組合等の権利義務の承継等に関する命令",
+  "raw": "第百五十一条第一項第三号",
+  "tgt_title": "地方公務員等共済組合法"
+ },
+ {
+  "target_revisions": 9,
+  "source_revisions": 1,
+  "history_from": "2002-01-01",
+  "origin": "before_history",
+  "id": "C0160",
+  "src_title": "沖縄の復帰に伴う通商産業省関係法令の適用の特別措置等に関する政令",
+  "raw": "第十三条の十七",
+  "tgt_title": "自転車競技法"
+ },
+ {
+  "target_revisions": 2,
+  "source_revisions": 1,
+  "history_from": "1975-04-30",
+  "origin": "before_history",
+  "id": "C0161",
+  "src_title": "沖縄の復帰に伴う地方税関係以外の自治省関係法令の適用の特別措置等に関する政令",
+  "raw": "第百三十二条の二第一項第四号",
+  "tgt_title": "地方公務員等共済組合法の長期給付等に関する施行法"
+ },
+ {
+  "target_revisions": 18,
+  "source_revisions": 55,
+  "history_from": "2017-04-01",
+  "broken_by": {
+   "date": "2018-06-01",
+   "law": "銀行法施行令等の一部を改正する政令",
+   "num": "平成三十年政令第百七十三号"
+  },
+  "origin": "broke_later",
+  "id": "C0162",
+  "src_title": "協同組合による金融事業に関する法律施行規則",
+  "raw": "第七条の二第四項",
+  "tgt_title": "協同組合による金融事業に関する法律施行令"
+ },
+ {
+  "target_revisions": 33,
+  "source_revisions": 2,
+  "history_from": "1992-11-01",
+  "origin": "before_history",
+  "id": "C0168",
+  "src_title": "沖縄の復帰に伴う警察庁関係法令の適用の特別措置等に関する政令",
+  "raw": "同項第六号",
+  "tgt_title": "道路交通法"
+ },
+ {
+  "target_revisions": 42,
+  "source_revisions": 12,
+  "history_from": "2017-01-01",
+  "origin": "before_history",
+  "id": "C0170",
+  "src_title": "厚生年金保険法等の一部を改正する法律等の施行に伴う存続組合及び指定基金に係る特例業務等に関する省令",
+  "raw": "第百十五条",
+  "tgt_title": "厚生年金保険法"
+ },
+ {
+  "target_revisions": 68,
+  "source_revisions": 1,
+  "history_from": "2010-01-01",
+  "origin": "before_history",
+  "id": "C0173",
+  "src_title": "日本年金機構の設立に伴う厚生労働省関係省令の整備及び経過措置に関する省令",
+  "raw": "第三十三条第一項第五号",
+  "tgt_title": "厚生年金保険法施行規則"
+ },
+ {
+  "target_revisions": 7,
+  "source_revisions": 1,
+  "history_from": "1980-09-30",
+  "origin": "before_history",
+  "id": "C0177",
+  "src_title": "企業再建整備法施行規則",
+  "raw": "第二百九十一条第四項",
+  "tgt_title": "商法"
+ },
+ {
+  "target_revisions": 7,
+  "source_revisions": 2,
+  "history_from": "2005-03-07",
+  "origin": "before_history",
+  "id": "C0199",
+  "src_title": "企業再建整備法施行令",
+  "raw": "第百二十五条第二項",
+  "tgt_title": "商法"
+ },
+ {
+  "target_revisions": 42,
+  "source_revisions": 89,
+  "history_from": "2017-04-01",
+  "origin": "before_history",
+  "id": "C0201",
+  "src_title": "船員保険法施行規則",
+  "raw": "第百五条の五第三項",
+  "tgt_title": "厚生年金保険法"
+ },
+ {
+  "target_revisions": 9,
+  "source_revisions": 1,
+  "history_from": "2002-01-01",
+  "origin": "before_history",
+  "id": "C0206",
+  "src_title": "沖縄の復帰に伴う通商産業省関係法令の適用の特別措置等に関する政令",
+  "raw": "第十二条の十第一号",
+  "tgt_title": "自転車競技法"
+ },
+ {
+  "target_revisions": 7,
+  "source_revisions": 5,
+  "history_from": "2001-01-06",
+  "origin": "before_history",
+  "id": "C0207",
+  "src_title": "旧日本占領地域に本店を有する会社の本邦内にある財産の整理に関する政令",
+  "raw": "第二百八十条ノ二第三号",
+  "tgt_title": "商法"
+ },
+ {
+  "target_revisions": 10,
+  "source_revisions": 1,
+  "history_from": "1974-06-26",
+  "origin": "before_history",
+  "id": "C0213",
+  "src_title": "沖縄の復帰に伴う建設省令の適用の特別措置等に関する省令",
+  "raw": "同条第五号",
+  "tgt_title": "不動産の鑑定評価に関する法律施行規則"
+ }
+]

@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b01",
+ "usage": {
+  "prompt_tokens": 6369,
+  "completion_tokens": 588,
+  "cost": 0.037236
+ },
+ "results": {
+  "N0008": {
+   "id": "N0008",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十条」は直前の「民法の一部を改正する法律（昭和二十二年法律第二百二十二号）附則」の条番号を指しており、この政令自体の条番号ではないため解析の誤りです。"
+  },
+  "N0009": {
+   "id": "N0009",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第十四条」は直前の「民法の一部を改正する法律（昭和二十二年法律第二百二十二号）附則」の条番号を指しており、この政令自体の条番号ではないため解析の誤りです。"
+  },
+  "N0010": {
+   "id": "N0010",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第二十七条」は直前の「民法の一部を改正する法律（昭和二十二年法律第二百二十二号）附則」の条番号を指しており、この政令自体の条番号ではないため解析の誤りです。"
+  },
+  "N0011": {
+   "id": "N0011",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第百三十四条」は直前の「戸籍法（昭和二十二年法律第二百二十四号）附則」の条番号を指しており、この政令自体の条番号ではないため解析の誤りです。"
+  },
+  "N0012": {
+   "id": "N0012",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第百三十五条」は直前の「戸籍法（昭和二十二年法律第二百二十四号）附則」の条番号を指しており、この政令自体の条番号ではないため解析の誤りです。"
+  },
+  "N0013": {
+   "id": "N0013",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第八条」は準用先である「警察官の服制に関する規則」の第8条を指しており、本規則自体の条番号ではないため解析の誤りです。"
+  },
+  "N0014": {
+   "id": "N0014",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "第27条は1項のみの条文であり「同条第一号」とすべきところを、括弧書き内の「第三十五条第一項」に引きずられて誤って「同項第一号」と表記した字句の誤りです。"
+  },
+  "N0015": {
+   "id": "N0015",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "参照先の第15条は既に削除されていますが、第5条第1項の定義の適用範囲から「第十五条」を削る改正漏れが生じています。"
+  }
+ }
+}

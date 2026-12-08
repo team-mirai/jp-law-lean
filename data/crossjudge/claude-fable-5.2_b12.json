@@ -1,0 +1,59 @@
+{
+ "model": "anthropic/claude-fable-5.2",
+ "batch": "b12",
+ "usage": {
+  "prompt_tokens": 11343,
+  "completion_tokens": 1326,
+  "cost": 0.143784
+ },
+ "results": {
+  "C0481": {
+   "id": "C0481",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "「搬出された場合場合にあっては」は「場合」が重複した衍字で、意味は明らかだが字句の誤りである。"
+  },
+  "C0482": {
+   "id": "C0482",
+   "verdict": "real_error",
+   "severity": "slip",
+   "reason": "「法第第三十三条の二十三の三第二項」は「第」が重複した誤記で、参照先は明らかだが字句の誤りである。"
+  },
+  "C0000": {
+   "id": "C0000",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「第八五号の四」は文頭の「別表」にかかる列挙の一部で別表第八五号の四を指しており、第1条第1項の号ではない。"
+  },
+  "C0009": {
+   "id": "C0009",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "第448条第1項の各号は表形式で収録されているため機械が号を認識できなかっただけで、「同項第二号」は表中の第二号を指し参照は成立している。"
+  },
+  "C0020": {
+   "id": "C0020",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同条第三項」の「同条」は準用元の「前条」（第4条）を受けており、括弧内の定義略称範囲に出てくる「第八条」を指すものではない。"
+  },
+  "C0030": {
+   "id": "C0030",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "括弧内の「第十号」は直前の「第三十一条第七号、第十号及び第十一号」を受けた第31条第10号の読替えであり、第35条の2第1項の号ではない。"
+  },
+  "C0040": {
+   "id": "C0040",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「同法（第二条第七項を除く。）」は準用する補助金等に係る予算の執行の適正化に関する法律の第2条第7項を指しており、研究所法自身の第2条ではない。"
+  },
+  "C0049": {
+   "id": "C0049",
+   "verdict": "false_positive_parser",
+   "severity": "none",
+   "reason": "「令別表第二の第二号（一）イ」は森林法施行令別表第二中の号を指すもので、施行規則第54条の号ではない。"
+  }
+ }
+}
