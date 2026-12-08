@@ -39,7 +39,7 @@ def fmt_article(art):
 
 def main():
     args = sys.argv[1:]
-    if not args:
+    if not args or (args[0] in ("--find", "--list") and len(args) < 2):
         print("usage: show.py LAW_ID [ARTICLE e.g. 52_10] [--suppl] | --list LAW_ID | --find TITLE_SUBSTRING")
         return
     if args[0] == "--find":
@@ -50,6 +50,9 @@ def main():
         return
     if args[0] == "--list":
         f = law_file(args[1])
+        if f is None:
+            print("law not in current dataset:", args[1])
+            return
         root = ET.parse(f).getroot()
         print(text_of(root.find(".//LawTitle")), text_of(root.find("LawNum")), f.name)
         for art in root.find(".//MainProvision").iter("Article"):
@@ -74,7 +77,7 @@ def main():
             if sc is not None and sc.find("Article") is None:
                 print(fmt_article(sc))
                 found = True
-    for sc in scope if not found else []:
+    for sc in scope if not found and want != "-" else []:
         for art in sc.iter("Article"):
             lo, hi = parse_num_range(art.get("Num"))
             w = tuple(int(x) for x in want.split("_"))
@@ -83,6 +86,9 @@ def main():
                 found = True
     if not found:
         nums = [a.get("Num") for sc in scope for a in sc.iter("Article")]
+        if want == "-":
+            print(f"(条を置かない項はこの版に存在しない。条: {nums[:30]})")
+            return
         w = tuple(int(x) for x in want.split("_"))
         near = [n for n in nums if n.split(":")[0].split("_")[0] == str(w[0])]
         print(f"(条 {want} はこの版に存在しない。同じ条番号の枝番: {near[:30]})")

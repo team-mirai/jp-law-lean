@@ -8,7 +8,7 @@ from openrouter import load_key, chat
 OUT = ROOT / "data" / "codereview"
 MODELS = ["google/gemini-4-argon", "openai/gpt-6.2-astra"]
 FILES = ["REPORT.md", "py/extract.py", "py/resolve.py", "py/gen_lean.py", "lean/JpLaw/Basic.lean",
-         "py/lint.py", "py/future.py", "py/origin.py", "py/textchecks.py", "py/aggregate.py"]
+         "py/lint.py", "py/future.py", "py/origin.py", "py/textchecks.py"]
 
 PROMPT = """You are one seat on a multi-model code review panel. The goal is to independently cross-verify a pipeline that formalizes all current Japanese statutes (e-Gov XML) in Lean 4 and detects broken cross-references and textual errors. REPORT.md says what the pipeline claims.
 

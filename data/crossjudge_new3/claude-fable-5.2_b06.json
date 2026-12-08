@@ -1,0 +1,27 @@
+{
+ "model": "anthropic/claude-fable-5.2",
+ "batch": "b06",
+ "ids": [
+  "M0048",
+  "M0049"
+ ],
+ "usage": {
+  "prompt_tokens": 4339,
+  "completion_tokens": 490,
+  "cost": 0.054312
+ },
+ "results": {
+  "M0048": {
+   "id": "M0048",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "制定時（昭和33年）に現存した施設への経過措置を定める原始附則で、「第一条…第二項」は制定時点の条文構成を指す。後の改正で第1条が項1つになっただけで、起草慣行上は誤りではない。"
+  },
+  "M0049": {
+   "id": "M0049",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "制定時（昭和38年）の指定みなしを定める原始附則で、「第四条第一項第一号または第五号イもしくはロ」は制定時点の条文を指す。本則第4条が後に全面改正されて号がなくなっただけで、慣行上は誤りではない。"
+  }
+ }
+}

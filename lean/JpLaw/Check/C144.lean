@@ -97,8 +97,6 @@ theorem refs_ok_506CO0000000279 : checkGroupsT [(T_410AC0000000083, "2|1|;3|1|;4
 theorem refs_ok_506CO0000000282 : checkGroupsT [(T_323AC0000000124, "12.3|1|;13|4|")] = true := by native_decide
 /-- 子ども・子育て支援法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令: 2 distinct references resolve -/
 theorem refs_ok_506CO0000000289 : checkGroupsT [(T_346AC0000000073, "17|1|"), (T_425AC0000000027, "9||")] = true := by native_decide
-/-- 子ども・子育て支援法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 12条1項: 「附則第二項」 → 子ども・子育て支援法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令 -/
-theorem fail_506CO0000000289_3f3d31c5 : resolve S_506CO0000000289 ⟨[0], some 2, none⟩ = .missingPara := by decide +kernel
 /-- 消費生活用製品安全法等の一部を改正する法律の施行に伴う経過措置に関する政令: 4 distinct references resolve -/
 theorem refs_ok_506CO0000000299 : checkGroupsT [(T_348AC0000000031, "1||;2|4|;47|1|;54|1|2")] = true := by native_decide
 /-- 国家公務員等の旅費に関する法律施行令: 65 distinct references resolve -/

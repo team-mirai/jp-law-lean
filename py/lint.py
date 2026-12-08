@@ -1,6 +1,5 @@
 import json
 import sys
-import glob
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -36,7 +35,7 @@ def stored_law(law_id):
     return _LAWS[law_id]
 
 
-def lint(xml_path, self_tree_override=True):
+def lint(xml_path):
     titles, lawnums = index()
     res = E.process_law((str(xml_path), (titles, lawnums)))
     own = {False: load_tree(res["tree"]), True: load_tree(res["suppl_tree"]), "suppl_extract": res.get("suppl_extract", False)}
@@ -51,7 +50,7 @@ def lint(xml_path, self_tree_override=True):
         st = resolve_ref(r, res["law_id"], tree_of, suppl_extract)
         if st in BAD and r["kind"] in CHECKED_KINDS:
             tl = {"external": r.get("law"), "internal": res["law_id"], "suppl_to_main": res["law_id"]}.get(r["kind"])
-            future = tl is not None and st.startswith("missing_") and resolves_in_future(tl, r["target"])
+            future = tl is not None and st.startswith("missing_") and resolves_in_future(tl, r["target"], bool(r.get("suppl")))
             issues.append({"type": "not_yet_in_force" if future else st, "ref": r})
         if r["kind"] == "relative" and st in ("no_antecedent", "deleted_article", "deleted_paragraph", "deleted_item"):
             issues.append({"type": "relative_" + st, "ref": r})
@@ -68,8 +67,9 @@ def lint(xml_path, self_tree_override=True):
 
 
 def main():
-    path = sys.argv[1]
-    res, issues = lint(path)
+    if len(sys.argv) < 2:
+        sys.exit("usage: lint.py LAW_XML")
+    res, issues = lint(sys.argv[1])
     info = [i for i in issues if i["type"] == "not_yet_in_force"]
     issues = [i for i in issues if i["type"] != "not_yet_in_force"]
     print(f"# {res['title']} ({res['lawnum']}): 参照 {len(res['refs'])} 件を検査、指摘 {len(issues)} 件（未施行条への参照 {len(info)} 件は除外）")

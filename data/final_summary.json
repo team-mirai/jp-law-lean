@@ -1,14 +1,14 @@
 {
- "final": 113,
- "stale_in_spent_provision": 47,
+ "final": 119,
+ "stale_in_spent_provision": 80,
  "by_set": {
   "sample": 75,
-  "new": 38
+  "new": 44
  },
  "by_cls": {
-  "R-INT": 22,
-  "R-EXT": 18,
-  "R-REL": 11,
+  "R-INT": 23,
+  "R-EXT": 19,
+  "R-REL": 15,
   "TXT-DAI": 35,
   "CITE": 19,
   "TXT-BR": 4,
@@ -16,125 +16,134 @@
  },
  "severity": {
   "strong": 12,
-  "slip": 101
+  "slip": 107
  },
  "stale_by_cls": {
   "R-INT": 4,
-  "R-EXT": 36,
-  "R-REL": 4,
+  "R-EXT": 67,
+  "R-REL": 6,
   "CITE": 3
  },
  "stale_severity": {
-  "slip": 35,
-  "strong": 12
+  "slip": 56,
+  "strong": 24
+ },
+ "judged_in_pool": 700,
+ "left_pool": {
+  "R-INT": 10,
+  "R-EXT": 45,
+  "R-SUP": 18,
+  "STRUCT": 16
  },
  "estimates": {
   "R-INT": {
-   "population": 1901,
-   "sampled": 99,
-   "new_census": 40,
+   "population": 1752,
+   "sampled": 90,
+   "new_census": 41,
    "final": {
-    "k": 22,
-    "est": 93,
-    "lo": 47,
-    "hi": 203
+    "k": 23,
+    "est": 95,
+    "lo": 49,
+    "hi": 205
    },
    "stale": {
     "k": 4,
     "est": 40,
     "lo": 12,
-    "hi": 134
+    "hi": 135
    }
   },
   "R-EXT": {
-   "population": 3917,
-   "sampled": 113,
-   "new_census": 166,
+   "population": 3403,
+   "sampled": 93,
+   "new_census": 178,
    "final": {
-    "k": 18,
-    "est": 147,
-    "lo": 66,
-    "hi": 342
+    "k": 19,
+    "est": 154,
+    "lo": 69,
+    "hi": 355
    },
    "stale": {
-    "k": 36,
-    "est": 583,
-    "lo": 379,
-    "hi": 873
+    "k": 67,
+    "est": 640,
+    "lo": 429,
+    "hi": 932
    }
   },
   "R-SUP": {
-   "population": 725,
-   "sampled": 30,
-   "new_census": 45,
+   "population": 684,
+   "sampled": 28,
+   "new_census": 31,
    "final": {
     "k": 0,
     "est": 0,
     "lo": 0,
-    "hi": 77
+    "hi": 79
    },
    "stale": {
     "k": 0,
     "est": 0,
     "lo": 0,
-    "hi": 77
+    "hi": 79
    }
   },
   "R-REL": {
-   "population": 28,
+   "population": 43,
    "sampled": 29,
-   "new_census": 4,
+   "new_census": 13,
+   "unjudged": 0,
    "final": {
-    "k": 11,
-    "est": 11,
-    "lo": 11,
-    "hi": 11
+    "k": 15,
+    "est": 15,
+    "lo": 15,
+    "hi": 15
    },
    "stale": {
-    "k": 4,
-    "est": 4,
-    "lo": 4,
-    "hi": 4
+    "k": 6,
+    "est": 6,
+    "lo": 6,
+    "hi": 6
    }
   },
   "LNIF": {
-   "population": 16452,
+   "population": 16482,
    "sampled": 25,
    "new_census": 0,
    "final": {
     "k": 0,
     "est": 0,
     "lo": 0,
-    "hi": 2191
+    "hi": 2195
    },
    "stale": {
     "k": 0,
     "est": 0,
     "lo": 0,
-    "hi": 2191
+    "hi": 2195
    }
   },
   "STRUCT": {
-   "population": 630,
-   "sampled": 30,
+   "population": 312,
+   "sampled": 14,
    "new_census": 0,
    "final": {
     "k": 0,
     "est": 0,
     "lo": 0,
-    "hi": 72
+    "hi": 67
    },
    "stale": {
     "k": 0,
     "est": 0,
     "lo": 0,
-    "hi": 72
+    "hi": 67
    }
   },
   "TXT-DAI": {
    "population": 46,
    "sampled": 46,
    "new_census": 0,
+   "unjudged": 0,
    "final": {
     "k": 35,
     "est": 35,
@@ -186,6 +195,7 @@
    "population": 4,
    "sampled": 3,
    "new_census": 1,
+   "unjudged": 0,
    "final": {
     "k": 4,
     "est": 4,
@@ -201,12 +211,12 @@
   }
  },
  "category_by_basis": {
-  "rejected|not_error": 569,
-  "claude+panel|real_error": 108,
-  "adjudicated|stale_in_spent_provision": 21,
-  "claude+panel|stale_in_spent_provision": 26,
+  "rejected|not_error": 579,
+  "claude+panel|real_error": 114,
+  "adjudicated|stale_in_spent_provision": 49,
+  "claude+panel|stale_in_spent_provision": 31,
   "adjudicated|real_error": 5,
-  "adjudicated|not_error_convention": 2,
+  "adjudicated|not_error_convention": 3,
   "adjudicated|data_issue_egov": 2,
   "claude+panel|false_positive_parser": 1,
   "manual|false_positive_parser": 5
