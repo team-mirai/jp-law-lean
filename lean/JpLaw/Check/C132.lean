@@ -98,8 +98,8 @@ theorem fail_430CO0000000199_5335205d : resolve T_430CO0000000199 ⟨[1], none, 
 theorem refs_ok_430CO0000000211 : checkGroupsT [(T_408AC0000000085, "2|1|;3||;3|1|;4|1|;5|1|;6||;7||"), (T_430CO0000000211, "1||;7|1|")] = true := by native_decide
 /-- 平成三十年五月二十日から七月十日までの間の豪雨及び暴風雨による災害についての激甚災害並びにこれに対し適用すべき措置の指定に関する政令: 7 distinct references resolve -/
 theorem refs_ok_430CO0000000226 : checkGroupsT [(T_337AC0000000150, "12|1|;2|1|;25|1|"), (T_337CO0000000403, "24||;25||;48||"), (T_430CO0000000226, "1||")] = true := by native_decide
-/-- 都市農地の貸借の円滑化に関する法律施行令: 8 distinct references resolve -/
-theorem refs_ok_430CO0000000234 : checkGroupsT [(T_322AC0000000067, "2|9|1"), (T_401CO0000000258, "3||;4||"), (T_430AC0000000068, "10||;3||;4||;4|2|;4|3|")] = true := by native_decide
+/-- 都市農地の貸借の円滑化に関する法律施行令: 6 distinct references resolve -/
+theorem refs_ok_430CO0000000234 : checkGroupsT [(T_322AC0000000067, "2|9|1"), (T_401CO0000000258, "3||;4||;4|2|"), (T_430AC0000000068, "10||;4|3|")] = true := by native_decide
 /-- 働き方改革を推進するための関係法律の整備に関する法律の一部の施行に伴う経過措置に関する政令: 33 distinct references resolve -/
 theorem refs_ok_430CO0000000251 : checkGroupsT [(T_346AC0000000068, "38|5|"), (T_351AC0000000033, "36|1|"), (T_360AC0000000088, "2||1;2||2;2||3;2||4;26|1|;30.5||;49.3|1|;50||;51|1|"), (T_363AC0000000040, "13||1;13||2;13||4;13||5;18|1|;23||;35||;36||;6||1;6||2"), (T_430CO0000000251, "1|1|;1|2|;1|3|;2|1|;2|3|;3|1|;3|3|;4|1|;4|3|;5|1|;5|2|;5|3|")] = true := by native_decide
 /-- 働き方改革を推進するための関係法律の整備に関する法律の一部の施行に伴う経過措置に関する政令: 1 references resolve only under an alternative reading -/

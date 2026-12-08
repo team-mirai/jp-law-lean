@@ -274,8 +274,6 @@ theorem fail_352CO0000000220_bcf35584 : resolve T_352CO0000000220 ⟨[1], some 1
 theorem fail_352CO0000000220_0a041a23 : resolve T_352CO0000000220 ⟨[1], some 1, some [110,5]⟩ = .missingItem := by decide +kernel
 /-- 電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令 1条1項: 「第一一一号」 → 電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令 -/
 theorem fail_352CO0000000220_de118792 : resolve T_352CO0000000220 ⟨[1], some 1, some [111]⟩ = .missingItem := by decide +kernel
-/-- 電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令 1条1項: 「第六十九条の十二第一項」 → 関税法施行令 -/
-theorem fail_352CO0000000220_1f9014d9 : resolve T_329CO0000000150 ⟨[69,12], some 1, none⟩ = .missingArticle := by decide +kernel
 /-- 電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令 3条2項: 「第二号」 → 電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令 -/
 theorem fail_352CO0000000220_1251556e : resolve T_352CO0000000220 ⟨[3], some 2, some [2]⟩ = .missingItem := by decide +kernel
 /-- 電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令 3条2項: 「第二五号」 → 電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令 -/

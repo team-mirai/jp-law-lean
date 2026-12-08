@@ -69,16 +69,14 @@ theorem fail_362M50000800017_7e98b3be : resolve T_362M50000800017 ⟨[3], none, 
 theorem refs_ok_362M50000800020 : checkGroupsT [(T_361AC0000000087, "22||"), (T_361AC0000000088, "1|1|;1|3|;12|3|;5|1|;5|3|;6||;7||;8||;9||"), (T_362M50000800020, "11|1|1.3;11|1|4;11|1|5;11|2|1;6|1|;7||"), (T_417AC0000000086, "118|1|;454|5|;777|1|;787|1|;808|1|")] = true := by native_decide
 /-- 旅客鉄道株式会社の経理の整理の特例に関する省令: 1 distinct references resolve -/
 theorem refs_ok_362M50000800021 : checkGroupsT [(T_362M50000800021, "0|2|")] = true := by native_decide
-/-- 旅客鉄道株式会社の経理の整理の特例に関する省令 -条2項: 「第一号」 → 旅客鉄道株式会社の経理の整理の特例に関する省令 -/
-theorem fail_362M50000800021_477a0034 : resolve T_362M50000800021 ⟨[0], some 2, some [1]⟩ = .missingItem := by decide +kernel
 /-- 日本国有鉄道改革法等施行法の施行に伴う経過措置等に関する省令: 52 distinct references resolve -/
 theorem refs_ok_362M50000800028 : checkGroupsT [(T_326M50000800075, "15|1|;15|2|;6|1|;6|2|"), (T_361AC0000000088, "1|1|"), (T_361AC0000000092, "10|1|;13|1|;16|1|;16|3|;2|1|;3|1|;8|1|"), (T_361AC0000000093, "10|1|;10|2|;10|3|;10|4|;104||;110||;12|2|;13||;130||;17|1|;17|2|;17|4|;18|1|;21|1|;21|2|;22|2|;22|3|;28|1|;3|1|;3|2|;4||;5|1|;5|2|;6|1|;7|1|"), (S_361AC0000000093, "23|1|;23|12|;23|14|;23|8|;25|2|;31|3|"), (T_362M50000800028, "10|1|;10|2|;13|1|3;15|1|;15|4|;2|1|;4|1|;4|3|;5|1|1")] = true := by native_decide
 /-- 日本国有鉄道改革法等施行法の施行に伴う経過措置等に関する省令: 1 references resolve only under an alternative reading -/
 theorem alt_ok_362M50000800028 : checkGroupsT [(T_361AC0000000093, "2|1|8")] = true := by native_decide
 /-- 日本国有鉄道改革法等施行法の施行に伴う経過措置等に関する省令 8条1項: 「第三条第二項第一号」 → 道路運送法 -/
 theorem fail_362M50000800028_b4926568 : resolve T_326AC0000000183 ⟨[3], some 2, some [1]⟩ = .missingPara := by decide +kernel
-/-- 日本国有鉄道改革法等施行法の施行に伴う経過措置等に関する省令 8条1項: 「第三条第二項第二号」 → 道路運送法施行規則 -/
-theorem fail_362M50000800028_3bdc9c16 : resolve T_326M50000800075 ⟨[3], some 2, some [2]⟩ = .missingItem := by decide +kernel
+/-- 日本国有鉄道改革法等施行法の施行に伴う経過措置等に関する省令 8条1項: 「第三条第二項第二号」 → 道路運送法 -/
+theorem fail_362M50000800028_086b2bec : resolve T_326AC0000000183 ⟨[3], some 2, some [2]⟩ = .missingPara := by decide +kernel
 /-- 日本国有鉄道改革法等施行法の施行に伴う経過措置等に関する省令 9条1項: 「第三十条第一項」 → 道路運送法施行規則 -/
 theorem fail_362M50000800028_85a06371 : resolve T_326M50000800075 ⟨[30], some 1, none⟩ = .deletedArticle := by decide +kernel
 /-- 日本国有鉄道改革法等施行法の施行に伴う経過措置等に関する省令 12条1項: 「第二条第一項第七号」 → 海上運送法施行規則 -/
@@ -151,10 +149,8 @@ theorem refs_ok_363AC1000000105 : checkGroupsT [(T_363AC1000000105, "1|1|;1|2|")
 theorem refs_ok_363CO0000000021 : checkGroupsT [(T_362AC0000000060, "12|1|;16|1|;2|2|")] = true := by native_decide
 /-- 義肢装具士法施行令: 2 distinct references resolve -/
 theorem refs_ok_363CO0000000023 : checkGroupsT [(T_362AC0000000061, "12|1|;16|1|")] = true := by native_decide
-/-- 集落地域整備法施行令: 36 distinct references resolve -/
-theorem refs_ok_363CO0000000025 : checkGroupsT [(T_324AC0000000195, "121|2|;99|7|"), (T_324CO0000000295, "72.5||"), (T_325AC0000000201, "18|2|;6|1|;68.2|1|"), (T_326AC0100000219, "94|2|"), (T_343AC0000000100, "29|1|3;4|6|;43|1|"), (T_344AC0000000058, "13|1|;13|4|;13.3|1|;13.3|3|"), (T_348AC0000000072, "14|1|;20|1|"), (T_362AC0000000063, "12||;2|2|;4|5|;4|6|;5|3|;5|5|2;5|5|3;6|1|;6|1|1;6|1|4;6|1|5;7|4|;8|1|;8|4|;9|1|;9|2|"), (T_363CO0000000025, "6|1|1;6|1|2;7||1;8||")] = true := by native_decide
-/-- 集落地域整備法施行令 13条1項: 「第七十四条」 → 土地改良法 -/
-theorem fail_363CO0000000025_3489f683 : resolve T_324AC0000000195 ⟨[74], none, none⟩ = .deletedArticle := by decide +kernel
+/-- 集落地域整備法施行令: 37 distinct references resolve -/
+theorem refs_ok_363CO0000000025 : checkGroupsT [(T_324AC0000000195, "121|2|;99|7|"), (T_324CO0000000295, "72.5||;74||"), (T_325AC0000000201, "18|2|;6|1|;68.2|1|"), (T_326AC0100000219, "94|2|"), (T_343AC0000000100, "29|1|3;4|6|;43|1|"), (T_344AC0000000058, "13|1|;13|4|;13.3|1|;13.3|3|"), (T_348AC0000000072, "14|1|;20|1|"), (T_362AC0000000063, "12||;2|2|;4|5|;4|6|;5|3|;5|5|2;5|5|3;6|1|;6|1|1;6|1|4;6|1|5;7|4|;8|1|;8|4|;9|1|;9|2|"), (T_363CO0000000025, "6|1|1;6|1|2;7||1;8||")] = true := by native_decide
 /-- 通貨の単位及び貨幣の発行等に関する法律施行令: 6 distinct references resolve -/
 theorem refs_ok_363CO0000000050 : checkGroupsT [(T_322IO0000000165, "1.2|1|1"), (T_362AC0000000042, "10|1|;10|2|;5|3|"), (T_363CO0000000050, "5||;6|1|")] = true := by native_decide
 /-- 特定弔慰金等の支給の実施に関する法律施行令: 33 distinct references resolve -/
@@ -183,10 +179,6 @@ theorem alt_ok_363CO0000000360 : checkGroupsT [(T_363CO0000000360, "70.10||")] =
 theorem fail_363CO0000000360_554162a4 : resolve T_363AC0000000108 ⟨[7,2], some 1, none⟩ = .missingArticle := by decide +kernel
 /-- 消費税法施行令 28条14項: 「第二項」 → 消費税法 -/
 theorem fail_363CO0000000360_d8d0b2e5 : resolve T_363AC0000000108 ⟨[7,2], some 2, none⟩ = .missingArticle := by decide +kernel
-/-- 消費税法施行令 71_2条3項: 「第十五条第二項第十四号」 → 国税通則法施行令 -/
-theorem fail_363CO0000000360_1d45e9eb : resolve T_337CO0000000135 ⟨[15], some 2, some [14]⟩ = .missingItem := by decide +kernel
-/-- 消費税法施行令 71_2条3項: 「第三十五条第三項」 → 国税通則法施行令 -/
-theorem fail_363CO0000000360_c70014ea : resolve T_337CO0000000135 ⟨[35], some 3, none⟩ = .missingPara := by decide +kernel
 /-- 消費税法施行令 8条1項: 「第二十一条第二項」 → 消費税法施行令 -/
 theorem fail_363CO0000000360_c39d045f : resolve T_363CO0000000360 ⟨[21], some 2, none⟩ = .missingPara := by decide +kernel
 /-- 消費税法施行令 15条2項: 「第五号」 → 消費税法施行令 -/

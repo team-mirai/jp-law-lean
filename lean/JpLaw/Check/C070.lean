@@ -289,8 +289,6 @@ theorem fail_409CO0000000085_869c0fa4 : resolve T_409CO0000000085 ⟨[82], some 
 theorem fail_409CO0000000085_f4b9a963 : resolve T_409CO0000000085 ⟨[82], some 2, none⟩ = .missingArticle := by decide +kernel
 /-- 厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令 23条9項: 「第八十九条第一項」 → 厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令 -/
 theorem fail_409CO0000000085_de86c523 : resolve T_409CO0000000085 ⟨[89], some 1, none⟩ = .missingArticle := by decide +kernel
-/-- 厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令 26条2項: 「第三条の九の二第三号」 → 厚生年金保険法 -/
-theorem fail_409CO0000000085_c1b87b71 : resolve T_329AC0000000115 ⟨[3,9,2], none, some [3]⟩ = .missingArticle := by decide +kernel
 /-- 厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令 34条1項: 「第八条の十四第一項」 → 厚生年金保険法施行令 -/
 theorem fail_409CO0000000085_827b03ea : resolve T_329CO0000000110 ⟨[8,14], some 1, none⟩ = .missingArticle := by decide +kernel
 /-- 厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令 34条1項: 「第二項」 → 厚生年金保険法施行令 -/

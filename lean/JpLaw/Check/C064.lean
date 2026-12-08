@@ -99,8 +99,8 @@ theorem fail_404CO0000000301_9dc9b592 : resolve T_322AC0000000217 ⟨[18,2], som
 theorem refs_ok_404CO0000000302 : checkGroupsT [(T_345AC1000000019, "12|1|;13.2|1|;8.6|2|"), (T_404CO0000000302, "2||;2|1|;4|1|;6|2|;7|2|")] = true := by native_decide
 /-- 産業廃棄物の処理に係る特定施設の整備の促進に関する法律施行令: 29 distinct references resolve -/
 theorem refs_ok_404CO0000000304 : checkGroupsT [(T_130AC0000000029, "5||;6|2|;7||"), (T_210AC0000000057, "22|2|"), (T_324AC0000000195, "89||"), (T_325AC0000000218, "2|5|;2|6|"), (T_327AC1000000180, "12||;13|1|;17|1|;17|2|"), (T_331AC0000000101, "5|1|;5|5|"), (T_333AC0000000030, "41||;7||"), (T_339AC0000000167, "10|1|;10|2|;100|1|;16.3|1|;9|2|;9|5|"), (T_346CO0000000300, "6|1|3"), (T_404AC0000000062, "11||;11|1|;2|2|1;2|2|2;2|4|;27||1;4||")] = true := by native_decide
-/-- 地域伝統芸能等を活用した行事の実施による観光及び特定地域商工業の振興に関する法律第六条第三項の率を定める政令: 6 distinct references resolve -/
-theorem refs_ok_404CO0000000307 : checkGroupsT [(T_325AC0000000264, "2|1|;3|1|;3.2|1|;3.3|1|"), (T_325CO0000000350, "2|1|"), (T_404AC0000000088, "6|3|")] = true := by native_decide
+/-- 地域伝統芸能等を活用した行事の実施による観光及び特定地域商工業の振興に関する法律第六条第三項の率を定める政令: 5 distinct references resolve -/
+theorem refs_ok_404CO0000000307 : checkGroupsT [(T_325AC0000000264, "3|1|;3.2|1|;3.3|1|"), (T_325CO0000000350, "2|1|"), (T_404AC0000000088, "6|3|")] = true := by native_decide
 /-- 看護師等の人材確保の促進に関する法律施行令: 1 distinct references resolve -/
 theorem refs_ok_404CO0000000345 : checkGroupsT [(T_404AC0000000086, "12|3|")] = true := by native_decide
 /-- 海洋汚染及び海上災害の防止に関する法律の一部を改正する法律の施行に伴う経過措置を定める政令: 1 distinct references resolve -/
@@ -167,8 +167,6 @@ theorem refs_ok_404M50000400057 : checkGroupsT [(T_404AC0000000088, "6|1|")] = t
 theorem refs_ok_404M50000400080 : checkGroupsT [(T_404AC0000000051, "2|4|;3||;4||;5|1|;5|2|;6||;7||;9|1|"), (T_404CO0000000357, "10||;12||1;4||1;4||2;4||3;5||;7||1;7||2;7||3;8||"), (T_404M50000400080, "1||;10|1|23;11|1|1;11|1|2;2||"), (T_411AC0000000103, "2|1|")] = true := by native_decide
 /-- 計量単位規則 8条1項: 「第三条第八号」 → 港湾運送事業法 -/
 theorem fail_404M50000400080_b43e3b78 : resolve T_326AC0100000161 ⟨[3], none, some [8]⟩ = .missingItem := by decide +kernel
-/-- 計量単位規則 -条2項: 「第三条の四」 → 計量単位規則 -/
-theorem fail_404M50000400080_891b496e : resolve T_404M50000400080 ⟨[3,4], none, none⟩ = .missingArticle := by decide +kernel
 /-- 計量法附則第三条の計量単位の記号等を定める規則: 1 distinct references resolve -/
 theorem refs_ok_404M50000400081 : checkGroupsT [(T_404M50000400080, "6||")] = true := by native_decide
 /-- 商品投資顧問業者の許可及び監督に関する省令: 37 distinct references resolve -/

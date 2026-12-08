@@ -72,8 +72,6 @@ namespace JpLaw
 
 /-- 後見登記等に関する政令: 15 distinct references resolve -/
 theorem refs_ok_412CO0000000024 : checkGroupsT [(T_411AC0000000152, "1||;15|1|;15|4|"), (T_412CO0000000024, "12|1|;5|2|6;5|2|8;6||1;6||2;7||1;7||2;9|1|;9|2|"), (T_414AC0000000151, "6|1|"), (T_415AC0000000057, "60|1|"), (T_426AC0000000068, "11|2|")] = true := by native_decide
-/-- 後見登記等に関する政令 17条1項: 「第六条第二項」 → 後見登記等に関する法律 -/
-theorem fail_412CO0000000024_865cceca : resolve T_411AC0000000152 ⟨[6], some 2, none⟩ = .missingPara := by decide +kernel
 /-- 地方分権の推進を図るための関係法律の整備等に関する法律附則第百八十四条の規定による受入金の資金への受入れ等に関する経過措置に関する政令: 1 distinct references resolve -/
 theorem refs_ok_412CO0000000033 : checkGroupsT [(T_326CO0000000205, "1||")] = true := by native_decide
 /-- 行政機関の保有する情報の公開に関する法律施行令: 88 distinct references resolve -/
@@ -164,8 +162,6 @@ theorem refs_ok_412CO0000000277 : checkGroupsT [(T_329AC0000000061, "69.11|3|;69
 theorem refs_ok_412CO0000000278 : checkGroupsT [(T_326AC1000000237, "45||;46||;48|1|;48.20|1|;7|2|;7|3|"), (T_354AC0000000049, "116|4|;120|4|;17|5|;29|5|;41|5|"), (T_403AC0000000048, "25|3|;52|3|"), (T_407AC0000000112, "7.7|3|"), (T_411AC0000000095, "21|2|"), (T_412CO0000000278, "2|4|;8|5|"), (T_417AC0000000085, "49|3|")] = true := by native_decide
 /-- 中央教育審議会令: 1 distinct references resolve -/
 theorem refs_ok_412CO0000000280 : checkGroupsT [(T_412CO0000000280, "5|1|")] = true := by native_decide
-/-- 中央教育審議会令 7条3項: 「第一号」 → 中央教育審議会令 -/
-theorem fail_412CO0000000280_f1ec5fa0 : resolve T_412CO0000000280 ⟨[7], some 3, some [1]⟩ = .missingItem := by decide +kernel
 /-- 中央教育審議会令 7条3項: 「第五号」 → 中央教育審議会令 -/
 theorem fail_412CO0000000280_3d357f60 : resolve T_412CO0000000280 ⟨[7], some 3, some [5]⟩ = .missingItem := by decide +kernel
 /-- 文化審議会令: 1 distinct references resolve -/
