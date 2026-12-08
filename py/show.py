@@ -86,7 +86,7 @@ def main():
                 found = True
     if not found:
         nums = [a.get("Num") for sc in scope for a in sc.iter("Article")]
-        if want in ("-", "0"):
+        if want == "-":
             print(f"(条を置かない項はこの版に存在しない。条: {nums[:30]})")
             return
         w = tuple(int(x) for x in want.split("_"))
