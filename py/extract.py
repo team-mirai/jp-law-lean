@@ -375,6 +375,7 @@ def paren_groups(text):
 
 class Unit:
     main_nodes = None
+    bare_to_main = False
 
     def __init__(self, scope, art_node, art_idx, art_nodes, pi, pnum, item_idx, item_num, tag, text, raw, no_article):
         self.scope, self.a, self.art_idx, self.art_nodes = scope, art_node, art_idx, art_nodes
@@ -625,13 +626,16 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
             only_rel = False
             main_flag = bool(g["art"]) and not suppl
             if art_key is None:
-                if cls != "internal" or u.no_article:
+                if cls != "internal":
                     last_by_gid[my_gid] = {"end": cm.end(), "full": None, "ctx": (cls, val), "suppl": suppl}
                     continue
                 art_key = u.a.lo
-                if para_key is None and item_key is not None:
-                    para_key = u.pnum
                 implicit = "current-article"
+                if u.bare_to_main:
+                    main_flag = True
+                    implicit = "main-provision"
+                elif para_key is None and item_key is not None:
+                    para_key = u.pnum
         full = (art_key, para_key, item_key)
         if suppl:
             main_flag = False
@@ -817,6 +821,7 @@ def process_law(args):
             if u.raw:
                 u.text = strip_quotes(u.raw)
                 u.main_nodes = art_nodes
+                u.bare_to_main = s_no_article and main_no_article
                 extract_unit(result, ctx, u, None, relative_only=True)
     return result
 
