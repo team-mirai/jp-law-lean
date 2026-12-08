@@ -728,7 +728,7 @@ def structural_checks(result, arts):
                 result["structural"].append({"kind": "article_gap", "key": key_str((a.lo, None, None)), "prev": prev, "title": a.title})
             prev = max(prev, a.hi[0])
         if a.title and ":" not in el.get("Num", ""):
-            mt = re.match(r"第(" + K + r"条(?:の" + K + r")*)", a.title)
+            mt = re.match(r"第(" + K + r"条(?:[のノ]" + K + r")*)", a.title)
             if mt and branch_num(mt.group(1).replace("条", "")) != a.lo:
                 result["structural"].append({"kind": "title_num_mismatch", "key": key_str((a.lo, None, None)), "title": a.title})
         pseen, pprev = set(), 0
@@ -754,7 +754,7 @@ def structural_checks(result, arts):
                         result["structural"].append({"kind": "item_gap", "key": key_str((a.lo, p.lo[0], it.lo)), "prev": iprev})
                     iprev = max(iprev, it.hi[0])
                 ititle = text_of(iel.find("ItemTitle"))
-                if ititle and ":" not in iel.get("Num", "") and re.fullmatch(K + r"(?:の" + K + r")*", ititle):
+                if ititle and ":" not in iel.get("Num", "") and re.fullmatch(K + r"(?:[のノ]" + K + r")*", ititle):
                     if branch_num(ititle) != it.lo:
                         result["structural"].append({"kind": "itemtitle_mismatch", "key": key_str((a.lo, p.lo[0], it.lo)), "shown": ititle})
 
