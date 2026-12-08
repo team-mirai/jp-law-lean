@@ -1,0 +1,737 @@
+[
+{
+"src_law": "327CO0000000019",
+"loc": {
+"scope": "main",
+"art": "-",
+"para": 4,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第一項",
+"ctx": "前二項に定めるものを除く外、従前第一項に規定する区域に適用されていた法令で学校教育法、旧国民学校令",
+"kind": "internal",
+"law": "327CO0000000019",
+"which": "main",
+"target": "0/1/",
+"status": "missing_paragraph",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "333M50000400119",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第四号",
+"ctx": "第二項、第三条第一号から第四号まで、第四条第一号から第五号まで、第五条第一号、第二号および第四号ならびに第六条第一号、第三号および第五号に規定する基準に適合",
+"kind": "suppl_local",
+"law": "333M50000400119",
+"which": "suppl-self",
+"target": "0/2/4",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "333M50000400119",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第五号",
+"ctx": "条第一号から第五号まで、第五条第一号、第二号および第四号ならびに第六条第一号、第三号および第五号に規定する基準に適合しないものについては、その施設の大規模の",
+"kind": "suppl_local",
+"law": "333M50000400119",
+"which": "suppl-self",
+"target": "0/2/5",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "338M50000400123",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 3,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第二号",
+"ctx": "この省令の施行の際現に規程第四条第一項第一号または第六条第三項第一号もしくは第二号の規定による指定を受けている法人は、当該指定の日において、そ",
+"kind": "suppl_local",
+"law": "338M50000400123",
+"which": "suppl-self",
+"target": "0/3/2",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "338M50000400123",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 3,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第五号",
+"ctx": "の規定による指定を受けている法人は、当該指定の日において、それぞれ第四条第一項第一号または第五号イもしくはロの規定による指定を受けたものとみなす。",
+"kind": "suppl_local",
+"law": "338M50000400123",
+"which": "suppl-self",
+"target": "0/3/5",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "339M50000010023",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 9,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十八号",
+"ctx": "旧規則附録第十八号の様式による登記用紙は、附則第三項の規定により改製されたもの",
+"kind": "suppl_local",
+"law": "339M50000010023",
+"which": "suppl-self",
+"target": "0/9/18",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "339M50000010023",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 10,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第七号",
+"ctx": "前項の登記用紙については、新規則附録第七号の様式に準じ、登記用紙の枚数欄を設けなければならない。",
+"kind": "suppl_local",
+"law": "339M50000010023",
+"which": "suppl-self",
+"target": "0/10/7",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "342CO0000000146",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十五号",
+"ctx": "提出した鉱業権の設定若しくは変更の願書又は租鉱権の設定若しくは変更の申請書は、法別表第一の第十五号（一）、（二）、（五）、（六）、（九）若しくは（十）又は第十",
+"kind": "suppl_local",
+"law": "342CO0000000146",
+"which": "suppl-self",
+"target": "0/2/15",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "342CO0000000146",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十六号",
+"ctx": "更の申請書は、法別表第一の第十五号（一）、（二）、（五）、（六）、（九）若しくは（十）又は第十六号（一）、（二）、（五）若しくは（六）に掲げる登録の申請書とみ",
+"kind": "suppl_local",
+"law": "342CO0000000146",
+"which": "suppl-self",
+"target": "0/2/16",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "342CO0000000146",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 4,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第一号",
+"ctx": "法別表第一の第一号に掲げる登記で不動産の価額を課税標準とするものについて登録免",
+"kind": "suppl_local",
+"law": "342CO0000000146",
+"which": "suppl-self",
+"target": "0/4/1",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "347M50000008013",
+"loc": {
+"scope": "main",
+"art": "1",
+"para": 5,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "同条第三号",
+"ctx": "という。）の支払を受けるべき日の属する年の一月一日」とあるのは「昭和四十七年四月一日」と、同条第三号中「支払済みの他の退職手当等」とあるのは「支払済みの他の法第",
+"kind": "external",
+"law": "329M50000002023",
+"which": "main",
+"target": "2_4//3",
+"status": "missing_item",
+"before_status": "ok_alt",
+"before_kind": "external",
+"before_law": "329M50000002023",
+"before_which": "main",
+"before_target": "2_4//3",
+"before_alt_used": [
+"329M50000002023",
+"2_3/2/3"
+],
+"cause": "A7"
+},
+{
+"src_law": "347M50000008013",
+"loc": {
+"scope": "main",
+"art": "1",
+"para": 5,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "同条第四号",
+"ctx": "の法第五十条の二及び第三百二十八条に規定する退職手当等（以下「退職手当等」という。）」と、同条第四号及び第二条の五第一項中「退職手当等の支払を受けるべき日の属す",
+"kind": "external",
+"law": "329M50000002023",
+"which": "main",
+"target": "2_4//4",
+"status": "missing_item",
+"before_status": "ok_alt",
+"before_kind": "external",
+"before_law": "329M50000002023",
+"before_which": "main",
+"before_target": "2_4//4",
+"before_alt_used": [
+"329M50000002023",
+"2_3/2/4"
+],
+"cause": "A7"
+},
+{
+"src_law": "352M50000102001",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 3,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第二項第三号",
+"ctx": "分、第二項各号列記以外の部分中第一条第二項第一号から第五号まで及び第十六号に係る部分並びに第二項第三号中第一条第二項第十三号に係る部分を除く。）の規定は、適用しな",
+"kind": "suppl_local",
+"law": "352M50000102001",
+"which": "suppl-self",
+"target": "0/2/3",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "361CO0000000056",
+"loc": {
+"scope": "main",
+"art": "7",
+"para": 1,
+"item": "9",
+"unit": "Item"
+},
+"raw": "同条第四号",
+"ctx": "令第三百五十二号）第二十三条の六第二項（同項第四号に係る部分に限る。）及び第二十五条の六（同条第四号に係る部分に限る。）",
+"kind": "external",
+"law": "337CO0000000352",
+"which": "main",
+"target": "25_6//4",
+"status": "missing_item",
+"before_status": "ok_alt",
+"before_kind": "external",
+"before_law": "337CO0000000352",
+"before_which": "main",
+"before_target": "25_6//4",
+"before_alt_used": [
+"337CO0000000352",
+"23_6/2/4"
+],
+"cause": "A7"
+},
+{
+"src_law": "361CO0000000058",
+"loc": {
+"scope": "main",
+"art": "7",
+"para": 1,
+"item": "6",
+"unit": "Item"
+},
+"raw": "同条第五号",
+"ctx": "立学校教職員共済法施行令第七条において準用する国家公務員共済組合法施行令第十一条の七の四（同条第五号に係る部分に限る。）",
+"kind": "external",
+"law": "333CO0000000207",
+"which": "main",
+"target": "11_7_4//5",
+"status": "missing_article",
+"before_status": "ok_alt",
+"before_kind": "external",
+"before_law": "333CO0000000207",
+"before_which": "main",
+"before_target": "11_7_4//5",
+"before_alt_used": [
+"333CO0000000207",
+"11_3_9/2/5"
+],
+"cause": "A7"
+},
+{
+"src_law": "361CO0000000058",
+"loc": {
+"scope": "main",
+"art": "7",
+"para": 1,
+"item": "8",
+"unit": "Item"
+},
+"raw": "同条第五号",
+"ctx": "済組合法施行令第十一条の三の九第二項（同項第五号に係る部分に限る。）及び第十一条の七の四（同条第五号に係る部分に限る。）",
+"kind": "external",
+"law": "333CO0000000207",
+"which": "main",
+"target": "11_7_4//5",
+"status": "missing_article",
+"before_status": "ok_alt",
+"before_kind": "external",
+"before_law": "333CO0000000207",
+"before_which": "main",
+"before_target": "11_7_4//5",
+"before_alt_used": [
+"333CO0000000207",
+"11_3_9/2/5"
+],
+"cause": "A7"
+},
+{
+"src_law": "361CO0000000058",
+"loc": {
+"scope": "main",
+"art": "7",
+"para": 1,
+"item": "9",
+"unit": "Item"
+},
+"raw": "同条第五号",
+"ctx": "新施行令第二十三条の六第二項（同項第五号に係る部分に限る。）及び第二十五条の六（同条第五号に係る部分に限る。）",
+"kind": "external",
+"law": "337CO0000000352",
+"which": "main",
+"target": "25_6//5",
+"status": "missing_item",
+"before_status": "ok_alt",
+"before_kind": "external",
+"before_law": "337CO0000000352",
+"before_which": "main",
+"before_target": "25_6//5",
+"before_alt_used": [
+"337CO0000000352",
+"23_6/2/5"
+],
+"cause": "A7"
+},
+{
+"src_law": "362M50000800021",
+"loc": {
+"scope": "main",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第一号",
+"ctx": "市鉄道工事の名称。経営安定基金資産につき時価を付すものとした場合（会社計算規則第５条第３項第一号及び同条第６項の場合を除く。）には、その経営安定基金資産の評",
+"kind": "internal",
+"law": "362M50000800021",
+"which": "main",
+"target": "0/2/1",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "401M50000008001",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十一号",
+"ctx": "消防法（昭和二十三年法律第百八十六号）別表第一類の項の品名欄の第十一号に掲げる物品のうち塩素酸塩類、過塩素酸塩類又は硝酸塩類のいず",
+"kind": "suppl_local",
+"law": "401M50000008001",
+"which": "suppl-self",
+"target": "0/2/11",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "401M50000008001",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第八号",
+"ctx": "うち塩素酸塩類、過塩素酸塩類又は硝酸塩類のいずれかを含有するもの、同表第二類の項の品名欄の第八号に掲げる物品のうち硫黄、鉄粉、金属粉又はマグネシウムのいずれ",
+"kind": "suppl_local",
+"law": "401M50000008001",
+"which": "suppl-self",
+"target": "0/2/8",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "401M50000008001",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十一号",
+"ctx": "うち硫黄、鉄粉、金属粉又はマグネシウムのいずれかを含有するもの及び同表第五類の項の品名欄の第十一号に掲げる物品のうち硝酸エステル類、ニトロ化合物又は金属のアジ",
+"kind": "suppl_local",
+"law": "401M50000008001",
+"which": "suppl-self",
+"target": "0/2/11",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "409M50000800025",
+"loc": {
+"scope": "main",
+"art": "6",
+"para": 1,
+"item": "1",
+"unit": "Item"
+},
+"raw": "第三号",
+"ctx": "能力についての新認定　旧認定に係る限定並びに修理又は改造の範囲を新規則第二十四条第二号及び第三号に掲げる修理又は改造以外の修理又は改造に限定する限定",
+"kind": "external",
+"law": "327M50000800056",
+"which": "main",
+"target": "24//3",
+"status": "missing_item",
+"before_status": "ok_alt",
+"before_kind": "external",
+"before_law": "327M50000800056",
+"before_which": "main",
+"before_target": "24//3",
+"before_alt_used": [
+"327AC0000000231",
+"20/1/3"
+],
+"cause": "A7"
+},
+{
+"src_law": "413M60000100001",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 5,
+"item": "1",
+"unit": "Item"
+},
+"raw": "第十二項",
+"ctx": "及び信頼性の確保のための厚生年金保険法等の一部を改正する法律（平成二十五年法律第六十三号。第十二項において「平成二十五年厚生年金等改正法」という。）附則第三条",
+"kind": "suppl_local",
+"law": "413M60000100001",
+"which": "suppl-self",
+"target": "0/12/",
+"status": "missing_paragraph",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "420M60000010049",
+"loc": {
+"scope": "main",
+"art": "13",
+"para": 3,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第三百二十五条第二項",
+"ctx": "登記官は、整備法第三百二十五条第二項若しくは第三百三十五条第二項又は一般社団法人及び一般財団法人",
+"kind": "external",
+"law": "418AC0000000050",
+"which": "main",
+"target": "325/2/",
+"status": "missing_article",
+"before_status": "law_unresolved",
+"before_kind": "unknown_external",
+"before_law": "420M60000010049",
+"before_which": "main",
+"before_target": "325/2/",
+"before_alt_used": null,
+"cause": "A5"
+},
+{
+"src_law": "420M60000010049",
+"loc": {
+"scope": "main",
+"art": "13",
+"para": 3,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第三百三十五条第二項",
+"ctx": "登記官は、整備法第三百二十五条第二項若しくは第三百三十五条第二項又は一般社団法人及び一般財団法人に関する法律等の施行に伴う関",
+"kind": "external",
+"law": "418AC0000000050",
+"which": "main",
+"target": "335/2/",
+"status": "missing_article",
+"before_status": "law_unresolved",
+"before_kind": "unknown_external",
+"before_law": "420M60000010049",
+"before_which": "main",
+"before_target": "335/2/",
+"before_alt_used": null,
+"cause": "A5"
+},
+{
+"src_law": "423M60000008112",
+"loc": {
+"scope": "main",
+"art": "3",
+"para": 1,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十六条の三第一項",
+"ctx": "令第八条第四項の規定により読み替えられる場合を含む。）の規定を準用する場合においては、同令第十六条の三第一項中「次の各号に掲げる者」とあるのは、「地方公務員等共済組合法",
+"kind": "external",
+"law": "423CO0000000244",
+"which": "main",
+"target": "16_3/1/",
+"status": "missing_article",
+"before_status": "law_unresolved",
+"before_kind": "unknown_external",
+"before_law": "423M60000008112",
+"before_which": "main",
+"before_target": "16_3/1/",
+"before_alt_used": null,
+"cause": "A5"
+},
+{
+"src_law": "423M60000040053",
+"loc": {
+"scope": "main",
+"art": "3",
+"para": 1,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十六条の三",
+"ctx": "令第八条第四項の規定により読み替えられる場合を含む。）の規定を準用する場合においては、同令第十六条の三第一中「次の各号に掲げる者」とあるのは、「国家公務員共済組合",
+"kind": "external",
+"law": "423CO0000000244",
+"which": "main",
+"target": "16_3//",
+"status": "missing_article",
+"before_status": "law_unresolved",
+"before_kind": "unknown_external",
+"before_law": "423M60000040053",
+"before_which": "main",
+"before_target": "16_3//",
+"before_alt_used": null,
+"cause": "A5"
+},
+{
+"src_law": "424M60000400046",
+"loc": {
+"scope": "main",
+"art": "5",
+"para": 1,
+"item": "8_4",
+"unit": "Subitem1"
+},
+"raw": "第二号",
+"ctx": "。以下同じ。）がその需要量を上回ることが見込まれる場合（認定申請発電設備が第三条第一号又は第二号に掲げる太陽光発電設備である場合にあっては、電気事業者が回避",
+"kind": "internal",
+"law": "424M60000400046",
+"which": "main",
+"target": "3//2",
+"status": "deleted_item",
+"before_status": "ok_alt",
+"before_kind": "internal",
+"before_law": "424M60000400046",
+"before_which": "main",
+"before_target": "3//2",
+"before_alt_used": [
+"339AC0000000170",
+"28_44/1/2"
+],
+"cause": "A7"
+},
+{
+"src_law": "427M60000110001",
+"loc": {
+"scope": "suppl:original",
+"art": "-",
+"para": 2,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第八号",
+"ctx": "当分の間、第八号の規定の適用については、同号中「規定」とあるのは、「規定、労",
+"kind": "suppl_local",
+"law": "427M60000110001",
+"which": "suppl-self",
+"target": "0/2/8",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "501AC1000000074",
+"loc": {
+"scope": "main",
+"art": "-",
+"para": 3,
+"item": "2",
+"unit": "Item"
+},
+"raw": "第十五号",
+"ctx": "令和元年台風第十五号、令和元年台風第十九号又は令和元年十月二十四日から同月二十六",
+"kind": "internal",
+"law": "501AC1000000074",
+"which": "main",
+"target": "0/3/15",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "501AC1000000074",
+"loc": {
+"scope": "main",
+"art": "-",
+"para": 3,
+"item": "2",
+"unit": "Item"
+},
+"raw": "第十九号",
+"ctx": "令和元年台風第十五号、令和元年台風第十九号又は令和元年十月二十四日から同月二十六日までの間の豪雨による",
+"kind": "internal",
+"law": "501AC1000000074",
+"which": "main",
+"target": "0/3/19",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "501CO0000000143",
+"loc": {
+"scope": "main",
+"art": "-",
+"para": 1,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十九号",
+"ctx": "大規模災害からの復興に関する法律第二条第二号の非常災害として、令和元年台風第十九号による災害を指定する。",
+"kind": "internal",
+"law": "501CO0000000143",
+"which": "main",
+"target": "0/1/19",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "501M60000100064",
+"loc": {
+"scope": "main",
+"art": "-",
+"para": 1,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十九号",
+"ctx": "令和元年台風第十九号に伴う災害に際し災害救助法（昭和二十二年法律第百十八号）が適",
+"kind": "internal",
+"law": "501M60000100064",
+"which": "main",
+"target": "0/1/19",
+"status": "missing_item",
+"before_status": "absent",
+"cause": "A1"
+},
+{
+"src_law": "502M60000800094",
+"loc": {
+"scope": "main",
+"art": "10",
+"para": 1,
+"item": null,
+"unit": "Paragraph"
+},
+"raw": "第十五条の三",
+"ctx": "可を申請しようとする地域一般乗合旅客自動車運送事業者について準用する。この場合において同令第十五条の三及び第十五条の十五中「それらの許可又は」とあるのは「これらの",
+"kind": "external",
+"law": "502AC0000000032",
+"which": "main",
+"target": "15_3//",
+"status": "missing_article",
+"before_status": "law_unresolved",
+"before_kind": "unknown_external",
+"before_law": "502M60000800094",
+"before_which": "main",
+"before_target": "15_3//",
+"before_alt_used": null,
+"cause": "A5"
+}
+]
