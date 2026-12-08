@@ -46,10 +46,22 @@ def art_key(art):
     return E.key_str((E.parse_num_range(art.get("Num", "0"))[0], None, None)).split("/")[0]
 
 
+def unit_of(art, s):
+    for p in art.findall("Paragraph"):
+        pn = E.parse_num_range(p.get("Num", "1"))[0][0]
+        for it in p.findall("Item"):
+            if any(x is s for x in it.iter("Sentence")):
+                return pn, "_".join(map(str, E.parse_num_range(it.get("Num", "1"))[0]))
+        if any(x is s for x in p.iter("Sentence")):
+            return pn, None
+    return None
+
+
 def issue_sig(i):
     r = i["ref"]
     loc = r.get("loc", {})
-    return (i["type"], str(loc.get("art", r.get("art", ""))), r.get("raw", r.get("hit", "")))
+    where = (r["para"], r["item"]) if i["type"] == "bracket" else r.get("raw", r.get("hit", ""))
+    return (i["type"], str(loc.get("art", r.get("art", ""))), where)
 
 
 def mutate(kind, path, res):
@@ -128,7 +140,7 @@ def mutate(kind, path, res):
                 if "）" in s.text and "「" not in s.text:
                     i = s.text.index("）")
                     s.text = s.text[:i] + s.text[i + 1:]
-                    return tree, {"art": art_key(a), "expect": {"bracket"}, "raw": ""}
+                    return tree, {"art": art_key(a), "expect": {"bracket"}, "raw": unit_of(a, s)}
         return None
 
 
@@ -162,7 +174,8 @@ def main():
             before = collections.Counter(issue_sig(i) for i in iss0)
             after = collections.Counter(issue_sig(i) for i in iss1)
             new = after - before
-            targeted = lambda sig: sig[0] in info["expect"] and sig[1] == info["art"] and info["raw"] in sig[2]
+            at_raw = (lambda w: w == info["raw"]) if kind == "bracket" else (lambda w: info["raw"] in w)
+            targeted = lambda sig: sig[0] in info["expect"] and sig[1] == info["art"] and at_raw(sig[2])
             hit = any(targeted(sig) for sig in new.elements())
             st = stats[kind]
             st["trials"] += 1

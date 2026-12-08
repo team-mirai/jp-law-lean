@@ -3,13 +3,13 @@
   "dangling_internal": {
    "trials": 40,
    "detected": 37,
-   "extra_new_issues": 0,
+   "extra_new_issues": 1,
    "recall": 0.925
   },
   "deleted_target": {
    "trials": 40,
    "detected": 38,
-   "extra_new_issues": 62,
+   "extra_new_issues": 64,
    "recall": 0.95
   },
   "no_antecedent": {
@@ -261,39 +261,57 @@
    {
     "law": "核燃料物質又は核燃料物質によつて汚染された物の廃棄物管理の事業に関する規則",
     "art": "7",
-    "raw": "",
+    "raw": [
+     2,
+     "2"
+    ],
     "detected": true,
     "new": [
      [
       "bracket",
       "7",
-      ""
+      [
+       2,
+       "2"
+      ]
      ]
     ]
    },
    {
     "law": "地方公務員災害補償法施行規則",
     "art": "48",
-    "raw": "",
+    "raw": [
+     1,
+     null
+    ],
     "detected": true,
     "new": [
      [
       "bracket",
       "48",
-      ""
+      [
+       1,
+       null
+      ]
      ]
     ]
    },
    {
     "law": "平成二十三年度における子ども手当の支給等に関する特別措置法施行規則",
     "art": "4",
-    "raw": "",
+    "raw": [
+     2,
+     "1"
+    ],
     "detected": true,
     "new": [
      [
       "bracket",
       "4",
-      ""
+      [
+       2,
+       "1"
+      ]
      ]
     ]
    }
