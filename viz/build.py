@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "py"))
-from finalize import CENSUS, GONE
+from finalize import CENSUS, GONE, OVERRIDE
 
 CLASS_LABEL = {
     "R-INT": "自法令内の参照先が無い",
@@ -211,7 +211,7 @@ def main():
     prec_rows = []
     for cls in PREC_ORDER:
         e = est[cls]
-        n = sum(1 for r in final if r["cls"] == cls)
+        n = sum(1 for r in final if r["cls"] == cls and r["in_pool"])
         k = e["final"]["k"]
         if cls not in CENSUS:
             span = f"推定 {e['final']['est']:,} 件（95% 区間 {e['final']['lo']:,}〜{e['final']['hi']:,}）"
@@ -228,8 +228,12 @@ def main():
               "src": o["src_title"], "tgt": o["tgt_title"], "raw": o["raw"]} for o in origins if o["origin"] == "broke_later"]
     n_before = sum(o["origin"] == "before_history" for o in origins)
     n_written = sum(o["origin"] == "wrong_when_written" for o in origins)
+    n_err = sum(o["origin"] == "error" for o in origins)
+    years = [o["history_from"][:4] for o in origins if o.get("history_from")]
+    n_left = sum(not r["in_pool"] for r in final)
+    n_manual = sum(r["basis"] == "manual" for r in final)
 
-    r_ext_n = sum(1 for r in final if r["cls"] == "R-EXT")
+    r_ext_n = sum(1 for r in final if r["cls"] == "R-EXT" and r["in_pool"])
     r_ext_k = sum(r["final"] for r in final if r["cls"] == "R-EXT")
     r_ext_s = sum(r["stale"] for r in final if r["cls"] == "R-EXT")
     hot_rows = [(h["law"], h["n"], f"{h['law']}：解決できなかった参照 {h['n']} 件（機械検出の候補。誤りとは限らない）") for h in cache["hotspots"]]
@@ -279,12 +283,12 @@ def main():
 <div class="tiles">
 <div class="tile"><div class="tl">先の確定のうち過半数が誤りと認めた</div><div class="tv">{c['majority_real']} / {c['n']}</div></div>
 <div class="tile"><div class="tl">棄却標本のうち過半数が誤りとした</div><div class="tv">{n['majority_real']} / {n['n']}</div></div>
-<div class="tile"><div class="tl">新しい候補で Claude とパネルがともに誤り</div><div class="tv">{nb['both']}</div><div class="ts">Claude {nb['claude']} 件 ／ パネル過半数 {nb['panel']} 件。読み直し後の内訳は誤り {nb_split['real_error']}、古い規定 {nb_split['stale_in_spent_provision']}、解析の誤り {nb_split['false_positive_parser']}</div></div>
+<div class="tile"><div class="tl">新しい候補で Claude とパネルがともに誤り</div><div class="tv">{nb['both']}</div><div class="ts">Claude {nb['claude']} 件（2 回目の修正で出た候補は古い規定とした分を含む） ／ パネル過半数 {nb['panel']} 件。最終の内訳は誤り {nb_split['real_error']}、古い規定 {nb_split['stale_in_spent_provision']}、解析の誤り {nb_split['false_positive_parser']}</div></div>
 </div>
 <h3>先の確定例のうち、各モデルが誤りと判定した割合</h3>
 {bar_rows(model_rows, 100, fmt=lambda v: f"{v}%")}
 <h3>判断が分かれた {sum(adj.values())} 件の裁定（Claude Opus と Claude Fable が同じ物差しで独立に判定）</h3>
-<p class="lede">分かれた理由の大半は、効力を終えた経過規定が古い条番号を引く場合に誤りと数えるかどうかだった。これを「古い規定に残った参照」として誤りと分けた。</p>
+<p class="lede">分かれた理由の大半は、効力を終えた経過規定が古い条番号を引く場合に誤りと数えるかどうかだった。これを「古い規定に残った参照」として誤りと分けた。2 者の裁定が割れた {len(OVERRIDE)} 件は、同じ形の前例に揃えて決めた。</p>
 {bar_rows(adj_rows, max(adj.values()))}
 <details><summary>表で見る</summary><table><tr><th>裁定</th><th>件数</th></tr>{"".join(f'<tr><td>{esc(l)}</td><td>{v}</td></tr>' for l, v, _ in adj_rows)}</table></details>
 </section>"""
@@ -393,7 +397,7 @@ td,th{{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}}
 </section>
 {cj_html}
 <section><h2>いつ壊れたか</h2>
-<p class="lede">自法令内・他法令の参照切れ（R-INT・R-EXT）で確定した誤りと古い規定に残った参照のうち {len(origins)} 件の改正履歴を、e-Gov API で二分探索した（1 件は参照先のキーが取れず追えなかった）。{len(broke)} 件は、参照側の文言が先にあり、参照先の改正で後から壊れた。{n_written} 件は書かれた時点ですでに誤っていた。{n_before} 件は履歴の始まり（法令により 1972〜2021 年。2016〜2017 年が最も多い）より前から壊れていた。残りは、条を置かない本則で参照元の文言を履歴から見つけられないか、API の取得に失敗した。</p>
+<p class="lede">自法令内・他法令の参照切れ（R-INT・R-EXT）で確定した誤りと古い規定に残った参照、計 {len(origins)} 件の改正履歴を、e-Gov API で二分探索した。{len(broke)} 件は、参照側の文言が先にあり、参照先の改正で後から壊れた。{n_written} 件は書かれた時点ですでに誤っていた。{n_before} 件は履歴の始まり（法令により {min(years)}〜{max(years)} 年）より前から壊れていた。{n_err} 件は API の取得に失敗し、追えなかった。</p>
 <div class="card">{timeline(broke)}</div>
 </section>
 
@@ -414,7 +418,7 @@ td,th{{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}}
 <div class="ex">{"".join(f'<div class="card"><span class="badge">古い規定</span><h4>{esc(t)}</h4><p>{esc(d)}</p></div>' for t, d in stale_examples)}</div>
 </section>
 
-<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定はすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を 25 件だけ標本判定した。前条・次項の母集団は修正後に数え直した値で、判定した候補の一部は修正後の母集団に含まれない。手法と限界の詳細は REPORT.md。</p>
+<p class="foot">判定はすべて e-Gov の本文に基づき、官報とは照合していない。字句の誤りは e-Gov の転記ミスである可能性を排除できない。判定は、略称の修正で出た {n_manual} 件を人が読んだほかはすべて LLM によるもので、裁定も Claude の 2 モデルが行った。改正法の附則と別表は検査していない。参照先の法令がデータに無い参照は条項の実在を照合しておらず、法令番号の妥当性を {est["LNIF"]["sampled"]} 件だけ標本判定した。判定した候補のうち {n_left} 件は、2 回目の修正で母集団から外れたので、件数と推定から除いた。手法と限界の詳細は REPORT.md。</p>
 </main>
 <div id="tip" role="tooltip"></div>
 <script>
