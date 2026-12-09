@@ -1,0 +1,46 @@
+{
+"law": "138AC0000000053",
+"units": 246,
+"chars": 11820,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 173,
+"law": "138AC0000000053",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "方法ニ依リテ競落期日ノ期日ニ於ケル手続ヲ為スコトヲ得",
+"fix": "方法ニ依リテ競落期日ニ於ケル手続ヲ為スコトヲ得",
+"explanation": "「競落期日ノ期日」は「期日」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9679fed123",
+"check": "reading",
+"unit": 173,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(電話会議方式の改正文言)",
+"reason": "「競落期日ノ期日ニ於ケル手続」は、競落期日という期日における手続を指す表現である。同種の規定(民事訴訟法の電話会議方式など)にも「口頭弁論ノ期日」「弁論準備手続の期日」といった言い方があり、「期日」の重複は意図的な表現である。直後の第3項も「前項ノ期日」と受けており、整合している。意味も明確で、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004112,
+"confirmed": false,
+"unit_id": "138AC0000000053|main|59|2||",
+"unit_label": "第59条第2項",
+"scope": "main"
+}
+],
+"cost": 0.06387475000000001,
+"errors": 0,
+"error_messages": []
+}

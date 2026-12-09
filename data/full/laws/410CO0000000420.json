@@ -1,0 +1,46 @@
+{
+"law": "410CO0000000420",
+"units": 227,
+"chars": 14321,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 215,
+"law": "410CO0000000420",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "法第五十九条の費用に係る規定による法第六十一条第三項の規定による",
+"fix": "法第五十九条の費用に係る法第六十一条第三項の規定による",
+"explanation": "「費用に係る規定による」と「法第六十一条第三項の規定による」が重複している。",
+"related": "U214",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe4f855bdf8",
+"check": "reading",
+"unit": 215,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「法第五十九条の費用に係る規定による」と「法第六十一条第三項の規定による」は別々の語句ではなく、「〔五十九条の費用に係る〕〔六十一条第三項の規定による〕国の負担」と読める。やや冗長で、第1項の「費用に係る法第六十一条第三項の規定による国の負担」とは形が違うが、意味は明確で参照先とも整合しており、直すべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.009486,
+"confirmed": false,
+"unit_id": "410CO0000000420|main|27|2||",
+"unit_label": "第27条第2項",
+"scope": "main"
+}
+],
+"cost": 0.093718,
+"errors": 0,
+"error_messages": []
+}

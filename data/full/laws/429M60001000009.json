@@ -1,0 +1,50 @@
+{
+"law": "429M60001000009",
+"units": 12,
+"chars": 866,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 8,
+"law": "429M60001000009",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "外へ搬出された場合場合にあっては",
+"fix": "外へ搬出された場合にあっては",
+"explanation": "「場合」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F80582b267b",
+"check": "reading",
+"unit": 8,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「搬出された場合場合にあっては」は「場合」が二重になっており、明らかな重複誤記。「場合にあっては」の一つで足り、意味は通じるが条文表記としては誤り。他の「場合」の用法にも該当せず、書き誤りと判断できる。",
+"v_fix": "「外へ搬出された場合にあっては当該搬出された廃棄物を含む。」に改める。",
+"v_cost": 0.00656,
+"r_verdict": "upheld",
+"r_reason": "提供された第3条第1項の条文において、「外へ搬出された場合場合にあっては」と「場合」が重複して記載されています。法令の条件節におけるこのような同一単語の反復は明らかな誤記であり、「外へ搬出された場合にあっては」とするのが正しい表現です。文脈や制度の趣旨から正当化されるものではなく、指摘のとおり条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.015388,
+"confirmed": true,
+"unit_id": "429M60001000009|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03155225,
+"errors": 0,
+"error_messages": []
+}

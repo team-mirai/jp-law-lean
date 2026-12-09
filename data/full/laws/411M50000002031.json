@@ -1,0 +1,46 @@
+{
+"law": "411M50000002031",
+"units": 155,
+"chars": 8850,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "411M50000002031",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "その要旨及び内容をインターネットの利用、印刷物の配布その他の適切な方法により行うものとする。",
+"fix": "その要旨及び内容をインターネットの利用、印刷物の配布その他の適切な方法により公表するものとする。",
+"explanation": "「その要旨及び内容を」を受ける動詞として「行う」は合わず、「公表する」とする必要がある。",
+"related": "法第21条第16項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb1ec17a738",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "公表の方法を「行う」で受ける通常の表現",
+"reason": "「公表するに当たっては、その要旨及び内容をインターネットの利用…その他の適切な方法により行う」の「行う」は、前段の「公表する」ことを受ける代動詞で、「公表を…方法により行う」の意味。法令では「公表は…方法により行うものとする」といった形が普通に使われる。やや冗長だが意味は明確で、誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.003826,
+"confirmed": false,
+"unit_id": "411M50000002031|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.048357500000000005,
+"errors": 0,
+"error_messages": []
+}

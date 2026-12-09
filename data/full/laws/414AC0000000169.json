@@ -1,0 +1,50 @@
+{
+"law": "414AC0000000169",
+"units": 67,
+"chars": 5858,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "414AC0000000169",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "役職員が同項に規定する申出をその期限内に",
+"fix": "役職員が前項に規定する申出をその期限内に",
+"explanation": "「同項」に対応する先行の項の指定がありません。申出は直前の第一項に規定されています。",
+"related": "U43",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F24f1d85e7d",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "「同項」の参照先の誤記",
+"reason": "第2項は「同項に規定する申出」とするが、「同項」が指すべき先行の項が示されていない。第2項の直前にある第1項は「同項」を受ける形になっておらず、第1項を指す「前項」が正しい。第3項は「第一項又は前項」と書き、申出を第1項と第2項で規定するとして整理しており、これと整合する。意味は文脈から推測できるため、適用を誤らせる程度ではない。",
+"v_fix": "「同項に規定する申出」を「前項に規定する申出」に改める。",
+"v_cost": 0.004944,
+"r_verdict": "upheld",
+"r_reason": "附則第5条第2項の「同項」について、同項内や直前に特定の項を指し示す記述がないため、形式上どの項を指すのか不明確です。文脈から第1項を指すことは明らかであり、「前項に規定する申出」とするのが法制執務上正しい記述です。現行条文の明らかな誤記であるという指摘は妥当であり、反証できません。",
+"r_decisive": "",
+"r_cost": 0.020228,
+"confirmed": true,
+"unit_id": "414AC0000000169|suppl|5|2||",
+"unit_label": "附則第5条第2項",
+"scope": "suppl"
+}
+],
+"cost": 0.04320175,
+"errors": 0,
+"error_messages": []
+}

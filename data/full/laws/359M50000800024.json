@@ -1,0 +1,46 @@
+{
+"law": "359M50000800024",
+"units": 4,
+"chars": 1084,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "359M50000800024",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "帽｜第一種に同じ□｜円形とし",
+"fix": "帽｜第一種に同じ。｜円形とし",
+"explanation": "地質の記述の末尾が「□」となっているが、文脈上は句点を置く箇所である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa9e34ebffb",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extraction_artifact",
+"reason": "「□」は句点の誤りではなく、別表の表形式をテキスト化した際の抽出上の記号・セル区切りの崩れによるものと考えられる。「帽」の行は「地質」欄が「第一種に同じ」で、次の「円形とし、前ひさしは黒色とする。」は製式欄。他の行では「第一種に同じ。」と句点があるが、ここでは区切り記号が「□」に置換されている。条文自体の誤りではなく、抽出の問題である。",
+"v_fix": "",
+"v_cost": 0.005548,
+"confirmed": false,
+"unit_id": "359M50000800024|appdx:0||||",
+"unit_label": "（別表）",
+"scope": "appdx:0"
+}
+],
+"cost": 0.011091,
+"errors": 0,
+"error_messages": []
+}

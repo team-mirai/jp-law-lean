@@ -1,0 +1,46 @@
+{
+"law": "345CO0000000202",
+"units": 59,
+"chars": 4510,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 55,
+"law": "345CO0000000202",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該登記又は登録の申請書に組織変更があつたことを証する書面を添附して、その登記の申請をしなければならない",
+"fix": "当該登記又は登録の申請書に組織変更があつたことを証する書面を添附して、その登記又は登録の申請をしなければならない",
+"explanation": "申請書の対象に「登記又は登録」とある一方、申請すべきものには「登記」しか挙げられておらず、登録に対応していません。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2c8915d0ab",
+"check": "reading",
+"unit": 55,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "登記又は登録の申請書の表現",
+"reason": "「当該登記又は登録」は法附則第2条第7項が定める登録免許税の非課税等の対象となる登記・登録を指す表現で、申請書にはその両方があり得る。末尾の「その登記の申請」は、登録を含む趣旨の簡略表現として読め、意味は通じる。登録の申請の規定がないとして条文の誤りとまでは言えない。第4項は「登記」のみで、対象の違いに応じた書き分けとも解される。",
+"v_fix": "",
+"v_cost": 0.004306,
+"confirmed": false,
+"unit_id": "345CO0000000202|suppl|4|1||",
+"unit_label": "附則第4条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.028474,
+"errors": 0,
+"error_messages": []
+}

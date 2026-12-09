@@ -1,0 +1,46 @@
+{
+"law": "409AC0000000081",
+"units": 322,
+"chars": 49326,
+"requests": 11,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 220,
+"law": "409AC0000000081",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "当該配慮書及び第三条の六の書面又は当該方法書の送付を受けたときから適用する",
+"fix": "当該配慮書及び第三条の六の書面（同条の意見が述べられた場合に限る。）又は当該方法書の送付を受けたときから適用する",
+"explanation": "第三条の六の意見は必要に応じて述べるものであり、書面がない場合がある。その場合、方法書未作成時の適用開始条件を満たせない。前段の送付対象も同様に限定する必要がある。",
+"related": "第3条の6",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F19b1bf5f40",
+"check": "reading",
+"unit": 220,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(意見書面がない場合の想定は条文の趣旨に反しない)",
+"reason": "第3条の6は主務大臣が必要に応じて意見を述べる規定だが、同条の書面が存在しない場合を第44条第1項が排除しているとは読めない。「第三条の六の書面」は、あれば送付する書面と自然に解される。書面がなければ配慮書のみを送付し、適用開始は配慮書の送付時と解釈できる。法令では実務上この程度の簡略な書き方が通常で、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.009092,
+"confirmed": false,
+"unit_id": "409AC0000000081|main|44|1||",
+"unit_label": "第44条第1項",
+"scope": "main"
+}
+],
+"cost": 0.2474125,
+"errors": 0,
+"error_messages": []
+}

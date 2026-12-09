@@ -1,0 +1,50 @@
+{
+"law": "415AC0000000110",
+"units": 368,
+"chars": 34916,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 363,
+"law": "415AC0000000110",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "同条第二項の規定による刑を減軽をする旨の裁判が確定した者",
+"fix": "同条第二項の規定による刑を減軽する旨の裁判が確定した者",
+"explanation": "「刑を減軽をする」は助詞「を」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa3790e2cfc",
+"check": "reading",
+"unit": 363,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「刑を減軽をする旨の裁判」は、「刑を」に続けて「減軽を」とあり、助詞「を」が重複していて不自然である。本法第2条第3項など他の条文の用例は「刑を減軽する旨の裁判」で、これが通常の形である。意味は通じるので適用を誤らせるほどではないが、表記の誤りである。",
+"v_fix": "「同条第二項の規定による刑を減軽する旨の裁判が確定した者」に改める。",
+"v_cost": 0.008204,
+"r_verdict": "upheld",
+"r_reason": "提供された附則第2条第1項の原文には確かに「刑を減軽をする」とあり、助詞「を」が重複しています。本法第2条第2項第2号では「刑を減軽する旨の裁判」と規定されており、同一法令内で表記の不整合が生じています。法制執務上、両者を意図的に使い分ける理由はなく、起草時のミス（「刑の減軽をする」と「刑を減軽する」の混同など）と考えられます。したがって、条文の不整合・表記の誤りとする指摘は妥当であり、反証できません。",
+"r_decisive": "",
+"r_cost": 0.020578,
+"confirmed": true,
+"unit_id": "415AC0000000110|suppl|2|1||",
+"unit_label": "附則第2条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.19428974999999998,
+"errors": 0,
+"error_messages": []
+}

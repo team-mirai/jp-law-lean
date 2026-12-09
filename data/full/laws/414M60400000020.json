@@ -1,0 +1,46 @@
+{
+"law": "414M60400000020",
+"units": 111,
+"chars": 11180,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 73,
+"law": "414M60400000020",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該少年が少年法第六条の六第一項各号のいずれかに該当するとき",
+"fix": "当該少年に係る事件について少年法第六条の六第一項各号のいずれかに該当するとき",
+"explanation": "参照先の各号は、少年に係る事件についての判断を定めており、少年自身が各号に該当するという規定ではない。",
+"related": "少年法第6条の6第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4d5fad2108",
+"check": "reading",
+"unit": 73,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおりの簡略表現",
+"reason": "少年法6条の6第1項各号は、触法少年(3条1項2号の少年)に係る事件の送致要件を定める。規則22条1項1号の「当該少年が…各号のいずれかに該当するとき」は、各号に当たる事件に係る少年であることを簡略に表したもの。意味は明確で、適用を誤らせる事情もない。この簡略表現は規則の他の箇所にも見られ、誤記ではない。",
+"v_fix": "",
+"v_cost": 0.004662,
+"confirmed": false,
+"unit_id": "414M60400000020|main|22|1|1|",
+"unit_label": "第22条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.04888724999999999,
+"errors": 0,
+"error_messages": []
+}

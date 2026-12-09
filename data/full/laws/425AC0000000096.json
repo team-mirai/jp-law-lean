@@ -1,0 +1,46 @@
+{
+"law": "425AC0000000096",
+"units": 583,
+"chars": 49605,
+"requests": 11,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 539,
+"law": "425AC0000000096",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第一項の罪は、日本国外においてこれらの罪を犯した者にも適用する。",
+"fix": "第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "適用されるのは罪ではなく規定である。また、単独の第一項を指して「これらの罪」としている。",
+"related": "U533",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdd549b879f",
+"check": "reading",
+"unit": 539,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "国外犯規定の定型表現",
+"reason": "「第一項の罪は、日本国外においてこれらの罪を犯した者にも適用する」は、国外犯を定める際の通例の書き方である。「罪を…者にも適用する」という言い回しは慣行として定着しており、誤りではない。第一項には第1号から第3号まで複数の行為類型があるので、「これらの罪」と複数形にしても不自然とは言い切れない。意味も明確で、適用を誤らせるおそれはない。",
+"v_fix": "",
+"v_cost": 0.014036,
+"confirmed": false,
+"unit_id": "425AC0000000096|main|116|4||",
+"unit_label": "第116条第4項",
+"scope": "main"
+}
+],
+"cost": 0.262584,
+"errors": 0,
+"error_messages": []
+}

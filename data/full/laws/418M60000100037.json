@@ -1,0 +1,46 @@
+{
+"law": "418M60000100037",
+"units": 185,
+"chars": 18403,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 15,
+"law": "418M60000100037",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該指定介護予防支援事業者である地域包括支援センターの職務",
+"fix": "当該指定介護予防支援事業者が設置する地域包括支援センターの職務",
+"explanation": "本文では指定介護予防支援事業者を地域包括支援センターの設置者としているが、後段ではセンター自体を事業者としている。",
+"related": "U9",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F94efe96e98",
+"check": "reading",
+"unit": 15,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(法令上の慣行的表現)",
+"reason": "第2項は、地域包括支援センターの設置者である指定介護予防支援事業者が置く管理者について定める。「当該指定介護予防支援事業者である地域包括支援センター」は、事業者が運営するセンターを指す簡略的な表現で、設置者とセンターを混同した誤りではない。設置者が事業者であることは前段で明示されており、意味も明確で適用を誤らせない。",
+"v_fix": "",
+"v_cost": 0.004734,
+"confirmed": false,
+"unit_id": "418M60000100037|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.08905400000000001,
+"errors": 0,
+"error_messages": []
+}

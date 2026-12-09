@@ -1,0 +1,50 @@
+{
+"law": "404M50000040069",
+"units": 50,
+"chars": 5695,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 47,
+"law": "404M50000040069",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "同法第百八十七条第四号の規定による検査",
+"fix": "同法第百八十七条第一項第四号の規定による検査",
+"explanation": "検査を定める号は、金融商品取引法第百八十七条第一項の第四号である。",
+"related": "U0",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F14f0c11e7a",
+"check": "reading",
+"unit": 47,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "項の記載漏れ",
+"reason": "金融商品取引法第187条は第1項に各号(第4号が検査)、第2項に照会の規定を置く。第2項があるので、検査の号を指すには「第一項第四号」と項を明示すべきである。同じ府令の第1項ただし書は「第百八十七条第一項第四号」と書いており、第3項だけ項が抜けて不整合。指す先は第1項第4号と分かるため意味は通じる。",
+"v_fix": "「同法第百八十七条第四号の規定による検査」を「同法第百八十七条第一項第四号の規定による検査」に改める。",
+"v_cost": 0.024426,
+"r_verdict": "upheld",
+"r_reason": "金融商品取引法187条には第2項が存在するため、号を引用する際は項を明示する必要がある。実際に、同法190条1項や本府令1項ただし書では「第百八十七条第一項第四号」と正確に引用されている。しかし、本府令3項では「第一項」が脱漏しており「第百八十七条第四号」となっている。これは法制執務のルールに反するだけでなく、同一府令内での不整合でもあり、明らかな記載漏れ（誤り）と言い切れる。",
+"r_decisive": "1",
+"r_cost": 0.034128,
+"confirmed": true,
+"unit_id": "404M50000040069|main|-|3||",
+"unit_label": "第3項",
+"scope": "main"
+}
+],
+"cost": 0.08271875000000001,
+"errors": 0,
+"error_messages": []
+}

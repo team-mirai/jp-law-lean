@@ -1,0 +1,50 @@
+{
+"law": "406M50000800050",
+"units": 18,
+"chars": 2098,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "406M50000800050",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "「当該合格に係る資格と同じ資格」とあるのは",
+"fix": "現行の規則第四十八条に即して読替えを見直す。",
+"explanation": "準用先の現行の規則第四十八条には、読替え対象とされている「当該合格に係る資格と同じ資格」という文言が存在しない。",
+"related": "航空法施行規則第48条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc214822b5e",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "準用先条文の内容変更による読替え対象文言の不存在",
+"reason": "本省令第5条第1項は、旧資格から新資格への移行時に学科試験の免除を定めた規則第48条を準用し、「当該合格に係る資格と同じ資格」を読み替える。しかし現行の規則第48条は学科試験合格後の実地試験の受験期間を定める規定に変わっており、この文言は見当たらない。制定当時は正しかったが、準用先の改正で読替えが空振りになったと考えられる。経過措置の対象者も限られるため、現行条文として直すべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.009974,
+"r_verdict": "upheld",
+"r_reason": "現行の航空法施行規則第48条には、本項で読替え対象とする「当該合格に係る資格と同じ資格」という文言が存在しない。規則の改正により読替え対象が消滅したにもかかわらず、本省令が改正されず放置されたことによる不整合であり、現行条文上の誤りとする指摘は崩せない。",
+"r_decisive": "1",
+"r_cost": 0.01733,
+"confirmed": true,
+"unit_id": "406M50000800050|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04494075,
+"errors": 0,
+"error_messages": []
+}

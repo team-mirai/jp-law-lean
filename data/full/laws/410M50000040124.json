@@ -1,0 +1,50 @@
+{
+"law": "410M50000040124",
+"units": 522,
+"chars": 39604,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 503,
+"law": "410M50000040124",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第五十条の三第二項に規定する保険契約のうち",
+"fix": "第五十条の三第一項に規定する保険契約のうち",
+"explanation": "第五十条の三第二項は小規模法人を定義する規定であり、対象となる保険契約は同条第一項に規定されている。",
+"related": "第五十条の三第一項・第二項、U499",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F853db6f956",
+"check": "reading",
+"unit": 503,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第五十条の三第二項は「小規模法人」の定義規定で、保険契約の範囲は規定していない。保険契約を定めるのは同条第一項である。同項には第三号の自賠責保険契約や第四号の地震保険契約も含まれ、本項第一号・第二号の区分と対応する。旧条文では損害保険を第二項が定めていたが、改正で第二項の内容が変わり、参照先が合わなくなったとみられる。現行の文言のままでは対象契約を特定できない。",
+"v_fix": "「第五十条の三第二項に規定する保険契約」を「第五十条の三第一項に規定する保険契約」に改める。",
+"v_cost": 0.020568,
+"r_verdict": "upheld",
+"r_reason": "附則第6の4条第2項で参照される「第五十条の三第二項」は、現行条文では小規模法人の定義規定であり、保険契約の範囲を定めていません。自賠責保険や地震保険などの対象となる保険契約は、同条「第一項」に規定されています。過去の改正に伴う参照条項の更新漏れによる明白な誤りであり、いずれの観点からも正当化できません。",
+"r_decisive": "1",
+"r_cost": 0.021024,
+"confirmed": true,
+"unit_id": "410M50000040124|suppl|6_4|2||",
+"unit_label": "附則第6の4条第2項",
+"scope": "suppl"
+}
+],
+"cost": 0.26196025,
+"errors": 0,
+"error_messages": []
+}

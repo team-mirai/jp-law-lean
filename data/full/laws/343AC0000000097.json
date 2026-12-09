@@ -1,0 +1,46 @@
+{
+"law": "343AC0000000097",
+"units": 314,
+"chars": 31494,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 305,
+"law": "343AC0000000097",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "旧ばい煙の排出の規制等に関する法律第十条第一項の規定による届出をした日",
+"fix": "旧ばい煙の排出の規制等に関する法律第九条第一項の規定による届出をした日",
+"explanation": "この項の前段では、対象となる届出を旧法第九条第一項の規定によるものとしているが、読み替え後の文言では旧法第十条第一項の届出となっている。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F108af9b214",
+"check": "reading",
+"unit": 305,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "旧法の条番号の整合性は本文のみでは確認できない",
+"reason": "附則第5項は、前段で旧法第九条第一項の届出をした者を対象にし、読み替え後は「旧法第十条第一項の規定による届出をした日」としている。両者の条番号は異なるが、旧法の第九条と第十条の内容が本文に出ていないため、食い違いか旧法の構造に沿った書き方かを判断できない。附則第3項は旧法第八条第一項・第十条第一項を並べており、旧法第十条を届出の根拠とする書き方が他にもある。制定時の原文どおりで、改正で生じた不整合ではない。確実な誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.022256,
+"confirmed": false,
+"unit_id": "343AC0000000097|suppl|-|5||",
+"unit_label": "附則第5項",
+"scope": "suppl"
+}
+],
+"cost": 0.16630450000000002,
+"errors": 0,
+"error_messages": []
+}

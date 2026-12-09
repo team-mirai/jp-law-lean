@@ -1,0 +1,46 @@
+{
+"law": "425AC0100000111",
+"units": 204,
+"chars": 23398,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 155,
+"law": "425AC0100000111",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第十一条第一項及び第二項の規定により市町村長が行う事務",
+"fix": "第十一条第一項の規定により市町村長が行う事務及び同条第二項の規定により市町村の設置する保健所の長が行う事務",
+"explanation": "第十一条第二項で事務を行うのは保健所の長であり、市町村長ではない。市町村の設置する保健所の長が行う事務についての支弁が定められていない。",
+"related": "第11条第1項・第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb80c467fcc",
+"check": "reading",
+"unit": 155,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(支弁規定の趣旨の誤解)",
+"reason": "第39条第2項の「市町村長が行う事務」は、第11条第1項の死亡者情報票の作成・提出という市町村長の事務を指す。第2項の審査は保健所の長の事務で、都道府県の設置する保健所の長の分は都道府県の負担になる。市の設置する保健所の長の事務も、その市の事務としてその市の費用で賄うので、別に支弁規定を置く必要はない。条文に欠落や誤記はない。",
+"v_fix": "",
+"v_cost": 0.005836,
+"confirmed": false,
+"unit_id": "425AC0100000111|main|39|2||",
+"unit_label": "第39条第2項",
+"scope": "main"
+}
+],
+"cost": 0.10751399999999998,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "406AC0000000005",
+"units": 227,
+"chars": 34629,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 105,
+"law": "406AC0000000005",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "その旨及び年月日並びに基因となった事実を届け出なければならない。",
+"fix": "その旨及び年月日並びに基因となった事実を総務大臣に届け出なければならない。",
+"explanation": "届出先が記載されていない。次項ではこの届出を受けて総務大臣が告示することとされている。",
+"related": "U106",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa3d813180a",
+"check": "reading",
+"unit": 105,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "届出先の省略(誤検出)",
+"reason": "第21条第1項は届出先を明記していないが、第2項で「前項の規定による届出があったとき」に総務大臣が告示するとされており、届出先が総務大臣であることは文脈から明らかである。届出先を省く書き方は法令でも珍しくなく、解釈上の疑義も生じない。第5条・第6条は「総務大臣に届け出」と明記しているが、それと表記が違うだけで条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.008202,
+"confirmed": false,
+"unit_id": "406AC0000000005|main|21|1||",
+"unit_label": "第21条第1項",
+"scope": "main"
+}
+],
+"cost": 0.17976774999999998,
+"errors": 0,
+"error_messages": []
+}

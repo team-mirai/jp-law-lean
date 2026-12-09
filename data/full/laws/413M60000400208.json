@@ -1,0 +1,46 @@
+{
+"law": "413M60000400208",
+"units": 14,
+"chars": 1201,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "413M60000400208",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "証明書の交付を受けた登録外国適合性評価機関",
+"fix": "証明書を交付した登録外国適合性評価機関",
+"explanation": "登録外国適合性評価機関は証明書の交付を受ける側ではなく、交付する側である。",
+"related": "法第35条第1号、U10",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7d2fa612bd",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「証明書の交付を受けた」は「登録外国適合性評価機関」ではなく、後ろの「検査機関」と対応する表現である。電気用品安全法施行規則第17条第1項第1号の「証明書の交付を受けた検査機関の氏名又は名称」と同じ言い回しで、これは届出事業者が証明書を受けるという意味になる。第4条第1項の「証明書の交付を受けた」は、法第35条第1号から第3号の証明書が、登録外国適合性評価機関から交付されることを前提にしている。ただし、文理上は「証明書の交付をした」と読む方が自然であり、読みにくさはある。もっとも施行規則の表示事項は、証明書を交付した機関の名称を表示させる趣旨であり、条文は意味が通じるため修正は不要である。",
+"v_fix": "",
+"v_cost": 0.007462,
+"confirmed": false,
+"unit_id": "413M60000400208|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0172775,
+"errors": 0,
+"error_messages": []
+}

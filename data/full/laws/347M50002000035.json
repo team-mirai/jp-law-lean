@@ -1,0 +1,46 @@
+{
+"law": "347M50002000035",
+"units": 126,
+"chars": 8562,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "347M50002000035",
+"category": "logic",
+"type": "overlapping_definition",
+"family": "logic",
+"kind": "ambiguous_term",
+"quote": "アームを有するゴンドラにあつてはアームを最小の傾斜角にした状態において、",
+"fix": "下降のみに使用されるゴンドラ以外のゴンドラであつて、アームを有するものにあつてはアームを最小の傾斜角にした状態において、",
+"explanation": "この規定は下降のみに使用されるゴンドラを除外していないため、U4と適用範囲が重なり、積載荷重について異なる定義が適用され得る。",
+"related": "U4",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fef17d042e5",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "false_positive_overlap",
+"reason": "(1)は「上昇させることができる最大の荷重」と定義し、(2)は「下降のみに使用されるゴンドラ」の特則である。(1)は上昇させる構造のゴンドラを前提とし、下降のみのゴンドラは上昇させないので(1)の対象にならず、(2)が適用される。両者は特則と一般則の関係で、適用範囲は重ならない。法令上の慣行どおりで、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004244,
+"confirmed": false,
+"unit_id": "347M50002000035|main|1|1|2|1",
+"unit_label": "第1条第1項第2号(1)",
+"scope": "main"
+}
+],
+"cost": 0.03811875,
+"errors": 0,
+"error_messages": []
+}

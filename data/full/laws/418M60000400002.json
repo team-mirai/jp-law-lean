@@ -1,0 +1,46 @@
+{
+"law": "418M60000400002",
+"units": 28,
+"chars": 4518,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 27,
+"law": "418M60000400002",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "貸借料｜―｜発電等設備の認可出力比",
+"fix": "賃借料｜―｜発電等設備の認可出力比",
+"explanation": "費用項目の「貸借料」は「賃借料」の誤りと考えられる。別表第四でも「賃借料」とされている。",
+"related": "U26",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd3ca2c4b5c",
+"check": "reading",
+"unit": 27,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "勘定科目名の表記",
+"reason": "「貸借料」は電気事業会計規則の営業費用の科目名で、託送収支計算規則はその科目名を引いて費用項目を並べている。別表第四に「賃借料」の表記があっても、それは別の費用区分での表記の違いにすぎず、別表第５の「貸借料」を誤記とする根拠にはならない。本文だけでは誤りと断定できず、指摘は誤検出と判断する。",
+"v_fix": "",
+"v_cost": 0.007328,
+"confirmed": false,
+"unit_id": "418M60000400002|appdx:4||||",
+"unit_label": "別表第５",
+"scope": "appdx:4"
+}
+],
+"cost": 0.020237250000000002,
+"errors": 0,
+"error_messages": []
+}

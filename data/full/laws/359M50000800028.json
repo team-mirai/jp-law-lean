@@ -1,0 +1,46 @@
+{
+"law": "359M50000800028",
+"units": 350,
+"chars": 22783,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 260,
+"law": "359M50000800028",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "貨物油ポンプ（ビルジ吸引口にねじ締め逆止め弁を備え付けたビルジ吸引管に限る。）",
+"fix": "貨物油ポンプ（ビルジ吸引口にねじ締め逆止め弁を備え付けたビルジ吸引管に接続されるものに限る。）",
+"explanation": "括弧内は貨物油ポンプを限定しているが、ポンプをビルジ吸引管に限ることはできない。両者の接続関係を示す語が欠けている。",
+"related": "U258",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff41b8db7a3",
+"check": "reading",
+"unit": 260,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書きの限定の読み違い",
+"reason": "「（…ビルジ吸引管に限る。）」は、法令でよく使われる限定の括弧書きである。「ビルジ吸引口にねじ締め逆止め弁を備え付けたビルジ吸引管に限る」は、ポンプそのものではなく、貨物油ポンプと接続されるビルジ吸引管の形態を限定している。第1項柱書と第1号の「ポンプ二台と接続されたもの」の構造から、限定の対象は直前の「貨物油ポンプ」を介した接続のビルジ吸引管と読み取れ、意味は通じる。語の欠落とは言えない。",
+"v_fix": "",
+"v_cost": 0.004524,
+"confirmed": false,
+"unit_id": "359M50000800028|main|87|1|1|2",
+"unit_label": "第87条第1項第1号(2)",
+"scope": "main"
+}
+],
+"cost": 0.0806465,
+"errors": 0,
+"error_messages": []
+}

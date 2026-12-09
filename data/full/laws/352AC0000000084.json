@@ -1,0 +1,46 @@
+{
+"law": "352AC0000000084",
+"units": 115,
+"chars": 10978,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 18,
+"law": "352AC0000000084",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "機構が、共済契約を解除した者に対し、",
+"fix": "機構が、共済契約が解除された場合に共済契約者に対し、",
+"explanation": "第七条第二項による機構の解除の場合、共済契約者は契約を解除した者ではないが、第十一条第一項は要件を満たせば共済契約者に解約手当金を支給すると定めている。",
+"related": "U31、第11条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6ab3f7479e",
+"check": "reading",
+"unit": 18,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義規定の読み違い",
+"reason": "第2条第6項は「解約手当金」の定義で、「共済契約を解除した者」は解除の主体を問わず、解除をした側を指す文言とも読めるが、実質は第11条第1項の支給対象(共済契約者)を指す用語として足りる。第7条第2項による機構の解除でも、支給の根拠は第11条第1項であり、定義の趣旨(同項により支給する手当金)で特定されている。第7条第4項のみなし解除の場合にも同様に使われる。定義規定が全ケースを字義通り網羅しないことは法文上の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.009172,
+"confirmed": false,
+"unit_id": "352AC0000000084|main|2|6||",
+"unit_label": "第2条第6項",
+"scope": "main"
+}
+],
+"cost": 0.046311000000000005,
+"errors": 0,
+"error_messages": []
+}

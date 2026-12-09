@@ -1,0 +1,50 @@
+{
+"law": "356AC0000000028",
+"units": 83,
+"chars": 6466,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "356AC0000000028",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前号の岸壁に係留される外航貨物定期船に係る貨物",
+"fix": "前号の岸壁に係留される外貿貨物定期船に係る貨物",
+"explanation": "前号では「外貿貨物定期船」を定義し、次号において同じとしていますが、本号では「外航貨物定期船」となっています。",
+"related": "U2",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6083ceadd0",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第1号は「外貿貨物定期船」を定義し「次号において同じ」としている。第2号は「外航貨物定期船」と書いており、定義語と一致しない。同じ船舶を指すことは文脈上明らかで意味は通じるが、定義語の書き誤りといえる。法令の慣行としても、定義した用語は同一の表記で用いるべきである。",
+"v_fix": "第2号の「外航貨物定期船」を「外貿貨物定期船」に改める。",
+"v_cost": 0.004198,
+"r_verdict": "upheld",
+"r_reason": "第1号で「外貿貨物定期船」を定義し括弧書で「次号において同じ。」と規定しているにもかかわらず、第2号には当該用語が出現せず、「外航貨物定期船」と記載されています。定義した用語が用いられていない一方で、類似の異なる語が使用されていることから、明らかな条文の不整合（書き誤り）です。したがって指摘は妥当であり、どの観点からも崩れません。",
+"r_decisive": "",
+"r_cost": 0.025396,
+"confirmed": true,
+"unit_id": "356AC0000000028|main|2|1|2|",
+"unit_label": "第2条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.05675875,
+"errors": 0,
+"error_messages": []
+}

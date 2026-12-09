@@ -1,0 +1,46 @@
+{
+"law": "205M10000040032",
+"units": 29,
+"chars": 3156,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "205M10000040032",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "証券中前条第二項ニ規定スル記載セサルモノアルトキハ",
+"fix": "証券中前条第二項ニ規定スル記載ヲセサルモノアルトキハ",
+"explanation": "「前条第二項ニ規定スル記載」をしないことを表すため、記載の後に「ヲ」が必要。",
+"related": "U11",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1da756ffd7",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "古い文体の省略表現（誤検出）",
+"reason": "「前条第二項ニ規定スル記載セサルモノ」は、「前条第二項ニ規定スル記載」を「セサル」が受ける旧文体の省略的な書き方である。「ヲ」が無くても意味は明確に通じ、当時の法令文では「ヲ」を補わない例が多い。参照先の第3条第2項も「無保証承認」の記載を定めており、内容に不整合はない。現行の条文として直すべき誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.0042,
+"confirmed": false,
+"unit_id": "205M10000040032|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02391925,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "338AC0000000101",
+"units": 45,
+"chars": 3506,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 33,
+"law": "338AC0000000101",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第十三条第一項の罪は、日本国外においてこれらの罪を犯した者にも適用する。",
+"fix": "第十三条第一項の規定は、日本国外においてこれらの罪を犯した者にも適用する。",
+"explanation": "国外で罪を犯した者に適用するのは「罪」ではなく、その罪を定める規定である。",
+"related": "U29",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3077d3c9ff",
+"check": "reading",
+"unit": 33,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(法令の慣行表現)",
+"reason": "「第○条の罪は、日本国外においてこれらの罪を犯した者にも適用する」は、国外犯規定の定型的な書き方である。「罪は…者に適用する」とは、その罪の処罰規定を国外で罪を犯した者にも適用するという意味で、通常の用例どおりに読める。「罪」を「規定」に改める必要はない。なお「これらの罪」が複数形になっている点は別の論点だが、この指摘の対象ではない。",
+"v_fix": "",
+"v_cost": 0.007564,
+"confirmed": false,
+"unit_id": "338AC0000000101|main|14_2|1||",
+"unit_label": "第14の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02196575,
+"errors": 0,
+"error_messages": []
+}

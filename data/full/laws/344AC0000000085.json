@@ -1,0 +1,46 @@
+{
+"law": "344AC0000000085",
+"units": 68,
+"chars": 7883,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 27,
+"law": "344AC0000000085",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "同項中「年金たる保険給付」とあるのは",
+"fix": "読替え対象を「労災保険法第八条第三項に規定する給付基礎日額を用いて算定した保険給付、年金たる保険給付」とし、読替え後の文言にも「年金たる保険給付」の前に同じ字句を加える。",
+"explanation": "読替え後は、保険給付の額を除く文言が、徴収法第十二条第三項の保険給付の列挙の途中に挿入される。除外の趣旨が正しく表れない。",
+"related": "徴収法第12条第3項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Faf8bde35eb",
+"check": "reading",
+"unit": 27,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "読替規定の書き方への指摘",
+"reason": "読替え対象の「年金たる保険給付」は徴収法第12条第3項に現存し、読替えは空振りしていない。挿入位置が列挙の途中で読みにくいのは当時の立法技術によるもので、第18条の保険給付の額を算定から除くという趣旨は読み取れる。条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.013214,
+"confirmed": false,
+"unit_id": "344AC0000000085|main|16|2||",
+"unit_label": "第16条第2項",
+"scope": "main"
+}
+],
+"cost": 0.062025,
+"errors": 0,
+"error_messages": []
+}

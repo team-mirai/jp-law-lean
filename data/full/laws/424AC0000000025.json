@@ -1,0 +1,46 @@
+{
+"law": "424AC0000000025",
+"units": 916,
+"chars": 100491,
+"requests": 23,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 836,
+"law": "424AC0000000025",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "その残余の額を出資者の出資に対しそれぞれの出資額に応じて納付しなければならない。",
+"fix": "その残余の額を出資者に対しそれぞれの出資額に応じて納付しなければならない。",
+"explanation": "納付先は出資者であり、「出資者の出資に対し」では納付先を正しく表せない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffcdcfa9b08",
+"check": "reading",
+"unit": 836,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の定型表現",
+"reason": "「出資者の出資に対しそれぞれの出資額に応じて」は、独立行政法人通則法第三十条第二項などの定型句(積立金の残余を「政府からの出資に対し」納付する)に沿った表現である。納付先は出資者で、「出資に対し」はその出資に対する分配を示す。第121条第2項の「出資者」は納付先を示しており、通常の書き方であり誤りではない。",
+"v_fix": "",
+"v_cost": 0.00382,
+"confirmed": false,
+"unit_id": "424AC0000000025|main|121|2||",
+"unit_label": "第121条第2項",
+"scope": "main"
+}
+],
+"cost": 0.5995027500000001,
+"errors": 0,
+"error_messages": []
+}

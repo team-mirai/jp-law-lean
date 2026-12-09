@@ -1,0 +1,46 @@
+{
+"law": "329R00000011007",
+"units": 24,
+"chars": 1409,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "329R00000011007",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "前項第二号に掲げる事項は裏面に前項第三号及び第四号に掲げる事項は側面に",
+"fix": "前項第二号に掲げる事項は裏面に、前項第三号及び第四号に掲げる事項は側面に",
+"explanation": "裏面に表示する事項と側面に表示する事項を定める節の間に読点が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3922843e1a",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "読点の省略は法令の慣行",
+"reason": "「前項第二号に掲げる事項は裏面に前項第三号及び第四号に掲げる事項は側面に」は、読点がなくても意味が一義的に読み取れる。法令文では読点を限定的に打つ慣行があり、誤りとはいえない。「裏面に」と「前項第三号」の間は、助詞「に」で区切られており、誤読のおそれも小さい。読点を補えば読みやすくなるが、条文の誤りではなく表記上の好みの範囲にとどまる。",
+"v_fix": "",
+"v_cost": 0.005898,
+"confirmed": false,
+"unit_id": "329R00000011007|main|1|3||",
+"unit_label": "第1条第3項",
+"scope": "main"
+}
+],
+"cost": 0.015072249999999999,
+"errors": 0,
+"error_messages": []
+}

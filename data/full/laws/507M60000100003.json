@@ -1,0 +1,46 @@
+{
+"law": "507M60000100003",
+"units": 223,
+"chars": 17197,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 90,
+"law": "507M60000100003",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "同項に規定する期間最終事業年度の事業年度末の貸借対照表及び当該期間最終事業年度の損益計算書",
+"fix": "令第四条第二項に列挙された書類以外の添付書類の指定が必要",
+"explanation": "令第四条第二項は貸借対照表及び損益計算書を列挙した上で、「その他の」省令で定める書類の添付を求めている。この規定は既に列挙された二書類を再び指定しており、その他の書類を指定していない。",
+"related": "令第四条第二項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F18286df479",
+"check": "reading",
+"unit": 90,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "委任規定の読み違い(慣行どおりの書き方)",
+"reason": "令第四条第二項は貸借対照表と損益計算書を明示したうえで「その他の厚生労働省令で定める書類」の添付を求めている。省令第17条第1項はこの委任を受けた規定であり、令が例示した二書類を省令でも確認的に定めることは、法令上よくある書き方である。令の書類を省令で再掲しても、規定の意味は変わらず、誤りではない。ただし「その他の書類」を別に定めていないという運用上の問題はあり得る。それでも条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.004716,
+"confirmed": false,
+"unit_id": "507M60000100003|main|17|1||",
+"unit_label": "第17条第1項",
+"scope": "main"
+}
+],
+"cost": 0.075058,
+"errors": 0,
+"error_messages": []
+}

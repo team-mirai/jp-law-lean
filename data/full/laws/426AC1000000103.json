@@ -1,0 +1,50 @@
+{
+"law": "426AC1000000103",
+"units": 87,
+"chars": 8167,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 38,
+"law": "426AC1000000103",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "内水面漁業者の漁業の技術及び経済管理能力の向上",
+"fix": "内水面漁業者の漁業の技術及び経営管理能力の向上",
+"explanation": "内水面漁業の経営を担う人材の育成に関する規定であり、「経済管理能力」は「経営管理能力」の誤りと考えられる。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F237a1e562d",
+"check": "reading",
+"unit": 38,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "本条は効率的かつ安定的な内水面漁業の「経営」を担う人材の育成を目的としており、技術と並べる能力は「経営管理能力」が自然である。水産基本法の人材育成規定も「経営管理能力」と表現している。「経済管理能力」は法令上の用例がなく、文脈にも合わない。意味は通じるため影響は小さいが、語の誤りと判断する。",
+"v_fix": "「内水面漁業者の漁業の技術及び経営管理能力の向上」に改める。",
+"v_cost": 0.007942,
+"r_verdict": "upheld",
+"r_reason": "提供された条文には「経済管理能力」と記載されているが、本条は「内水面漁業の経営」を担う人材育成を規定しており、後段の「経営方法の習得」とも呼応することから、文脈上「経営管理能力」の誤記であると認められる。指摘のとおりであり反証できない。",
+"r_decisive": "1",
+"r_cost": 0.020946,
+"confirmed": true,
+"unit_id": "426AC1000000103|main|22|1||",
+"unit_label": "第22条第1項",
+"scope": "main"
+}
+],
+"cost": 0.059456499999999995,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "323M40000800029",
+"units": 262,
+"chars": 114710,
+"requests": 11,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 259,
+"law": "323M40000800029",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "総トン数五百トン未満の入航船は、入港することができること。",
+"fix": "総トン数五百トン未満の入航船は、入航することができること。",
+"explanation": "堺水路の信号の意味を定める箇所であり、入航船については港への「入港」ではなく、水路への「入航」を許す文脈である。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe0ae339b33",
+"check": "reading",
+"unit": 259,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "引用文が本文に見当たらず確認不能",
+"reason": "指摘の「総トン数五百トン未満の入航船は、入港することができること。」は与えられた本文に存在しない。苫小牧・勇払などは「入航することができること」で統一されている。堺水路の部分は本文が途中で切れていて確認できないため、誤記かどうかは判断できない。",
+"v_fix": "",
+"v_cost": 0.02179,
+"confirmed": false,
+"unit_id": "323M40000800029|appdx:3||||",
+"unit_label": "別表第四",
+"scope": "appdx:3"
+}
+],
+"cost": 0.23429424999999998,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "504M60001400001",
+"units": 229,
+"chars": 12542,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 193,
+"law": "504M60001400001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "次に掲げる事項を記載した書面又は電磁的記録を備え付けるものとする。",
+"fix": "次に掲げる書面又は電磁的記録を備え付けるものとする。",
+"explanation": "第一号の「認定証の写し」は、書面等に記載する事項ではなく、備え付ける書面自体である。修正に伴い、第二号もその事項を記載した書面又は電磁的記録を掲げる形に改める必要がある。",
+"related": "U194、U195",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8ffb95daa1",
+"check": "reading",
+"unit": 193,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(誤検出)",
+"reason": "第2項柱書は「次に掲げる事項を記載した書面又は電磁的記録を備え付ける」とあり、第1号「認定証の写し」は厳密には事項ではない。しかし、省令では書類そのものを「事項」の一つとして掲げる例が見られ、意味も明確で実務上の誤解はない。第2号の記載事項と並べても適用を誤らせない。修正を要する誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004334,
+"confirmed": false,
+"unit_id": "504M60001400001|main|32|2||",
+"unit_label": "第32条第2項",
+"scope": "main"
+}
+],
+"cost": 0.066508,
+"errors": 0,
+"error_messages": []
+}

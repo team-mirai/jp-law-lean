@@ -1,0 +1,50 @@
+{
+"law": "413M60001000001",
+"units": 174,
+"chars": 9211,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 15,
+"law": "413M60001000001",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "環境省の所掌事務に関する政策の企画及び立案に係るものに限る。）",
+"fix": "環境省の所掌事務に関する政策の企画及び立案に係るものに限る。）。",
+"explanation": "号の末尾に句点がない。",
+"related": "U16",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4f2de251db",
+"check": "reading",
+"unit": 15,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "号末の句点の欠落",
+"reason": "第3条第2項第1号は「…に関すること（…に限る。）」で終わり、号末に句点がない。同条の他の号(第2号、第3号、第4項第2号、第6項第1号など)は「。」で終わっており、本号だけ不統一である。法令の慣行では括弧書で終わる号でも括弧の後に句点を付けるので、これは書き誤りである。ただし意味は通じるため影響は小さい。",
+"v_fix": "「…政策の企画及び立案に係るものに限る。）。」とし、括弧の後に句点を付ける。",
+"v_cost": 0.006596,
+"r_verdict": "upheld",
+"r_reason": "提示された条文の第3条第2項第1号は、末尾が「）」で終わり句点がありません。同項の他号や第4項第2号など括弧書きで終わる他の号はすべて句点「。」で終わっています。法制執務の慣行上も、このような号の末尾には句点が必要であるため、句点の欠落は条文の明らかな誤り・不整合であり、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.015352,
+"confirmed": true,
+"unit_id": "413M60001000001|main|3|2|1|",
+"unit_label": "第3条第2項第1号",
+"scope": "main"
+}
+],
+"cost": 0.055432749999999996,
+"errors": 0,
+"error_messages": []
+}

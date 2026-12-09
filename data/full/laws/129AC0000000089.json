@@ -1,0 +1,46 @@
+{
+"law": "129AC0000000089",
+"units": 2299,
+"chars": 156015,
+"requests": 32,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 537,
+"law": "129AC0000000089",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前条の規定による地役権の消滅時効は、地役権者がその権利を行使することによって中断する。",
+"fix": "前条の規定による地役権の消滅は、地役権者がその権利を行使することによって妨げられる。",
+"explanation": "前条は承役地の占有者の取得時効に伴う地役権の消滅を定めており、地役権の消滅時効を定めていない。",
+"related": "U536",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F19ccd093ef",
+"check": "reading",
+"unit": 537,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "指摘は、前条(第289条)が取得時効に伴う地役権の消滅を定めるだけで消滅時効を定めていない、と読んでいる。しかし第289条は、承役地の占有者が取得時効に必要な条件を具備する占有をしたとき、地役権がこれによって消滅時効にかかると定める条文である。したがって「前条の規定による地役権の消滅時効」という参照は適切で、文言の誤りはない。",
+"v_fix": "",
+"v_cost": 0.01326,
+"confirmed": false,
+"unit_id": "129AC0000000089|main|290|1||",
+"unit_label": "第290条第1項",
+"scope": "main"
+}
+],
+"cost": 0.7235635,
+"errors": 0,
+"error_messages": []
+}

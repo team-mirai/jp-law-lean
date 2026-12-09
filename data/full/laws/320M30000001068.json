@@ -1,0 +1,50 @@
+{
+"law": "320M30000001068",
+"units": 8,
+"chars": 426,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "320M30000001068",
+"category": "outdated",
+"type": "obsolete_system",
+"family": "outdated",
+"kind": "defunct_system",
+"quote": "請願者有爵者若ハ爵ヲ襲グコトヲ得ベキ相続人又ハ宮内職員ナルトキハ",
+"fix": "請願者宮内職員ナルトキハ",
+"explanation": "華族その他の貴族の制度は日本国憲法の施行により認められなくなっており、有爵者及び爵を襲ぐことができる相続人に関する部分は現行制度に対応しない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd9b76a2c87",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "obsolete_system",
+"reason": "本閣令は昭和二十年当時の戦後処理規定で、有爵者・宮内大臣・宮内職員は当時の制度を前提に正しく書かれている。日本国憲法施行で華族制度や宮内省が廃止され、現在は意味を失った規定になっただけである。歴史的法令の原文を現在に合わせて直す対象ではなく、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.004306,
+"r_verdict": "refuted",
+"r_reason": "本閣令は昭和20年制定であり、「有爵者」等の文言は当時の制度に基づく正しい記述です。日本国憲法施行で華族制度が廃止され実質的に適用対象を失いましたが、明示的な改正が行われない限り条文の文言はそのまま残ります。現行法令として原文通りであることは法制執務上正当であり、誤りではありません。",
+"r_decisive": "2",
+"r_cost": 0.016974,
+"confirmed": false,
+"unit_id": "320M30000001068|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03253425,
+"errors": 0,
+"error_messages": []
+}

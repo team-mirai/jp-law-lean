@@ -1,0 +1,46 @@
+{
+"law": "336M50010000058",
+"units": 147,
+"chars": 9463,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 126,
+"law": "336M50010000058",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "当該交付を受けた者に集送乳調整金を交付した指定事業者",
+"fix": "当該交付に係る集送乳調整金を当初交付した指定事業者",
+"explanation": "法第十六条第二項は、生産者以外の受領者から更に委託者等への交付を予定している。その受領者が指定事業者から直接交付を受けていない場合、準拠すべき業務規程が定まらない。",
+"related": "法第16条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9295803bc8",
+"check": "reading",
+"unit": 126,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(連鎖交付の解釈)",
+"reason": "法第16条第2項は、集送乳調整金を受けた生産者以外の者が、さらに委託者等へ交付し、その交付を受けた者(生産者を除く)も同様に交付する連鎖を定める。第23条第1項の「当該交付を受けた者に集送乳調整金を交付した指定事業者」は、直接交付を受けた者については当然に特定できる。連鎖の下流の者は、自分に交付した者が準拠した業務規程に準じて行うと読め、「準じて」という文言も間接的な場合を許容する。解釈上の欠缺とまでは言えず、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005294,
+"confirmed": false,
+"unit_id": "336M50010000058|main|23|1||",
+"unit_label": "第23条第1項",
+"scope": "main"
+}
+],
+"cost": 0.05661375,
+"errors": 0,
+"error_messages": []
+}

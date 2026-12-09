@@ -1,0 +1,50 @@
+{
+"law": "327M50000800042",
+"units": 217,
+"chars": 8840,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "327M50000800042",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "内航貨物専用貨客定期航路事業の明細",
+"fix": "内航貨物専用定期航路事業の明細",
+"explanation": "同号前段及び第三条第三項第一号で用いられている事業名は「内航貨物専用定期航路事業」であり、「貨客」が余分である。",
+"related": "U9",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6efeb89ad2",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "第3条第4項第6号の前段は「内航貨客定期航路事業又は内航貨物専用定期航路事業」と書かれ、第3条第3項第1号でも同じ名称が定義されている。ところが後段だけが「内航貨物専用貨客定期航路事業」となっており、そのような事業名は存在しない。「貨客」は誤って入った余分な語で、意味は推測できるものの、条文の誤記と認められる。",
+"v_fix": "「内航貨客定期航路事業又は内航貨物専用定期航路事業の明細」に改める。",
+"v_cost": 0.009112,
+"r_verdict": "upheld",
+"r_reason": "第3条第3項第1号で「内航貨物専用定期航路事業」と定義され、同条第4項第6号前段でも同名称が用いられている一方、後段のみ「貨客」が混入しています。「貨物専用」と「貨客」は意味が矛盾しており、意図的な記載とは考えられず、明らかな誤記と言い切れます。",
+"r_decisive": "",
+"r_cost": 0.01936,
+"confirmed": true,
+"unit_id": "327M50000800042|main|3|4|6|",
+"unit_label": "第3条第4項第6号",
+"scope": "main"
+}
+],
+"cost": 0.06647175,
+"errors": 0,
+"error_messages": []
+}

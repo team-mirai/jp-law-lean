@@ -1,0 +1,46 @@
+{
+"law": "328AC0000000051",
+"units": 19,
+"chars": 1944,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "328AC0000000051",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該金融機関に対する出資の金額の半額以上が外国政府の出資により設立されたものであつて",
+"fix": "当該金融機関に対する出資の金額の半額以上が外国政府の出資によるものであつて",
+"explanation": "「出資の金額の半額以上」が「設立された」とつながり、文意が成り立たない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F87f3a6f942",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "関係節の読み違い(修飾関係の誤認)",
+"reason": "「設立されたものであつて」の主語は「出資の金額の半額以上が…」ではなく、先行する「外国政府金融機関」(「当該金融機関」を含む括弧内の定義)に係る。「当該金融機関に対する出資の金額の半額以上が外国政府の出資であり、かつ外国政府の出資により設立されたもの」という趣旨。「半額以上が」の「が」と「設立された」は直接つながらず、主語が省略された表現。やや読みにくいが、法令上の通常の表現の範囲で、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.005636,
+"confirmed": false,
+"unit_id": "328AC0000000051|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.016896500000000002,
+"errors": 0,
+"error_messages": []
+}

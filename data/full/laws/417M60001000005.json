@@ -1,0 +1,50 @@
+{
+"law": "417M60001000005",
+"units": 23,
+"chars": 1893,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "417M60001000005",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "電磁的記録媒体をもって調整するファイルに書面に記載すべき事項を記録したもの",
+"fix": "電磁的記録媒体をもって調製するファイルに書面に記載すべき事項を記録したもの",
+"explanation": "電磁的記録媒体を用いてファイルを作成する意味では「調製」が適切であり、第4条第1項各号でも「調製」と記されている。",
+"related": "U4、U5",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9feb902dec",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第10条第1項第2号の「調整するファイル」は、ファイルを作成する意味の「調製」とすべきである。同省令第4条第1項各号は「電磁的記録媒体をもって調製するファイル」と書いており、同じ表現の用字が一致しない。「調整」でも意味は通じるが、法令上の用語として不統一であり誤記と見られる。",
+"v_fix": "「電磁的記録媒体をもって調製するファイルに書面に記載すべき事項を記録したものを交付する方法」に改める。",
+"v_cost": 0.006032,
+"r_verdict": "upheld",
+"r_reason": "第10条第1項第2号の「調整」は、新たにファイルを作成し用意する趣旨に照らして不適切であり、「調製」の明白な誤字である。同省令第4条第1項各号では同じ表現で正しく「調製」と記述されており、法令内で用字の明らかな不整合が生じている。したがって、指摘の通り現行条文の誤りと言い切れる。",
+"r_decisive": "1",
+"r_cost": 0.016306,
+"confirmed": true,
+"unit_id": "417M60001000005|main|10|1|2|",
+"unit_label": "第10条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.033061,
+"errors": 0,
+"error_messages": []
+}

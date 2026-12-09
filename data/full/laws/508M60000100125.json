@@ -1,0 +1,46 @@
+{
+"law": "508M60000100125",
+"units": 49,
+"chars": 2237,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "508M60000100125",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "高齢者の医療の確保に関する法律第百十三条の規定による滞納処分の徴収に関する管理に係る機能を備えること。",
+"fix": "高齢者の医療の確保に関する法律第百十三条の規定による滞納処分に関する管理に係る機能を備えること。",
+"explanation": "滞納処分は徴収の対象ではなく、徴収のための手続であるため、「滞納処分の徴収」は不適切である。",
+"related": "高齢者の医療の確保に関する法律第113条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb29025da37",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「滞納処分の徴収に関する管理」は「滞納処分」を徴収の対象とした表現ではなく、滞納処分に係る徴収事務(滞納処分による徴収)の管理と読めば通じる。高齢者医療確保法第113条は徴収金を地方自治法第231条の3第3項の法律で定める歳入とする規定で、滞納処分(強制徴収)の根拠となる。本号はその強制徴収に係る管理機能を指す表現として許容範囲で、誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.005424,
+"confirmed": false,
+"unit_id": "508M60000100125|main|4|1|4|",
+"unit_label": "第4条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.018522,
+"errors": 0,
+"error_messages": []
+}

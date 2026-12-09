@@ -1,0 +1,46 @@
+{
+"law": "326M50010000064",
+"units": 86,
+"chars": 5906,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 38,
+"law": "326M50010000064",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "共有者全員の氏名又は名称及び住所を、記載するものとする。",
+"fix": "共有者全員の氏名又は名称及び住所を記載するものとする。",
+"explanation": "目的語と述語の間の読点が不要です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc857856ae9",
+"check": "reading",
+"unit": 38,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "読点の指摘は誤検出",
+"reason": "「共有者全員の氏名又は名称及び住所を、記載するものとする。」の読点は、長い前段の後で「記載する」を区切る古い法令の表記慣行によるもので、文意を損なわない。読点の有無で意味は変わらず、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.00313,
+"confirmed": false,
+"unit_id": "326M50010000064|main|12|1||",
+"unit_label": "第12条第1項",
+"scope": "main"
+}
+],
+"cost": 0.027537250000000003,
+"errors": 0,
+"error_messages": []
+}

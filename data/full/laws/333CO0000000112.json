@@ -1,0 +1,46 @@
+{
+"law": "333CO0000000112",
+"units": 75,
+"chars": 5753,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 54,
+"law": "333CO0000000112",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "地方自治法施行令（昭和二十二年政令第十六号）第百四十八条に規定する分担金",
+"fix": "地方自治法施行令中の分担金の徴収に関する適切な規定への参照（条番号の確認が必要）",
+"explanation": "参照先の地方自治法施行令第百四十八条は、会計年度経過後の予算補正についての規定であり、分担金を規定していない。",
+"related": "地方自治法施行令第148条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fef3251a37f",
+"check": "reading",
+"unit": 54,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "参照先条文の内容不一致の疑い(根拠不足)",
+"reason": "指摘が根拠とする「地方自治法施行令第148条」の本文は、会計年度経過後の予算補正の禁止という内容で、現行の地方自治法施行令に同趣旨の条文があるか疑わしく、取得したデータが誤っている可能性がある。一方、施行令第11条第1項の「分担金の例による」という書き方自体は、負担金の徴収手続を分担金に準じさせる通常の形である。与えられた資料だけでは、現行第148条の内容も、参照先のずれが実際にあるかも確認できない。",
+"v_fix": "",
+"v_cost": 0.025428,
+"confirmed": false,
+"unit_id": "333CO0000000112|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.05962025,
+"errors": 0,
+"error_messages": []
+}

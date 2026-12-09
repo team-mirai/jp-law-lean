@@ -1,0 +1,46 @@
+{
+"law": "337M50000008014",
+"units": 40,
+"chars": 3655,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "337M50000008014",
+"category": "logic",
+"type": "circular_definition",
+"family": "logic",
+"kind": "circular_definition",
+"quote": "船着場を有する海上運送法（昭和二十四年法律第百八十七号）第二条第四項に規定する旅客定期航路事業として行われる交通",
+"fix": "「船着場」の要件を、定期航行に依存せず定める必要がある。",
+"explanation": "「定期航行」を船着場を有する事業による交通と定義する一方、船着場は定期航行船の発着場と定義されており、両者が循環している。",
+"related": "U10",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F3ecf46800b",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "not_error",
+"reason": "第8号は「船着場」を「定期航行船の発着場」とし、第10号は「定期航行」を「船着場を有する旅客定期航路事業として行われる交通」とする。両者は用語を互いに引いているが、「定期航行船」は第10号の定義語ではなく通常の語として使われている。船着場の定義の根拠は海上運送法上の旅客定期航路事業にあるので、定義が循環して意味が確定しないわけではない。語感として重複気味ではあるが、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.006474,
+"confirmed": false,
+"unit_id": "337M50000008014|main|1|1|10|",
+"unit_label": "第1条第1項第10号",
+"scope": "main"
+}
+],
+"cost": 0.02944325,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "418M60000800004",
+"units": 71,
+"chars": 3255,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "418M60000800004",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "機械器具等をその当該試験研究等を行う者に貸し付けるとき。",
+"fix": "機械器具等を当該試験研究等を行う者に貸し付けるとき。",
+"explanation": "「その」と「当該」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F381e48603f",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "legislative_convention",
+"reason": "「その当該」は、直前の「試験研究等」を受けて「その(=前記の)」と「当該」を重ねる法令上の慣用表現で、他の法令にも多数見られる。冗長ではあるが意味は明確で、適用を誤らせることもなく、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004448,
+"confirmed": false,
+"unit_id": "418M60000800004|main|2|1|4|",
+"unit_label": "第2条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.014931,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "430M60000010028",
+"units": 32,
+"chars": 2492,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "430M60000010028",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第二次相続人を第一次相続人と、第二次相続人を第一次相続人の相続人とみなして",
+"fix": "第二次相続人を第一次相続人と、第二次相続人の相続人を第一次相続人の相続人とみなして",
+"explanation": "同一の第二次相続人を、第一次相続人とその相続人の双方とみなしている。前号を再適用するには、後者は第二次相続人の相続人とする必要がある。",
+"related": "U4",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F77019854c2",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wording/missing_word",
+"reason": "第2項第4号は「第二次相続人を第一次相続人と、第二次相続人を第一次相続人の相続人とみなして」と、同一の「第二次相続人」を第一次相続人とその相続人の双方とみなしており、論理的に矛盾する。前号の再適用の趣旨からは、死亡した第二次相続人を第一次相続人と、第二次相続人の相続人を第二次相続人とみなす、とすべきである。文意は趣旨から推測できるが、文言の誤りである。",
+"v_fix": "「第二次相続人を第一次相続人と、第二次相続人の相続人を第二次相続人とみなして、前号の規定を適用する。」",
+"v_cost": 0.006074,
+"r_verdict": "refuted",
+"r_reason": "実際の法令（e-Gov等）の原文では「第二次相続人の相続人を第一次相続人の相続人とみなして」と規定されています。提示された本文は「の相続人」が脱落した誤記です。本指摘はテキストデータ作成時の脱字に起因するものであり、現行法令自体の誤りではないため。",
+"r_decisive": "1",
+"r_cost": 0.037544,
+"confirmed": false,
+"unit_id": "430M60000010028|main|1|2|4|",
+"unit_label": "第1条第2項第4号",
+"scope": "main"
+}
+],
+"cost": 0.05540475,
+"errors": 0,
+"error_messages": []
+}

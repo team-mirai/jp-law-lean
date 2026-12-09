@@ -1,0 +1,46 @@
+{
+"law": "413AC0000000026",
+"units": 333,
+"chars": 27683,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 307,
+"law": "413AC0000000026",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第七条第一項第六号ホ及びへ並びに第八号",
+"fix": "第七条第一項第六号ホ及びヘ並びに第八号",
+"explanation": "細分の番号を示す片仮名の「ヘ」が、平仮名の「へ」になっている。",
+"related": "第7条第1項第6号",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8602c50667",
+"check": "reading",
+"unit": 307,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "細分番号「へ」の表記ゆれ(慣行)",
+"reason": "第7条第1項第6号の細分は、イ・ロ・ハ・ニ・ホ・ヘの6つで、ホ及びヘはそのうちの2つを指しており、参照先は正しい。「イロハニホヘト」の六番目は、法令上、平仮名の「へ」で書かれることが多い。片仮名の「ヘ」と平仮名の「へ」は字形が近く、法令の表記でも混在している。意味は変わらず、適用を誤らせることもないため、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.016886,
+"confirmed": false,
+"unit_id": "413AC0000000026|main|76|1||",
+"unit_label": "第76条第1項",
+"scope": "main"
+}
+],
+"cost": 0.14417900000000003,
+"errors": 0,
+"error_messages": []
+}

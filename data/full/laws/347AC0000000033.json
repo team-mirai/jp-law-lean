@@ -1,0 +1,46 @@
+{
+"law": "347AC0000000033",
+"units": 13,
+"chars": 1508,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "347AC0000000033",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "防衛庁の官署に勤務する医師又は歯科医師で、防衛庁の職員の給与等に関する法律",
+"fix": "防衛省の官署に勤務する医師又は歯科医師で、防衛省の職員の給与等に関する法律",
+"explanation": "防衛庁は防衛省となり、引用する給与法の現行の題名も「防衛省の職員の給与等に関する法律」である。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdc6df025af",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "旧名称のまま残る条文(改正法令の題名変更に伴う形式的不整合の指摘)",
+"reason": "本法は沖縄復帰時の特別措置法で、「防衛庁」「防衛庁の職員の給与等に関する法律」は制定当時の名称である。省移行(平成19年)の際、題名変更や名称整理は本法の本則では行われず、防衛省関係法律の整備法で処理されている。現行版で旧称のまま残るのは立法上の取扱いであり、条文の誤りとして直すべきものではない。実質的な適用を誤らせる事情もない。",
+"v_fix": "",
+"v_cost": 0.005202,
+"confirmed": false,
+"unit_id": "347AC0000000033|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.02495125,
+"errors": 0,
+"error_messages": []
+}

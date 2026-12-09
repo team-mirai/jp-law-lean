@@ -1,0 +1,46 @@
+{
+"law": "405CO0000000340",
+"units": 25,
+"chars": 11505,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 23,
+"law": "405CO0000000340",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "（２）充塡機構その他経済産業省令で定める器具、機械又は装置と構造上一体となっているもの",
+"fix": "（１）と（２）の双方に該当する場合の適用関係を明確にする。",
+"explanation": "使用最大流量が一リットル毎分以下で、かつ充塡機構等と構造上一体となっている燃料油メーターは、（１）と（２）の双方に該当し、異なる金額が定められている。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd3d2bb0ffa",
+"check": "reading",
+"unit": 23,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "区分の重複可能性の指摘(実質的矛盾なし)",
+"reason": "燃料油メーターの(１)(２)は並列の区分で、(３)が「(１)又は(２)以外」と受けており体系は整合している。双方に該当する場合の優先規定はないが、1リットル毎分以下の小型のものが充塡機構等と一体となることは通常想定されず、実質的な矛盾は生じない。条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.011072,
+"confirmed": false,
+"unit_id": "405CO0000000340|appdx:3||||",
+"unit_label": "別表第四",
+"scope": "appdx:3"
+}
+],
+"cost": 0.055271,
+"errors": 0,
+"error_messages": []
+}

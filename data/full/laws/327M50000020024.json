@@ -1,0 +1,46 @@
+{
+"law": "327M50000020024",
+"units": 9,
+"chars": 940,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "327M50000020024",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "前項に定める経費の算定は、次の各号に定めるところによる。",
+"fix": "一箇月未満の期間を単位として納付する授業料の算定方法を追加する。",
+"explanation": "授業料を一週間単位などで納付する場合は、第二号にも第三号にも該当せず、経費の算定方法が定められていない。",
+"related": "U4、U5",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5ccf6039fd",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case",
+"reason": "第二号は月単位、第三号は一箇月を超える期間単位の授業料を定める。一週間など一箇月未満の単位で納付する場合の算定方法は、確かに本文上は明示されていない。ただし、実際にそのような納付形態が想定されるかは不明で、親政令（令第二条）や運用の趣旨も与えられていない。単なる立法上の想定外か、意図的な限定かは本文だけでは断定できない。条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.004008,
+"confirmed": false,
+"unit_id": "327M50000020024|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.013538500000000002,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "411M50000200083",
+"units": 21,
+"chars": 2073,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 15,
+"law": "411M50000200083",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "法律七条第一項に規定する電子情報処理組織",
+"fix": "法律第七条第一項に規定する電子情報処理組織",
+"explanation": "条番号の「七条」の前に「第」が欠けている。",
+"related": "U14",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2b74b30149",
+"check": "reading",
+"unit": 15,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "条番号の「第」の脱落",
+"reason": "第10条第3項は「情報通信技術を活用した行政の推進等に関する法律七条第一項」となっていて、「七条」の前に「第」がない。同条第2項は同じ法律を「第六条第一項」と書いており、本規則の他の条番号の引用も「第」を付けている。「第七条第一項」とあるべき書き誤りで、意味は通じるため軽微。",
+"v_fix": "「情報通信技術を活用した行政の推進等に関する法律第七条第一項に規定する電子情報処理組織をいう。」と改める。",
+"v_cost": 0.009244,
+"r_verdict": "upheld",
+"r_reason": "提供された第10条第3項の条文において、「情報通信技術を活用した行政の推進等に関する法律七条第一項」と記載されており、通常付されるべき「第」が欠落しています。同条第2項の「第六条第一項」をはじめとする他の条文の記載と不整合であり、明らかな脱字であると認められるため、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.009886,
+"confirmed": true,
+"unit_id": "411M50000200083|main|10|3||",
+"unit_label": "第10条第3項",
+"scope": "main"
+}
+],
+"cost": 0.03239425,
+"errors": 0,
+"error_messages": []
+}

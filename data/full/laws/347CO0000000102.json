@@ -1,0 +1,50 @@
+{
+"law": "347CO0000000102",
+"units": 10,
+"chars": 1446,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "347CO0000000102",
+"category": "reference",
+"type": "stale_numbering",
+"family": "reference",
+"kind": "repealed_or_moved",
+"quote": "同法第十一条第一項に規定する販売業者",
+"fix": "販売業者に係る現行の定義条項の指定が必要",
+"explanation": "防止法第十一条第一項は、販売業者ではなく許可廃棄業者について規定している。",
+"related": "防止法第十一条第一項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fca02bbc722",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "改正による引用条番号のずれ(役目を終えた経過措置政令)",
+"reason": "本政令は昭和47年の沖縄復帰時の経過措置で、当時の防止法第十一条第一項は販売業者に関する規定だったと考えられる。その後の防止法改正と題名変更(放射性同位元素等の規制に関する法律)で条番号が移動し、現行の第十一条第一項は許可廃棄業者の変更届になった。政令側は当時正しい引用で、復帰時の一回限りの措置のため現在は適用場面もない。現行の誤記として直すべきものではない。",
+"v_fix": "改正は不要。読み替えが必要なら、現行法で販売業者を定める条(届出販売業者等)に当たると注記する程度でよい。",
+"v_cost": 0.012788,
+"r_verdict": "refuted",
+"r_reason": "本規定は昭和47年の沖縄復帰時に一回限り適用された経過措置であり、引用されている「防止法」の条項も制定当時のものを指しています。すでに適用が終了した実効性喪失規定について、その後の引用先法令の改正に伴う条番号のズレや名称の変更をあえて整備（改正）しないのは法制執務の慣行であり、現行の誤記として直すべきものには当たりません。",
+"r_decisive": "2",
+"r_cost": 0.0239,
+"confirmed": false,
+"unit_id": "347CO0000000102|main|2|3||",
+"unit_label": "第2条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0520385,
+"errors": 0,
+"error_messages": []
+}

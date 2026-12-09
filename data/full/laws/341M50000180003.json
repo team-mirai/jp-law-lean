@@ -1,0 +1,46 @@
+{
+"law": "341M50000180003",
+"units": 96,
+"chars": 6914,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 86,
+"law": "341M50000180003",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "旧青年学校令（昭和十年勅令第四十一号）（昭和十四年勅令第二百五十四号）",
+"fix": "二つの勅令番号の関係を示す語句が欠けている。",
+"explanation": "一つの法令名の直後に異なる二つの勅令番号が並んでおり、両者の関係が示されていない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffab0b21885",
+"check": "reading",
+"unit": 86,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "legacy_notation",
+"reason": "旧青年学校令は昭和十年勅令第四十一号で制定され、昭和十四年勅令第二百五十四号で改正された。後者は改正勅令を示す附則制定当時の表記と解され、意味は通じる。「修業年限二年のものを除く」も改正後の制度を前提にしており、現行条文として直すべき誤りとまではいえない。",
+"v_fix": "",
+"v_cost": 0.010504,
+"confirmed": false,
+"unit_id": "341M50000180003|suppl|-|3|7|",
+"unit_label": "附則第3項第7号",
+"scope": "suppl"
+}
+],
+"cost": 0.04745625,
+"errors": 0,
+"error_messages": []
+}

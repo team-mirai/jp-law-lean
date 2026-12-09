@@ -1,0 +1,46 @@
+{
+"law": "412CO0000000246",
+"units": 889,
+"chars": 40450,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 310,
+"law": "412CO0000000246",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "市町村の廃置分合及び境界、市町村相互間の変更並びに郡の区域",
+"fix": "「市町村相互間の変更」の対象となる事項を補う。",
+"explanation": "「市町村相互間の変更」では、相互間の何を変更するのかが示されていない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fee7a06ffe3",
+"check": "reading",
+"unit": 310,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "定型表現",
+"reason": "「市町村の廃置分合及び境界、市町村相互間の変更並びに郡の区域」は、地方自治法関係の事務を表す組織令・設置法系統の定型的な書き方で、脱字ではない。文意も通じており、指摘は読み違いと考えられる。",
+"v_fix": "",
+"v_cost": 0.008154,
+"confirmed": false,
+"unit_id": "412CO0000000246|main|47_2|1|6|",
+"unit_label": "第47の2条第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.1922235,
+"errors": 0,
+"error_messages": []
+}

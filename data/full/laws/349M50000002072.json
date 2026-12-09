@@ -1,0 +1,46 @@
+{
+"law": "349M50000002072",
+"units": 139,
+"chars": 12255,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 133,
+"law": "349M50000002072",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "三箇月の令第十条に規定する投資財指数の相加平均",
+"fix": "三箇月の令第十条に規定する投資財指数の相加平均　ｎ　令付録の備考一に規定するＰｉの数値を算定する基礎となつた三箇月の第二月目の月からＰｉ′の数値を算定する基礎となつた三箇月の第二月目の月までの月数）",
+"explanation": "第二号の式に用いるｎについて、U131で数値を表すとしながら、その定義がなく、括弧も閉じられていない。第一号には対応するｎの定義がある。",
+"related": "U128、U130、U131",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7a7159544f",
+"check": "reading",
+"unit": 133,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extraction_omission",
+"reason": "第2号は第1号と同じ構造で、(2)が「Ｐｉ′、Ｐｉ″及びｎ」を掲げて括弧を開いている。ｎの定義と閉じ括弧は第1号(5)に相当する第2号(5)にあるはずで、与えられた本文に(5)がないのは抽出時の欠落とみられる。条文自体の誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.009992,
+"confirmed": false,
+"unit_id": "349M50000002072|main|25|1|2|4",
+"unit_label": "第25条第1項第2号(4)",
+"scope": "main"
+}
+],
+"cost": 0.07944975,
+"errors": 0,
+"error_messages": []
+}

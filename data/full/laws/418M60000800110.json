@@ -1,0 +1,46 @@
+{
+"law": "418M60000800110",
+"units": 162,
+"chars": 10960,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 103,
+"law": "418M60000800110",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "届出書に次に掲げる行為の区分に応じ、それぞれ次に定める書類又は図面を提出して行うものとする。",
+"fix": "届出書に次に掲げる行為の区分に応じ、それぞれ次に定める書類又は図面を添えて提出して行うものとする。",
+"explanation": "届出書と書類又は図面を提出する趣旨だが、「届出書に」を受ける「添えて」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3b6d78cf60",
+"check": "reading",
+"unit": 103,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(書き方の慣行)",
+"reason": "「届出書に…書類又は図面を提出して行う」は、届出書とともに書類・図面を提出する趣旨として十分通じる表現である。「添えて」を欠いても意味は明確で、省令の書き方としても許容される。第14条の4などの類似規定でも同様の形式が見られ、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004078,
+"confirmed": false,
+"unit_id": "418M60000800110|main|14_5|1||",
+"unit_label": "第14の5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06281450000000001,
+"errors": 0,
+"error_messages": []
+}

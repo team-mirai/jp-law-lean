@@ -1,0 +1,46 @@
+{
+"law": "343CO0000000210",
+"units": 9,
+"chars": 1221,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "343CO0000000210",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "その者が登録の拒否をした旨の通知を受けるまでの間",
+"fix": "その者が登録を拒否された旨の通知を受けるまでの間",
+"explanation": "登録を拒否するのは登録申請者ではなく国土交通大臣であるため、「その者が登録の拒否をした」とするのは主語と行為が合わない。",
+"related": "測量法第55条の6第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbad7f261aa",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「その者が」は「通知を受ける」にかかり、「登録の拒否をした旨の通知」は大臣が拒否をした旨の通知という連体修飾句で、拒否の主体は省略されているだけ。測量法第55条の6の拒否通知に対応した通常の表現であり、主語と行為の不整合はない。",
+"v_fix": "",
+"v_cost": 0.011938,
+"confirmed": false,
+"unit_id": "343CO0000000210|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0224885,
+"errors": 0,
+"error_messages": []
+}

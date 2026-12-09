@@ -1,0 +1,46 @@
+{
+"law": "410M50000008028",
+"units": 5,
+"chars": 1030,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "410M50000008028",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "当該通知した額は、同条の規定により算定した額に含まれるものとする。",
+"fix": "当該通知した額は、第一条又は第三条の規定により算定した額に含まれるものとする。",
+"explanation": "直前には第一条及び第三条が掲げられているが、「同条」では第三条のみを指すこととなり、第一条に係る場合を含められない。",
+"related": "U0、U2",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F78239dba85",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "「同条」の用法は慣行の範囲内",
+"reason": "附則第2項の前段は「第一条及び第三条」を挙げ、後段で「同条」と受けている。この附則は平成十年度限りの経過措置で、都道府県分(第一条)と市町村分(第三条)を並べた文脈である。「同条」は直前の「第一条及び第三条」をまとめて受ける表現と読めるので、第三条のみを指すとは限らない。立法上、複数条を「同条」で受ける例もあり、意味は通じる。厳密には「これらの規定」とする方が整うが、条文の誤りとまでは言えない。また、この規定は平成十年度に限る経過措置で、すでに役目を終えている。",
+"v_fix": "",
+"v_cost": 0.007028,
+"confirmed": false,
+"unit_id": "410M50000008028|suppl|-|2||",
+"unit_label": "附則第2項",
+"scope": "suppl"
+}
+],
+"cost": 0.013271000000000002,
+"errors": 0,
+"error_messages": []
+}

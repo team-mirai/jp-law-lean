@@ -1,0 +1,46 @@
+{
+"law": "409AC0000000132",
+"units": 124,
+"chars": 9454,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 118,
+"law": "409AC0000000132",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "病院、診療所その他厚生省令で定める施設",
+"fix": "病院、診療所その他厚生労働省令で定める施設",
+"explanation": "施設を定める現行の省令は厚生労働省令であり、第2号でも同じ施設の範囲について「厚生労働省令」としている。",
+"related": "U120",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd45b325549",
+"check": "reading",
+"unit": 118,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "附則の経過措置における制定当時の文言",
+"reason": "「厚生省令で定める施設」は法律制定時(平成9年)の文言で、省庁再編後も附則第3条第1項本文の前半はそのまま残っている。同項では後半に「厚生労働省令」とあり、第2号も厚生労働省令となっているが、これは改正時の整理による表記差で、読み方によって意味が変わるわけではない。省庁再編の際は、施行時点の「厚生省令」は当時の省令を指す意味で、そのままにされることがある。また、この経過措置は平成15年3月31日までのもので、すでに役目を終えている。現行の条文として直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.00449,
+"confirmed": false,
+"unit_id": "409AC0000000132|suppl|3|1||",
+"unit_label": "附則第3条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.0413985,
+"errors": 0,
+"error_messages": []
+}

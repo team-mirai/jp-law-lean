@@ -1,0 +1,50 @@
+{
+"law": "362M50000008031",
+"units": 10,
+"chars": 2036,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "362M50000008031",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "「災害発生の日以前」とあるのは「派遣等の前日以前」と",
+"fix": "「災害発生の日」とあるのは「派遣等の前日」と",
+"explanation": "参照先の第二項には「災害発生の日以前」という文言はなく、「災害発生の日の属する月」とある。",
+"related": "地方公務員災害補償法施行規則第2条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7c767f7e21",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "読み替え対象語句の不存在",
+"reason": "読み替え対象の「災害発生の日以前」は、現行の施行規則第2条第2項にも第3項にもなく、第2項は「災害発生の日において」「災害発生の日の属する月の前月の末日から」とある。施行規則の改正で語句が変わり、この読み替えが空振りしていると考えられる。他の読み替えで意味は通り、適用を誤らせることはない。",
+"v_fix": "「災害発生の日以前」の読み替え部分を削除する。ただし改正経緯の確認が必要。",
+"v_cost": 0.016488,
+"r_verdict": "upheld",
+"r_reason": "提供された地方公務員災害補償法施行規則第2条第2項の本文には「災害発生の日以前」という文言は存在せず、「災害発生の日において」及び「災害発生の日の属する月」とあるのみです。過去の規則改正時に本省令の読み替え規定が整備されず、空振りする状態として取り残された整備漏れと認められます。したがって、校閲者の指摘どおり現行条文の誤り・不整合と言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.040666,
+"confirmed": true,
+"unit_id": "362M50000008031|main|1|2||",
+"unit_label": "第1条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0670195,
+"errors": 0,
+"error_messages": []
+}

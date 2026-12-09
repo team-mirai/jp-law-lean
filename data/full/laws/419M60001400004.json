@@ -1,0 +1,46 @@
+{
+"law": "419M60001400004",
+"units": 5,
+"chars": 300,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "419M60001400004",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "の観点から行うもの　環境大臣",
+"fix": "の観点から行うものに係る事務　環境大臣",
+"explanation": "各号は事務の区分を定めるものだが、本号は施策自体を掲げており、当該施策に係る事務を指す文言が欠けている。",
+"related": "U0、U1",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3695aaf245",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive_drafting_convention",
+"reason": "柱書は「第五十二条第一項第二号に掲げる事務は、次の各号に掲げる区分に応じ…」と事務を特定している。各号は「事務」の範囲を、事務以外のもの、あるいは施策であって〜観点から行うものという名詞句で示す書き方であり、第1号も「次号に規定する事務以外のもの」と「事務」を含むが、第2号が「施策…行うもの」で終わっても、「もの」が柱書の事務を受けるため意味は通じる。文言の欠落はなく、指摘は誤検出である。",
+"v_fix": "",
+"v_cost": 0.00463,
+"confirmed": false,
+"unit_id": "419M60001400004|main|-|1|2|",
+"unit_label": "第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.011623,
+"errors": 0,
+"error_messages": []
+}

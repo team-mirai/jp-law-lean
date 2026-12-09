@@ -1,0 +1,50 @@
+{
+"law": "330AC0000000179",
+"units": 91,
+"chars": 8055,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 33,
+"law": "330AC0000000179",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前項の規定による申請の取引げがあつたときは",
+"fix": "前項の規定による申請の取下げがあつたときは",
+"explanation": "前項は申請の取下げを規定しており、「取引げ」は「取下げ」の誤記です。",
+"related": "U32",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa49dc88405",
+"check": "reading",
+"unit": 33,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(取下げ→取引げ)",
+"reason": "第1項は「申請の取下げをすることができる」と定めており、第2項の「前項の規定による申請の取引げ」はこれを受ける文言です。「取引げ」という語は法令用語にも一般用語にもなく、「取下げ」の誤記と認められます。文脈から意味は通じるため、適用を誤らせるほどの誤りではありません。",
+"v_fix": "「前項の規定による申請の取下げがあつたときは」に改める。",
+"v_cost": 0.005324,
+"r_verdict": "upheld",
+"r_reason": "提供された第9条第2項の本文に「取引げ」と記載されていることが確認できます。第1項では「申請の取下げ」と規定しており、第2項はこれを受けているため、「取引げ」は「取下げ」の明白な誤記です。「取引げ」という語は存在せず、誤記とする指摘は正当であり、いずれの観点からも崩すことはできません。",
+"r_decisive": "1",
+"r_cost": 0.018304,
+"confirmed": true,
+"unit_id": "330AC0000000179|main|9|2||",
+"unit_label": "第9条第2項",
+"scope": "main"
+}
+],
+"cost": 0.04812775,
+"errors": 0,
+"error_messages": []
+}

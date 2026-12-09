@@ -1,0 +1,46 @@
+{
+"law": "324M50010000093",
+"units": 91,
+"chars": 4985,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 51,
+"law": "324M50010000093",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "これらの者の意見の聴取の期日への出頭が相当期間引き続き見込めないときは、これらの者に対し",
+"fix": "当該獣医師の意見の聴取の期日への出頭が相当期間引き続き見込めないときは、当該獣医師に対し",
+"explanation": "この項で不出頭等の要件を定めている対象は「当該獣医師」だけであり、「これらの者」と複数で受けるのは不整合。",
+"related": "U50",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F25678b5e49",
+"check": "reading",
+"unit": 51,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(他の同種規定との対応を踏まえた通常の書き方)",
+"reason": "第2項は「前項に規定する場合のほか」として第1項を受けており、第1項は「当該獣医師」と「参加人」を対象とする。第2項の条件部分は「当該獣医師が…出頭せず」と書くが、「これらの者」は当該獣医師と参加人を指す。これは行政手続法第23条第2項の「当事者又は参加人」の構造に対応している。「これらの者」で複数を受けても不整合ではなく、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004528,
+"confirmed": false,
+"unit_id": "324M50010000093|main|9_6|2||",
+"unit_label": "第9の6条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0276835,
+"errors": 0,
+"error_messages": []
+}

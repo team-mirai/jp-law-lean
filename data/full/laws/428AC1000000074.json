@@ -1,0 +1,50 @@
+{
+"law": "428AC1000000074",
+"units": 30,
+"chars": 2460,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "428AC1000000074",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "真珠の生産者の生産技術及び経済管理能力の向上",
+"fix": "真珠の生産者の生産技術及び経営管理能力の向上",
+"explanation": "真珠の生産の事業の経営を担う人材の育成についての規定であり、「経済管理能力」は「経営管理能力」の誤りと考えられる。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb3f034dc1c",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "本項は「真珠の生産の事業の経営を担うべき人材」の育成・確保が目的で、後段にも「経営方法の習得」とある。向上させる対象は生産者の経営を管理する能力であり、「経営管理能力」が自然である。「経済管理能力」は法令上あまり使われず、文脈ともずれる。意味は通じるため影響は小さいが、語の誤りと考えられる。ただし、実際の法令原文は照合できていない。",
+"v_fix": "「生産技術及び経営管理能力の向上」に改める。",
+"v_cost": 0.009272,
+"r_verdict": "upheld",
+"r_reason": "提示された本文には「経済管理能力」と記載されており、指摘の前提は成り立つ。本項は「真珠の生産の事業の経営を担うべき人材」の育成・確保を目的としており、後段にも「経営方法の習得」とある。個別の生産者の能力としては「経営管理能力」とするのが適切であり、「経済管理能力」は文脈に合わない明らかな誤字である。したがって、指摘はどの観点からも崩れず、妥当である。",
+"r_decisive": "",
+"r_cost": 0.045622,
+"confirmed": true,
+"unit_id": "428AC1000000074|main|12|1||",
+"unit_label": "第12条第1項",
+"scope": "main"
+}
+],
+"cost": 0.062042,
+"errors": 0,
+"error_messages": []
+}

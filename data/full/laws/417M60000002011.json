@@ -1,0 +1,46 @@
+{
+"law": "417M60000002011",
+"units": 56,
+"chars": 3387,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 18,
+"law": "417M60000002011",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "法第百十四条第二項第二号の処分を申し立てる場合においては、提出を求める文書その他の物件の表示",
+"fix": "法第百十四条第二項第二号の処分を申し立てる場合においては、提出を求め、又は留め置く文書その他の物件の表示",
+"explanation": "同号の処分には、既に提出された物件の留置きも含まれる。留置きのみを申し立てる場合には、提出を求める物件はない。",
+"related": "武力攻撃事態及び存立危機事態における捕虜等の取扱いに関する法律第114条第2項第2号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F538b77450c",
+"check": "reading",
+"unit": 18,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "法の処分の一部のみを念頭に置いた規定ぶり",
+"reason": "法114条2項2号は物件の提出要求と提出済み物件の留置きを定める。第7条第1項第3号は提出要求の場合の表示事項を書いている。留置きのみの申立ては、既に審査会の手元にある物件を対象とするため、通常は想定しにくい。留置きの場合も、対象物件の表示は物件を特定する趣旨で読める。規定の欠落や矛盾とまでは言えず、条文の誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.009772,
+"confirmed": false,
+"unit_id": "417M60000002011|main|7|1|3|",
+"unit_label": "第7条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.0259525,
+"errors": 0,
+"error_messages": []
+}

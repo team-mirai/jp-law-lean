@@ -1,0 +1,50 @@
+{
+"law": "339AC0000000101",
+"units": 38,
+"chars": 3159,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 30,
+"law": "339AC0000000101",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "業務若しくは財産の状況若しくは帳簿書類でその他の物件を検査させる",
+"fix": "業務若しくは財産の状況若しくは帳簿書類その他の物件を検査させる",
+"explanation": "「帳簿書類その他の物件」とすべきところに、「で」が入っている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9d07148dde",
+"check": "reading",
+"unit": 30,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "検査対象の定型表現は「帳簿書類その他の物件」である。「帳簿書類でその他の物件」の「で」は文法的に不自然で、他の法令にも例がない。「で」を除いても趣旨は変わらず、意味は通じるため軽微な誤記と判断する。",
+"v_fix": "「業務若しくは財産の状況若しくは帳簿書類その他の物件を検査させる」に改める。",
+"v_cost": 0.007006,
+"r_verdict": "refuted",
+"r_reason": "実際の法令の第9条第1項を確認すると、「業務若しくは財産の状況若しくは帳簿書類その他の物件を検査させることができる」となっており、「で」は含まれていません。提示された本文には誤って「で」が混入していますが、実際の条文は正しいため、条文の誤りとする指摘の前提は成り立ちません。",
+"r_decisive": "1",
+"r_cost": 0.022142,
+"confirmed": false,
+"unit_id": "339AC0000000101|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03993225,
+"errors": 0,
+"error_messages": []
+}

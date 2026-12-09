@@ -1,0 +1,46 @@
+{
+"law": "335M50000002065",
+"units": 54,
+"chars": 4636,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 53,
+"law": "335M50000002065",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "換算し、混載する量が爆薬２．２５トン以下とする。",
+"fix": "換算し、混載する量を爆薬２．２５トン以下とする。",
+"explanation": "「以下とする」の目的語を示す助詞は「が」ではなく「を」とする必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb7fb883013",
+"check": "reading",
+"unit": 53,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「が」は自然な主格)",
+"reason": "「混載する量が爆薬２．２５トン以下とする」は、「量が…以下である」ことを定める形で、主語を「が」で示す法令上の通常の言い回しである。「量を…以下とする」とも書けるが、「が」が誤りとは言えず、意味も明確で適用を誤らせない。「を」への変更は必須ではない。",
+"v_fix": "",
+"v_cost": 0.005282,
+"confirmed": false,
+"unit_id": "335M50000002065|appdx:1||||",
+"unit_label": "別表第二",
+"scope": "appdx:1"
+}
+],
+"cost": 0.02321375,
+"errors": 0,
+"error_messages": []
+}

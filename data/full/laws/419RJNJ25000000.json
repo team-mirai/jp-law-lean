@@ -1,0 +1,15 @@
+{
+"law": "419RJNJ25000000",
+"units": 34,
+"chars": 2309,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.00960425,
+"errors": 0,
+"error_messages": []
+}

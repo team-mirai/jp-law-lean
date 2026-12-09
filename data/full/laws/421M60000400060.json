@@ -1,0 +1,46 @@
+{
+"law": "421M60000400060",
+"units": 19,
+"chars": 2202,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "421M60000400060",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "事項と輸出等を行おうとする当該特定重要貨物等が同一であること",
+"fix": "事項と輸出等を行おうとする当該特定重要貨物等を特定する事項が同一であること",
+"explanation": "文書等に記載された「事項」と貨物等そのものとを同一であるか比較する文言になっている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F565d0fca8d",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "条文は「当該特定重要貨物等を特定する事項」と書かれており、文書に記載された貨物特定情報が、実際に輸出等をしようとする貨物と同一であるかを確認する趣旨である。事項と貨物そのものを直接比較しているわけではなく、意味は明確で語の脱落もない。",
+"v_fix": "",
+"v_cost": 0.009474,
+"confirmed": false,
+"unit_id": "421M60000400060|main|1|1|2|5",
+"unit_label": "第1条第1項第2号(5)",
+"scope": "main"
+}
+],
+"cost": 0.02439825,
+"errors": 0,
+"error_messages": []
+}

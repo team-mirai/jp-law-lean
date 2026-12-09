@@ -1,0 +1,46 @@
+{
+"law": "133AC0000000065",
+"units": 98,
+"chars": 4051,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 49,
+"law": "133AC0000000065",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "鉄道運輸規程ノ定ムル所ニ依リ割増賃金ヲ支払フヘシ",
+"fix": "鉄道運輸規程ノ定ムル所ニ依リ割増運賃ヲ支払フヘシ",
+"explanation": "乗車券を所持しない者等が支払うものは賃金ではなく、割増運賃である。",
+"related": "U50",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F452239df1c",
+"check": "reading",
+"unit": 49,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "古い用語法であり誤記ではない",
+"reason": "「割増賃金」は明治33年の制定時からの用語である。当時は運送の対価も「賃金」と呼んでおり、鉄道の割増運賃を指す語として誤りではない。現代の労働法上の賃金とは意味が異なるが、条文の誤記ではなく古い用語法にすぎない。第3項が「運賃」を使うことも、不統一ではあっても意味を誤らせるものではない。",
+"v_fix": "",
+"v_cost": 0.009238,
+"confirmed": false,
+"unit_id": "133AC0000000065|main|18|2||",
+"unit_label": "第18条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0223135,
+"errors": 0,
+"error_messages": []
+}

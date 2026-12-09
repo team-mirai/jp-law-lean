@@ -1,0 +1,46 @@
+{
+"law": "415AC0000000072",
+"units": 82,
+"chars": 7593,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 34,
+"law": "415AC0000000072",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前項の規定により牛の譲受け等をした者",
+"fix": "前項に規定する牛の譲渡し等の相手方として当該牛の譲受け等をした者",
+"explanation": "前項は譲渡し等をした者による届出を定めており、同項の規定により譲受け等が行われるわけではない。",
+"related": "U33",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F89e3dfb99b",
+"check": "reading",
+"unit": 34,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「前項の規定により」は届出を指す慣行的な表現)",
+"reason": "第2項の「前項の規定により牛の譲受け等をした者」は、第1項の規定による届出の対象となる譲渡し等に対応して譲受け等をした者を指す、法令上よくある簡略的な書き方である。「前項の規定により」は「譲受け等」ではなく、前項の届出の対象となる譲渡し等を受ける側を示す。意味は通じ、適用を誤らせる箇所ではない。第13条第2項・第3項のと畜者・輸出者を除く括弧書きとも整合している。よって条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.005218,
+"confirmed": false,
+"unit_id": "415AC0000000072|main|11|2||",
+"unit_label": "第11条第2項",
+"scope": "main"
+}
+],
+"cost": 0.03714025,
+"errors": 0,
+"error_messages": []
+}

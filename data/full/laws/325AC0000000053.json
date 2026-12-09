@@ -1,0 +1,46 @@
+{
+"law": "325AC0000000053",
+"units": 112,
+"chars": 11276,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 89,
+"law": "325AC0000000053",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "前項の規定による補償の額は、第三条第一項第一号から第四号まで若しくは第六号、第二項若しくは第三項の命令",
+"fix": "第五条第一項から第三項までの命令に係る補償額の算定基準が欠けている。",
+"explanation": "前項は第五条第一項から第三項までの命令による損失も補償対象としているが、本項の算定基準にはその命令が含まれていない。",
+"related": "U88、第五条第四項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F696964d0f7",
+"check": "reading",
+"unit": 89,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "準用・同種命令による読み込み(指摘の読み違い)",
+"reason": "第5条第1項は「第三条第一項各号に掲げる命令」、同条第2項・第3項は第3条第2項・第3項と同内容の命令(特別伐倒駆除・補完伐倒駆除)を都道府県知事の権限として定めたものである。第8条第2項の算定基準は措置の内容ごとに定められており、第5条の命令も内容は同じなので、同じ基準が及ぶと解される。第5条の命令が算定対象から漏れているとは言えず、条文の誤りとまでは認められない。",
+"v_fix": "",
+"v_cost": 0.016982,
+"confirmed": false,
+"unit_id": "325AC0000000053|main|8|2||",
+"unit_label": "第8条第2項",
+"scope": "main"
+}
+],
+"cost": 0.06250225,
+"errors": 0,
+"error_messages": []
+}

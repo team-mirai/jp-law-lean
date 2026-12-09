@@ -1,0 +1,46 @@
+{
+"law": "328M50000400010",
+"units": 35,
+"chars": 11300,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "328M50000400010",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "を生産（加工を含む。）する者であつて別表で生産品目別に掲げる範囲に属する事業所",
+"fix": "を生産（加工を含む。）するものであつて別表で生産品目別に掲げる範囲に属する事業所",
+"explanation": "「事業所」を修飾する部分なので、「者」ではなく「もの」とするのが適切。",
+"related": "U3",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F254fc200c7",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "者/ものの使い分けの指摘（誤検出）",
+"reason": "「者」は法律上、自然人・法人など人格を指す語で、「もの」は物や人格以外を指す、または抽象的に用いる。本号の「者であつて…事業所」は、生産を行う主体として「者」を用い、その者に属する事業所を限定する書き方で、事業所を直接受ける「もの」とは構造が異なる。現行条文として直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.003724,
+"confirmed": false,
+"unit_id": "328M50000400010|main|4|1|1|",
+"unit_label": "第4条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.031232499999999996,
+"errors": 0,
+"error_messages": []
+}

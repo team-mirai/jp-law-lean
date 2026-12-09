@@ -1,0 +1,50 @@
+{
+"law": "406AC0000000043",
+"units": 20,
+"chars": 3038,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "406AC0000000043",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第四項において「繰入特例法」という。",
+"fix": "第五項において「繰入特例法」という。",
+"explanation": "「繰入特例法」の略称を用いているのは第四項ではなく第五項である。",
+"related": "U5, U6",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7356148f60",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第3条第1項は略称「繰入特例法」の使用箇所を「第四項」と示すが、第4項は特別会計に関する法律第120条の読替えで、この略称を用いていない。実際に用いているのは第5項である。改正で項がずれたまま残った参照の誤りで、意味は通じるが現行条文として不正確である。",
+"v_fix": "「第四項において」を「第五項において」に改める。",
+"v_cost": 0.010152,
+"r_verdict": "upheld",
+"r_reason": "第3条第1項の括弧書では「第四項において『繰入特例法』という。」と定義しているが、実際の第4項に該当略称は用いられておらず、第5項で使用されている。過去の改正に伴う項ずれの修正漏れであり、指摘のとおり現行条文の誤りであるため。",
+"r_decisive": "1",
+"r_cost": 0.018284,
+"confirmed": true,
+"unit_id": "406AC0000000043|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.048914,
+"errors": 0,
+"error_messages": []
+}

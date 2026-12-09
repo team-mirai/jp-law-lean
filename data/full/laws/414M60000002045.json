@@ -1,0 +1,46 @@
+{
+"law": "414M60000002045",
+"units": 38,
+"chars": 3780,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 26,
+"law": "414M60000002045",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第二十七条の三十の四第二項の規定によるファイルへの記録の方法",
+"fix": "ファイルへの記録を定めた適切な条項への参照が必要",
+"explanation": "参照先の第二項は、任意電子開示手続を磁気ディスクの提出により行うための承認について定めており、ファイルへの記録を定めていない。",
+"related": "金融商品取引法第二十七条の三十の四第二項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2a895fb10c",
+"check": "reading",
+"unit": 26,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "参照先の確認不足",
+"reason": "金融商品取引法第二十七条の三十の四第二項の本文は、磁気ディスクの提出による任意電子開示手続の承認を定めており、ファイルへの記録は直接定めていない。ただし、与えられた資料には同条の他の項や関連規定の全文がない。そのため、府令が参照すべき項が別にあるのか、改正で項番号がずれたのかを判断できない。誤りと断定する根拠は足りない。",
+"v_fix": "",
+"v_cost": 0.020808,
+"confirmed": false,
+"unit_id": "414M60000002045|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.045608499999999996,
+"errors": 0,
+"error_messages": []
+}

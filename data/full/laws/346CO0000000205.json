@@ -1,0 +1,46 @@
+{
+"law": "346CO0000000205",
+"units": 64,
+"chars": 19942,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 59,
+"law": "346CO0000000205",
+"category": "reference",
+"type": "wrong_law",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第十三条第一項並びに第九条第一項、第三項及び第四項",
+"fix": "法第十三条第一項並びにこの政令第九条第一項、第三項及び第四項",
+"explanation": "法第九条は開発区域内の行為の届出等に関する規定であり、資源管理協定に係る行政庁の権限を定めていない。該当する規定はこの政令第九条にある。",
+"related": "U52、U54、U55",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0f82388a85",
+"check": "reading",
+"unit": 59,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(法と政令の引用の区別)",
+"reason": "この政令では、法の条は「法第○条」、政令自身の条は単に「第○条」と書く。「法第十三条第一項並びに第九条第一項、第三項及び第四項」の「法」は第十三条第一項だけにかかる。後半の「第九条」は政令第九条を指す。政令第九条第一項は変更の認定、第三項は認定の取消し、第四項は廃止の届出で、いずれも行政庁の権限に属する事務である。法第九条を指しているという前提が誤りであり、条文に誤りはない。",
+"v_fix": "",
+"v_cost": 0.010288,
+"confirmed": false,
+"unit_id": "346CO0000000205|main|11|1|1|",
+"unit_label": "第11条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.05744025,
+"errors": 0,
+"error_messages": []
+}

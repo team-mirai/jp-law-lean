@@ -1,0 +1,50 @@
+{
+"law": "407M50000200040",
+"units": 190,
+"chars": 14028,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 171,
+"law": "407M50000200040",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "法第二十三条の二の十四十一項に規定する体外診断用医薬品製造管理者",
+"fix": "法第二十三条の二の十四第十一項に規定する体外診断用医薬品製造管理者",
+"explanation": "条番号に続く項番号の前に「第」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F56fe196156",
+"check": "reading",
+"unit": 171,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "条番号・項番号の表記誤り",
+"reason": "「第二十三条の二の十四十一項」は、条番号「二の十四」の後に「第」がなく、「十一項」という存在しない項番号のような表記になっている。体外診断用医薬品製造管理者の規定は、法第二十三条の二の十四第一項を指すと読むのが自然である。文脈から趣旨は推測できるため、意味が大きく変わるとまではいえない。",
+"v_fix": "「法第二十三条の二の十四第一項に規定する体外診断用医薬品製造管理者」に改める。",
+"v_cost": 0.008898,
+"r_verdict": "upheld",
+"r_reason": "現行条文は「法第二十三条の二の十四十一項」となっていますが、体外診断用医薬品製造管理者を規定する医薬品医療機器等法は第23条の2の14第1項であり、「第一項」の「第」が「十」に誤植された等による明らかな誤記です。法制執務上も項番号の前には「第」を付すのが原則であり、現行条文の誤りと言い切れるため、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.02383,
+"confirmed": true,
+"unit_id": "407M50000200040|main|32|1||",
+"unit_label": "第32条第1項",
+"scope": "main"
+}
+],
+"cost": 0.08830575,
+"errors": 0,
+"error_messages": []
+}

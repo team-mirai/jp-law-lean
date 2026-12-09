@@ -1,0 +1,15 @@
+{
+"law": "416CO0000000014",
+"units": 33,
+"chars": 2008,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.009543,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "427M60000042001",
+"units": 20,
+"chars": 1300,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "427M60000042001",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第九号及び第二項において同じ。",
+"fix": "第十号及び第二項において同じ。",
+"explanation": "「一般用加工食品」は第九号では用いられず、第十号で用いられている。",
+"related": "U9、U10、U11",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4833a45865",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第1号の定義括弧書きは「第九号及び第二項において同じ」とするが、「一般用加工食品」を用いるのは第十号と第二項である。第九号(特定保健用食品)にこの語はなく、号番号の繰り下がり等で更新漏れが生じたとみられる。意味は通じるが参照先がずれている。",
+"v_fix": "「第九号及び第二項において同じ。」を「第十号及び第二項において同じ。」に改める。",
+"v_cost": 0.01323,
+"r_verdict": "upheld",
+"r_reason": "第1条第1項第1号の括弧書きでは「第九号及び第二項において同じ。」としているが、実際の第9号には「一般用加工食品」という語は用いられておらず、第10号で用いられているため。号ずれによる明白な条文の誤りである。",
+"r_decisive": "1",
+"r_cost": 0.016808,
+"confirmed": true,
+"unit_id": "427M60000042001|main|1|1|1|",
+"unit_label": "第1条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.03876475,
+"errors": 0,
+"error_messages": []
+}

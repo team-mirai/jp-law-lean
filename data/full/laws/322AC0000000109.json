@@ -1,0 +1,50 @@
+{
+"law": "322AC0000000109",
+"units": 22,
+"chars": 2377,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "322AC0000000109",
+"category": "outdated",
+"type": "obsolete_system",
+"family": "outdated",
+"kind": "defunct_system",
+"quote": "地方税法により営業税を課する場合における純益の計算については",
+"fix": "廃止された営業税に関する規定の削除又は見直しが必要",
+"explanation": "現行の地方税法には営業税を課する制度がなく、その純益の計算に関する規定が現役の表現のまま残っている。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5ba28488b6",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "obsolete_system",
+"reason": "地方税法の営業税は昭和25年改正で廃止され、事業税等に置き換わったため、「地方税法により営業税を課する場合」は現在適用場面がない。ただし本法は昭和22年の戦時保険の清算に係る法律で、当時は正しかった記述が制度改正により意味を失ったにすぎない。条文として直すべき誤りとまでは言えず、改正されないのが通例の旧制度残存である。",
+"v_fix": "",
+"v_cost": 0.00486,
+"r_verdict": "refuted",
+"r_reason": "本法は戦時保険の清算・戦後処理に関する特例法であり、過去の事実関係に対する課税関係を規定するものです。過去の税目である営業税の記述がそのまま残存することは、旧制度の特例法における法制執務の慣行として正常であり、条文の誤りとして修正を要するものではありません。",
+"r_decisive": "2",
+"r_cost": 0.016986,
+"confirmed": false,
+"unit_id": "322AC0000000109|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03708525,
+"errors": 0,
+"error_messages": []
+}

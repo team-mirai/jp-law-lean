@@ -1,0 +1,46 @@
+{
+"law": "426M60020000001",
+"units": 47,
+"chars": 7199,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "426M60020000001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "（条例事務関係情報提供者の保有する特定個人情報ファイルに記録されたものに限る。）をいう。）以外のもの",
+"fix": "を記録するものに限る。）以外のもの",
+"explanation": "括弧内は特定個人情報ファイルの範囲を限定する箇所だが、「をいう」ではファイルを利用特定個人情報そのものとして説明する形になる。",
+"related": "法第19条第9号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd69f421622",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書きの読み違い",
+"reason": "「（…をいう。）以外のもの」の「をいう」は、直前の「保有するもの」ではなく、括弧内の「利用特定個人情報であって…個人情報保護委員会規則で定めるもの」を受けて、括弧全体で「ファイルに記録される利用特定個人情報」の意味を定義する構造である。内側の括弧「（…ファイルに記録されたものに限る。）」は、法第19条第9号の文言と同様に利用特定個人情報の範囲を限定するだけである。したがって「ファイルを利用特定個人情報そのものとして説明する」という指摘は読み違いで、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.010642,
+"confirmed": false,
+"unit_id": "426M60020000001|main|4|1|6|",
+"unit_label": "第4条第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.05043675,
+"errors": 0,
+"error_messages": []
+}

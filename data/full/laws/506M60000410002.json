@@ -1,0 +1,46 @@
+{
+"law": "506M60000410002",
+"units": 41,
+"chars": 3416,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "506M60000410002",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "会社法第七百七十四の三第一項第一号に規定する",
+"fix": "会社法第七百七十四条の三第一項第一号に規定する",
+"explanation": "参照する条番号の「七百七十四」と「の三」の間に「条」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffd1d119bb1",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "条番号の枝番号表記の慣行",
+"reason": "会社法の枝番号条文は「第七百七十四条の三」と表記するのが通常です。ただし本文は「第七百七十四の三」であり、抽出時に「条」が落ちた可能性、または原文の誤植の可能性があります。一方、e-Gov の現行条文で「七百七十四条の三」となっているかは本文だけでは確認できません。株式交付子会社の定義は会社法第774条の3第1項第1号にあるため、参照先は正しく、条番号の書き方だけが問題です。ここでは「条」の欠落が実際に原文にあるかを断定できません。",
+"v_fix": "「会社法第七百七十四条の三第一項第一号」と改める。",
+"v_cost": 0.009384,
+"confirmed": false,
+"unit_id": "506M60000410002|main|1|1|1|1/2/7",
+"unit_label": "第1条第1項第1号(1/2/7)",
+"scope": "main"
+}
+],
+"cost": 0.02714825,
+"errors": 0,
+"error_messages": []
+}

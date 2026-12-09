@@ -1,0 +1,50 @@
+{
+"law": "315IO0000000488",
+"units": 10,
+"chars": 221,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "315IO0000000488",
+"category": "outdated",
+"type": "obsolete_system",
+"family": "outdated",
+"kind": "defunct_system",
+"quote": "之ヲ其ノ家督相続人又ハ戸主ニ交付シテ保存セシム",
+"fix": "現行の相続制度に即した交付先を定める必要がある",
+"explanation": "家督相続制度及び戸主制度は廃止されており、廃止後の事例について、これらの制度上の者を交付先とすることはできない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F71399ebdbd",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "廃止制度への言及(家督相続人・戸主)",
+"reason": "本令は昭和15年の勅令で、授与前に死亡した者の記念章を家督相続人または戸主に交付する旨を定める。家督相続・戸主制度は昭和22年の民法改正等で廃止されたが、記念章の授与は紀元二千六百年祝典(昭和15年)に関わる一回限りのもので、新たな授与は想定されず、廃止前の事例にのみ適用された。制定当時は正しく、現在は意味を失った規定であり、現行条文として直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.003896,
+"r_verdict": "refuted",
+"r_reason": "本令は昭和15年の祝典に関する一回限りの記念章授与を定めたもので、新たな授与は想定されません。本条項は制定当時の授与前死亡者に対する交付先を定めた規定であり、現在は実効性を喪失しています。したがって、家督相続制度等が廃止された現在において、現行の相続制度に合わせて条文を改正する必要はなく、現行条文の誤りとは言えません。",
+"r_decisive": "3",
+"r_cost": 0.012566,
+"confirmed": false,
+"unit_id": "315IO0000000488|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.023932500000000002,
+"errors": 0,
+"error_messages": []
+}

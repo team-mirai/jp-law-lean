@@ -1,0 +1,46 @@
+{
+"law": "333M50001000018",
+"units": 55,
+"chars": 3897,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 48,
+"law": "333M50001000018",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "電磁的記録を変更後の電話取扱局に移送を行う場合は",
+"fix": "電磁的記録を変更後の電話取扱局に移送する場合は",
+"explanation": "「電磁的記録を」に続く動詞として「移送を行う」が用いられており、助詞の係り方が誤っている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F11ec13e456",
+"check": "reading",
+"unit": 48,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "助詞の係り方の指摘の読み違い",
+"reason": "「電磁的記録を…移送を行う」は「移送する」の名詞化+「行う」という形で、「電磁的記録を…移送を行う」と目的語に「を」が重なるが、日本語として許容される。「電磁的記録を移送する場合」と言い換えられるものの、文意は明確で、適用を誤らせることもない。法令上も、こうした「〜を…を行う」の形は珍しくなく、誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.004588,
+"confirmed": false,
+"unit_id": "333M50001000018|main|30|1||",
+"unit_label": "第30条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02234725,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "322CO0000000019",
+"units": 42,
+"chars": 2761,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 40,
+"law": "322CO0000000019",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "北海道庁根室支庁管内歯舞村及び島根県隠岐支庁管内五箇村については、なお従前の例により算定する",
+"fix": "合併後の自治体における人口算定特例の要否と対象の整理が必要",
+"explanation": "歯舞村は根室市に編入され、五箇村は合併により隠岐の島町となっており、人口算定の対象となる両村は存在しない。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F6ff3788d11",
+"check": "reading",
+"unit": 40,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "消滅した町村に関する経過的特例が残存",
+"reason": "歯舞村は1959年に根室市へ編入され、五箇村は2004年の合併で隠岐の島町となり、両村とも存在しない。人口算定の特例は当時の事情に基づく「当分の間」の措置で、制定当時は正しかったが現在は適用対象を失っている。指摘の事実は正しい。ただし条文の書き誤りではなく、改正で前提が消えて意味を失った規定である。",
+"v_fix": "改正や整理の際に本項(第25条)を削除する。現行条文として直ちに修正が必要なものではない。",
+"v_cost": 0.006796,
+"r_verdict": "refuted",
+"r_reason": "歯舞村（北方領土）や五箇村（竹島）は日本の施政権が及ばず国勢調査が実施できないため、人口算定の特例が設けられています。市町村合併後も当該地域を特定するため旧村名がそのまま条文に残されており、現行法令として有効に機能しているため、条文の誤りではありません。",
+"r_decisive": "4",
+"r_cost": 0.018026,
+"confirmed": false,
+"unit_id": "322CO0000000019|main|25|1||",
+"unit_label": "第25条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0414875,
+"errors": 0,
+"error_messages": []
+}

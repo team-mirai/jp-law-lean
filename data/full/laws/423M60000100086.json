@@ -1,0 +1,46 @@
+{
+"law": "423M60000100086",
+"units": 13,
+"chars": 1976,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "423M60000100086",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "同項から同条第十項まで、第八十三条の七及び第八十三条の八の規定を適用する。",
+"fix": "居宅要支援被保険者の認定にも対応する認定証の交付等の規定を追加する。",
+"explanation": "第一項の申請には居宅要支援被保険者による申請も含まれるが、適用するとした第八十三条の六第四項、第八十三条の七及び第八十三条の八は要介護被保険者に関する規定であり、居宅要支援被保険者には適用できない。",
+"related": "U1、U3",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F33c7509d3f",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "第2条第1項の申請に居宅要支援被保険者が含まれるという前提は、与えられた本文に根拠がない。第3号・第4号を除く第1条第2項の認定対象も、同条の規定で定まる要介護被保険者と読むのが自然である。準用先の施行規則第83条の6第4項・第10項、第83条の7、第83条の8はいずれも要介護被保険者に関する規定で、「みなし」と適用の定めと整合する。参照先を誤っているとは言えない。",
+"v_fix": "",
+"v_cost": 0.014078,
+"confirmed": false,
+"unit_id": "423M60000100086|main|2|4||",
+"unit_label": "第2条第4項",
+"scope": "main"
+}
+],
+"cost": 0.03349225,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "418M60000C00002",
+"units": 29,
+"chars": 1329,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "418M60000C00002",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "審査請求人又は利害関係人の代理人であって、第一条第二項の規定により書面を提出した者",
+"fix": "審査請求人若しくは利害関係人又はこれらの代理人であって、第一条第二項の規定により書面を提出した者",
+"explanation": "利害関係人本人が意見を述べる場合を第2条が定めているにもかかわらず、この規定の対象には利害関係人本人が含まれていない。",
+"related": "U6",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd9a89e91ca",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "代理人の範囲に関する読み違い",
+"reason": "第3項の「審査請求人又は利害関係人の代理人」は、「審査請求人又は利害関係人」の代理人とも読め、文言として成立している。第1条第2項の書面を出した者が意見を述べられるという趣旨は通る。利害関係人本人の発言は第1条第2項と第2条の手続で扱われており、脱字とまでは言えない。やや曖昧な書き方ではあるが、条文の誤りとして直すべきものではない。",
+"v_fix": "",
+"v_cost": 0.010688,
+"confirmed": false,
+"unit_id": "418M60000C00002|main|5|3||",
+"unit_label": "第5条第3項",
+"scope": "main"
+}
+],
+"cost": 0.02223975,
+"errors": 0,
+"error_messages": []
+}

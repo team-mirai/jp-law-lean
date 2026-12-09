@@ -1,0 +1,46 @@
+{
+"law": "421AC0000000066",
+"units": 151,
+"chars": 14883,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 55,
+"law": "421AC0000000066",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "又は当該職員に実地調査をさせることができる",
+"fix": "又はその職員に実地調査をさせることができる",
+"explanation": "「当該職員」の指す職員が先行する文中に示されていない。内閣総理大臣の職員を指す「その職員」とする必要がある。",
+"related": "U53",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc7a74a6311",
+"check": "reading",
+"unit": 55,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行",
+"reason": "「当該職員」は、報告徴収や立入検査の規定で、権限を行使する者の職員を指すためによく使われる表現である。ここでは主語の内閣総理大臣の職員と読め、意味に曖昧さはない。「その職員」でなければ誤りになるわけではなく、書き誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.007702,
+"confirmed": false,
+"unit_id": "421AC0000000066|main|9|3||",
+"unit_label": "第9条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0733115,
+"errors": 0,
+"error_messages": []
+}

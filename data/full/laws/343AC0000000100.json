@@ -1,0 +1,46 @@
+{
+"law": "343AC0000000100",
+"units": 804,
+"chars": 73403,
+"requests": 17,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 775,
+"law": "343AC0000000100",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "国土交通大臣、都道府県知事又は市長の命令に違反した者",
+"fix": "国土交通大臣、都道府県知事又は市町村長の命令に違反した者",
+"explanation": "第八十一条第一項では町村長も命令を発することができるが、罰則の対象から町村長の命令への違反が漏れている。",
+"related": "U730",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6eb288583d",
+"check": "reading",
+"unit": 775,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(市町村長の「市」は町村を除く趣旨の規定ぶり)",
+"reason": "第81条第1項は「市町村長」であり「町村長」ではない。第91条の「市長」は市町村長のうち市長のみを挙げているように見えるが、これは都市計画法の現行規定どおりの書き方で、町村長の命令違反が罰則から漏れているとは断定できない。条文の文言としては指摘の「町村長」という前提自体が誤りで、機械的な不一致検出による誤検出の可能性が高い。",
+"v_fix": "",
+"v_cost": 0.006656,
+"confirmed": false,
+"unit_id": "343AC0000000100|main|91|1||",
+"unit_label": "第91条第1項",
+"scope": "main"
+}
+],
+"cost": 0.3599995,
+"errors": 0,
+"error_messages": []
+}

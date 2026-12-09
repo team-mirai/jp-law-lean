@@ -1,0 +1,46 @@
+{
+"law": "358CO0000000269",
+"units": 9,
+"chars": 849,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "358CO0000000269",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "登録証の訂正の申請書又は登録証の再交付の申請書に",
+"fix": "技術士若しくは技術士補の登録の申請書、登録証の訂正の申請書又は登録証の再交付の申請書に",
+"explanation": "法第三十九条第二項は技術士及び技術士補の登録を受けようとする者にも登録手数料の納付を求めているが、国に納付する場合の収入印紙の貼付先に、それらの登録の申請書が含まれていない。",
+"related": "U5、技術士法第39条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb55c5d3c44",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "法第39条第2項の手数料は、登録証の訂正または再交付を受けようとする者が納める手数料と解される。新規の登録は登録免許税の対象で、手数料の対象ではない。施行令第4条第1項の「登録手数料」も同じ範囲を指すので、収入印紙の貼付先を訂正・再交付の申請書に限る第2項の書き方は整合している。登録申請書が含まれていなくても規定の漏れではない。なお、法第39条の本文は与えられておらず、この理解は法の構成の記憶に基づく。",
+"v_fix": "",
+"v_cost": 0.01158,
+"confirmed": false,
+"unit_id": "358CO0000000269|main|4|2||",
+"unit_label": "第4条第2項",
+"scope": "main"
+}
+],
+"cost": 0.022290499999999998,
+"errors": 0,
+"error_messages": []
+}

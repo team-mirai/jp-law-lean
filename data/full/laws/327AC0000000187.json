@@ -1,0 +1,46 @@
+{
+"law": "327AC0000000187",
+"units": 399,
+"chars": 48750,
+"requests": 12,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 90,
+"law": "327AC0000000187",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "次に掲げる行為のいずれかを営む業務に係るものに限る",
+"fix": "次に掲げる行為のいずれかを行う業務に係るものに限る",
+"explanation": "「営む」は業務について用いる語であり、行為については「行う」とするのが適切です。U95にも同じ構造の規定があります。",
+"related": "U95",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6feaaabd98",
+"check": "reading",
+"unit": 90,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(指摘の読み違い)",
+"reason": "「営む」は業務だけでなく、金融商品取引法等の定義規定でも「…行為を営む」と用いられる。第4号は「次に掲げる行為のいずれかを営む業務」とあり、「業務を営む」という本来の用法を「営む」が受けている。「行う業務」とする第4号の2との差は表現の揺れにとどまる。意味に誤りはなく、直すべき条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.022022,
+"confirmed": false,
+"unit_id": "327AC0000000187|main|13_2|1|4|",
+"unit_label": "第13の2条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.23628925,
+"errors": 0,
+"error_messages": []
+}

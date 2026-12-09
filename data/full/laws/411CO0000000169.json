@@ -1,0 +1,46 @@
+{
+"law": "411CO0000000169",
+"units": 66,
+"chars": 9303,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 60,
+"law": "411CO0000000169",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "日本鉄道建設公団が負担する。",
+"fix": "承継後の費用負担主体を規定する。",
+"explanation": "日本鉄道建設公団は平成十五年に解散しており、現在の費用負担主体としては存在しない。",
+"related": "第5条",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F8e82bce155",
+"check": "reading",
+"unit": 60,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "歴史的政令の当時の規定",
+"reason": "本政令は平成十一年度の年金額改定に関する政令で、当時の費用負担者として日本鉄道建設公団を定めたもの。公団が平成十五年に解散したことは事実だが、後継の独立行政法人(鉄道建設・運輸施設整備支援機構)への承継は別法令で処理されており、時点を特定した改定政令の本文を書き換える必要はない。条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.008072,
+"confirmed": false,
+"unit_id": "411CO0000000169|main|7|2||",
+"unit_label": "第7条第2項",
+"scope": "main"
+}
+],
+"cost": 0.051161,
+"errors": 0,
+"error_messages": []
+}

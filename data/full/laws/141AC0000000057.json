@@ -1,0 +1,50 @@
+{
+"law": "141AC0000000057",
+"units": 36,
+"chars": 1625,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 29,
+"law": "141AC0000000057",
+"category": "outdated",
+"type": "obsolete_system",
+"family": "outdated",
+"kind": "defunct_system",
+"quote": "登記ヲ請フトキ又ハ土地台帳ニ登録スルトキハ",
+"fix": "登記ヲ請フトキハ",
+"explanation": "土地台帳制度は廃止され、登記簿に一元化されているため、土地台帳への登録を行うことはできない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5c7a23863a",
+"check": "reading",
+"unit": 29,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "廃止された土地台帳制度への言及",
+"reason": "土地台帳制度は昭和25年の土地台帳法廃止(登記簿へ一元化)で消滅したため、「土地台帳ニ登録スルトキ」の部分は現在は適用の余地がない。ただしこれは制定当時は正しかった記述で、旧法令の文言が改正されずに残ったものである。また登録税の免除も現行の登録免許税制度とは整合しない。登記を請う場合の規定は読めるため意味は通じ、法令の改廃手続による整理の問題であって、校閲上直すべき書き誤りではない。",
+"v_fix": "改正する場合は「又ハ土地台帳ニ登録スルトキ」を削除し、「登録税」を現行制度に合わせて整理する。通常は法令全体の廃止や整理で対応する。",
+"v_cost": 0.004866,
+"r_verdict": "refuted",
+"r_reason": "「土地台帳」や「登録税」といった廃止された制度の文言が未改正のまま残存し死文化している状態にすぎず、現行法の条文テキストとしては与えられた本文の通りである。法令の改廃手続を経ずに校閲の段階で勝手に字句を削除・修正することはできないため、条文の誤りとの指摘は当たらない。",
+"r_decisive": "1",
+"r_cost": 0.01686,
+"confirmed": false,
+"unit_id": "141AC0000000057|main|20|1||",
+"unit_label": "第20条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03974025,
+"errors": 0,
+"error_messages": []
+}

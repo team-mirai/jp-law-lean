@@ -1,0 +1,46 @@
+{
+"law": "328AC0000000145",
+"units": 115,
+"chars": 7145,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 110,
+"law": "328AC0000000145",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第二十五条第一項又は第二項の検査を拒み、妨げ、若しくは忌避し、又は質問に対して虚偽の陳述をした者",
+"fix": "第二十五条第一項の検査を拒み、妨げ、若しくは忌避し、又は同条第一項若しくは第二項の質問に対して虚偽の陳述をした者",
+"explanation": "第二十五条第二項は立入りと質問を定めているが、検査は定めていない。",
+"related": "第二十五条第一項、第二十五条第二項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3c27ab3d30",
+"check": "reading",
+"unit": 110,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "立入検査等の拒否罰則における包括的な引用(慣行どおり)",
+"reason": "第25条第2項は立入りと質問のみを定め、検査は定めていないが、第34条第1項第4号は「第一項又は第二項の検査を拒み、妨げ、若しくは忌避し、又は質問に対して虚偽の陳述をした者」と規定する。この書き方は、検査は第1項に、質問は両項にそれぞれ対応する形で読める。第25条第4項も両項をまとめて「立入検査及び質問」と呼んでおり、立法上の通常の簡略な引用である。罰則の対象や参照先に誤りはなく、意味が変わる不整合もない。",
+"v_fix": "",
+"v_cost": 0.005952,
+"confirmed": false,
+"unit_id": "328AC0000000145|main|34|1|4|",
+"unit_label": "第34条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.039530499999999996,
+"errors": 0,
+"error_messages": []
+}

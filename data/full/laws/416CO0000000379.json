@@ -1,0 +1,46 @@
+{
+"law": "416CO0000000379",
+"units": 152,
+"chars": 38646,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 151,
+"law": "416CO0000000379",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "チイからトまでに規定する賃借権の設定以外の場合にあっては、登記原因を証する情報",
+"fix": "チイからヘまでに規定する賃借権の設定以外の場合にあっては、登記原因を証する情報",
+"explanation": "三十八の項のトに該当し、イからヘまでに該当しない賃借権の設定では、登記原因を証する情報が添付情報に含まれなくなる。",
+"related": "別表三十八の項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fad7b5bc12c",
+"check": "reading",
+"unit": 151,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case の読み違い",
+"reason": "別表三十八の項の本文が提示されていないため推測を含む。ただ、イからトまでは特別な賃借権(定期借地権等)の設定について、登記原因を証する情報に代わる、またはそれに相当する書面を個別に定めた規定と解される。チは、それら以外の通常の賃借権設定では一般の登記原因を証する情報を求めるという書き分けである。トに該当する設定にはトの情報が別に求められるので、登記原因を証する情報が欠ける穴にはならない。",
+"v_fix": "",
+"v_cost": 0.030534,
+"confirmed": false,
+"unit_id": "416CO0000000379|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.11814975,
+"errors": 0,
+"error_messages": []
+}

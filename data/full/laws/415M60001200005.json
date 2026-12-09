@@ -1,0 +1,46 @@
+{
+"law": "415M60001200005",
+"units": 39,
+"chars": 2258,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "415M60001200005",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "次のイ又はロに掲げる回数を超えて農薬を使用しないこと。",
+"fix": "有効成分の種類ごとに、次のイ又はロに掲げる回数を超えて当該有効成分を含有する農薬を使用しないこと。",
+"explanation": "イ及びロの回数は有効成分の種類ごとの回数であるのに、本文では使用する農薬を当該有効成分を含有するものに限定していない。",
+"related": "U13、U14",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F38a78eeff9",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(文脈上の限定あり)",
+"reason": "第5号は「次のイ又はロに掲げる回数を超えて」と述べ、イ・ロの各回数が「含有する有効成分の種類ごとの総使用回数」と定義している。回数が有効成分ごとに定まる以上、どの有効成分を含むかは回数の側で特定される。本文で農薬を限定しなくても、この規定は有効成分ごとの回数制限と読める。法令の書き方としても通常の簡潔な表現で、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005442,
+"confirmed": false,
+"unit_id": "415M60001200005|main|2|1|5|",
+"unit_label": "第2条第1項第5号",
+"scope": "main"
+}
+],
+"cost": 0.0195975,
+"errors": 0,
+"error_messages": []
+}

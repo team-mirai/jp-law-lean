@@ -117,6 +117,8 @@ def parse_loose(text):
 import verify as _V  # noqa: E402
 import confirm as _C  # noqa: E402
 _V.parse_json = _C.parse_json = parse_loose
+from lawctx import chat_retry_long  # noqa: E402
+_V.chat = _C.chat = chat_retry_long
 
 
 def ask_read(key, model, units, ns, cache, tag, tocs, ctx):

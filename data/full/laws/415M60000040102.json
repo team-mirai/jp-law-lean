@@ -1,0 +1,50 @@
+{
+"law": "415M60000040102",
+"units": 3,
+"chars": 294,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "415M60000040102",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "電子計算機（入出力装置を含む。以下本号において同じ。）",
+"fix": "電子計算機（入出力装置を含む。以下この条において同じ。）",
+"explanation": "第2条に号はなく、「本号」とする対象がない。",
+"related": "第2条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7ee7f126e8",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第2条は第1項のみで号がなく、「以下本号において同じ」の「本号」に対応する対象がない。他の規定からの転用の名残とみられる。ただし「以下この条において同じ」とする場合でも、第1項に続く文で「電子計算機」を再度用いていないため、定義自体が実質的に不要。意味は通じるので影響は小さいが、文言の誤りとして直すべき。",
+"v_fix": "「以下本号において同じ」を「以下この項において同じ」または「以下この条において同じ」に改める。あるいは不要な括弧書きとして削る。",
+"v_cost": 0.004734,
+"r_verdict": "upheld",
+"r_reason": "提示された本文のとおり、第2条には号が存在しないにもかかわらず「以下本号において同じ。」と記載されており、参照対象が存在しません。他の条文から転用した際の起草ミスとみられ、法制執務の慣行や制度の趣旨など、いずれの観点からもこの明白な誤りを正当化することはできないため。",
+"r_decisive": "1",
+"r_cost": 0.015802,
+"confirmed": true,
+"unit_id": "415M60000040102|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.025929,
+"errors": 0,
+"error_messages": []
+}

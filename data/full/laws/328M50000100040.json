@@ -1,0 +1,46 @@
+{
+"law": "328M50000100040",
+"units": 12,
+"chars": 1492,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "328M50000100040",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "請求者の住所地の都道府県知事及び市町村長を順次経由して",
+"fix": "障害年金の受給権者又は請求者の住所地の都道府県知事及び市町村長を順次経由して",
+"explanation": "障害年金証書の交付にも「請求者の住所地」を用いているが、請求者は遺族年金額の改定請求について定義されているため、障害年金の受給権者への交付について経由先が定まらない。",
+"related": "U1",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F51ae8bb47b",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "条文は「障害年金の受給権者又は請求者に交付しなければならない」と交付先を区別している。障害年金は第1条で請求を待たず職権改定されるため、請求者は遺族年金側にのみ対応する。経由先の「請求者の住所地」は障害年金の受給権者にも当然に及ぶ趣旨と読め、経由先が定まらないとは言えない。旧い省令の通常の簡略な書き方であり、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.0045,
+"confirmed": false,
+"unit_id": "328M50000100040|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.015079249999999999,
+"errors": 0,
+"error_messages": []
+}

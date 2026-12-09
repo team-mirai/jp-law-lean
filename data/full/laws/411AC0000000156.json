@@ -1,0 +1,50 @@
+{
+"law": "411AC0000000156",
+"units": 201,
+"chars": 19948,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 58,
+"law": "411AC0000000156",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "放射線測定設備の設置、維持、若しくは改善又は原子力防災資機材",
+"fix": "放射線測定設備の設置、維持若しくは改善又は原子力防災資機材",
+"explanation": "列挙された「維持」と「改善」を結ぶ「若しくは」の直前に、不要な読点があります。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5f2d0c33d3",
+"check": "reading",
+"unit": 58,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "不要な読点",
+"reason": "「設置、維持、若しくは改善」は三つの語を並べる形で、法令の書き方では「A、B若しくはC」とし、「若しくは」の直前に読点を打たない。読点があっても意味は通じるが、表記の慣行に反する。大きな区切りの「又は」の前にも読点がなく、体裁も揃っていない。",
+"v_fix": "「放射線測定設備の設置、維持若しくは改善又は原子力防災資機材の備え付け若しくは保守点検のために」と、「維持」の後の読点を削る。",
+"v_cost": 0.011186,
+"r_verdict": "upheld",
+"r_reason": "提示された第11条第6項の本文には「設置、維持、若しくは改善」とあり、指摘の通り「若しくは」の直前に読点が存在します。法制執務の慣行上、3つ以上の語句を並列する場合は「A、B若しくはC」のように最後の語句の前にのみ接続詞を置き、その直前には読点を打たないのが原則です。本件は単純な名詞の並列であり、読点を打つ例外的な事情もないため、校閲者の指摘はどの観点からも崩せません。",
+"r_decisive": "2",
+"r_cost": 0.022688,
+"confirmed": true,
+"unit_id": "411AC0000000156|main|11|6||",
+"unit_label": "第11条第6項",
+"scope": "main"
+}
+],
+"cost": 0.1157515,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "408M50000802001",
+"units": 55,
+"chars": 1326,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "408M50000802001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "担保金等の提出期間の延長を求める者は",
+"fix": "担保金等の提供期間の延長を求める者は",
+"explanation": "同条各号及び第二項では、延長の対象を一貫して「提供期間」としている。",
+"related": "U13、U19、U21",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff426e4bf56",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第3条の他の箇所(第1項第1号・第7号、第2項、第2項第5号)は「担保金等の提供期間」「提供期間の延長」で統一されている。命令の題名も担保金の「提供」であり、第1項柱書の「提出期間」だけが不整合で、誤記と考えられる。文脈から意味は通じるため影響は小さい。",
+"v_fix": "「担保金等の提出期間の延長を求める者は」を「担保金等の提供期間の延長を求める者は」に改める。",
+"v_cost": 0.007372,
+"r_verdict": "upheld",
+"r_reason": "命令の題名が「担保金の提供」であり、第3条第1項各号及び第2項においても一貫して「提供期間」と表記されている。担保金は「提供」するものであり、同項柱書のみ「提出期間」となっているのは明らかな用語の不整合（誤記）である。したがって、どの観点からも指摘を覆すことはできず、現行条文の誤りと言い切れる。",
+"r_decisive": "",
+"r_cost": 0.017416,
+"confirmed": true,
+"unit_id": "408M50000802001|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03349225,
+"errors": 0,
+"error_messages": []
+}

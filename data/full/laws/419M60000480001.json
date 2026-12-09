@@ -1,0 +1,50 @@
+{
+"law": "419M60000480001",
+"units": 47,
+"chars": 5148,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "419M60000480001",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "令同第五十一条第一項第二十四号に規定する拠出金",
+"fix": "令第五十一条第一項第二十四号に規定する拠出金",
+"explanation": "「令」と「第五十一条」の間の「同」は不要である。",
+"related": "U0",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6628b78fd5",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "第1項第1号(9)の「令同第五十一条第一項第二十四号」は「同」が余計である。他の号はすべて「令第五十一条第一項…」と書かれており、第2号(9)も同様である。「令」で既に特定されており、「同」が指す直前の対象もない。意味は通じるが、誤記と考えられる。",
+"v_fix": "「令第五十一条第一項第二十四号に規定する拠出金の拠出に関する事務のうち、…」に改める。",
+"v_cost": 0.01437,
+"r_verdict": "upheld",
+"r_reason": "下の本文の第1項第1号(9)には「令同第五十一条」と記載されており、指摘の前提は成り立つ。柱書で「特別会計に関する法律施行令」の略称として「令」が定義されている。他の号と同様に「令第五十一条」と表記するか、直前の号を受けて「同条」と表記すべきところ、「令同第五十一条」とするのは法制執務の慣行上あり得ない重複表現である。明らかな誤記と言い切れるため、指摘の通り「同」は不要であり、判断は崩せない。",
+"r_decisive": "2",
+"r_cost": 0.065708,
+"confirmed": true,
+"unit_id": "419M60000480001|main|-|1|1|9",
+"unit_label": "第1項第1号(9)",
+"scope": "main"
+}
+],
+"cost": 0.101604,
+"errors": 0,
+"error_messages": []
+}

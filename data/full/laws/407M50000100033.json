@@ -1,0 +1,50 @@
+{
+"law": "407M50000100033",
+"units": 286,
+"chars": 23786,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 144,
+"law": "407M50000100033",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第三十九条又は第四十一条の規定により届出を提出する場合を除く。",
+"fix": "第三十九条又は第四十一条の規定により届書を提出する場合を除く。",
+"explanation": "提出する対象は「届出」ではなく「届書」である。",
+"related": "第39条、第41条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcfd7c80a7d",
+"check": "reading",
+"unit": 144,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "括弧内は「第三十九条又は第四十一条の規定により届出を提出する場合」とあるが、第39条・第41条が定めているのは「届書」の提出である。同項の前半も「届書を提出する場合」「当該届書」と書いており、括弧内だけ「届出」では用語が揃わない。意味は通じるので影響は小さいが、「届書」の誤記と考えられる。",
+"v_fix": "「第三十九条又は第四十一条の規定により届書を提出する場合を除く。」に改める。",
+"v_cost": 0.005038,
+"r_verdict": "upheld",
+"r_reason": "第43条第1項の括弧書には「届出を提出する場合」とあるが、参照先の第39条及び第41条は「届書を…提出しなければならない」と規定している。同項本文も「届書を提出する場合」としており、「届出を提出する」という表現は法令用語としても不自然であるため、「届書」の誤記とする指摘は妥当である。",
+"r_decisive": "",
+"r_cost": 0.015508,
+"confirmed": true,
+"unit_id": "407M50000100033|main|43|1||",
+"unit_label": "第43条第1項",
+"scope": "main"
+}
+],
+"cost": 0.125626,
+"errors": 0,
+"error_messages": []
+}

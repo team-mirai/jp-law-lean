@@ -1,0 +1,46 @@
+{
+"law": "333M50000410001",
+"units": 38,
+"chars": 1894,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 35,
+"law": "333M50000410001",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "前条の規定により交付を受けた証明書を添えて",
+"fix": "法第二十九条第二項ただし書に該当する場合の払渡請求に必要な書面を定める。",
+"explanation": "法第二十九条第二項ただし書は、登録のまつ消から三年経過後の取戻しについて公示等の要件を免除している。しかし、第21条には、その場合に公示を経ずに証明書を交付する規定がない。",
+"related": "U34、法第二十九条第二項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd08ce35995",
+"check": "reading",
+"unit": 35,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(下位規則の網羅性の問題)",
+"reason": "第22条第1項は、取戻しの際に前条で交付された証明書を添付する手続を定めるだけである。法第二十九条第二項ただし書は三年経過後に公示等を不要とするが、これは実体要件の免除にとどまる。省令が公示を経ない場合の証明書交付を明記していないことは、第22条第1項の文言の誤りではない。第21条以前の規定に空白があるとしても、その問題は第22条の誤りとは言えず、条文の誤りとして直すべき点は認められない。",
+"v_fix": "",
+"v_cost": 0.00664,
+"confirmed": false,
+"unit_id": "333M50000410001|main|22|1||",
+"unit_label": "第22条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0217755,
+"errors": 0,
+"error_messages": []
+}

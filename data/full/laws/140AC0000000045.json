@@ -1,0 +1,15 @@
+{
+"law": "140AC0000000045",
+"units": 555,
+"chars": 31477,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.1414135,
+"errors": 0,
+"error_messages": []
+}

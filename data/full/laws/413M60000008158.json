@@ -1,0 +1,46 @@
+{
+"law": "413M60000008158",
+"units": 10,
+"chars": 1863,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "413M60000008158",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該請求を行う者に対し、必要な証明を求めさせることにより",
+"fix": "当該請求、届出又は申請を行う者に対し、必要な証明を求めさせることにより",
+"explanation": "転出届及び印鑑登録の廃止申請は請求ではなく、「当該請求を行う者」ではこれらの届出又は申請を行う者を指せない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Faa4e4cc003",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行",
+"reason": "第1項は「交付の請求、転出届、…又は印鑑登録の廃止申請を受け付ける際の本人確認」を列挙し、「当該請求を行う者」と総称している。「請求」を広く手続上の申出の意味で使う慣行的な書き方で、転出届や廃止申請を行う者も文脈上含まれる。意味は明確で適用を誤らせる恐れはなく、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.00794,
+"confirmed": false,
+"unit_id": "413M60000008158|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02232925,
+"errors": 0,
+"error_messages": []
+}

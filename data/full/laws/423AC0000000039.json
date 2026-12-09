@@ -1,0 +1,46 @@
+{
+"law": "423AC0000000039",
+"units": 319,
+"chars": 28330,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 69,
+"law": "423AC0000000039",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "銀行等が次に掲げる資金の貸付けを行う場合において",
+"fix": "銀行等が次に掲げる貸付けを行う場合において",
+"explanation": "細分に掲げられているのは資金ではなく、いずれも資金の貸付けである。",
+"related": "U70、U71、U72",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5377fc04e6",
+"check": "reading",
+"unit": 69,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「次に掲げる」が「資金の貸付け」全体を受ける通常の書き方)",
+"reason": "「次に掲げる資金の貸付け」は「次に掲げる〔資金の貸付け〕」と読め、細分(1)~(3)は「…資金の貸付け」を列挙しているので整合している。「次に掲げる」が直後の「資金」だけを受けるとは限らず、余分な語もない。同条第2項第1号や第9項第1号にも同様の書き方があり、法令上通常の表現である。",
+"v_fix": "",
+"v_cost": 0.016252,
+"confirmed": false,
+"unit_id": "423AC0000000039|main|12|6|2|",
+"unit_label": "第12条第6項第2号",
+"scope": "main"
+}
+],
+"cost": 0.12898549999999998,
+"errors": 0,
+"error_messages": []
+}

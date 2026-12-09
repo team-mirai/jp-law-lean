@@ -1,0 +1,46 @@
+{
+"law": "424M60000100027",
+"units": 158,
+"chars": 14850,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 123,
+"law": "424M60000100027",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "第十五条第一項に規定する提供した指定地域移行支援に係る必要な事項の提供の記録",
+"fix": "第十五条第一項に規定する提供した指定地域移行支援に係る必要な事項の記録",
+"explanation": "第十五条第一項が求めるのは、支援の提供日、内容その他必要な事項の記録であり、「事項の提供」の記録ではない。",
+"related": "第15条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fef5a98ac56",
+"check": "reading",
+"unit": 123,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "定型表現の読み違い",
+"reason": "「提供した指定地域移行支援に係る必要な事項の提供の記録」は、提供した支援について第15条第1項が定める提供日・内容その他必要な事項を記録したもの、という意味で読める。同種の基準でも用いられる定型的な書きぶりであり、意味は通じ適用を誤らせることもないため、誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.007632,
+"confirmed": false,
+"unit_id": "424M60000100027|main|38|2|1|",
+"unit_label": "第38条第2項第1号",
+"scope": "main"
+}
+],
+"cost": 0.06479025,
+"errors": 0,
+"error_messages": []
+}

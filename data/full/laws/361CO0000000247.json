@@ -1,0 +1,46 @@
+{
+"law": "361CO0000000247",
+"units": 66,
+"chars": 10913,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "361CO0000000247",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "旧法の規定による退職年金に相当する年金を受ける最短年金年限をいう",
+"fix": "旧法の規定による退職年金に相当する年金を受けるための最短年金年限をいう",
+"explanation": "「年金を受ける最短年金年限」では、年金を受けることと年限との関係を示す語が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc5ca9c2438",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "定義規定の書き方",
+"reason": "「最短年金年限（旧法の規定による退職年金に相当する年金を受ける最短年金年限をいう。以下同じ。）」は、定義される語を定義文中で繰り返す、法令に通例の括弧書き定義の形である。「年金を受ける最短年金年限」とは、退職年金に相当する年金を受けるために必要な最短の年限を指し、語が欠けているとまでは言えない。意味も通じ、適用を誤らせるおそれもない。",
+"v_fix": "",
+"v_cost": 0.015602,
+"confirmed": false,
+"unit_id": "361CO0000000247|main|1|2||",
+"unit_label": "第1条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0655855,
+"errors": 0,
+"error_messages": []
+}

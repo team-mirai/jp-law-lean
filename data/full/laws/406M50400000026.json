@@ -1,0 +1,50 @@
+{
+"law": "406M50400000026",
+"units": 75,
+"chars": 4904,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 26,
+"law": "406M50400000026",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "審理に必要な準備を行うことを防げることがないよう",
+"fix": "審理に必要な準備を行うことを妨げることがないよう",
+"explanation": "準備を行うことの支障にならないよう配慮する文脈では、「防げる」ではなく「妨げる」が適切。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb7fa19e1be",
+"check": "reading",
+"unit": 26,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "「防げる」は「防ぐ」の可能形で、ここでは当事者等の準備を支障なく行わせる趣旨なので「妨げる」(邪魔をする)が正しい。行政手続法第18条第2項にも「妨げない」とある。意味はおおむね通じるが、語の誤用である。",
+"v_fix": "「行うことを妨げることがないよう配慮する」に改める。",
+"v_cost": 0.00616,
+"r_verdict": "upheld",
+"r_reason": "提供された第10条第2項の本文には「防げることがないよう」とあるが、文脈上、当事者の準備に支障を来さないよう配慮する趣旨であるため「妨げる」が適切である。「防げる」のままでは意味が破綻しており、明白な誤記と認められるため、指摘は妥当である。",
+"r_decisive": "3",
+"r_cost": 0.017218,
+"confirmed": true,
+"unit_id": "406M50400000026|main|10|2||",
+"unit_label": "第10条第2項",
+"scope": "main"
+}
+],
+"cost": 0.04119475,
+"errors": 0,
+"error_messages": []
+}

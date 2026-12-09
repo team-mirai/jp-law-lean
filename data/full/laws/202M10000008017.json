@@ -1,0 +1,46 @@
+{
+"law": "202M10000008017",
+"units": 67,
+"chars": 1677,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 39,
+"law": "202M10000008017",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "工事説明書ニハ水路測定ノ理由、運河実測図及構造図",
+"fix": "工事説明書ニハ水路選定ノ理由、運河実測図及構造図",
+"explanation": "運河の工事説明書に水路測定の理由を求めるのは不自然で、第3条第2項でも水路選定の理由を求めている。",
+"related": "U22",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F0080a7e253",
+"check": "reading",
+"unit": 39,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(推測による誤検出)",
+"reason": "第9条は運河実測図・構造図に付す工事説明書の規定で、実測段階で水路を測定(確定)した理由を述べさせるものと読め、「水路測定ノ理由」で意味は通じる。第3条第2項の「水路選定ノ理由」は予測図の段階の書類であり、段階が異なる。両者が同じ語でないことだけでは誤りの根拠にならず、「選定」の誤記とする証拠も本文中にない。",
+"v_fix": "",
+"v_cost": 0.006704,
+"confirmed": false,
+"unit_id": "202M10000008017|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0204295,
+"errors": 0,
+"error_messages": []
+}

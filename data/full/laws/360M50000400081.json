@@ -1,0 +1,46 @@
+{
+"law": "360M50000400081",
+"units": 88,
+"chars": 6653,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 25,
+"law": "360M50000400081",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "設計仕様を表した数値を記載した表面をマイクロフィルム",
+"fix": "設計仕様を表した数値を記載した書面をマイクロフィルム",
+"explanation": "数値を記載して複写する対象は「書面」と考えられる。第七条第四項も前項第一号の「書面」と呼んでいる。",
+"related": "U27",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc5cc9db485",
+"check": "reading",
+"unit": 25,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "原文どおりの表現",
+"reason": "「数値を記載した表面をマイクロフィルムに複写」は、数値を記載した紙面などの表面を複写する意味で通じ、誤記とは言えない。第4項の「書面」は提出物を指す略称的な呼称であり、語の不一致は誤りを示さない。",
+"v_fix": "",
+"v_cost": 0.009612,
+"confirmed": false,
+"unit_id": "360M50000400081|main|7|3|1|",
+"unit_label": "第7条第3項第1号",
+"scope": "main"
+}
+],
+"cost": 0.0442655,
+"errors": 0,
+"error_messages": []
+}

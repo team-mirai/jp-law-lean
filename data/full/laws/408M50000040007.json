@@ -1,0 +1,50 @@
+{
+"law": "408M50000040007",
+"units": 79,
+"chars": 4556,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "408M50000040007",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "適合しないと認めるときは、又は前項第一号",
+"fix": "適合しないと認めるとき又は前項第一号",
+"explanation": "「又は」で二つの条件をつなぐ箇所の前半に「は、」が余分に入っている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8f955a523f",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "余分な助詞「は」",
+"reason": "「適合しないと認めるときは、又は前項第一号…該当するときは、」は、「又は」で並べた二つの条件のうち前半にも「は」が付いている。並列する条件は「〜とき、又は〜ときは、」と書き、末尾にだけ「は」を置くのが通常の書き方である。前半の「は」は余分で、意味は通じるが文言の誤りである。",
+"v_fix": "「適合しないと認めるとき、又は前項第一号から第三号までのいずれかに該当するときは、」とする。",
+"v_cost": 0.009898,
+"r_verdict": "upheld",
+"r_reason": "条文に「適合しないと認めるときは、又は前項第一号から第三号までのいずれかに該当するときは」とありますが、条件を「又は」で並列する場合「～とき、又は～ときは」とするのが法制執務の通例です。前半の条件に「は」が付いているのは明らかな誤記であり、どの観点からも指摘を崩すことはできません。",
+"r_decisive": "",
+"r_cost": 0.020146,
+"confirmed": true,
+"unit_id": "408M50000040007|main|2|3||",
+"unit_label": "第2条第3項",
+"scope": "main"
+}
+],
+"cost": 0.04845075,
+"errors": 0,
+"error_messages": []
+}

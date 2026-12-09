@@ -1,0 +1,46 @@
+{
+"law": "402RJNJ09089000",
+"units": 46,
+"chars": 4544,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 35,
+"law": "402RJNJ09089000",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "単身赴任手当又は国、地方公共団体その他のこれに相当する手当の支給を受ける場合",
+"fix": "単身赴任手当又は国、地方公共団体その他の者からこれに相当する手当の支給を受ける場合",
+"explanation": "「国、地方公共団体」が手当と並列されており、これらを支給主体として示す語が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F219fcf862b",
+"check": "reading",
+"unit": 35,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「単身赴任手当又は国、地方公共団体その他のこれに相当する手当」は、「国、地方公共団体その他のものから支給される、これに相当する手当」の趣旨で、「その他の」の用法として自然に読める。「国、地方公共団体その他の」は「これに相当する手当」を修飾する連体句で、手当と並列しているのではない。原文は「国、地方公共団体その他の者」とも読める内容ではなく、現行の書き方で意味は通る。厳密には「支給主体」を示す語がないが、誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00394,
+"confirmed": false,
+"unit_id": "402RJNJ09089000|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0204155,
+"errors": 0,
+"error_messages": []
+}

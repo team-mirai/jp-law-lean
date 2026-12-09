@@ -1,0 +1,50 @@
+{
+"law": "425M60000100108",
+"units": 20,
+"chars": 1140,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "425M60000100108",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "令第十一条第一項第三号に規定する厚生労働省で定める事務は",
+"fix": "令第十一条第一項第三号に規定する厚生労働省令で定める事務は",
+"explanation": "参照先の令第十一条第一項第三号は「厚生労働省令で定める事務」と規定している。",
+"related": "令第11条第1項第3号",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe1a37769fd",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "「厚生労働省令」の「令」脱落(誤記)",
+"reason": "令第11条第1項第3号は「厚生労働省令で定める事務」と規定している。省令第2条第1項は「厚生労働省で定める事務」と書かれており、「令」が抜けている。「厚生労働省で定める」では法令上の委任の文言と一致せず、誤記である。ただし趣旨は明らかで、意味や適用範囲は変わらないため、影響は軽微である。",
+"v_fix": "「令第十一条第一項第三号に規定する厚生労働省令で定める事務は」に改める。",
+"v_cost": 0.004864,
+"r_verdict": "upheld",
+"r_reason": "省令第2条第1項の原文は「厚生労働省で定める」となっていますが、参照先の令第11条第1項第3号は「厚生労働省令で定める」であり、委任元の文言と一致していません。法制執務上、委任規定を受ける際はその文言を正確に引用する必要があるため、明らかな「令」の脱字であり、指摘の通り条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.01688,
+"confirmed": true,
+"unit_id": "425M60000100108|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03183325,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "407M50000020004",
+"units": 38,
+"chars": 2626,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 25,
+"law": "407M50000020004",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "聴聞の期日に出頭した当事者、参加人、代理人、補佐人（以下この項において、「当事者等」という。）並びに処分庁の職員",
+"fix": "当事者、参加人、代理人及び補佐人（以下この項において、「当事者等」という。）並びに処分庁の職員で聴聞の期日に出頭したもの",
+"explanation": "「当事者等」が聴聞の期日に出頭した者に限定されているため、次号の「聴聞の期日に出頭しなかった当事者等」に該当する者がいない。",
+"related": "U26",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F531d9d1720",
+"check": "reading",
+"unit": 25,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義括弧の係り方の読み違い",
+"reason": "「当事者等」の定義括弧は直前の「当事者、参加人、代理人、補佐人」だけを受けると読める。「聴聞の期日に出頭した」は括弧の外にあり、「出頭した」という限定は定義に含まれない。したがって第5号の「出頭しなかった当事者等」や第6号の陳述書提出者も無理なく指せ、死文化はしていない。ただし定義の位置が分かりにくい書き方ではある。",
+"v_fix": "",
+"v_cost": 0.011474,
+"confirmed": false,
+"unit_id": "407M50000020004|main|10|1|4|",
+"unit_label": "第10条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.026612,
+"errors": 0,
+"error_messages": []
+}

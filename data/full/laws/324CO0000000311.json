@@ -1,0 +1,46 @@
+{
+"law": "324CO0000000311",
+"units": 31,
+"chars": 2754,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 25,
+"law": "324CO0000000311",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "又は当該職員をして必要な場所に立ち入り",
+"fix": "又はその職員をして必要な場所に立ち入り",
+"explanation": "「当該職員」が指す職員は前出していない。財務大臣の職員を指す「その職員」とする必要がある。",
+"related": "U28",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F63334d722e",
+"check": "reading",
+"unit": 25,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり",
+"reason": "「当該職員」は、直前の「財務大臣は」という主語から、財務大臣の事務を行う職員を当然に指すものとして読める。第2項にも「当該職員」が出ており、同じ用法で一貫している。この種の規定で「当該職員」を用いるのは普通であり、「その職員」に改めなければ意味が通らないわけではない。そのため条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.004246,
+"confirmed": false,
+"unit_id": "324CO0000000311|main|12|1||",
+"unit_label": "第12条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01631775,
+"errors": 0,
+"error_messages": []
+}

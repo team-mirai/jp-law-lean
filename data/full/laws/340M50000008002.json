@@ -1,0 +1,46 @@
+{
+"law": "340M50000008002",
+"units": 89,
+"chars": 5886,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 51,
+"law": "340M50000008002",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "九十五パーセントから百十五パーセントまで。）の範囲内",
+"fix": "九十五パーセントから百十五パーセントまで）の範囲内",
+"explanation": "括弧内は「範囲内」に続く文の一部であり、括弧を閉じる前の句点は不要。同じ内容の前項にも句点はない。",
+"related": "U50",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff595efb32e",
+"check": "reading",
+"unit": 51,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧内の句点は旧来の表記慣行どおり",
+"reason": "第2項の「百十五パーセントまで。）」は括弧内に文末の句点が付いた形で、第1項と表記が異なる。ただし括弧内を「にあつては、…まで。」と文として閉じる書き方は法令に見られ、意味も変わらない。正式な官報本文どおりの表記の可能性が高く、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004634,
+"confirmed": false,
+"unit_id": "340M50000008002|main|11|2||",
+"unit_label": "第11条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0270025,
+"errors": 0,
+"error_messages": []
+}

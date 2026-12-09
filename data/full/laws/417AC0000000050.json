@@ -1,0 +1,46 @@
+{
+"law": "417AC0000000050",
+"units": 1078,
+"chars": 86824,
+"requests": 19,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 542,
+"law": "417AC0000000050",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第七十条第一項又は第七十一条の規定による書籍等の閲覧の禁止又は制限",
+"fix": "第七十条第一項の規定による書籍等の閲覧の禁止又は第七十一条の規定による新聞紙の取得の制限",
+"explanation": "第七十一条は新聞紙を取得できる範囲及び取得方法の制限を規定しており、書籍等の閲覧の禁止又は制限を規定していない。",
+"related": "第71条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4f11e491d5",
+"check": "reading",
+"unit": 542,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(定義の包含関係)",
+"reason": "本法で「書籍等」は書籍、雑誌、新聞紙その他の文書図画を含む概念(第69条で定義)と解される。第71条の新聞紙の範囲・取得方法の制限は、新聞紙という書籍等の閲覧の制限として働く。したがって第157条第1項第5号が第70条第1項と並べて第71条を挙げるのは適切で、参照先の誤りではない。",
+"v_fix": "",
+"v_cost": 0.010104,
+"confirmed": false,
+"unit_id": "417AC0000000050|main|157|1|5|",
+"unit_label": "第157条第1項第5号",
+"scope": "main"
+}
+],
+"cost": 0.4974335,
+"errors": 0,
+"error_messages": []
+}

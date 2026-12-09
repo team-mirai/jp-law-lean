@@ -1,0 +1,50 @@
+{
+"law": "334M50000080021",
+"units": 80,
+"chars": 13247,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 76,
+"law": "334M50000080021",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "同法第二十八の五第一項又は第二項の規定により延長された期間",
+"fix": "同法第二十八条の五第一項又は第二項の規定により延長された期間",
+"explanation": "同じ区分の直前にある地方公務員法の条項を指しているが、条番号中の「条」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F69b802ae7c",
+"check": "reading",
+"unit": 76,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "括弧内の「同法第二十八の五第一項又は第二項」は、直前の「第二十八条の五第一項又は第二項」と同じ規定を指すのに「条」が脱落している。「第二十八の五」という表記は法令上ありえず、脱字である。参照先は明らかで意味は通じるため影響は小さい。",
+"v_fix": "「同法第二十八の五第一項又は第二項」を「同法第二十八条の五第一項又は第二項」に改める。",
+"v_cost": 0.008122,
+"r_verdict": "upheld",
+"r_reason": "附則第2条第1項の括弧書内に「同法第二十八の五第一項又は第二項」とありますが、直前の記述や地方公務員法の条名から明らかなように「第二十八条の五」が正しく、「条」が脱落しています。法令の条番号において「条」を省略する法制執務上の慣行はなく、明らかな脱字であるため、指摘は崩せません。",
+"r_decisive": "",
+"r_cost": 0.014602,
+"confirmed": true,
+"unit_id": "334M50000080021|suppl|2|1||",
+"unit_label": "附則第2条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.068483,
+"errors": 0,
+"error_messages": []
+}

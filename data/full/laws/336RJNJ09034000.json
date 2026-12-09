@@ -1,0 +1,46 @@
+{
+"law": "336RJNJ09034000",
+"units": 47,
+"chars": 9304,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 46,
+"law": "336RJNJ09034000",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "宮崎県｜１，０８５／鹿児島県｜１，０９０",
+"fix": "沖縄県の基準額を追加する（額は要確認）。",
+"explanation": "都道府県別の基準額に沖縄県がなく、沖縄県に在勤する職員の基準額がこの表では定まらない。",
+"related": "U39、U40",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F8d5e9b6ff0",
+"check": "reading",
+"unit": 46,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case",
+"reason": "別表第三は鹿児島県で終わっており、沖縄県の行が見当たらない。都道府県が46件並んでいて沖縄県だけがないのは不自然で、表の末尾が抽出で切れた可能性がある。一方で、本文のほかの条項（沖縄県の職員を別に扱う定めなど）が沖縄県の基準額を定めているかもしれない。提示された本文だけでは、条文自体の欠落か抽出の欠落か、別規定で補われているかを判断できない。",
+"v_fix": "原典の別表第三の末尾を確認する。沖縄県の行が実在するのに表に載っていなければ、その行を補う。沖縄県の行が実際にないなら、沖縄県の基準額を定める規定を加える。",
+"v_cost": 0.01323,
+"confirmed": false,
+"unit_id": "336RJNJ09034000|appdx:2||||",
+"unit_label": "別表第三",
+"scope": "appdx:2"
+}
+],
+"cost": 0.045038499999999995,
+"errors": 0,
+"error_messages": []
+}

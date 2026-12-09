@@ -1,0 +1,46 @@
+{
+"law": "334M50000040010",
+"units": 118,
+"chars": 20464,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 87,
+"law": "334M50000040010",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "これらの規定による明け渡すべき日までに",
+"fix": "これらの規定により明け渡すべき日までに",
+"explanation": "「明け渡すべき」に続くため、「による」ではなく「により」とする必要がある。第25条第1項も同じ文脈で「により」を用いている。",
+"related": "U85",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff9b66a3928",
+"check": "reading",
+"unit": 87,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "表記の揺れ(誤りではない)",
+"reason": "「これらの規定による明け渡すべき日」は、「これらの規定により定まる明渡しの日」という意味で、「による」は名詞「規定」を修飾する連体用法として自然である。「明け渡すべき」に続くから「により」にせよという指摘は、文の構造を読み違えている。第25条第1項は「規定により明け渡すべき日」と書いており、動詞を修飾する連用の形になっているため、両者は文法上同一ではない。いずれの表現も意味は通じるので、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.005958,
+"confirmed": false,
+"unit_id": "334M50000040010|main|26|1||",
+"unit_label": "第26条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0796855,
+"errors": 0,
+"error_messages": []
+}

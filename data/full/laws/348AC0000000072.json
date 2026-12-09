@@ -1,0 +1,46 @@
+{
+"law": "348AC0000000072",
+"units": 532,
+"chars": 43073,
+"requests": 10,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 106,
+"law": "348AC0000000072",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "規定の施行に必要な限度において、当該職員をして",
+"fix": "規定の施行に必要な限度において、その職員をして",
+"explanation": "「当該職員」の指示先となる職員は、それ以前に示されていない。都道府県知事等の職員を指す文言にする必要がある。",
+"related": "U105",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9927fd5e0c",
+"check": "reading",
+"unit": 106,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の通常の書き方(当該職員)",
+"reason": "「当該職員」は、主語である都道府県知事等の職員を指す法令上の通例の表現で、「都道府県知事等は…当該職員をして…立ち入らせ」と読めば指示先は明らかである。第3項の「前項に規定する職員」もこれを受けており、他の法律にも同様の用例が多い。文言を変える必要はなく、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.006706,
+"confirmed": false,
+"unit_id": "348AC0000000072|main|11|2||",
+"unit_label": "第11条第2項",
+"scope": "main"
+}
+],
+"cost": 0.21126475,
+"errors": 0,
+"error_messages": []
+}

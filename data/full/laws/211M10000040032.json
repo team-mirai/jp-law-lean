@@ -1,0 +1,46 @@
+{
+"law": "211M10000040032",
+"units": 99,
+"chars": 6047,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 64,
+"law": "211M10000040032",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "国債登録簿ハ之ヲ登録シタル国債ノ全部ノ元金",
+"fix": "国債登録簿ハ之ニ登録シタル国債ノ全部ノ元金",
+"explanation": "国債登録簿に登録された国債を指すため、「之ヲ」ではなく「之ニ」とする必要がある。",
+"related": "U35",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2a2fbee114",
+"check": "reading",
+"unit": 64,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「国債登録簿ハ之ヲ登録シタル国債ノ全部ノ元金…」の「之ヲ登録シタル」は「これを(国債を)登録した」という意味で、「之」は国債を指し、「登録シタル国債」を修飾する連体節である。「之ニ登録シタル」とすれば「登録簿に登録した国債」の意味になり得るが、現行の文でも「国債登録簿は、登録した国債の全部の元金の時効完成の後1年を経過するまで保存すべし」と自然に読め、意味に誤りはない。「之ヲ」は「国債登録簿に」ではなく登録の対象を指す用法で、誤用ではない。",
+"v_fix": "",
+"v_cost": 0.00449,
+"confirmed": false,
+"unit_id": "211M10000040032|main|38|2||",
+"unit_label": "第38条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0332185,
+"errors": 0,
+"error_messages": []
+}

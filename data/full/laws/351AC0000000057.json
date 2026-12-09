@@ -1,0 +1,46 @@
+{
+"law": "351AC0000000057",
+"units": 828,
+"chars": 93239,
+"requests": 21,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 694,
+"law": "351AC0000000057",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "特定継続的役務提供等契約の申込み又はその承諾の意思表示",
+"fix": "特定継続的役務提供等契約又は関連商品販売契約の申込み又はその承諾の意思表示",
+"explanation": "関連商品販売契約を締結する場合も対象としながら、差止めの対象となる意思表示には同契約が含まれていない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3d82299c31",
+"check": "reading",
+"unit": 694,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(原文どおりの規定)",
+"reason": "第2項は、締結に際して問題となる契約を「特定継続的役務提供等契約又は関連商品販売契約」と広く書き、差止めの対象となる意思表示を「特約を含む特定継続的役務提供等契約の申込み又はその承諾」と書いている。これは立法上の書き分けであり、脱字とは認められない。関連商品販売契約を意思表示の対象にも加えるべきかは立法政策の問題で、条文の書き誤りとは言えない。与えられた本文だけでは脱落の証拠もない。",
+"v_fix": "",
+"v_cost": 0.01916,
+"confirmed": false,
+"unit_id": "351AC0000000057|main|58_22|2||",
+"unit_label": "第58の22条第2項",
+"scope": "main"
+}
+],
+"cost": 0.4745555,
+"errors": 0,
+"error_messages": []
+}

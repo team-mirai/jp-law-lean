@@ -1,0 +1,46 @@
+{
+"law": "506M60000008049",
+"units": 48,
+"chars": 4181,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "506M60000008049",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "保護に要する費用の返還の対象となる被保護者外国人であって生活に困窮する者",
+"fix": "保護に要する費用の返還の対象となる外国人であって生活に困窮する者",
+"explanation": "「被保護者外国人」は語の接続が不自然です。同号の事務の対象に合わせ、「被保護者」を削ると文意が通ります。",
+"related": "U2",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F18dd66c164",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(準用的な定義語の用法)",
+"reason": "「被保護者外国人であって生活に困窮する者」は、生活保護法第63条の「被保護者」に準じて、保護を受けた外国人(準用の対象となる外国人)を指す表現と読める。第63条の返還義務は被保護者が対象であり、同号(7)の対象は「保護に要する費用の返還の対象となる」者である。「被保護者」を削ると、保護を現に受けた者という限定が失われ、意味が変わってしまう。語の接続はやや硬いが、誤りではない。",
+"v_fix": "",
+"v_cost": 0.012798,
+"confirmed": false,
+"unit_id": "506M60000008049|main|2|1|1|7",
+"unit_label": "第2条第1項第1号(7)",
+"scope": "main"
+}
+],
+"cost": 0.026922250000000002,
+"errors": 0,
+"error_messages": []
+}

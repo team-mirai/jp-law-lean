@@ -1,0 +1,46 @@
+{
+"law": "506M60001A00001",
+"units": 92,
+"chars": 4559,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "506M60001A00001",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第二十五条第二項に掲げる書類（市町村が防除の実施主体の場合は、同項第三号及び第四号に掲げる書類を除く。）",
+"fix": "第二十五条第二項に掲げる書類（市町村が防除の実施主体の場合は、同項第三号及び第四号に掲げる事項を防除実施計画書に記載することを要しない。）",
+"explanation": "参照先の第三号及び第四号に掲げられているのは、書類ではなく防除実施計画書の記載事項である。",
+"related": "特定外来生物による生態系等に係る被害の防止に関する法律施行規則第25条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F532bc8d1ae",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "参照先の読み違い",
+"reason": "参照先の特定外来生物法施行規則第25条第2項は、防除実施計画書(各号の事項を記載)と申請者の略歴を記載した書類等を添付すると定める。「同項第三号及び第四号に掲げる書類」は、計画書に記載する第3号(財政的・人員的能力)と第4号(関係者との調整結果)の事項を記した部分を指す略式表現と読める。法令の書き方として許容され、意味も通じるため、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.008434,
+"confirmed": false,
+"unit_id": "506M60001A00001|main|1|2|8|2",
+"unit_label": "第1条第2項第8号(2)",
+"scope": "main"
+}
+],
+"cost": 0.033762,
+"errors": 0,
+"error_messages": []
+}

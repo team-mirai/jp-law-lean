@@ -1,0 +1,46 @@
+{
+"law": "412M50000042039",
+"units": 93,
+"chars": 13590,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 62,
+"law": "412M50000042039",
+"category": "logic",
+"type": "circular_definition",
+"family": "logic",
+"kind": "circular_definition",
+"quote": "前項に規定する連結自己資本比率、第十項に規定する連結レバレッジ比率",
+"fix": "連結資本バッファー比率を他の比率と区別できる算式上の要件を定める。",
+"explanation": "連結自己資本比率等の定義も、同じ自己資本比率基準に係る比率から他の比率を除く形になっている。特に国際統一基準に係る各比率は相互に除外し合うだけで、どの比率がどの定義に当たるかを決められない。",
+"related": "U61、U72、U74",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5b15e4e6c6",
+"check": "reading",
+"unit": 62,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "circular_definition",
+"reason": "第5項は連結自己資本比率を「自己資本比率基準に係る算式により得られる比率」から他の三比率を除いたものとし、第6項・第10項・第12項はそれぞれ、同じ比率から他の比率を除いたうえで「国際統一基準に係る算式により得られる比率」と限定する。算式ごとに比率の中身が決まるため、除外規定は相互に補完し合うだけで、循環により定義が決まらなくなるわけではない。除外の列挙は別個の算式で得られる比率を区別する通常の書き方であり、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.01116,
+"confirmed": false,
+"unit_id": "412M50000042039|main|3|6||",
+"unit_label": "第3条第6項",
+"scope": "main"
+}
+],
+"cost": 0.0767145,
+"errors": 0,
+"error_messages": []
+}

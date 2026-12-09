@@ -1,0 +1,46 @@
+{
+"law": "363M50000100020",
+"units": 165,
+"chars": 8658,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 126,
+"law": "363M50000100020",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第十二条第一項、第十五条及び第十六条の規定の適用については",
+"fix": "第十二条第一項、同条第二項第二号、第十五条及び第十六条の規定の適用については",
+"explanation": "読替えの対象として同条第二項第二号を掲げているのに、適用範囲には第十二条第一項しか含まれていない。",
+"related": "第12条第2項第2号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F57d0baaf42",
+"check": "reading",
+"unit": 126,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "読替規定の書き方の慣行",
+"reason": "第29条第1項は第12条第1項の「厚生労働大臣」を読み替えたうえで、「同条第二項第二号中」として同条の別項の書類規定も読み替えている。第2項は第1項の受験願書に添える書類を定めたもので、一体として適用される。趣旨は明確で、適用を誤らせるおそれはなく、誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.009026,
+"confirmed": false,
+"unit_id": "363M50000100020|main|29|1||",
+"unit_label": "第29条第1項",
+"scope": "main"
+}
+],
+"cost": 0.05597825,
+"errors": 0,
+"error_messages": []
+}

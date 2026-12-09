@@ -1,0 +1,46 @@
+{
+"law": "415M60000100021",
+"units": 249,
+"chars": 8776,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "415M60000100021",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "通所による入所者のみを対象とする施設にあっては",
+"fix": "通所による利用者のみを対象とする施設にあっては",
+"explanation": "通所する者は入所者ではなく利用者であり、ただし書の対象が不明確になっている。",
+"related": "U1",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff9281728db",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(定義上の用語の用法)",
+"reason": "本基準は「入所者等」を施設の利用者全般を指す語として用い、第3条第1項でも「入所者等」と書く。通所者も「入所者」に含めて読む旧来の用法で、「通所による入所者」は通所で施設を利用する者を指すと解せる。ただし書の対象は「通所による入所者のみを対象とする施設」で明確であり、適用を誤らせるほどの不備ではない。",
+"v_fix": "",
+"v_cost": 0.007312,
+"confirmed": false,
+"unit_id": "415M60000100021|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.04400175,
+"errors": 0,
+"error_messages": []
+}

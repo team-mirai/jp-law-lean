@@ -1,0 +1,50 @@
+{
+"law": "322M30000200041",
+"units": 13,
+"chars": 1143,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "322M30000200041",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "その所在地を管轄する営林署を経由しなければならない。",
+"fix": "その所在地を管轄する森林管理署を経由しなければならない。",
+"explanation": "営林署は廃止され、森林管理署に再編されている。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F5239c0dc20",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "廃止された機関名の残存",
+"reason": "営林署は2000年代の国有林野事業の組織改編で森林管理署に再編され、現在は存在しない。ただし本省令は昭和22年の社寺上地処分に関する譲与手続の規定で、現行の運用はほぼなく、制定時の機関名がそのまま残った沿革的な不整合にとどまる。改正されていない古い法令では通例であり、現在の適用を誤らせるほどの実害は小さい。",
+"v_fix": "改正するなら「営林署」を「森林管理署」に改める。ただし役目を終えた規定のため、実際の改正の必要性は低い。",
+"v_cost": 0.005878,
+"r_verdict": "upheld",
+"r_reason": "条文の引用は原文通りであり、営林署が1999年の林野庁の組織改編によって森林管理署へ再編された後も本省令は改正されず、現存しない機関名が残存している。実質的な適用が終了している沿革的な規定であったとしても、現行法令の文言としての不整合であることは否定できず、指摘を崩すことはできない。",
+"r_decisive": "",
+"r_cost": 0.02198,
+"confirmed": true,
+"unit_id": "322M30000200041|main|10|1||",
+"unit_label": "第10条第1項",
+"scope": "main"
+}
+],
+"cost": 0.042886,
+"errors": 0,
+"error_messages": []
+}

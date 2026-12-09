@@ -1,0 +1,46 @@
+{
+"law": "420AC0100000063",
+"units": 232,
+"chars": 26456,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 223,
+"law": "420AC0100000063",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "独立行政法人気象研究所法（平成二十年法律第号）",
+"fix": "独立行政法人気象研究所法の法律番号が欠けている。",
+"explanation": "法令番号が「平成二十年法律第号」となっており、「第」と「号」の間の番号が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F758caefcb7",
+"check": "reading",
+"unit": 223,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "公布時点で番号未確定の法律の引用",
+"reason": "本法(平成20年法律第63号)の公布時、独立行政法人気象研究所法は未成立で法律番号が決まっていなかったため、「平成二十年法律第号」と番号を空欄にして公布された。これは当時の立法技術上の慣行どおりで、脱字ではない。同法は結局成立しておらず、番号を補える状況でもない。したがって現行条文の誤りとして直す対象ではない。",
+"v_fix": "",
+"v_cost": 0.008692,
+"confirmed": false,
+"unit_id": "420AC0100000063|suppl|1|1||",
+"unit_label": "附則第1条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.11064125000000002,
+"errors": 0,
+"error_messages": []
+}

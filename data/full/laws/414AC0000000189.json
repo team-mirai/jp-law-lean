@@ -1,0 +1,50 @@
+{
+"law": "414AC0000000189",
+"units": 270,
+"chars": 43299,
+"requests": 11,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 47,
+"law": "414AC0000000189",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "前項の規定による認定の取消しについて準用する。",
+"fix": "第一項の規定による認定の取消しについて準用する。",
+"explanation": "認定の取消しを定めているのは第一項であり、前項は取消しに関する意見の申出を定めている。",
+"related": "U45, U46",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F599ce67535",
+"check": "reading",
+"unit": 47,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第3項の「前項の規定による認定の取消し」の前項は第2項で、第2項は取消しに関する意見の申出を定めるにすぎず、認定の取消しは第1項に定められている。第4条第12項の公示を取消しに準用する趣旨から、意味は通じるが参照先の書き誤りである。",
+"v_fix": "「前項の規定による認定の取消し」を「第一項の規定による認定の取消し」に改める。",
+"v_cost": 0.010094,
+"r_verdict": "upheld",
+"r_reason": "第3項における「前項」は第2項を指すが、第2項は意見の申出を定めた規定であり、認定の取消しを定めているのは第1項である。したがって、第3項の「前項の規定による認定の取消し」という表現は明らかに参照先の誤り（立法時の修正漏れ等による条文の瑕疵）である。文理上も法制執務の慣行上も正当化できず、現行条文の不整合と言い切れるため、指摘は妥当である。",
+"r_decisive": "1",
+"r_cost": 0.019302,
+"confirmed": true,
+"unit_id": "414AC0000000189|main|9|3||",
+"unit_label": "第9条第3項",
+"scope": "main"
+}
+],
+"cost": 0.23461149999999997,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "335M50002000006",
+"units": 106,
+"chars": 5587,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 87,
+"law": "335M50002000006",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該作業場の属する事業場の所在地を管轄する労働基準監督署長",
+"fix": "「当該作業場」が指す作業場を明示する。",
+"explanation": "前段に対象となる作業場の定めがなく、どの作業場の属する事業場を基準に管轄を判断するか特定できない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3d25cec9c6",
+"check": "reading",
+"unit": 87,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "指示語の先行詞なし(「当該作業場」)",
+"reason": "第37条第1項には「作業場」を先に挙げた文言がなく、「当該作業場」が何を指すのか文言上は定まらない。ただし第2号の事業場の名称・所在地を報告させる構成から、実質は報告する事業場の所在地を管轄する労働基準監督署長と読める。適用を誤らせるほどではなく、指示語の不備にとどまる。",
+"v_fix": "「当該作業場の属する事業場の所在地」を「当該事業場の所在地」に改める。",
+"v_cost": 0.010338,
+"r_verdict": "upheld",
+"r_reason": "第37条第1項の本文には「作業場」という語が先行して存在しないため、「当該作業場」が何を指すのか定まらないとする指摘は事実と一致します。実質的に報告対象となる事業場を指すことは文脈から推測可能ですが、法制執務の観点からは明らかな指示対象の欠落（指示語の不備）であり、現行条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.0248,
+"confirmed": true,
+"unit_id": "335M50002000006|main|37|1||",
+"unit_label": "第37条第1項",
+"scope": "main"
+}
+],
+"cost": 0.07327525,
+"errors": 0,
+"error_messages": []
+}

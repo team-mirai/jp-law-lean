@@ -1,0 +1,46 @@
+{
+"law": "417AC0000000085",
+"units": 373,
+"chars": 37890,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 315,
+"law": "417AC0000000085",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "受渡しの日又は時刻及び時間帯を運転者に指示することができないもの",
+"fix": "受渡しの日及び時刻又は時間帯を運転者に指示することができないもの",
+"explanation": "同項前段及び同項各号では「日及び時刻又は時間帯」としているのに、除外規定では接続が逆転しており、指示できない貨物の範囲が食い違う。",
+"related": "U316、U317",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F96ace6146b",
+"check": "reading",
+"unit": 315,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "否定形でのand/orの入れ替え(ド・モルガンの法則)",
+"reason": "前段の「日及び時刻又は時間帯を指示することができる」は、日と、時刻または時間帯のいずれかを指示できるという意味である。除外は指示できないものなので、否定にすると「日」又は「時刻及び時間帯(の両方)」を指示できないものとなる。「日又は時刻及び時間帯」は否定形で接続を入れ替えた正しい書き方であり、範囲は食い違わない。",
+"v_fix": "",
+"v_cost": 0.009814,
+"confirmed": false,
+"unit_id": "417AC0000000085|main|61|1||",
+"unit_label": "第61条第1項",
+"scope": "main"
+}
+],
+"cost": 0.17768725,
+"errors": 0,
+"error_messages": []
+}

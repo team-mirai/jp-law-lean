@@ -1,0 +1,50 @@
+{
+"law": "346M50000100033",
+"units": 118,
+"chars": 9819,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 29,
+"law": "346M50000100033",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前条第三項の理由により日本国内に住居を有しない",
+"fix": "前条第三項の理由により日本国内に住所を有しない",
+"explanation": "前条第三項は、日本国内に住所を有しない理由を定めている。「住居」では対象の範囲が異なる。",
+"related": "U9、U15",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F558b8d67d3",
+"check": "reading",
+"unit": 29,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "前条第三項は、法第六条第二項第二号の理由として「日本国内に住所を有しなくなつた日」からの留学を定めている。同じ条の第2号は「日本国内に住所を有しない」と書いており、第12号の「住居を有しない」だけが用語を異にする。「住所」と「住居」は法令上別の概念であり、ここは「住所」とすべき誤記と考えられる。意味は通じるので影響は小さい。",
+"v_fix": "「日本国内に住居を有しない」を「日本国内に住所を有しない」に改める。",
+"v_cost": 0.011136,
+"r_verdict": "upheld",
+"r_reason": "提示された本文において、第1の4条第2項第12号は「住居」となっている。しかし、根拠となる法第6条第2項第2号や規則第1の3条第3項、及び類似規定の同項第2号はすべて「住所」を用いている。法令上「住所」と「住居」は異なる概念であり、上位法令等と用語が一致しないため、「住所」の明白な誤記と認められる。指摘は妥当であり崩せない。",
+"r_decisive": "",
+"r_cost": 0.032688,
+"confirmed": true,
+"unit_id": "346M50000100033|main|1_4|2|12|",
+"unit_label": "第1の4条第2項第12号",
+"scope": "main"
+}
+],
+"cost": 0.09416675,
+"errors": 0,
+"error_messages": []
+}

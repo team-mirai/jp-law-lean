@@ -1,0 +1,50 @@
+{
+"law": "421AC0000000098",
+"units": 27,
+"chars": 2582,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "421AC0000000098",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "法律（令和四年法律第号）第一条の規定",
+"fix": "法律（令和四年法律第九十六号）第一条の規定",
+"explanation": "改正法の法令番号について、「第」と「号」の間の数字が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F71747b1db3",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "改正法の法令番号は「令和四年法律第○号」の形で記すべきなのに、「第」と「号」の間の数字が空欄になっている。引用された「感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律」は令和4年法律第96号にあたる。意味は通じるが、法令番号の脱落は書き誤りである。",
+"v_fix": "「（令和四年法律第九十六号）」と補う。",
+"v_cost": 0.00987,
+"r_verdict": "upheld",
+"r_reason": "提供された条文において「令和四年法律第号」となっており、指摘の前提は成り立っています。法案段階では引用する自法等の番号が未定であるため「第　号」と空欄にしておき、公布時に官報印刷所で実際の番号（第九十六号）を補充するのが法制執務の慣行です。本条文は公布時の補充漏れによる明らかな書き誤り（脱字）がそのまま現行法に残ってしまったものであり、正当化できる事情はありません。したがって、現行法令の誤り・不整合と言い切れ、指摘の判断は崩せません。",
+"r_decisive": "",
+"r_cost": 0.038546,
+"confirmed": true,
+"unit_id": "421AC0000000098|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.057364,
+"errors": 0,
+"error_messages": []
+}

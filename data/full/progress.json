@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-09 13:11:07",
+ "updated": "2026-12-09 16:36:25",
  "laws_total": 8999,
- "laws_done": 1406,
+ "laws_done": 8999,
  "this_run": {
-  "ok": 1400,
-  "confirmed": 484,
-  "error": 288
+  "ok": 5,
+  "confirmed": 25
  },
- "cost_usd": 115.77,
+ "cost_usd": 761.94,
  "budget_usd": 1300.0,
  "over_budget": false,
- "elapsed_s": 1430,
+ "elapsed_s": 182,
  "args": {
   "reader": "openai/gpt-6.1-terra",
   "verifier": "anthropic/claude-sonnet-5.5",

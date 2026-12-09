@@ -1,0 +1,46 @@
+{
+"law": "429CO0000000243",
+"units": 37,
+"chars": 1444,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "429CO0000000243",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "刑法（明治四十年法律第四十五号）第百八十二条の規定",
+"fix": "削除（後続の号を繰り上げる。）",
+"explanation": "法第三条第三号が政令に委任しているのは、保健医療、福祉又は教育に関する法律の規定である。刑法は一般的な犯罪と刑罰を定める法律であり、その範囲に含まれない。",
+"related": "U0、公認心理師法第3条第3号",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F8088d458a8",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(委任範囲の誤解)",
+"reason": "法第3条第3号は「この法律の規定その他保健医療、福祉又は教育に関する法律の規定であって政令で定めるもの」により罰金以上の刑に処せられた者を欠格とする。刑法第182条(16歳未満の者に対する面会要求等)は、子どもの保護に関わる規定として、令和5年の刑法改正で追加された第182条を本号に掲げている。これは政令が個別の条文を指定する形式であり、刑法の一条を挙げること自体は委任の範囲を超えない。したがって本条に誤りはない。",
+"v_fix": "",
+"v_cost": 0.008174,
+"confirmed": false,
+"unit_id": "429CO0000000243|main|1|1|1|",
+"unit_label": "第1条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.024830750000000002,
+"errors": 0,
+"error_messages": []
+}

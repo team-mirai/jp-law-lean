@@ -1,0 +1,50 @@
+{
+"law": "419AC0000000059",
+"units": 675,
+"chars": 64458,
+"requests": 16,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 383,
+"law": "419AC0000000059",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "又は事業を廃止をすることが必要となる場合",
+"fix": "又は事業を廃止することが必要となる場合",
+"explanation": "「廃止をする」の前にも「を」があり、助詞が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F40e34b0650",
+"check": "reading",
+"unit": 383,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "助詞「を」の重複(衍字)",
+"reason": "「路線…又は事業を廃止をすることが必要となる場合」では、「事業を」の後にさらに「廃止を」と目的格の「を」が続き、「を」が二重になっている。「事業を廃止することが」とすれば足り、「事業の廃止をすることが」でも通じる。意味は読み取れるので、適用を誤らせるほどの誤りではなく、書き誤りにとどまる。",
+"v_fix": "「又は事業を廃止することが必要となる場合」に改める。",
+"v_cost": 0.01047,
+"r_verdict": "upheld",
+"r_reason": "提供された第27条の4第3項の原文には「路線（略）又は事業を廃止をすることが」と記載されており、指摘のとおり目的格の助詞「を」が重複しています。これは法制執務の慣行や制度の趣旨等によって正当化されるものではなく、単純な書き誤りです。したがって、どの観点からも指摘の判断を覆すことはできず、条文の誤りと言い切れます。",
+"r_decisive": "",
+"r_cost": 0.018006,
+"confirmed": true,
+"unit_id": "419AC0000000059|main|27_4|3||",
+"unit_label": "第27の4条第3項",
+"scope": "main"
+}
+],
+"cost": 0.33223525000000004,
+"errors": 0,
+"error_messages": []
+}

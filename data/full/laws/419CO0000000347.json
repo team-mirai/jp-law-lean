@@ -1,0 +1,46 @@
+{
+"law": "419CO0000000347",
+"units": 784,
+"chars": 87317,
+"requests": 19,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 198,
+"law": "419CO0000000347",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "における当該保険料に係る厚生年金保険の被保険者期間を除く。",
+"fix": "における当該保険料又は掛金に係る厚生年金保険の被保険者期間を除く。",
+"explanation": "前段では保険料のほか旧農林共済組合の掛金を徴収する権利の時効消滅を定めているが、除外対象の期間は「当該保険料」に係るものに限られている。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7d8e9931fa",
+"check": "reading",
+"unit": 198,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "旧農林共済組合の掛金に係る期間は組合員期間であり、厚生年金保険の被保険者期間ではないため、除外対象を「当該保険料に係る厚生年金保険の被保険者期間」に限る書き方で意図どおり。船員保険の保険料も「保険料」に含まれる。語の脱落ではない。",
+"v_fix": "",
+"v_cost": 0.015306,
+"confirmed": false,
+"unit_id": "419CO0000000347|main|33|1|1|",
+"unit_label": "第33条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.543133,
+"errors": 0,
+"error_messages": []
+}

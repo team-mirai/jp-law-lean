@@ -1,0 +1,46 @@
+{
+"law": "333M50000002016",
+"units": 383,
+"chars": 37110,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 27,
+"law": "333M50000002016",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "記載したもの。以下同じ）二枚",
+"fix": "記載したもの。以下同じ。）二枚",
+"explanation": "括弧内の「以下同じ」の末尾に句点が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc60a9b122f",
+"check": "reading",
+"unit": 27,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(括弧内の句点省略)",
+"reason": "法令では、括弧内で定義を示す「以下同じ」は、括弧内の末尾に句点を付けないのが通例である。「（……記載したもの。以下同じ）」という形は正しい書き方で、「記載したもの。」の句点は文を区切るためのものにすぎない。「以下同じ」の後に句点がなくても誤りではないので、指摘は誤検出。",
+"v_fix": "",
+"v_cost": 0.004992,
+"confirmed": false,
+"unit_id": "333M50000002016|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.20498225000000003,
+"errors": 0,
+"error_messages": []
+}

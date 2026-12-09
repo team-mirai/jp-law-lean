@@ -1,0 +1,46 @@
+{
+"law": "407M50000040041",
+"units": 18,
+"chars": 1949,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "407M50000040041",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第十九条第一項の規定により厚生労働大臣の権限に属する事務を行うこととされた者",
+"fix": "特別葬祭給付金の認定を行う者に係る適切な規定への参照が必要",
+"explanation": "参照先の施行令第十九条第一項は葬祭料の支給について定めており、厚生労働大臣の権限に属する事務を行う者について定めていない。",
+"related": "U7、原子爆弾被爆者に対する援護に関する法律施行令第19条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F608a403517",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "参照先の条番号と内容の不一致の疑い(判断材料不足)",
+"reason": "提示された施行令第19条第1項は葬祭料の支給(都道府県知事が支給)を定めており、厚生労働大臣の事務を行う者を定めていないので、指摘の通り内容は合いません。ただし、特別葬祭給付金の根拠は法の附則や別の施行令・附則の規定にあるとも考えられます。条番号のずれや参照元の取り違えの可能性があり、与えられた本文だけでは誤りと断定できません。",
+"v_fix": "特別葬祭給付金の事務を都道府県知事等に行わせる根拠規定(法附則・施行令附則等)を確認し、実際の該当条項に参照を直すかを検討する。",
+"v_cost": 0.030804,
+"confirmed": false,
+"unit_id": "407M50000040041|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.043222000000000003,
+"errors": 0,
+"error_messages": []
+}

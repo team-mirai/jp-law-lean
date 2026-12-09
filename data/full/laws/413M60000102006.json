@@ -1,0 +1,46 @@
+{
+"law": "413M60000102006",
+"units": 100,
+"chars": 9742,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 85,
+"law": "413M60000102006",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "法第二十六条第一項（法第七十三条において準用する場合を含む。）の規定により",
+"fix": "法第二十六条第一項本文（法第七十三条において準用する場合を含む。）の規定により",
+"explanation": "法第二十六条第一項ただし書により同意を得ずに除外した場合も含むため、その場合にも同意を得たことについての書面を帳簿書類に含めることになる。",
+"related": "確定拠出年金法第26条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdc76e77a73",
+"check": "reading",
+"unit": 85,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第11条第2項第3号は「除外を行った場合にあっては、……三分の二以上の同意を得たことについての書面」と定めており、同意を要する場合の書面を指す。法第26条第1項ただし書により同意なしで除外した場合は、同意を得たことの書面は存在しないので、その場合に作成を求める趣旨ではない。「にあっては」という書き方で、同意が必要だった場合に限られると読める。条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.00822,
+"confirmed": false,
+"unit_id": "413M60000102006|main|11|2|3|",
+"unit_label": "第11条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.056866,
+"errors": 0,
+"error_messages": []
+}

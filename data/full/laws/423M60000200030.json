@@ -1,0 +1,46 @@
+{
+"law": "423M60000200030",
+"units": 2,
+"chars": 220,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "423M60000200030",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第三十八条の二第二号の規定の適用については、同号中",
+"fix": "引用された字句を含む条項に修正する必要がある。",
+"explanation": "土地改良法施行規則第三十八条の二第二号には、読み替え対象とされている「貯水、放流…」の字句がない。",
+"related": "土地改良法施行規則第三十八条の二第二号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe1484f1c9c",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "読み替え対象号の確認不能",
+"reason": "土地改良法施行規則第三十八条の二第二号は「事業費で前号に掲げる事項に係るもの」で、「貯水、放流、取水、導水及び排水の時期及び水量並びに干ばつ時」の字句はない。ただし、この字句が第一号にあるのか、同条が改正で号の構成を変えたのかは、提示された本文だけでは分からない。号の指定誤りか、参照先の改正による不整合か、あるいは誤りでないかを断定できない。",
+"v_fix": "第三十八条の二第一号の現行文と改正履歴を確認する。字句が第一号にあれば「第二号」を「第一号」に改める。",
+"v_cost": 0.03136,
+"confirmed": false,
+"unit_id": "423M60000200030|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.036587999999999996,
+"errors": 0,
+"error_messages": []
+}

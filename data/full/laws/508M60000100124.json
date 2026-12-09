@@ -1,0 +1,50 @@
+{
+"law": "508M60000100124",
+"units": 253,
+"chars": 5265,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 220,
+"law": "508M60000100124",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "公売通知兼債券申立催告書",
+"fix": "公売通知兼債権申立催告書",
+"explanation": "公売に際して申立てを催告する対象は「債権」であり、「債券」は誤り。",
+"related": "U219",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3c94b434b9",
+"check": "reading",
+"unit": 220,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(債権→債券)",
+"reason": "第199号の「公売通知兼債券申立催告書」は、公売に際し配当を受ける債権者等に債権額の申立てを催告する書面とみられる。第198号「債権現在額申立書」や第188号・第195号の「債権」の用例とも対応する。国税徴収法の滞納処分の手続に「債券の申立て」を催告する場面はなく、「債券」は「債権」の誤記と考えられる。ただし意味は通じるので影響は小さい。",
+"v_fix": "「公売通知兼債権申立催告書」に改める。",
+"v_cost": 0.020116,
+"r_verdict": "upheld",
+"r_reason": "本文の第199号は「公売通知兼債券申立催告書」となっており指摘の前提は成立する。滞納処分の公売手続では、公売通知と併せて担保権者等に対し配当手続のための「債権」現在額申立書の提出を催告する。直前の第198号「債権現在額申立書」を提出させるための書面であるため、「債券」は「債権」の明白な誤字である。いずれの観点でも反証できず、条文の誤りと言い切れる。",
+"r_decisive": "",
+"r_cost": 0.032288,
+"confirmed": true,
+"unit_id": "508M60000100124|main|5|1|199|",
+"unit_label": "第5条第1項第199号",
+"scope": "main"
+}
+],
+"cost": 0.08547249999999999,
+"errors": 0,
+"error_messages": []
+}

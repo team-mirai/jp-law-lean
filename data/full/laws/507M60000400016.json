@@ -1,0 +1,46 @@
+{
+"law": "507M60000400016",
+"units": 37,
+"chars": 1812,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "507M60000400016",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "廃エネルギーを回収する機能を備えられていることにより",
+"fix": "廃エネルギーを回収する機能を備えていることにより",
+"explanation": "「機能を備えられている」は、助詞「を」に続く表現として不自然であり、「機能を備えている」とするのが適切。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F052be90543",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「廃エネルギーを回収する機能を備えられている」の「を」は「機能を」ではなく「回収する」の目的語に係る助詞で、「機能を備える」の「を」とは別である。「備えられている」は「備わっている」意の自動詞的な受身・可能表現として自然で、「備えている」と改める必要はない。主語が自動車であることとも整合し、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.007764,
+"confirmed": false,
+"unit_id": "507M60000400016|main|-|1|2|2",
+"unit_label": "第1項第2号(2)",
+"scope": "main"
+}
+],
+"cost": 0.02103075,
+"errors": 0,
+"error_messages": []
+}

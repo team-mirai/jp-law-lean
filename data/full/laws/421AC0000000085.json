@@ -1,0 +1,46 @@
+{
+"law": "421AC0000000085",
+"units": 92,
+"chars": 5622,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "421AC0000000085",
+"category": "logic",
+"type": "circular_definition",
+"family": "logic",
+"kind": "circular_definition",
+"quote": "十個未満の子弾（次に掲げるすべての要件を満たすものに限る。）のみを内蔵するもの",
+"fix": "第2条第3項の除外部分に依存せず、内蔵する小型弾薬の要件を定める文言が必要。",
+"explanation": "この号は「子弾」を用いる一方、子弾の定義はこの号に掲げるものに専ら内蔵されるものを除外している。例えば、この号の要件を満たす弾薬に専用の小型弾薬が子弾かどうかは、相互に依存して決まらない。",
+"related": "U10",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8e9c35187d",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "circular_definition の誤検出",
+"reason": "第2条第2項第3号は「十個未満の子弾」を内蔵するものをクラスター弾から除外している。第3項の子弾定義は、専ら前項各号に掲げるものに内蔵されるよう設計された小型弾薬を子弾から除く。ただし第3号の括弧書は子弾の要件を列挙しており、その子弾は第3号の弾薬に内蔵されるものとして別個に判断される。除外の趣旨は、第3号の弾薬に専用の小型弾薬を子弾に含めないことで、クラスター弾等の規制から外す点にある。「子弾」の語を使っても、文脈上は第3項本文の要件で特定されるため、定義が相互依存して決まらないとはいえない。条約(オスロ条約)の定義に沿った通常の書き方であり、誤りではない。",
+"v_fix": "",
+"v_cost": 0.00657,
+"confirmed": false,
+"unit_id": "421AC0000000085|main|2|2|3|",
+"unit_label": "第2条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.0372285,
+"errors": 0,
+"error_messages": []
+}

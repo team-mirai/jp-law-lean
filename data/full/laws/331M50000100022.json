@@ -1,0 +1,46 @@
+{
+"law": "331M50000100022",
+"units": 129,
+"chars": 7275,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 63,
+"law": "331M50000100022",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "収支予算を変更しようとするときは、法第十八条後段の規定により遅滞なく、変更しようとする事項",
+"fix": "収支予算を変更したときは、法第十八条後段の規定により遅滞なく、変更した事項",
+"explanation": "法第十八条後段は事業計画又は収支予算を変更した後の提出を定めるが、この規定は同条後段による提出を変更前のものとしている。",
+"related": "U59",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F98c75fbad7",
+"check": "reading",
+"unit": 63,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "法第十八条は「毎事業年度の開始前に…作成し提出…これを変更したときも、同様とする。」と定める。この「同様」は変更後の提出・公表を義務づけるもので、後段が変更後の提出を定めるという指摘の前半は正しい。ただし第11条第5項は「変更しようとするとき」に「遅滞なく」、変更しようとする事項及び理由の書類を提出するとしており、事前の届出という省令側の手続設計である。法の委任(厚生労働省令で定めるところ)の範囲で提出方法・時期を定めたものと読め、後段の根拠規定としての引用も不自然ではない。条文上の矛盾として直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.007072,
+"confirmed": false,
+"unit_id": "331M50000100022|main|11|5||",
+"unit_label": "第11条第5項",
+"scope": "main"
+}
+],
+"cost": 0.03669675,
+"errors": 0,
+"error_messages": []
+}

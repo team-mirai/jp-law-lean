@@ -1,0 +1,46 @@
+{
+"law": "406M50001000068",
+"units": 146,
+"chars": 9196,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 111,
+"law": "406M50001000068",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "居所又は旅行地以外の地（以下「居所等」という。）を出発地",
+"fix": "居所又は旅行地（以下「居所等」という。）以外の地を出発地",
+"explanation": "「居所等」の定義が居所又は旅行地以外の地を指しており、後段の比較対象とする居所又は旅行地を指していない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F357781106e",
+"check": "reading",
+"unit": 111,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義語の読み方(誤検出)",
+"reason": "定義どおり「居所等」を居所又は旅行地以外の地と読むと、前段は実際の出発地が居所等であることを指す。後段の「居所等以外の地」は居所又は旅行地を指し、「居所等」は実際の出発地を指す。比較するのは居所又は旅行地からの額と実際の出発地からの額であり、規定の趣旨と合う。二重否定で読みにくい書き方ではあるが、意味は一貫しており、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.016122,
+"confirmed": false,
+"unit_id": "406M50001000068|main|36_9|1||",
+"unit_label": "第36の9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.055057999999999996,
+"errors": 0,
+"error_messages": []
+}

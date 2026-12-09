@@ -1,0 +1,46 @@
+{
+"law": "326M50000800042",
+"units": 51,
+"chars": 3845,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "326M50000800042",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "前条の名簿の閲覧をしようとする者は、海事代理士名簿にあつては",
+"fix": "前条の名簿又は全国海事代理士名簿の閲覧をしようとする者は、海事代理士名簿にあつては",
+"explanation": "前条が定めるのは海事代理士名簿であり、全国海事代理士名簿は含まれない。このため、後段の全国海事代理士名簿の閲覧手続が適用対象から外れる。",
+"related": "U23",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdcf521e24a",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "第9条第1項は「前条の名簿」と総称し、海事代理士名簿と全国海事代理士名簿の両方を受けて、それぞれの閲覧先を「にあつては」で振り分けている。法第14条も両名簿の閲覧請求を認めており、前条が海事代理士名簿だけを定めるという前提には根拠がない。全国海事代理士名簿の閲覧手続が適用対象から外れることもない。",
+"v_fix": "",
+"v_cost": 0.006582,
+"confirmed": false,
+"unit_id": "326M50000800042|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.024905,
+"errors": 0,
+"error_messages": []
+}

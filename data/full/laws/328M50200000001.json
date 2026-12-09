@@ -1,0 +1,50 @@
+{
+"law": "328M50200000001",
+"units": 133,
+"chars": 14921,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 78,
+"law": "328M50200000001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "自己の業務を執行する役員",
+"fix": "自己の業務を執行する社員",
+"explanation": "「自己の役員」は既にU77に掲げられており、U78の者を含む。ここは役員とは別に、自己の業務を執行する社員を掲げるべきものと考えられる。",
+"related": "U77",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F899f6ba1c1",
+"check": "reading",
+"unit": 78,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第2号(2/1)の「自己の役員」は、独占禁止法上の「役員」の定義により業務を執行する社員や取締役等を含む。そのため(2/2)の「業務を執行する役員」は(2/1)と重複し、並べて掲げる意味がない。規則の原文は、使用人と並ぶ区分として「自己の業務を執行する社員」と規定していたと考えられる。ただし(2/1)が実質的に包含するので、適用結果への影響は小さい。",
+"v_fix": "「自己の業務を執行する役員」を「自己の業務を執行する社員」に改める。",
+"v_cost": 0.014368,
+"r_verdict": "upheld",
+"r_reason": "第2の9条第3項第2号(2/1)で「自己の役員」が規定されており、(2/2)が「自己の業務を執行する役員」では内容が重複します。財務諸表規則における親会社・子会社の判定基準（第8条第4項第2号ロ等）に照らしても、(2/2)は持分会社を念頭に置いた「自己の業務を執行する社員」の誤記であると認められるため、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.021406,
+"confirmed": true,
+"unit_id": "328M50200000001|main|2_9|3|2|2/2",
+"unit_label": "第2の9条第3項第2号(2/2)",
+"scope": "main"
+}
+],
+"cost": 0.09905225000000001,
+"errors": 0,
+"error_messages": []
+}

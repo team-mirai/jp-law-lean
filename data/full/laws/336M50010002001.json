@@ -1,0 +1,46 @@
+{
+"law": "336M50010002001",
+"units": 29,
+"chars": 2074,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "336M50010002001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "見通す線を北緯四十三度の点に至る線",
+"fix": "見通す線を北緯四十三度の点まで延長した線",
+"explanation": "「線を」に続く動詞が欠けており、その線を北緯四十三度まで延長することを表す語が必要です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff8501a8998",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(省略的表現)",
+"reason": "「同点から…中心点を見通す線を北緯四十三度の点に至る線」は、見通す線を北緯四十三度の点まで至らせた線という意味に読める。やや簡略だが趣旨は明確で、動詞が脱落して意味が変わる箇所とは認められない。この海域の定め方としては、現行条文の表現として許容できる。",
+"v_fix": "",
+"v_cost": 0.010762,
+"confirmed": false,
+"unit_id": "336M50010002001|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02535,
+"errors": 0,
+"error_messages": []
+}

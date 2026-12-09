@@ -1,0 +1,46 @@
+{
+"law": "427AC0000000035",
+"units": 145,
+"chars": 9195,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 127,
+"law": "427AC0000000035",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第四十条第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第四十条第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "罪そのものではなく、罪を定めた規定を国外で犯した者に適用する趣旨である。",
+"related": "U123",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7b29dd8a01",
+"check": "reading",
+"unit": 127,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の通常の書きぶり",
+"reason": "「〜の罪は、日本国外において同項の罪を犯した者にも適用する」は、国外犯規定の典型的な定型表現で、他の法令でも広く使われている。「罪を適用する」は「罪に関する刑罰規定を適用する」の意味で慣用的に理解され、誤りではない。第40条第1項は収賄罪を定めており、参照も正しい。なお第2項の「前条第一項の罪」は第41条を指すが、これは別の論点であり、本指摘の対象ではない。",
+"v_fix": "",
+"v_cost": 0.004128,
+"confirmed": false,
+"unit_id": "427AC0000000035|main|42|1||",
+"unit_label": "第42条第1項",
+"scope": "main"
+}
+],
+"cost": 0.045058999999999995,
+"errors": 0,
+"error_messages": []
+}

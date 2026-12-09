@@ -1,0 +1,50 @@
+{
+"law": "410M50000010047",
+"units": 49,
+"chars": 6759,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 34,
+"law": "410M50000010047",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "（次号において「投資事業有限責任組合契約書等」という。）",
+"fix": "（次号及び第三号において「投資事業有限責任組合契約書等」という。）",
+"explanation": "略称の使用範囲を次号に限定しているが、第三号ロでも同じ略称を用いている。",
+"related": "U40",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7fbc542a28",
+"check": "reading",
+"unit": 34,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "定義の適用範囲の不一致",
+"reason": "第1項第1号は略称を「次号において」と限定しているが、第3号ロ（(2)）でも「投資事業有限責任組合契約書等」を用いている。定義の適用範囲が実際の使用範囲より狭く、起草上の不備である。ただし意味は明らかで、適用を誤らせるほどではない。",
+"v_fix": "「（次号及び第三号において「投資事業有限責任組合契約書等」という。）」とする。",
+"v_cost": 0.010034,
+"r_verdict": "upheld",
+"r_reason": "本文の照合により、第7条第1項第1号で略称の適用範囲を「次号において」と限定しているにもかかわらず、第3号ロ（提示文の第3号(2)）でも「投資事業有限責任組合契約書等」が使用されていることが確認できる。法制執務上、略称の定義範囲は実際の使用箇所を網羅する必要があり、第3号での使用を想定していない現在の規定は明確な起草上の不備である。したがって、指摘のとおり条文の誤りと認められる。",
+"r_decisive": "1",
+"r_cost": 0.01744,
+"confirmed": true,
+"unit_id": "410M50000010047|main|7|1|1|",
+"unit_label": "第7条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.06616625,
+"errors": 0,
+"error_messages": []
+}

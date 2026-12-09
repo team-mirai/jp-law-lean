@@ -1,0 +1,46 @@
+{
+"law": "421M60000008014",
+"units": 114,
+"chars": 6886,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "421M60000008014",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第二百五十一条の三の二第一項に規定する処理方策をいう。以下同じ。",
+"fix": "第二百五十一条の三の二第一項に規定する処理方策の提示をいう。以下同じ。",
+"explanation": "括弧の直前の「処理方策の提示」を、提示ではなく処理方策そのものと定義している。",
+"related": "地方自治法第251条の3の2第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F919d51b279",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書きの定義の慣行",
+"reason": "「処理方策の提示(…処理方策をいう。以下同じ。)」は、括弧内で「処理方策」という語を法第251条の3の2第1項の定義に結び付けているだけである。「以下同じ」は「処理方策」の語の意味を定めており、「提示」自体を定義してはいない。直前の語句全体を定義する形ではなく、法令では一般的な書き方で、意味も通じる。誤りではない。",
+"v_fix": "",
+"v_cost": 0.004212,
+"confirmed": false,
+"unit_id": "421M60000008014|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04824425,
+"errors": 0,
+"error_messages": []
+}

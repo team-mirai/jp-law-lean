@@ -1,0 +1,46 @@
+{
+"law": "422M60000012005",
+"units": 54,
+"chars": 4539,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 41,
+"law": "422M60000012005",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "第一項の規定により還付された債券を供託した資金移動業者が供託したものとみなす。",
+"fix": "第一項の規定により還付された債券を供託した者が供託したものとみなす。",
+"explanation": "履行保証金は資金移動業者以外の者も供託し得るため、その者が供託した債券を換価した場合には、供託金の帰属が定まらない。",
+"related": "U0、U35、法第46条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F64719bd469",
+"check": "reading",
+"unit": 41,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い・想定外事例の過剰指摘",
+"reason": "履行保証金の供託義務者は資金移動業者であり、本項は換価代金による供託金を、元の債券を供託した資金移動業者が供託したものとみなす規定で、第4項の通知先とも整合する。第三者供託の場合は本規則の想定外で、条文の欠落や誤りとは言えない。引用された第46条も無関係。",
+"v_fix": "",
+"v_cost": 0.008094,
+"confirmed": false,
+"unit_id": "422M60000012005|main|16|3||",
+"unit_label": "第16条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0347695,
+"errors": 0,
+"error_messages": []
+}

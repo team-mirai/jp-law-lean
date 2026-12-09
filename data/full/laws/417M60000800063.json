@@ -1,0 +1,50 @@
+{
+"law": "417M60000800063",
+"units": 144,
+"chars": 7837,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 104,
+"law": "417M60000800063",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "譲渡人に対する同号の会社の社債の割当てに関する事項",
+"fix": "譲渡人に対する会社の社債の割当てに関する事項",
+"explanation": "前号に記載されている会社は株式交付子会社だが、認可の対象は株式交付を行う会社による社債の発行である。",
+"related": "U99、U103",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa26f381d12",
+"check": "reading",
+"unit": 104,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "参照先の不明確",
+"reason": "第5号の「同号の会社の社債」は、文言上は第4号に現れる株式交付子会社を指すように読めるが、社債の発行主体は第2項本文の「会社」(高速道路会社)である。文脈から意味は通じるため、適用を誤らせるほどではないが、参照が不正確である。",
+"v_fix": "「同号の会社の社債」を「会社の社債」に改める。",
+"v_cost": 0.013808,
+"r_verdict": "upheld",
+"r_reason": "第5号の「同号の会社の社債」における「同号」は前号（第4号）を指しますが、第4号本文及び括弧書には「会社」という語句が存在せず「株式交付子会社」しか規定されていません。これはベースとなる会社法の規定を参照して本規則を制定した際、第4号にあたる括弧書から「会社」を削ったにもかかわらず、第5号の参照を直視忘れた立法ミスと考えられます。指示対象が存在せず参照が破綻しており、条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.050646,
+"confirmed": true,
+"unit_id": "417M60000800063|main|13|2|5|",
+"unit_label": "第13条第2項第5号",
+"scope": "main"
+}
+],
+"cost": 0.1005075,
+"errors": 0,
+"error_messages": []
+}

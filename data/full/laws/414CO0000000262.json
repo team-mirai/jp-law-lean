@@ -1,0 +1,50 @@
+{
+"law": "414CO0000000262",
+"units": 15,
+"chars": 1496,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "414CO0000000262",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "による関悦については、それぞれ別個の関税として",
+"fix": "による関税については、それぞれ別個の関税として",
+"explanation": "「関悦」は「関税」の誤字。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbcf4a1a8f3",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "typo",
+"reason": "「関悦」という語は法令用語として存在せず、文脈(不当廉売関税と一般税率による関税を別個の関税として関税法第二章を適用する)から「関税」の誤字と明らか。意味は通じるため影響は小さい。",
+"v_fix": "「による関税については」に改める。",
+"v_cost": 0.002914,
+"r_verdict": "upheld",
+"r_reason": "第4条第1項の条文に「関悦」と記載されていますが、前後の文脈（不当廉売関税及び一般税率による〇〇、別個の関税として）や法令用語として該当する言葉が存在しないことから、「関税」の明らかな誤字です。制度の趣旨や他の事情を考慮しても「関悦」を正当化する理由はなく、指摘のとおり条文の誤りと言い切れます。",
+"r_decisive": "3",
+"r_cost": 0.014778,
+"confirmed": true,
+"unit_id": "414CO0000000262|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02659375,
+"errors": 0,
+"error_messages": []
+}

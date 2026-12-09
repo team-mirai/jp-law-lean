@@ -1,0 +1,46 @@
+{
+"law": "327CO0000000078",
+"units": 15,
+"chars": 1873,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "327CO0000000078",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "その譲渡を証する書面を、指定日までに、当該譲渡通知書において指定された財務局長に",
+"fix": "その譲渡を証する書面を、法第七条第一項の規定により財務大臣が指定する日までに、当該譲渡通知書において指定された財務局長に",
+"explanation": "「指定日」は第1条で法第6条第1項の日と定義されている。一方、借換代行者の譲渡には法第7条第1項の日が適用され、第7条第1項でもそのように読み替えている。",
+"related": "U0、U9",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fba4f227666",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "定義語の適用範囲",
+"reason": "第1条の「指定日」は法第6条第1項(法第7条第3項準用を含む)の日で、第7条第1項は第4条中の「指定日」を法第7条第1項の日に読み替えている。第2項は読み替えの対象外で「指定日」をそのまま用いており、不整合の疑いはある。しかし法第6条・第7条の本文がなく、両者が同一の日を指すか、準用により定義に含まれるかを確認できないため断定できない。",
+"v_fix": "",
+"v_cost": 0.013472,
+"confirmed": false,
+"unit_id": "327CO0000000078|main|7|2||",
+"unit_label": "第7条第2項",
+"scope": "main"
+}
+],
+"cost": 0.02768625,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "340M50000002022",
+"units": 9,
+"chars": 465,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "340M50000002022",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "別表に掲げる区域のうち国土交通大臣が定める区域は、官報に告示することによつて行うものとする。",
+"fix": "別表に掲げる区域のうち国土交通大臣が区域を定めることは、官報に告示することによつて行うものとする。",
+"explanation": "「区域は」に対して「行う」が対応していない。区域を定めることを、告示によって行う趣旨と考えられる。",
+"related": "",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F9a55d971ba",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(主語と述語の対応は成り立つ)",
+"reason": "「区域は、官報に告示することによつて行うものとする」は、「区域を定めること」を省略した言い方であり、第1項の「指定は…行なうものとする」と同様に、告示によって定めることを表す趣旨は明らかである。法令上、「定める区域は、告示によって行う」という簡略表現は意味が通じる。なお「近畿圏整備法施行令別表」の記載も指摘対象ではなく、脱落とまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00389,
+"confirmed": false,
+"unit_id": "340M50000002022|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.012680499999999999,
+"errors": 0,
+"error_messages": []
+}

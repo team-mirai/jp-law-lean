@@ -1,0 +1,50 @@
+{
+"law": "323AC0000000140",
+"units": 40,
+"chars": 3057,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 8,
+"law": "323AC0000000140",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "人家が密集してる場所",
+"fix": "人家が密集している場所",
+"explanation": "「してる」は「している」の「い」が抜けた形です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F355e593dcd",
+"check": "reading",
+"unit": 8,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "脱字(「い」の欠落)",
+"reason": "第4条第1項第1号の「密集してる場所」は、話し言葉の「してる」になっている。法令文では「している」と書くのが通例で、同項第2号以下の文体とも合わない。意味は通じるので適用を誤らせるほどではないが、「い」の脱落による誤りである。",
+"v_fix": "「人家が密集している場所」に改める。",
+"v_cost": 0.0055,
+"r_verdict": "upheld",
+"r_reason": "提示された本文において、第4条第1項第1号は「人家が密集してる場所」となっており、指摘の前提は成り立っています。法令や公用文において「している」と表記するのが通例であり、「してる」という話し言葉（い抜き言葉）が用いられることはありません。これを正当化する事情や慣行もなく、明確な脱字・誤記と言い切れるため、指摘の判断は覆りません。",
+"r_decisive": "2",
+"r_cost": 0.018338,
+"confirmed": true,
+"unit_id": "323AC0000000140|main|4|1|1|",
+"unit_label": "第4条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.0338085,
+"errors": 0,
+"error_messages": []
+}

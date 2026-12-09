@@ -1,0 +1,50 @@
+{
+"law": "411M50000100046",
+"units": 517,
+"chars": 34524,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 430,
+"law": "411M50000100046",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "入所者又はその家族（以下この号において「入所者等」という。）",
+"fix": "入所者又はその家族（以下この項において「入所者等」という。）",
+"explanation": "この規定は号ではなく項の本文にあるため、「この号」では定義の範囲を指定できない。",
+"related": "第58条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe757019f17",
+"check": "reading",
+"unit": 430,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第58条第1項は号を持たない項の本文である。その中の括弧書きで定義語「入所者等」を置くのに「この号において」とするのは、構造に合わない。定義の及ぶ範囲を示す語は「この項において」が正しい。ただし定義は同じ項内で用いられているので、意味は十分に読み取れ、適用を誤らせるおそれは小さい。",
+"v_fix": "「（以下この号において「入所者等」という。）」を「（以下この項において「入所者等」という。）」に改める。",
+"v_cost": 0.010392,
+"r_verdict": "upheld",
+"r_reason": "第58条第1項の本文には号が設けられていないにもかかわらず「以下この号において」と記載されています。法制執務上、号のない項で定義範囲を示す場合は「この項において」とするのが正しく、現行条文自体の明白な誤り（他の条文のコピペ等による修正漏れ）と認められるためです。",
+"r_decisive": "1",
+"r_cost": 0.014414,
+"confirmed": true,
+"unit_id": "411M50000100046|main|58|1||",
+"unit_label": "第58条第1項",
+"scope": "main"
+}
+],
+"cost": 0.17564425000000003,
+"errors": 0,
+"error_messages": []
+}

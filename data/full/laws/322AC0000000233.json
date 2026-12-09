@@ -1,0 +1,46 @@
+{
+"law": "322AC0000000233",
+"units": 337,
+"chars": 32300,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 39,
+"law": "322AC0000000233",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "ただし、へい死した獣畜又は家きんの肉、骨及び臓器であつて、当該職員が",
+"fix": "認定を行う職員を特定する文言が必要",
+"explanation": "同項には「当該職員」の先行記述がなく、飲食に適すると認める職員を特定できない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F20108cc719",
+"check": "reading",
+"unit": 39,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "「当該職員」の先行記述なし(法令上の慣行)",
+"reason": "「当該職員」は食品衛生法で、食品衛生監視員など行政の検査権限を持つ職員を指す語として用いられる慣行的な表現です。同条の中に先行記述がなくても、法全体の構成から意味は通じます。条文の誤りとまでは言えず、指摘は読み違いか過剰な検出と判断します。",
+"v_fix": "",
+"v_cost": 0.013676,
+"confirmed": false,
+"unit_id": "322AC0000000233|main|10|1||",
+"unit_label": "第10条第1項",
+"scope": "main"
+}
+],
+"cost": 0.14786449999999998,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "346AC0000000091",
+"units": 67,
+"chars": 6917,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 55,
+"law": "346AC0000000091",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "都道府県知事又は市長は、この法律の目的を達成するため",
+"fix": "都道府県知事又は市町村長は、この法律の目的を達成するため",
+"explanation": "町村長も第20条第1項の権限を担い、第21条第2項でも援助の対象とされているのに、協力を求める権限の対象からは除かれている。",
+"related": "U51, U56",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F809232d5f5",
+"check": "reading",
+"unit": 55,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "立法政策上の範囲の違い",
+"reason": "第21条第1項は協力要請の主体を「都道府県知事又は市長」とし、第2項は援助の相手を「都道府県知事及び市町村長」としている。範囲は異なるが、脱字や誤記とは断定できず、主体を限定する政策的な書き分けとして読める。第20条第1項が市町村長に立入検査権限を与えていることは、第21条第1項の協力要請権限を町村長にも与える根拠にはならない。与えられた本文だけでは、町村長を除いたことが誤りだとは言えない。",
+"v_fix": "",
+"v_cost": 0.01363,
+"confirmed": false,
+"unit_id": "346AC0000000091|main|21|1||",
+"unit_label": "第21条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03699975,
+"errors": 0,
+"error_messages": []
+}

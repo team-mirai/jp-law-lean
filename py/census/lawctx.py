@@ -38,6 +38,18 @@ def loose_judges():
     import verify as V
     import confirm as C
     V.parse_json = C.parse_json = parse_loose
+    V.chat = C.chat = chat_retry_long
+
+
+def chat_retry_long(key, model, prompt, max_tokens, timeout):
+    """応答が max_tokens で切れたら、上限を 4 倍にして 1 回だけ依頼し直す"""
+    from openrouter import chat
+    try:
+        return chat(key, model, prompt, max_tokens, timeout)
+    except RuntimeError as e:
+        if "途中で切れた" not in str(e):
+            raise
+        return chat(key, model, prompt, max_tokens * 4, timeout)
 
 
 class BoundedDict(OrderedDict):

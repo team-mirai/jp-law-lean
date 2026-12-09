@@ -1,0 +1,46 @@
+{
+"law": "322AC0000000020",
+"units": 22,
+"chars": 1286,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "322AC0000000020",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "刑の執行を終らない者又は執行の免除を得ない者に対しては",
+"fix": "刑の執行を終らない者であつて、執行の免除を得ない者に対しては",
+"explanation": "「又は」で結ぶと、刑の執行を終えた者も、執行の免除を得ていなければ復権できない。執行の免除を得たが執行を終えていない者も同様に除外される。",
+"related": "U14",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3ba62a378c",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "否定語句の並列(旧来の用語法)",
+"reason": "但書は、刑の執行を終わらず、かつ執行の免除も得ていない者を除外する趣旨である。執行を終えた者や免除を得た者は復権の対象になり得る。「ない者又はない者」は旧来の否定並列の書き方で、「でもない者」の意味で用いられている。厳密には紛らわしい表現だが、意味は確定しており、直すべき誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.010376,
+"confirmed": false,
+"unit_id": "322AC0000000020|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.022389,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "504M60000080021",
+"units": 33,
+"chars": 4976,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "504M60000080021",
+"category": "reference",
+"type": "wrong_law",
+"family": "reference",
+"kind": "mismatch",
+"quote": "同条第五項の規定により読み替えて適用する同法第六十条の二第三項",
+"fix": "同条第五項の規定により読み替えて適用する国家公務員法第六十条の二第三項",
+"explanation": "直前に挙げられた法令は令和三年国家公務員法等改正法であるため、「同法」は同改正法を指す。適用する条項は国家公務員法の規定とすべきである。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9b58862c09",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(「同法」の指す法令)",
+"reason": "「同法第六十条の二第三項」の「同法」は、読替え規定の対象である国家公務員法を指すと読むのが自然。令和三年国家公務員法等改正法の附則に第六十条の二はない。この箇所は附則第六条第五項の読替え規定の文言に沿った書き方とみられ、条文の誤りとまでは言えない。ただし本文だけでは改正法附則第六条第五項の原文を確認できない。",
+"v_fix": "",
+"v_cost": 0.016736,
+"confirmed": false,
+"unit_id": "504M60000080021|suppl|8|1||",
+"unit_label": "附則第8条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.04337275,
+"errors": 0,
+"error_messages": []
+}

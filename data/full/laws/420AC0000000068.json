@@ -1,0 +1,46 @@
+{
+"law": "420AC0000000068",
+"units": 104,
+"chars": 6198,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 77,
+"law": "420AC0000000068",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "この法律の施行後一年以内を目途として講ずるものとする。",
+"fix": "期限経過後の実施状況に即した表現への見直し",
+"explanation": "この法律は平成20年に施行され、一年以内の目途は既に経過しているが、措置を今後講ずる表現のままである。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff302c12215",
+"check": "reading",
+"unit": 77,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "基本法本則の期限規定（誤検出）",
+"reason": "本条は基本法の本則であり、「施行後一年以内を目途として講ずる」は政府への努力目標規定である。期限が過ぎても条文が誤りになるわけではなく、法令は期限経過後も改正しないのが通例である。実際には平成26年の内閣人事局設置（国家公務員法等の一部改正）で措置は履行済みだが、本則の文言は沿革として残るにとどまり、適用を誤らせる不整合はない。よって修正すべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.004426,
+"confirmed": false,
+"unit_id": "420AC0000000068|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03009825,
+"errors": 0,
+"error_messages": []
+}

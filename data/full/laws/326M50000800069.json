@@ -1,0 +1,46 @@
+{
+"law": "326M50000800069",
+"units": 90,
+"chars": 3831,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 53,
+"law": "326M50000800069",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "法第二十八条の様式は、別記様式による。",
+"fix": "法第二十八条の標識の様式は、別記様式による。",
+"explanation": "法第二十八条が定めるのは交付代行者が掲げる標識であり、その標識の様式を定める趣旨であるが、「標識」の語が欠けている。",
+"related": "道路運送車両法第28条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7d9a4d4ea3",
+"check": "reading",
+"unit": 53,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "省略表現であり誤りではない",
+"reason": "道路運送車両法第28条で「様式」が出てくるのは、前段の「国土交通省令で定める様式の標識」だけである。そのため「法第二十八条の様式」は、同条が省令に委任した様式を指すと一義的に読め、「標識」の語がなくても意味は変わらない。委任事項を簡潔に受ける書き方として不自然ではなく、適用を誤らせるおそれもない。「標識」を補えば丁寧にはなるが、補わなくても条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00814,
+"confirmed": false,
+"unit_id": "326M50000800069|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.025105500000000003,
+"errors": 0,
+"error_messages": []
+}

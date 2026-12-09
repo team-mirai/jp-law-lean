@@ -1,0 +1,46 @@
+{
+"law": "412M50002100002",
+"units": 37,
+"chars": 2752,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "412M50002100002",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "聴聞の期日に出頭した当事者及び参加人又はこれらの者の代理人若しくは補佐人（以下この条において「当事者等」という。）",
+"fix": "当事者及び参加人又はこれらの者の代理人若しくは補佐人（以下この条において「当事者等」という。）のうち聴聞の期日に出頭した者",
+"explanation": "「当事者等」の定義に出頭した者という限定が含まれるため、次号の「出頭しなかった当事者等」と整合しない。",
+"related": "U25",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7bdc1cac6f",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "法令の書き方の慣行どおり（指摘の読み違い）",
+"reason": "第4号の「当事者等」は、出頭した者に限らず当事者・参加人・代理人・補佐人の総称として定義されている。出頭したのは「聴聞の期日に出頭した」という修飾が冒頭にかかる語句にすぎず、定義語の範囲は出頭の有無と関係しない。したがって第5号の「出頭しなかった当事者等」とも整合する。行政手続法第20条等でも同様の規定ぶりである。",
+"v_fix": "",
+"v_cost": 0.004814,
+"confirmed": false,
+"unit_id": "412M50002100002|main|12|1|4|",
+"unit_label": "第12条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.0174295,
+"errors": 0,
+"error_messages": []
+}

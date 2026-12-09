@@ -1,0 +1,50 @@
+{
+"law": "423M60001000018",
+"units": 9,
+"chars": 430,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "423M60001000018",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "次の表の上覧に掲げる区分に応じ、それぞれ同表の下欄",
+"fix": "次の表の上欄に掲げる区分に応じ、それぞれ同表の下欄",
+"explanation": "表の上下の欄を指しているため、「上覧」は「上欄」の誤字です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcd2f0f4ab2",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(上覧→上欄)",
+"reason": "表の区分を示す語は「上欄」「下欄」と対で用いるのが法令の通例で、同項も直後で「下欄」と書いている。「上覧」は「ご覧になる」意の別語で、表の欄を指す語としては誤記である。ただ、表の上下の欄を指すことは文脈から読み取れ、意味は通じるため影響は小さい。",
+"v_fix": "「次の表の上欄に掲げる区分に応じ、それぞれ同表の下欄に掲げる機能又は品名とする。」に改める。",
+"v_cost": 0.0072,
+"r_verdict": "upheld",
+"r_reason": "与えられた条文には「次の表の上覧に掲げる区分に応じ、それぞれ同表の下欄」と記載されており、指摘の通り「上覧」となっている。表の区分を示す語としては「上欄」「下欄」と対で用いるのが法制執務の通例であり、「上覧」は「ご覧になること」を意味する別語であるため、明らかな誤字である。文脈から意味は通じるものの、表記の誤りであることは否定できず、どの観点からも指摘を覆すことはできない。",
+"r_decisive": "",
+"r_cost": 0.022082,
+"confirmed": true,
+"unit_id": "423M60001000018|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0340175,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "410R00000005002",
+"units": 88,
+"chars": 8879,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 80,
+"law": "410R00000005002",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "時価評価が可能な資産の当該申出の日の直前の評価額及び評価損益",
+"fix": "時価評価が可能な資産の当該申出の日の直前の評価額及び評価損益を記載した書類",
+"explanation": "第27条第1項は各号に掲げる書類の添付を求めているが、この号には評価額及び評価損益のみが掲げられ、書類が掲げられていない。",
+"related": "U77",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd9c1ac84bb",
+"check": "reading",
+"unit": 80,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "号の書き方の慣行(書類の名称を省略した列挙)",
+"reason": "第27条第1項は「次に掲げる書類を添付して」と定めるが、第3号は「評価額及び評価損益」と書類の内容だけを掲げている。法令では、書類の内容や記載事項を示す事項を号に掲げ、それを記載した書類の添付を求める書き方が一般的で、第3号も評価額及び評価損益を記載した書類と読める。これは誤りではなく、意味に疑義もない。第4号が「事項を記載した書類」と明記しているため対比で不自然に見える程度である。",
+"v_fix": "",
+"v_cost": 0.00498,
+"confirmed": false,
+"unit_id": "410R00000005002|main|27|1|3|",
+"unit_label": "第27条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.05026725,
+"errors": 0,
+"error_messages": []
+}

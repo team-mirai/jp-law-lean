@@ -1,0 +1,50 @@
+{
+"law": "430M60000002026",
+"units": 21,
+"chars": 1218,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "430M60000002026",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "前各号に掲げるもののほか、その他内閣総理大臣が必要と認める事項",
+"fix": "前各号に掲げるもののほか、内閣総理大臣が必要と認める事項",
+"explanation": "「前各号に掲げるもののほか」と「その他」が重複している。",
+"related": "U5、U17",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F873b6f508e",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "第6号は「前各号に掲げるもののほか、その他内閣総理大臣が必要と認める事項」とあり、「ほか」と「その他」が重複している。法令の通例では「前各号に掲げるもののほか、内閣総理大臣が必要と認める事項」とするか「前各号に掲げるもののその他」とする。意味は通じるので影響は小さいが、冗長な書き誤りである。",
+"v_fix": "「前各号に掲げるもののほか、内閣総理大臣が必要と認める事項」とする。",
+"v_cost": 0.00423,
+"r_verdict": "upheld",
+"r_reason": "提示された本文の第2条第1項第6号には「前各号に掲げるもののほか、その他内閣総理大臣が必要と認める事項」と記載されており、指摘の前提は成り立つ。法制執務上、「ほか」と「その他」を連続して用いるのは重複表現であり、「前各号に掲げるもののほか、内閣総理大臣が…」とするのが通例である。重複して記載する合理的な理由はなく、現行条文の誤り・冗長な記述と言い切れるため。",
+"r_decisive": "",
+"r_cost": 0.03654,
+"confirmed": true,
+"unit_id": "430M60000002026|main|2|1|6|",
+"unit_label": "第2条第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.04950675,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "346M50000400027",
+"units": 151,
+"chars": 18333,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 118,
+"law": "346M50000400027",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "物をもつて調整するファイルに情報を記録したもの",
+"fix": "物をもつて調製するファイルに情報を記録したもの",
+"explanation": "記録媒体を用いてファイルを作る意味なので、「調整」ではなく「調製」が適切。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fadcb8346e6",
+"check": "reading",
+"unit": 118,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令用語の慣行どおり(電磁的記録の「調整」)",
+"reason": "「物をもつて調製するファイル」は、同種の省令・施行令の電磁的方法規定(例:電子情報処理組織を使用する方法の定型文)で長く用いられてきた定型表現です。法令上の定型表現として「調製」を用いる例もありますが、この条文は他の省令と同じ書き方を踏襲しており、意味も通じるため、ここだけを誤りとして直すべきものではありません。誤りと断定できる根拠はありません。",
+"v_fix": "",
+"v_cost": 0.004314,
+"confirmed": false,
+"unit_id": "346M50000400027|main|28_2|2|2|",
+"unit_label": "第28の2条第2項第2号",
+"scope": "main"
+}
+],
+"cost": 0.063606,
+"errors": 0,
+"error_messages": []
+}

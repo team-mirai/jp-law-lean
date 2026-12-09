@@ -1,0 +1,46 @@
+{
+"law": "426M60000200060",
+"units": 129,
+"chars": 7770,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 111,
+"law": "426M60000200060",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "第八条第一項第八号の規定により信頼性保証部門責任者が作成し、記名押印又は署名をした文書に係る事項",
+"fix": "第八条第一項第八号の規定により作成され、記名押印又は署名がされた文書に係る事項",
+"explanation": "第八条第一項は、同項第八号の業務を指名された担当者に行わせることも認めているが、この規定は責任者が作成し、記名押印又は署名をした文書に限っている。",
+"related": "第8条第1項第8号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd53ed6b862",
+"check": "reading",
+"unit": 111,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第8条第1項は、信頼性保証部門責任者が業務を自ら行うか、指名した担当者に行わせるかを選べるとしている。第8号の文書は、担当者が作成した場合も、信頼性保証部門責任者の責任の下で作成された文書とみるのが自然である。第17条第1項第14号の「責任者が作成し…した文書」は第8号の文書を指す略称的な書き方にすぎない。担当者作成の場合が漏れるという解釈上の問題は、条文の誤りとまではいえない。",
+"v_fix": "",
+"v_cost": 0.007802,
+"confirmed": false,
+"unit_id": "426M60000200060|main|17|1|14|",
+"unit_label": "第17条第1項第14号",
+"scope": "main"
+}
+],
+"cost": 0.039487999999999995,
+"errors": 0,
+"error_messages": []
+}

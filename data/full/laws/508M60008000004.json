@@ -1,0 +1,46 @@
+{
+"law": "508M60008000004",
+"units": 66,
+"chars": 3128,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "508M60008000004",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "試験研究等のため必要な機械器具等をその当該試験研究等を行う者に貸し付けるとき。",
+"fix": "試験研究等のため必要な機械器具等を当該試験研究等を行う者に貸し付けるとき。",
+"explanation": "「その」と「当該」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2c7645f82e",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "慣行表現「その当該」",
+"reason": "「その当該〜」は、前に出た事項を受けて「その」で指し、さらに「当該」で特定する形で、法令に実際に見られる慣用的な言い回し。ここでは直前の「試験研究等」を受けており、意味は明確で適用を誤らせることもない。同種の旧国有財産関係の府省令にも同様の表現がある。冗長ではあるが、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.005426,
+"confirmed": false,
+"unit_id": "508M60008000004|main|2|1|4|",
+"unit_label": "第2条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.01726775,
+"errors": 0,
+"error_messages": []
+}

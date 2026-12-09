@@ -1,0 +1,46 @@
+{
+"law": "409M50000040096",
+"units": 243,
+"chars": 24292,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 65,
+"law": "409M50000040096",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該告知書に記載された名称、住所及び法人番号につき",
+"fix": "当該告知書に記載された名称及び住所につき",
+"explanation": "告知書の名称、住所及び法人番号を、登記情報に記録された名称及び住所と比較するとしており、法人番号に対応する比較対象がない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6f78c09fec",
+"check": "reading",
+"unit": 65,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「名称、住所及び法人番号につき」は告知書の記載事項を挙げ、確認内容は「登記情報の名称及び住所と同じであること」と定めている。法人番号を登記情報の名称・住所と比べる趣旨ではなく、法人番号に対応する比較対象がないことは不整合に当たらない。意味も通じ、適用を誤らせない。",
+"v_fix": "",
+"v_cost": 0.022048,
+"confirmed": false,
+"unit_id": "409M50000040096|main|4|5||",
+"unit_label": "第4条第5項",
+"scope": "main"
+}
+],
+"cost": 0.1535185,
+"errors": 0,
+"error_messages": []
+}

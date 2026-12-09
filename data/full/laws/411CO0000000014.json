@@ -1,0 +1,46 @@
+{
+"law": "411CO0000000014",
+"units": 40,
+"chars": 2617,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 35,
+"law": "411CO0000000014",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第二条第一項第二十一号若しくは第十二号に掲げる求償権",
+"fix": "法第二条第一項第二十一号若しくはこの条の第十二号に掲げる求償権",
+"explanation": "法第二条第一項第十二号は流動化資産である金銭債権を定め、求償権を定めていない。この条の第十二号は求償権を定めている。",
+"related": "U33",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb1679ed2b2",
+"check": "reading",
+"unit": 35,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "読み違い(施行令自身の号への参照)",
+"reason": "「法第二条第一項第二十一号若しくは第十二号」の「第十二号」は、法の第十二号(流動化資産)ではなく、この条(施行令第三条第一項)の第十二号を指すと読める。第十二号は信用保証協会等が取得する求償権を定めており、「求償権」という語と整合する。法の号と施行令の号を並べた書き方で紛らわしいが、参照先の誤りではない。",
+"v_fix": "",
+"v_cost": 0.015504,
+"confirmed": false,
+"unit_id": "411CO0000000014|main|3|1|14|",
+"unit_label": "第3条第1項第14号",
+"scope": "main"
+}
+],
+"cost": 0.0306195,
+"errors": 0,
+"error_messages": []
+}

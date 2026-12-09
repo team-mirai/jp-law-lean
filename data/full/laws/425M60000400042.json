@@ -1,0 +1,46 @@
+{
+"law": "425M60000400042",
+"units": 13,
+"chars": 852,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "425M60000400042",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第三十八条第一項又は第二項の規定により立入検査をする職員",
+"fix": "法第三十八条第一項の規定により立入検査をする職員",
+"explanation": "立入検査を定めるのは法第三十八条第一項であり、第二項は同項により検査をする職員の証明書の携帯等を定めている。",
+"related": "法第三十八条第一項・第二項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F40d727a531",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "立入検査の権限は法38条1項、証明書携帯は2項に定められており、指摘の読みは正確である。しかし第2項の職員は第1項により立入検査をする職員そのものであり、証明書の様式を定める本項が両項を併記しても対象や意味は変わらない。権限規定と携帯規定を併せて引く書き方として許容でき、直すべき誤りとまではいえない。",
+"v_fix": "",
+"v_cost": 0.008248,
+"confirmed": false,
+"unit_id": "425M60000400042|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.015421,
+"errors": 0,
+"error_messages": []
+}

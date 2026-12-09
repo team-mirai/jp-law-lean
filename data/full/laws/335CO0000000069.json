@@ -1,0 +1,46 @@
+{
+"law": "335CO0000000069",
+"units": 507,
+"chars": 50081,
+"requests": 12,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 427,
+"law": "335CO0000000069",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "届出書をその置かれている場所の所在地を所轄する税関長に提出しなければならない。",
+"fix": "届出書をその置かれていた場所の所在地を所轄する税関長に提出しなければならない。",
+"explanation": "亡失後の届出について、亡失した物品が現在置かれている場所を基準としている。亡失前に置かれていた場所を基準とすべきであり、U398の亡失届でも過去形が用いられている。",
+"related": "U398",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F740c67c1e9",
+"check": "reading",
+"unit": 427,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第36条第1項の「その置かれている場所」は、亡失した物品ではなく、亡失後も物品の管理・保管を要する状況を前提に、届出時点で物品(またはその残存物)が置かれている場所を指すと読める。第2項の滅却前の届出と同じ定型表現であり、条文の構造上の一貫性がある。亡失場所は第3号で別に記載させている。U398の亡失届の過去形表現は、本条の誤りを示す根拠にならない。",
+"v_fix": "",
+"v_cost": 0.005564,
+"confirmed": false,
+"unit_id": "335CO0000000069|main|36|1||",
+"unit_label": "第36条第1項",
+"scope": "main"
+}
+],
+"cost": 0.24341125,
+"errors": 0,
+"error_messages": []
+}

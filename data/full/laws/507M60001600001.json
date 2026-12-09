@@ -1,0 +1,50 @@
+{
+"law": "507M60001600001",
+"units": 26,
+"chars": 1392,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "507M60001600001",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "一四〇六四―二に基づき、法法第四十四条第二項各号に掲げる業務",
+"fix": "一四〇六四―二に基づき、法第四十四条第二項各号に掲げる業務",
+"explanation": "法律を指す「法」が重複している。",
+"related": "U0",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4aad3f31fc",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「法法第四十四条第二項各号」は「法」が二重になった誤記である。同条の他の箇所は「法第四十四条第一項」と表記しており、「法法」という書き方の慣行もない。意味は「法第四十四条第二項各号」と読めるため通じるが、現行条文として直すべき誤りである。",
+"v_fix": "「法法第四十四条第二項各号」を「法第四十四条第二項各号」に改める。",
+"v_cost": 0.005942,
+"r_verdict": "upheld",
+"r_reason": "本文第4条第3項第1号(1)には「法法第四十四条第二項各号」と記載されています。しかし、同条第1項や第3項柱書では「法第四十四条第一項」と記載されており、ここで「法法」とする特別な理由や法制執務上の慣行は存在しません。根拠法を指す「法」が単純に入力時に重複した明らかな誤記（誤植）であると断定できるため、現行条文の誤りとする指摘は覆りません。",
+"r_decisive": "2",
+"r_cost": 0.015906,
+"confirmed": true,
+"unit_id": "507M60001600001|main|4|3|1|1",
+"unit_label": "第4条第3項第1号(1)",
+"scope": "main"
+}
+],
+"cost": 0.02884725,
+"errors": 0,
+"error_messages": []
+}

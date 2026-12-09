@@ -1,0 +1,46 @@
+{
+"law": "425AC0000000108",
+"units": 123,
+"chars": 13959,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 114,
+"law": "425AC0000000108",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第二十三条の罪は、日本国外において同条の罪を犯した者にも適用する。",
+"fix": "第二十三条の規定は、日本国外において同条の罪を犯した者にも適用する。",
+"explanation": "日本国外で罪を犯した者に適用するのは、罪ではなく第二十三条の規定である。",
+"related": "第23条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd266fd2a5d",
+"check": "reading",
+"unit": 114,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(国外犯規定の通常の書き方)",
+"reason": "本項は、第23条の罪(犯罪)を日本国外で犯した者にも、日本の刑罰法規として適用すると定める国外犯規定。「罪は…適用する」は国外犯規定の通常の書きぶりで、「同条の罪を犯した者」と対象も明確。適用対象は罪を犯した者であり、第23条の規定を適用するという趣旨は、この表現で十分に伝わる。文言に誤りはない。",
+"v_fix": "",
+"v_cost": 0.00537,
+"confirmed": false,
+"unit_id": "425AC0000000108|main|27|1||",
+"unit_label": "第27条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0623165,
+"errors": 0,
+"error_messages": []
+}

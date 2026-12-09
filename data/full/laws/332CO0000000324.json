@@ -1,0 +1,46 @@
+{
+"law": "332CO0000000324",
+"units": 273,
+"chars": 24850,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 271,
+"law": "332CO0000000324",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "容器に封入しておらず、又は容器に固型化していない固体状の核燃料物質等",
+"fix": "容器に封入しておらず、かつ、容器に固型化していない固体状の核燃料物質等",
+"explanation": "別表第一の五十九のロは、容器に封入したもの又は容器に固型化したものを対象とする。一方、ハは「又は」で否定しているため、一方だけに該当する固体状のものはロとハの両方に該当し、異なる手数料が適用される。",
+"related": "別表第一の五十九のロ",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa6f5bd0f02",
+"check": "reading",
+"unit": 271,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(「又は」を含む否定の解釈)",
+"reason": "五十九のハの「容器に封入しておらず、又は容器に固型化していない」は、法令の慣行上、否定表現の中の「又は」であり、封入も固型化もされていないもの(両方に該当しないもの)を指す。ロは封入又は固型化したものを対象とするため、ハとは重複せず、排他的に区分されている。したがって、一方だけに該当する固体がロとハの両方に該当するという指摘は誤読である。",
+"v_fix": "",
+"v_cost": 0.019342,
+"confirmed": false,
+"unit_id": "332CO0000000324|appdx:0||||",
+"unit_label": "別表第一",
+"scope": "appdx:0"
+}
+],
+"cost": 0.12960125,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "417M60000080010",
+"units": 72,
+"chars": 3289,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 66,
+"law": "417M60000080010",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "その価値に影響及ぼすことなく当該重要文化的景観を",
+"fix": "その価値に影響を及ぼすことなく当該重要文化的景観を",
+"explanation": "「影響」と「及ぼす」の間に助詞「を」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff56829a7f1",
+"check": "reading",
+"unit": 66,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "助詞「を」の脱落",
+"reason": "「影響及ぼす」は文法上「影響を及ぼす」でなければならず、法令では「影響を及ぼす」と書くのが通例である。提示された本文には「を」がなく、脱字と考えられる。意味は通じるので、適用を誤らせるほどではない。",
+"v_fix": "「その価値に影響を及ぼすことなく」に改める。",
+"v_cost": 0.007026,
+"r_verdict": "upheld",
+"r_reason": "提示された本文には確かに「影響及ぼす」と記載されており、指摘の前提は成り立っている。法令の条文および一般的な日本語の文法において「影響を及ぼす」と表記するのが通例であり、「影響及ぼす」は明らかな脱字（誤記）であると認められる。意味は通じるものの、表記としては誤りとする校閲者の判断を崩すことはできない。",
+"r_decisive": "1",
+"r_cost": 0.031964,
+"confirmed": true,
+"unit_id": "417M60000080010|main|7|1|1|",
+"unit_label": "第7条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.055493,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "322R00000001004",
+"units": 72,
+"chars": 3280,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "322R00000001004",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第十四条又は第八条第一項の規定による検査官の合議",
+"fix": "第八条第一項について、合議を定める適切な条項への参照が必要",
+"explanation": "会計検査院法第八条第一項は、検査官が意に反してその官を失わないことを定めており、検査官の合議を規定していない。",
+"related": "会計検査院法第8条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe15b66e117",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "法第8条第1項は検査官の身分保障の規定で、検査官の合議を定めていない。同じ施行規則の第8条第1項は、院長の事故時に合議で職務代行者を定めるとしており、これは法の院長職務代行規定に対応する。法の改正による条ずれで、現行条文では参照先が誤っている。本則の生きた規定なので、役目を終えた経過措置とは言えない。",
+"v_fix": "「第八条第一項」を、検査官の合議で職務代行者を定める現行の法の条項(第十一条と思われるが要確認)に改める。",
+"v_cost": 0.013758,
+"r_verdict": "refuted",
+"r_reason": "「第八条第一項」は会計検査院法ではなく、同じ施行規則の第8条第1項を指していると解釈できます。施行規則第8条第1項には「検査官の合議」が規定されており、文脈として完全に整合します。現代の法制執務では「この規則第八条第一項」と書くのが原則ですが、古い規則では文脈から自明として省略されることがあり、指摘の前提（法第8条第1項を参照している）は成り立ちません。",
+"r_decisive": "3",
+"r_cost": 0.04431,
+"confirmed": false,
+"unit_id": "322R00000001004|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.074731,
+"errors": 0,
+"error_messages": []
+}

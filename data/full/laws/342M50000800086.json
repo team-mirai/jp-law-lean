@@ -1,0 +1,46 @@
+{
+"law": "342M50000800086",
+"units": 23,
+"chars": 3135,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "342M50000800086",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "法第三条第一項の規定により当該大型自動車が現に指定を受けている表示番号は",
+"fix": "当該大型自動車が現に指定を受けている表示番号は",
+"explanation": "先に事業の種類等の変更により法第三条第三項の規定で新たな表示番号の指定を受けた場合、その後の変更については、現に受けている番号が第一項の規定による指定ではないため、みなし規定が働かない。",
+"related": "U7、U8",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F89c0e5ed12",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case",
+"reason": "字句だけを見れば、法第三条第三項で新たに指定された番号は「第一項の規定により現に指定を受けている」番号に当たらないとも読める。しかし本項の趣旨は、軽微な変更では現在の表示番号をそのまま維持する点にある。第三項の指定も、法に基づく表示番号の指定として同じ番号制度の中にある。そのため、第三項で指定された番号も含めて「現に指定を受けている表示番号」と目的解釈できる。書きぶりに不親切な面はあるが、適用を誤らせる条文の誤りとまではいえない。",
+"v_fix": "",
+"v_cost": 0.015716,
+"confirmed": false,
+"unit_id": "342M50000800086|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02805525,
+"errors": 0,
+"error_messages": []
+}

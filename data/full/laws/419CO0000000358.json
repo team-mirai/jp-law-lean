@@ -1,0 +1,46 @@
+{
+"law": "419CO0000000358",
+"units": 35,
+"chars": 2969,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "419CO0000000358",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "参考人については出頭後、鑑定人については鑑定後、いずれも三十日以内に請求しなければならない。",
+"fix": "旅行を中止し、出頭又は鑑定をしない場合の請求期限に関する規定を設ける。",
+"explanation": "第1条第3項は旅行を中止した場合の旅費の請求を認めるが、中止後に出頭又は鑑定をしない場合、この請求期限の起算点が到来しない。",
+"related": "U2",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F04c2606839",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "起算点の解釈の読み過ぎ",
+"reason": "第4条第1項は、出頭又は鑑定をした場合の請求期限を定めた規定である。第1条第3項により旅行を中止・変更した場合の旅費も請求できるが、中止後に出頭も鑑定もしなければ「出頭後」「鑑定後」の起算点がないという点は、立法技術上よくある規定の隙間にとどまる。内閣府令や運用で扱い得る事項で、条文の明白な誤りとはいえない。他の条文を併せて見ても矛盾や参照誤りはない。",
+"v_fix": "",
+"v_cost": 0.005108,
+"confirmed": false,
+"unit_id": "419CO0000000358|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.023655999999999996,
+"errors": 0,
+"error_messages": []
+}

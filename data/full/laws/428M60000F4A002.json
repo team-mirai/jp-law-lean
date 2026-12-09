@@ -1,0 +1,46 @@
+{
+"law": "428M60000F4A002",
+"units": 30,
+"chars": 2395,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "428M60000F4A002",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "中小企業等経営強化法施行規則第十七条に規定する要件に該当することを証する書類",
+"fix": "中小企業等経営強化法施行規則第十六条に規定する要件に該当することを証する書類",
+"explanation": "施行規則第十七条は申請者の財務に関する要件を定めており、設備の要件は第十六条に定められている。",
+"related": "U5、U7",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb99f0466dd",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の根拠不足",
+"reason": "施行規則第十七条は法第十七条第五項の要件を定める規定で、認定申請日に法第十八条第一項の変更認定の申請日を含めると明記している。そのため変更申請の添付書類(命令第3条第4項第3号)が同条を引くことと整合する。第十六条が設備の要件を定めるという指摘は、与えられた資料からは裏付けられず、参照の誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.016868,
+"confirmed": false,
+"unit_id": "428M60000F4A002|main|3|4|3|",
+"unit_label": "第3条第4項第3号",
+"scope": "main"
+}
+],
+"cost": 0.02976975,
+"errors": 0,
+"error_messages": []
+}

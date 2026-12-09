@@ -1,0 +1,50 @@
+{
+"law": "333M50014000001",
+"units": 62,
+"chars": 2782,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 57,
+"law": "333M50014000001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "調整年月日",
+"fix": "調製年月日",
+"explanation": "図面については、第11条第2項及び第4項で「調製」という語を用いている。",
+"related": "U34、U42",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6ed441d63d",
+"check": "reading",
+"unit": 57,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "同条第2項・第4項本文は図面を作る行為を「調製」と表記しており、第6号(9)の「調整年月日」は図面を作成した年月日を指すので、「調製年月日」とするのが整合する。「調整」は別の意味の語であり誤記と考えられる。ただし意味は通じ、適用を誤らせるほどではない。",
+"v_fix": "第11条第4項第6号(9)の「調整年月日」を「調製年月日」に改める。",
+"v_cost": 0.009436,
+"r_verdict": "upheld",
+"r_reason": "第11条第2項で「帳簿及び図面は、…調製するものとする」、第4項柱書でも「図面は、…調製するものとし」と規定されており、同条は図面の作成を「調製」と表記しています。第4項第6号(9)は当該図面の作成日を記載する事項であるため、「調製年月日」とするのが整合的です。図面の修正等の意味で「調整」を用いる文脈ではなく、「調製」の明らかな誤字と認められます。したがって指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.01543,
+"confirmed": true,
+"unit_id": "333M50014000001|main|11|4|6|9",
+"unit_label": "第11条第4項第6号(9)",
+"scope": "main"
+}
+],
+"cost": 0.0416965,
+"errors": 0,
+"error_messages": []
+}

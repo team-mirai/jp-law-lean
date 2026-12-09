@@ -1,0 +1,50 @@
+{
+"law": "414M60000008064",
+"units": 128,
+"chars": 16076,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 76,
+"law": "414M60000008064",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "費用で除して得た割合を乗じて算定するものとする。",
+"fix": "費用で除して得た割合とする。",
+"explanation": "効率化率の算定に用いる割合は示されているが、その割合を乗じる対象が示されておらず、算定方法が定まらない。",
+"related": "U75",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdd58d09084",
+"check": "reading",
+"unit": 76,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "目的語の欠落・不要な「乗じ」",
+"reason": "効率化率を「費用を…費用で除して得た割合を乗じて算定する」と定めるが、乗じる対象が書かれていない。効率化率自体が計画費用÷前年度実績費用という割合なので、「乗じて」が余計な語句である。意味は第1項と合わせて推測できるため、意味が変わるほどではない。",
+"v_fix": "「…費用で除して得た割合として算定するものとする。」のように「乗じて」を改める。",
+"v_cost": 0.00781,
+"r_verdict": "upheld",
+"r_reason": "第19条第2項は「効率化率は、…費用を、…費用で除して得た割合を乗じて算定するものとする」と規定するが、その割合を「何に」乗じるのかが明記されていない。実質的に「割合とする」の誤記であり、第1項の「乗じて算定し」につられた起草時の誤りと認められる。文理上、乗じる対象を合理的に補って読むことは困難であり、条文自体の明白な不整合と言い切れるため、指摘は覆らない。",
+"r_decisive": "",
+"r_cost": 0.017538,
+"confirmed": true,
+"unit_id": "414M60000008064|main|19|2||",
+"unit_label": "第19条第2項",
+"scope": "main"
+}
+],
+"cost": 0.09062124999999999,
+"errors": 0,
+"error_messages": []
+}

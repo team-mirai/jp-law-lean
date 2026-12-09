@@ -1,0 +1,46 @@
+{
+"law": "417M60000200019",
+"units": 137,
+"chars": 8946,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 123,
+"law": "417M60000200019",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該情報に係る事項による人又は動物の健康に与える影響",
+"fix": "当該情報に係る事項が人又は動物の健康に与える影響",
+"explanation": "「事項による」と「健康に与える影響」のつながりが不自然です。「事項」を「与える」の主語にする必要があります。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc926fcbe0d",
+"check": "reading",
+"unit": 123,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「当該情報に係る事項による人又は動物の健康に与える影響」は、「事項」が「与える」の主語になる構造ではなく、「当該情報に係る事項(による)…影響」と解せる。「事項による…健康に与える影響」は「事項が健康に与える影響」の意味で通じ、同種の品質管理基準省令・GQP省令にも同様の表現がある。文法上の誤りではなく、直す必要はない。",
+"v_fix": "",
+"v_cost": 0.005084,
+"confirmed": false,
+"unit_id": "417M60000200019|main|17|2|3|",
+"unit_label": "第17条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.0439325,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "342CO0000000020",
+"units": 51,
+"chars": 2569,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "342CO0000000020",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "次の各号に掲げる施設のうち広域的な見地から配置及び規模を定める必要があるものの土地利用に関する事項",
+"fix": "次の各号に掲げる土地のうち広域的な見地から配置及び規模を定める必要があるものの土地利用に関する事項",
+"explanation": "各号に掲げられているのは住宅用地、工場用地、緑地及びレクリエーション用地であり、施設ではなく土地である。",
+"related": "U10、U11、U12",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7278880410",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "広義の「施設」の用法",
+"reason": "第2条第1項は、住宅用地や工場用地など土地利用の対象となる施設を「施設」として広く括り、その配置・規模と土地利用に関する事項を根幹事項と定めたものと読める。各号が土地の名称で並ぶのは、この種の施行令に見られる書き方である。厳密さには欠けるが、意味に疑義はなく適用を誤らせることもないため、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00847,
+"confirmed": false,
+"unit_id": "342CO0000000020|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02347925,
+"errors": 0,
+"error_messages": []
+}

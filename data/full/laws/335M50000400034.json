@@ -1,0 +1,50 @@
+{
+"law": "335M50000400034",
+"units": 28,
+"chars": 2878,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "335M50000400034",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "登録料記録部には、登録料及びにその納付の年月日",
+"fix": "登録料記録部には、登録料及びその納付の年月日",
+"explanation": "「及びに」は「及び」の後に「に」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fda08014985",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「登録料及びにその納付の年月日」の「及びに」は、接続詞「及び」の後に助詞「に」が入った不自然な表記である。「登録料及びその納付の年月日」とする語句の誤りと見られる。意味は通じるため、適用を誤らせるほどではない。",
+"v_fix": "「登録料及びその納付の年月日」と改める。",
+"v_cost": 0.006292,
+"r_verdict": "upheld",
+"r_reason": "提供された第2の2条第4項の本文において、確かに「登録料及びにその納付の年月日」と記載されている。法制執務上、名詞を並列する接続詞としては「及び」または「並びに」が用いられるため、「及びに」は明白な誤記である。したがって、不自然な表記であり誤りであるとする校閲者の指摘は、どの観点からも崩すことができない。",
+"r_decisive": "1",
+"r_cost": 0.014396,
+"confirmed": true,
+"unit_id": "335M50000400034|main|2_2|4||",
+"unit_label": "第2の2条第4項",
+"scope": "main"
+}
+],
+"cost": 0.040386,
+"errors": 0,
+"error_messages": []
+}

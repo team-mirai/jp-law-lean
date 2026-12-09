@@ -1,0 +1,46 @@
+{
+"law": "409M50000080040",
+"units": 33,
+"chars": 2384,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 29,
+"law": "409M50000080040",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "小学校又は中学校の普通免許状の授与を受けようとする者",
+"fix": "小学校又は中学校の教諭の普通免許状の授与を受けようとする者",
+"explanation": "普通免許状は学校自体ではなく教諭の職に係るものであり、「教諭の」が欠けている。",
+"related": "U28",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1dc36ffcf1",
+"check": "reading",
+"unit": 29,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(省略表現)",
+"reason": "第4条第2項は第1項を受けた規定で、「小学校又は中学校の普通免許状の授与を受けようとする者」は、第1項の「小学校又は中学校の教諭の普通免許状の授与を受けようとする者」を略した表現にすぎない。文脈上、免許状の種類は第1項と同じ教諭の普通免許状であり、意味は一義的に定まる。「教諭の」が欠けても適用を誤らせるおそれはなく、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.00421,
+"confirmed": false,
+"unit_id": "409M50000080040|main|4|2||",
+"unit_label": "第4条第2項",
+"scope": "main"
+}
+],
+"cost": 0.01930675,
+"errors": 0,
+"error_messages": []
+}

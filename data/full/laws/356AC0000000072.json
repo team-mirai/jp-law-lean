@@ -1,0 +1,50 @@
+{
+"law": "356AC0000000072",
+"units": 82,
+"chars": 8222,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 50,
+"law": "356AC0000000072",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第四条第二項の規定により指定規模縮小等航路が取り消された場合",
+"fix": "第四条第二項の規定により指定規模縮小等航路の指定が取り消された場合",
+"explanation": "第四条第二項で取り消すのは航路そのものではなく、航路の指定である。",
+"related": "第4条第2項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F07d877a9e4",
+"check": "reading",
+"unit": 50,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "取消しの対象の記載不正確",
+"reason": "第4条第2項で取り消されるのは「第一項の規定による指定」であり、航路自体ではない。第15条第3項の「指定規模縮小等航路が取り消された場合」は、厳密には「指定が取り消された場合」と書くべきである。ただし意味は通じ、実務上の解釈に誤りは生じないため、軽微な表現上の不正確さにとどまる。",
+"v_fix": "「第四条第二項の規定により指定規模縮小等航路の指定が取り消された場合」と改める。",
+"v_cost": 0.006174,
+"r_verdict": "refuted",
+"r_reason": "第15条第3項の「指定規模縮小等航路が取り消された場合」という文言は、第4条第2項による当該航路の指定の取消しを指すことが文脈上明らかです。校閲者も認める通り、この表現のままで意味は十分に通り、実務上の解釈に誤りが生じる余地もありません。制度の趣旨に照らして意図どおりに機能するため、条文の明確な誤りや不整合と言い切ることはできません。",
+"r_decisive": "3",
+"r_cost": 0.023202,
+"confirmed": false,
+"unit_id": "356AC0000000072|main|15|3||",
+"unit_label": "第15条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0557895,
+"errors": 0,
+"error_messages": []
+}

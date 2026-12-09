@@ -1,0 +1,50 @@
+{
+"law": "341CO0000000384",
+"units": 210,
+"chars": 11849,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 197,
+"law": "341CO0000000384",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該都市計画が定められた際また復旧のための新築又は増築の工事に着手していない",
+"fix": "当該都市計画が定められた際まだ復旧のための新築又は増築の工事に着手していない",
+"explanation": "都市計画が定められた時点で工事に未着手であることをいう文脈であり、「また」は「まだ」の誤りと考えられる。",
+"related": "U196",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3a386c23b2",
+"check": "reading",
+"unit": 197,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(まだ→また)",
+"reason": "第3号は「当該都市計画が定められた際まだ建替えのための新築又は改築の工事に着手していない」とあり、第4号も同じ構造である。「また」では文意が通らず、「まだ」の誤記と考えられる。ただし意味は文脈から読み取れるため、適用を誤らせる程度ではない。",
+"v_fix": "「当該都市計画が定められた際まだ復旧のための新築又は増築の工事に着手していない」に改める。",
+"v_cost": 0.00492,
+"r_verdict": "upheld",
+"r_reason": "第7条第1項第4号の原文には確かに「また」と記載されていますが、第3号の「まだ」との対比や、「着手していない」という否定の文脈から、「まだ」の明らかな誤記と判断されます。どの観点からもこの誤字を正当化することはできず、指摘の通り条文の誤りと言い切れます。",
+"r_decisive": "",
+"r_cost": 0.01385,
+"confirmed": true,
+"unit_id": "341CO0000000384|main|7|1|4|",
+"unit_label": "第7条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.06729774999999999,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "333AC0000000057",
+"units": 90,
+"chars": 7031,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 79,
+"law": "333AC0000000057",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "前項各号のいずれかに該当しないときは、契約条項の変更は、その効力を生じない。",
+"fix": "第二項の規定による請求があつた場合において、前項各号のいずれかに該当しないときは、契約条項の変更は、その効力を生じない。",
+"explanation": "請求がなかった場合も、請求に係る買取りは行われないため前項第二号に該当せず、変更は効力を生じないこととなる。一方、前項は請求がなかったときに全当事者が変更を承認したものとみなしている。",
+"related": "U75、U77",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc508eaefde",
+"check": "reading",
+"unit": 79,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "第4項前段と各号の関係の読み違い",
+"reason": "第4項は「請求がなかつたとき」と「各号のいずれにも該当するとき」を並べて、どちらの場合も承認があったものとみなしている。第5項は、このうち買取りの請求があった場合に各号の要件を欠くときの効果を定める規定と読むのが自然である。請求がなければ買取りがなく、第2号を適用する前提がない。そのため請求なしの場合は第4項前段で承認とみなされ、第5項の効力否定には至らない。文言は簡略だが、規定どうしの矛盾とまでは言えない。",
+"v_fix": "",
+"v_cost": 0.013968,
+"confirmed": false,
+"unit_id": "333AC0000000057|main|14|5||",
+"unit_label": "第14条第5項",
+"scope": "main"
+}
+],
+"cost": 0.0414165,
+"errors": 0,
+"error_messages": []
+}

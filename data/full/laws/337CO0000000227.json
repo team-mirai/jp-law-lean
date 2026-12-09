@@ -1,0 +1,46 @@
+{
+"law": "337CO0000000227",
+"units": 214,
+"chars": 28993,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "337CO0000000227",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該外国居住者等の事業の遂行にとつて同項第五号に規定する活動以外の活動",
+"fix": "「事業の遂行にとつて」を受ける活動の性格を示す文言が必要。",
+"explanation": "「事業の遂行にとつて」に対応する活動の性格が示されておらず、除外対象となる活動の範囲が明確に読めない。",
+"related": "U17",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F649c54602d",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第7項かっこ書の「同項第五号に規定する活動」は、第5号で「その事業の遂行にとつて準備的又は補助的な性格のものに限る」と定義された活動を指す。参照により性格は特定されており、「相当する活動のみ」という結びも整合する。語の脱落はなく、除外範囲も読み取れる。",
+"v_fix": "",
+"v_cost": 0.017048,
+"confirmed": false,
+"unit_id": "337CO0000000227|main|4|7||",
+"unit_label": "第4条第7項",
+"scope": "main"
+}
+],
+"cost": 0.193787,
+"errors": 0,
+"error_messages": []
+}

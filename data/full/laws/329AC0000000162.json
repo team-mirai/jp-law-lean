@@ -1,0 +1,46 @@
+{
+"law": "329AC0000000162",
+"units": 401,
+"chars": 27263,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "329AC0000000162",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "個人の権利及び自由の干渉にわたる",
+"fix": "個人の権利及び自由に干渉する",
+"explanation": "権利及び自由への干渉を禁じる文脈であり、「自由の干渉」では干渉の対象を正しく表せない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9209635a58",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "原文どおりの表現",
+"reason": "警察法第2条第2項の「個人の権利及び自由の干渉にわたる」は、制定時から変わらない正規の表現である。「個人の権利及び自由の干渉」は、権利及び自由に対する干渉を意味し、法令文として意味は通じる。「権利及び自由への干渉」と書く方が現代的ではあるが、これは文体上の問題にすぎず、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.003562,
+"confirmed": false,
+"unit_id": "329AC0000000162|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.10990124999999999,
+"errors": 0,
+"error_messages": []
+}

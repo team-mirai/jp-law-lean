@@ -1,0 +1,50 @@
+{
+"law": "331M50000800043",
+"units": 166,
+"chars": 11399,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 63,
+"law": "331M50000800043",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "旧中学校令（昭和十八年勅令第三十六号）による工業学校",
+"fix": "旧中等学校令（昭和十八年勅令第三十六号）による工業学校",
+"explanation": "昭和十八年勅令第三十六号の題名は「中等学校令」であり、「中学校令」ではない。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F0a56d600f7",
+"check": "reading",
+"unit": 63,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "昭和十八年勅令第三十六号は「中等学校令」であり、中学校・高等女学校・実業学校(工業学校を含む)を規定した勅令である。「中学校令」は明治期の別の勅令の名称で、昭和十八年勅令第三十六号とは一致しない。勅令番号から対象は特定できるので意味は通じるが、名称は誤りである。",
+"v_fix": "「旧中学校令（昭和十八年勅令第三十六号）」を「旧中等学校令（昭和十八年勅令第三十六号）」に改める。",
+"v_cost": 0.008424,
+"r_verdict": "upheld",
+"r_reason": "条文には「旧中学校令（昭和十八年勅令第三十六号）」とあるが、昭和18年勅令第36号の正しい題名は「中等学校令」である。同令は中学校、高等女学校、実業学校（工業学校を含む）を規定したものであり、「中学校令」とするのは法令作成時の明白な誤記である。したがって、条文の誤りとする指摘は妥当であり、どの観点からも崩すことはできない。",
+"r_decisive": "",
+"r_cost": 0.019956,
+"confirmed": true,
+"unit_id": "331M50000800043|main|9|1|2|",
+"unit_label": "第9条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.068744,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "426M60000480002",
+"units": 70,
+"chars": 5514,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 58,
+"law": "426M60000480002",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "当該認定を取り消した者の名称",
+"fix": "当該認定を取り消された者の名称",
+"explanation": "認定を取り消す者は主務大臣であり、公表すべき認定を取り消された事業者の名称を指していない。",
+"related": "U57",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3f46801581",
+"check": "reading",
+"unit": 58,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "inverted_wording",
+"reason": "認定を取り消す主体は主務大臣で、第1項でも取り消される側は「認定特定研究成果活用支援事業者」と区別されている。公表の趣旨は取消しを受けた事業者の特定にあるため、「取り消した者」では主体が逆になっている。文脈から意味は推測できるので weak とした。",
+"v_fix": "「当該認定を取り消した者の名称」を「当該認定を取り消された者の名称」に改める。",
+"v_cost": 0.008186,
+"r_verdict": "refuted",
+"r_reason": "第2項の主語は「主務大臣」であり、「（主務大臣が）当該認定を取り消した者」という能動態の連体修飾節として読めば、対象となる事業者を正しく指します。日本語の文法として成立しており、文言のままで意図どおりに働くため、誤りとは言えません。",
+"r_decisive": "3",
+"r_cost": 0.023612,
+"confirmed": false,
+"unit_id": "426M60000480002|main|6|2||",
+"unit_label": "第6条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0549015,
+"errors": 0,
+"error_messages": []
+}

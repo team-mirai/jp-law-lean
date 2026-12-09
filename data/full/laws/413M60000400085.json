@@ -1,0 +1,50 @@
+{
+"law": "413M60000400085",
+"units": 26,
+"chars": 2455,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "413M60000400085",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "電気冷蔵庫の処理を容易に講ずるものとする",
+"fix": "電気冷蔵庫の処理を容易にするものとする",
+"explanation": "「処理を容易に講ずる」は文意に合わない。対応する第十二条も「処理を容易にする」と規定している。",
+"related": "U15",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F130900750e",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "「措置により、電気冷蔵庫の処理を容易に講ずる」では、「講ずる」の目的語が「処理」になってしまい、「容易に」との係りも不自然で文法的に整わない。第12条は「処理を容易にするものとする」と規定しており、第2条第1項も同じ趣旨と読める。意味は推測できるため影響は小さいが、語の誤りと判断する。",
+"v_fix": "「その他の措置を講ずることにより、電気冷蔵庫の処理を容易にするものとする」とする。",
+"v_cost": 0.007534,
+"r_verdict": "upheld",
+"r_reason": "第2条第1項の本文は「措置により」と手段を挙げた上で「処理を容易に講ずる」としているが、「講ずる」は通常「措置」などを目的語とする動詞であり、「処理」を目的語としたり「容易に」と結びつくのは不自然です。第12条第1項の「処理を容易にする」と比較しても明らかな表現の誤りであり、指摘を崩すことはできません。",
+"r_decisive": "",
+"r_cost": 0.026326,
+"confirmed": true,
+"unit_id": "413M60000400085|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04198175,
+"errors": 0,
+"error_messages": []
+}

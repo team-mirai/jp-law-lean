@@ -1,0 +1,46 @@
+{
+"law": "414M60000052002",
+"units": 53,
+"chars": 4016,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "414M60000052002",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "次条第一項に掲げる方法",
+"fix": "次条第一項に掲げる方法（同項第一号及び第二号については、請求者を送信者又は情報を閲覧に供する者とし、口座管理機関を情報の提供を受ける者とする。）",
+"explanation": "次条第一項第一号及び第二号は、口座管理機関から加入者への情報提供を定めている。一方、この号は請求者から口座管理機関への情報提供の方法を定めるため、方向が逆になる。",
+"related": "U43、U48、U49",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3d1a6fbfe6",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "電磁的方法の参照(方向の違いは読み替えで処理される範囲)",
+"reason": "第9条第1項は法第277条に規定する主務省令で定める電磁的方法を定める規定であり、第8条第1項第1号はこれを請求者から口座管理機関への情報提供の手段として参照している。各号の文言は口座管理機関から加入者への提供を前提とするが、情報を電気通信回線や電磁的記録媒体で伝える方法の類型を借りる参照と読める。参照先の取り違えや条番号の誤りとは認められない。ただし方向の違いは文言上の不整合であり、指摘に一理はある。",
+"v_fix": "",
+"v_cost": 0.016814,
+"confirmed": false,
+"unit_id": "414M60000052002|main|8|1|1|",
+"unit_label": "第8条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.043412,
+"errors": 0,
+"error_messages": []
+}

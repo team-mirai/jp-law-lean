@@ -1,0 +1,46 @@
+{
+"law": "322AC0000000165",
+"units": 236,
+"chars": 15701,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 154,
+"law": "322AC0000000165",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第一種郵便物及び第二種郵便物の料金の額が配達地により異なる額が定められていないこと",
+"fix": "第一種郵便物及び第二種郵便物の料金について配達地により異なる額が定められていないこと",
+"explanation": "「料金の額が」と「異なる額が」が重なり、文のつながりが不自然になっている。同趣旨のU164では「配達地により異なる額が定められていないこと」とされている。",
+"related": "U164",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fec8c73319a",
+"check": "reading",
+"unit": 154,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "文体上の冗長(二重の「が」)",
+"reason": "「料金の額が…異なる額が定められていない」は読みにくいが、「料金の額が配達地により異なる額として定められていない」の意味で通じ、解釈に疑義は生じない。第6項第1号は主語を省いた簡略形で、第2項第2号は対象の郵便物を明示するために主語を置いたと見られる。文体の問題にとどまり、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.00995,
+"confirmed": false,
+"unit_id": "322AC0000000165|main|67|2|2|",
+"unit_label": "第67条第2項第2号",
+"scope": "main"
+}
+],
+"cost": 0.07626575000000001,
+"errors": 0,
+"error_messages": []
+}

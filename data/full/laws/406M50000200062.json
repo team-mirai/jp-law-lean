@@ -1,0 +1,46 @@
+{
+"law": "406M50000200062",
+"units": 34,
+"chars": 2216,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 21,
+"law": "406M50000200062",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "聴聞の期日に出頭した当事者及び参加人並びにこれらの者の代理人及び補佐人（以下この項において「当事者等」という。）",
+"fix": "当事者及び参加人並びにこれらの者の代理人及び補佐人（以下この項において「当事者等」という。）で聴聞の期日に出頭したもの",
+"explanation": "「当事者等」の定義に出頭した当事者及び参加人しか含まれないため、次号の出頭しなかった当事者等に、出頭しなかった当事者及び参加人が含まれない。",
+"related": "U22",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6f9e2aaff4",
+"check": "reading",
+"unit": 21,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義規定の読み方（慣行的な表現）",
+"reason": "「当事者等」は「当事者及び参加人並びにこれらの者の代理人及び補佐人」の略称と読むのが通常で、「出頭した」は定義の中身ではなく第4号の限定とみなせる。第5号が「出頭しなかった当事者等」と書いていることからも、出頭の有無と無関係な概念として使われていることは明らかで、適用を誤るおそれはない。類似規則にも見られる慣行的な書き方であり、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.010134,
+"confirmed": false,
+"unit_id": "406M50000200062|main|11|1|4|",
+"unit_label": "第11条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.0232445,
+"errors": 0,
+"error_messages": []
+}

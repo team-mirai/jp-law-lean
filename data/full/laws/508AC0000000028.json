@@ -1,0 +1,46 @@
+{
+"law": "508AC0000000028",
+"units": 33,
+"chars": 2018,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "508AC0000000028",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "議案を限って、議員として、臨時に会議に参加させることができる。",
+"fix": "議案に限って、議員として、臨時に会議に参加させることができる。",
+"explanation": "「限って」は、対象を示す「議案」に助詞「に」を付けて用いる。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6ddc24112e",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "慣用表現の読み違い",
+"reason": "「議案を限って」は、議案を限定して、という意味の慣用的な法令表現です。国家安全保障会議設置法や内閣法など他の法令にも「議案を限り」「案件を限り」の形があり、「に」を付けると意味が変わります。「議案を限って臨時に参加させる」は、議案ごとに範囲を限定して参加させる趣旨で正しく、誤りではありません。",
+"v_fix": "",
+"v_cost": 0.004306,
+"confirmed": false,
+"unit_id": "508AC0000000028|main|6|3||",
+"unit_label": "第6条第3項",
+"scope": "main"
+}
+],
+"cost": 0.012771500000000002,
+"errors": 0,
+"error_messages": []
+}

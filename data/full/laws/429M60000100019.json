@@ -1,0 +1,46 @@
+{
+"law": "429M60000100019",
+"units": 41,
+"chars": 2257,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "429M60000100019",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "受贈その他の方法によって取得した資産については",
+"fix": "受贈その他の方法によって無償で取得した資産については",
+"explanation": "「受贈その他の方法」に有償購入を含む全ての取得方法が含まれ、本文の取得価額による評価原則が働かなくなる。無償取得に限定する語が欠けていると考えられる。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F51eb0bf380",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(慣行どおりの表現)",
+"reason": "「受贈その他の方法によって取得した資産」は、ただし書の前段「著しく低い価額で取得した資産」と並列され、文脈上「受贈」に類する無償または著しく低い対価の取得を指す。有償購入は「取得価額」の原則で処理され、ただし書の対象外と読める。企業会計・社会福祉法人会計基準などにも同様の定型表現があり、語句の欠落ではない。",
+"v_fix": "",
+"v_cost": 0.003656,
+"confirmed": false,
+"unit_id": "429M60000100019|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01780275,
+"errors": 0,
+"error_messages": []
+}

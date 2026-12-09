@@ -1,0 +1,46 @@
+{
+"law": "413CO0000000355",
+"units": 61,
+"chars": 9217,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 60,
+"law": "413CO0000000355",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "一の項イからニまでに定める額から十四万四千三百円を減じた額とする。",
+"fix": "備考二の要件にも該当する場合の手数料額を定める。",
+"explanation": "既に一つの事業の認定を受けた者が、他の二つの事業の認定等を同時に申請する場合、後者の一方には備考一と備考二の双方が適用され得るが、減額される額が異なる。",
+"related": "U60（備考二）",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F095959abab",
+"check": "reading",
+"unit": 60,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "備考の併存適用に関する読み違い",
+"reason": "備考一は同時申請の場合の減額、備考二は既に認定を受けている者の場合の減額で、要件が異なる。両方に該当し得ても、備考二は備考一の適用を受けた場合の手数料額を前提とする書き方であり、各備考は別個の減額規定として並存する。減額額が違うこと自体は矛盾ではなく、併用の可否も立法上の政策判断の問題で、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.005604,
+"confirmed": false,
+"unit_id": "413CO0000000355|appdx:1||||",
+"unit_label": "別表第二",
+"scope": "appdx:1"
+}
+],
+"cost": 0.04903924999999999,
+"errors": 0,
+"error_messages": []
+}

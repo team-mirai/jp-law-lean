@@ -1,0 +1,50 @@
+{
+"law": "414CO0000000177",
+"units": 15,
+"chars": 1950,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "414CO0000000177",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第一条第二項の規定による届出の受理の権限",
+"fix": "第一条の二第二項の規定による届出の受理の権限",
+"explanation": "第一条に第二項はなく、届出を規定しているのは第一条の二第二項である。",
+"related": "U0, U2",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5901464654",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "条番号のずれ(旧第一条の繰下げに伴う参照の取り残し)",
+"reason": "現行の第1条は第1項のみで、届出を定めるのは第1条の2第2項である。したがって「第一条第二項」の参照先は存在しない。旧第一条が第一条の二に移った際に第4条第2項の参照が直らなかったと考えられ、当時は正しかった参照が改正でずれたものと読める。ただし、平成15年の電子開示に関する経過措置であり、実務上は役目を終えているため、適用を誤らせる度合いは小さい。",
+"v_fix": "「第一条第二項の規定による届出の受理の権限」を「第一条の二第二項の規定による届出の受理の権限」に改める。",
+"v_cost": 0.016918,
+"r_verdict": "upheld",
+"r_reason": "現行の第1条は第1項のみで第2項が存在せず、届出について定めているのは第1条の2第2項です。条文の追加等で旧第1条が第1条の2へ繰り下げられた際、第4条第2項の参照の修正が漏れたことによる明白な誤りと言えます。",
+"r_decisive": "1",
+"r_cost": 0.0188,
+"confirmed": true,
+"unit_id": "414CO0000000177|main|4|2||",
+"unit_label": "第4条第2項",
+"scope": "main"
+}
+],
+"cost": 0.04927475,
+"errors": 0,
+"error_messages": []
+}

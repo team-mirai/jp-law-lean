@@ -1,0 +1,46 @@
+{
+"law": "506M60001500002",
+"units": 54,
+"chars": 2977,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "506M60001500002",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "次の各号に掲げる事項を早期に発見するために必要な措置",
+"fix": "次の各号に掲げる事項に係る異常を早期に発見するために必要な措置",
+"explanation": "各号に掲げるのは、漏出、損傷、ひび割れ等がないという正常な状態であり、早期に発見すべき異常ではない。",
+"related": "U33、U34、U35、U36",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F623ae7fbf4",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "inverted_wording の誤検出（点検事項の書き方の慣行）",
+"reason": "各号は点検で確認すべき正常な状態（漏出がないこと等）を定める。ただし書の「各号に掲げる事項を早期に発見する」は、各号の事項が満たされない状態、つまり異常を早期に発見するという趣旨で読める。第2項が点検で異常が認められた場合の措置を定めており整合している。表現はやや簡略だが意味は通じ、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004548,
+"confirmed": false,
+"unit_id": "506M60001500002|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0162985,
+"errors": 0,
+"error_messages": []
+}

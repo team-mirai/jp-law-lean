@@ -1,0 +1,46 @@
+{
+"law": "412M5000100A003",
+"units": 38,
+"chars": 2837,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "412M5000100A003",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "聴聞の期日に出頭した当事者及び参加人又はこれらの者の代理人若しくは補佐人（以下この項において「当事者等」という。）",
+"fix": "当事者及び参加人又はこれらの者の代理人若しくは補佐人（以下この項において「当事者等」という。）のうち聴聞の期日に出頭した者",
+"explanation": "「当事者等」を出頭した者に限定しているため、次号の「聴聞の期日に出頭しなかった当事者等」に該当する者が存在しない。",
+"related": "U25",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Faa5d76ba69",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義の読み違い",
+"reason": "第4号の括弧書は「当事者等」を「当事者及び参加人又はこれらの者の代理人若しくは補佐人」という者の類型の定義として置いている。出頭した者に限定した定義ではない。第5号の「出頭しなかった当事者等」は、この類型のうち出頭しなかった者を指す。定義の位置が第4号にあるだけで、この読み方は成り立つ。同種の規定は他の省庁の聴聞規則にもあり、意味は明確で適用を誤らせることもない。",
+"v_fix": "",
+"v_cost": 0.004882,
+"confirmed": false,
+"unit_id": "412M5000100A003|main|12|1|4|",
+"unit_label": "第12条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.01686,
+"errors": 0,
+"error_messages": []
+}

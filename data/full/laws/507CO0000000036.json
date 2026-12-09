@@ -1,0 +1,50 @@
+{
+"law": "507CO0000000036",
+"units": 3,
+"chars": 139,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "507CO0000000036",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "日本中央競馬会法第二十九条の二第三項の政令で定める割合",
+"fix": "割合を定める根拠となる適切な条項への参照が必要",
+"explanation": "参照先の第三項には、政令で定める割合の規定がない。",
+"related": "日本中央競馬会法第二十九条の二第三項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcb6aa15e2f",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "参照先の改正による政令の失効的不整合",
+"reason": "本政令は令和七事業年度に限った割合を定めるもので、制定当時の法第二十九条の二第三項には政令で定める割合の規定があったと考えられる。現行の同項は「全部又は一部」を充てると書かれており、政令委任の文言がない。制定時の誤りではなく、親法の改正で委任の前提を失った。対象の事業年度も終わっているため、役目を終えた規定に残る不整合である。",
+"v_fix": "改正は不要。親法の改正経緯と施行・経過措置の定めを確認し、必要なら廃止を検討する。",
+"v_cost": 0.009668,
+"r_verdict": "upheld",
+"r_reason": "親法である日本中央競馬会法第29条の2第3項の本文には「全部又は一部」を充てると規定されており、「政令で定める割合」という委任の文言が存在しません。そのため、本政令が委任の根拠を失っており不整合が生じているとする指摘の前提は、与えられた条文の内容と完全に一致しており、反証できません。",
+"r_decisive": "1",
+"r_cost": 0.017712,
+"confirmed": true,
+"unit_id": "507CO0000000036|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.03220175,
+"errors": 0,
+"error_messages": []
+}

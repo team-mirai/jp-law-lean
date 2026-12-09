@@ -1,0 +1,46 @@
+{
+"law": "330AC0000000037",
+"units": 171,
+"chars": 29677,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 25,
+"law": "330AC0000000037",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "関税法第六十三条第一項（保税運送）の承認に係る書類で第十一条第一項の規定の適用を受けるべきことを記載したもの",
+"fix": "郵便物の保税運送に適用される手続に合わせて要件を定め直す。",
+"explanation": "関税法第六十三条第一項の承認の対象となる外国貨物からは、郵便物が除かれている。そのため、郵便物について同項の承認に係る書類を提示するという例外は適用できない。",
+"related": "関税法第六十三条第一項、第十一条第一項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb70f5be6e4",
+"check": "reading",
+"unit": 25,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "関税法63条1項の承認の対象から郵便物が除かれているのは事実だが、第7条第3項の「書類」は郵便物自体の保税運送承認ではなく、郵便物の受取人が提示する、外国貨物のまま運送される場合の承認書類を指す。第11条第1項の免除は関税法63条1項の承認を受けた外国貨物の引取りを対象とし、受取時にこの書類を提示すれば納付を要しない趣旨と解される。条文は整合しており、現行法の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.015244,
+"confirmed": false,
+"unit_id": "330AC0000000037|main|7|3||",
+"unit_label": "第7条第3項",
+"scope": "main"
+}
+],
+"cost": 0.16520300000000002,
+"errors": 0,
+"error_messages": []
+}

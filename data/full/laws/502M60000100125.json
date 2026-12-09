@@ -1,0 +1,46 @@
+{
+"law": "502M60000100125",
+"units": 40,
+"chars": 6576,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "502M60000100125",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "次の各号に該当する場合は、次項各号に定める事項を公表することができる。",
+"fix": "次の各号のいずれかに該当する場合は、次項各号に定める事項を公表することができる。",
+"explanation": "現行の文言では両号に該当することが公表の要件となる一方、次項は各号のいずれに該当するかに応じて公表事項を定めている。",
+"related": "U18、U19、U20、U21、U26",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe04e84d1cc",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の通常の書き方(各号のいずれかに該当する場合の「各号」)",
+"reason": "「次の各号に該当する場合は」は、各号のいずれかに該当する場合を意味する慣行的な書き方であり、全号に該当することを要件とする趣旨ではない。両号は事業主の不正と代理人の不正という別個の場面で、第2項が「場合の区分に応じ」と定めているため、解釈上も「いずれかに該当」と読める。文言として不備ではあるが誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.005194,
+"confirmed": false,
+"unit_id": "502M60000100125|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03185125,
+"errors": 0,
+"error_messages": []
+}

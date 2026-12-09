@@ -1,0 +1,46 @@
+{
+"law": "337M50000040028",
+"units": 148,
+"chars": 13502,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "337M50000040028",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "送付がされた同号に規定する記録媒体",
+"fix": "送付がされた同号に規定する納付書又は記録媒体",
+"explanation": "次条第一号は納付書の送付による通知も定めているが、この号の納付方法では送付された記録媒体等のみを添えることとしており、納付書が送付された場合に対応していない。",
+"related": "U20",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7d9e23923d",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "次条第一号は「納付書又は納付書記載事項を記録した記録媒体を送付する方法」と定める。第1の3条第2項第1号の「同号に規定する記録媒体」は、記録媒体を送付する場合の記録媒体を指す。納付書が送付される場合は、金融機関が納付書を添えて納付する通常の扱いで足り、この規定の対象外とするのは意図的な構成と読める。口座振替納付の実務でも、納付書を添える方法は別の手続で処理される。文言に脱落はなく、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.007872,
+"confirmed": false,
+"unit_id": "337M50000040028|main|1_3|2|1|",
+"unit_label": "第1の3条第2項第1号",
+"scope": "main"
+}
+],
+"cost": 0.08381100000000001,
+"errors": 0,
+"error_messages": []
+}

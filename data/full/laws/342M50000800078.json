@@ -1,0 +1,50 @@
+{
+"law": "342M50000800078",
+"units": 60,
+"chars": 3892,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 54,
+"law": "342M50000800078",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第十二条ただし書の規定による承認",
+"fix": "第十二条ただし書の規定による期日の延期",
+"explanation": "第十二条ただし書は、申請を受けて期日を延期する権限を定めており、承認を規定していない。",
+"related": "U30",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F56211ba3db",
+"check": "reading",
+"unit": 54,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第十二条ただし書は、期日の延期の申請を受けて国土交通大臣が期日を延期できると定めるだけで、「承認」という語を使っていない。第十九条第一項第四号の「第十二条ただし書の規定による承認」は条文の実態に合わない。ただし、延期は実質的に申請に対する承認であり、意味は通じる。また、権限委任の対象が延期であることも明らかで、適用を誤らせるほどではない。",
+"v_fix": "「第十二条ただし書の規定による期日の延期」に改める。",
+"v_cost": 0.004814,
+"r_verdict": "upheld",
+"r_reason": "第19条第1項第4号は「第十二条ただし書の規定による承認」としているが、参照先の第12条ただし書には「当該期日を延期することができる」とあるのみで「承認」という用語は用いられていない。実質的には申請に対する承認の意味合いを持つものの、権限委任の規定は元条文の文言に忠実に記載すべきであり、条文上の用語の不整合は明白であるため、指摘は妥当である。",
+"r_decisive": "1",
+"r_cost": 0.017728,
+"confirmed": true,
+"unit_id": "342M50000800078|main|19|1|4|",
+"unit_label": "第19条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.03933125,
+"errors": 0,
+"error_messages": []
+}

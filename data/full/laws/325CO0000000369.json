@@ -1,0 +1,46 @@
+{
+"law": "325CO0000000369",
+"units": 21,
+"chars": 1483,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "325CO0000000369",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "閉鎖機関の財産の権利義務に変更を生ずる行為の禁止",
+"fix": "閉鎖機関の財産上の権利義務に変更を生ずる行為の禁止",
+"explanation": "参照先の閉鎖機関令第四条第一項は「閉鎖機関の財産上の権利義務」と規定している。",
+"related": "閉鎖機関令第4条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4007a16e35",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書きによる要約的な表現",
+"reason": "第8条第1項の括弧書きは、令第四条第一項本文の内容を「閉鎖機関の財産の権利義務に変更を生ずる行為の禁止」と簡略に示す見出し的な注記にすぎない。「財産上の」の有無で意味は変わらず、禁止の対象や適用除外の範囲にも影響しない。引用文言との不一致は誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004482,
+"confirmed": false,
+"unit_id": "325CO0000000369|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01535625,
+"errors": 0,
+"error_messages": []
+}

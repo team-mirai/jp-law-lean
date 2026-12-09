@@ -1,0 +1,46 @@
+{
+"law": "342CO0000000146",
+"units": 171,
+"chars": 17924,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 163,
+"law": "342CO0000000146",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該不動産の登記の申請の日の属する日の区分に応じ",
+"fix": "当該不動産の登記の申請の日の区分に応じ",
+"explanation": "各号は登記の申請の日を区分しており、「日の属する日」は重複した表現です。",
+"related": "U164、U165",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6e0f8db2b5",
+"check": "reading",
+"unit": 163,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "not_error",
+"reason": "「申請の日の属する日の区分」は、各号が「登記の申請の日がその年の一月一日から三月三十一日までの期間内であるもの」と、申請日が属する期間で区分していることを受けた表現。「日の属する日」という語自体が不自然に見えるのは確かだが、これは原文どおりの表現で、意味は通じる。後段の「当該申請の日の区分に応じ」とも矛盾しない。軽微な冗長さはあっても、適用を誤らせる条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.006008,
+"confirmed": false,
+"unit_id": "342CO0000000146|suppl|-|3||",
+"unit_label": "附則第3項",
+"scope": "suppl"
+}
+],
+"cost": 0.10035875,
+"errors": 0,
+"error_messages": []
+}

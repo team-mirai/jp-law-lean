@@ -1,0 +1,50 @@
+{
+"law": "345M50000800066",
+"units": 198,
+"chars": 11351,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 195,
+"law": "345M50000800066",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "事業の停止の命令又は免許の取消しの処分",
+"fix": "事業の停止の命令又は許可の取消しの処分",
+"explanation": "法第五十二条第一項が定めるのは、事業の許可の取消しであり、免許の取消しではない。",
+"related": "法第52条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9e70b06d33",
+"check": "reading",
+"unit": 195,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "法第52条第1項は「当該事業の許可を取り消す」と定めており、一般乗用旅客自動車運送事業は許可制である。第45条第1項の「免許の取消し」は法の用語と合わない。かつての免許制の用語が改正後も残ったものとみられる。読み替えれば意味は通じるので、影響は小さい。",
+"v_fix": "「事業の停止の命令又は免許の取消しの処分」を「事業の停止の命令又は許可の取消しの処分」に改める。",
+"v_cost": 0.007958,
+"r_verdict": "upheld",
+"r_reason": "規則第45条第1項は「免許の取消し」とする一方、根拠となる法第52条第1項は「事業の許可を取り消す」としており用語が矛盾しています。これは一般乗用旅客自動車運送事業が免許制から許可制へ移行した際の規則の改正漏れと認められ、明確な不整合であるため指摘は覆りません。",
+"r_decisive": "1",
+"r_cost": 0.016594,
+"confirmed": true,
+"unit_id": "345M50000800066|main|45|1||",
+"unit_label": "第45条第1項",
+"scope": "main"
+}
+],
+"cost": 0.083341,
+"errors": 0,
+"error_messages": []
+}

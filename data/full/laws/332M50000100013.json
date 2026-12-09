@@ -1,0 +1,46 @@
+{
+"law": "332M50000100013",
+"units": 71,
+"chars": 6461,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 30,
+"law": "332M50000100013",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "開設者又は管理者が開設又は管理する診療所が指定を受ける場合　三年",
+"fix": "開設者又は管理者が開設又は管理する診療所が指定を受ける場合（次号に該当する場合を除く。）　三年",
+"explanation": "第2号の条件を満たす再指定も、勧告に従っていない開設者等の診療所の指定として本号に該当し、期限が3年と2年の両方に定められる。",
+"related": "U31",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5ce1bd6117",
+"check": "reading",
+"unit": 30,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(特則と一般則の関係)",
+"reason": "第1号は要請に応じなかった場合、または勧告を受けた場合の初回の指定(期限三年)を定める。第2号は、すでに第1号により三年、または第2号により二年の期限が付された指定を受けた診療所が再度勧告を受けて従わず、再度の指定を受ける場合(二年)を定める。第2号の場面は、前号の「勧告に従った場合を除く」の枠内に入る一般的な勧告の事案とは段階が異なり、再指定の特則として読める。両号の適用が競合して矛盾するとは言えず、区分として整合している。",
+"v_fix": "",
+"v_cost": 0.005226,
+"confirmed": false,
+"unit_id": "332M50000100013|main|9_2|1|1|",
+"unit_label": "第9の2条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.04281825,
+"errors": 0,
+"error_messages": []
+}

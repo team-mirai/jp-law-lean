@@ -1,0 +1,46 @@
+{
+"law": "329AC0000000036",
+"units": 42,
+"chars": 3771,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 41,
+"law": "329AC0000000036",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "「及び」とあるのは「並びに」と",
+"fix": "「滞納処分費及び」とあるのは「滞納処分費並びに」と",
+"explanation": "第二条第一項には、読み替え対象と考えられる「滞納処分費及び」のほか、法令名中などにも「及び」がある。この指定では、法令名中の字句まで読み替えられる。",
+"related": "U1",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd1e40ef791",
+"check": "reading",
+"unit": 41,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "読み替え規定の対象の特定(法令名中の字句を含むという指摘)",
+"reason": "第二条第一項には「及び」が複数あるが、読み替えの趣旨は、地方税の根拠規定が「第七十二条の百三第一項及び附則第九条の六第一項」と並ぶことで併合の階層が変わり、末尾の「滞納処分費及び次条の資金…」を「並びに」に改めることにある。括弧内の法令名にある「及び」は固有の題名の一部で、読み替えの対象にならないと解するのが通常である。この書き方は法令でよく見られ、意味も明確なので、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.011752,
+"confirmed": false,
+"unit_id": "329AC0000000036|suppl|-|3||",
+"unit_label": "附則第3項",
+"scope": "suppl"
+}
+],
+"cost": 0.028520000000000004,
+"errors": 0,
+"error_messages": []
+}

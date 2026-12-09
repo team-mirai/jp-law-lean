@@ -1,0 +1,50 @@
+{
+"law": "361RJNJ01012000",
+"units": 29,
+"chars": 3342,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 19,
+"law": "361RJNJ01012000",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "日本国有鉄道清算事業団が実務の体験を目的とする研修のため清算事業団職員を国の機関に派遣した場合",
+"fix": "第十条の削除など、廃止に伴う整理が必要",
+"explanation": "日本国有鉄道清算事業団は平成十年に廃止されており、同事業団による職員の派遣を前提とする規定は現在では適用できない。",
+"related": "第10条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2e3b155b94",
+"check": "reading",
+"unit": 19,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "廃止された団体を前提とする規定",
+"reason": "日本国有鉄道清算事業団は平成10年(1998年)に解散しており、同事業団が職員を派遣する場面はもう生じない。第10条第1項はこの事業団の存在を前提とするので、現在は適用の余地がない。ただし規則制定当時は正しい規定で、書き誤りではない。規則名自体も同事業団を冠しており、整理されずに残った失効状態の規定と見るのが適切。",
+"v_fix": "規則全体の廃止、または当該規定の削除で整理する。条文だけを個別に直す必要はない。",
+"v_cost": 0.00596,
+"r_verdict": "refuted",
+"r_reason": "日本国有鉄道清算事業団の解散により本規定が実効性を喪失していても、法令の整理（削除）が行われずに現行法令に残存することは法制執務上珍しくなく、これをもって現行条文の誤りや法制執務上の不整合とは言えないため。",
+"r_decisive": "2",
+"r_cost": 0.02015,
+"confirmed": false,
+"unit_id": "361RJNJ01012000|main|10|1||",
+"unit_label": "第10条第1項",
+"scope": "main"
+}
+],
+"cost": 0.041698,
+"errors": 0,
+"error_messages": []
+}

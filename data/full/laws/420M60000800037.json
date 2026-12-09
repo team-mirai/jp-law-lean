@@ -1,0 +1,46 @@
+{
+"law": "420M60000800037",
+"units": 344,
+"chars": 18073,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 106,
+"law": "420M60000800037",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "登録年月日、住所及び開設者の氏名",
+"fix": "登録年月日、住所及び開設者の氏名又は名称",
+"explanation": "建築士事務所の開設者には法人も含まれるが、法人の場合の名称が通知事項に含まれていない。",
+"related": "U90、建築士法第23条の7",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F02e2400773",
+"check": "reading",
+"unit": 106,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "not_error",
+"reason": "第1号は「建築士事務所の登録番号、名称、登録年月日、住所及び開設者の氏名」と定める。「名称」は建築士事務所の名称であり、開設者が法人の場合でも、その氏名欄に法人名称を含めて読むのが通例である。同種の省令(登録簿記載事項など)でも「氏名」で法人名を包含する書き方が慣行になっている。通知事項の欠落ではなく、指摘は誤検出である。また、関係先として挙げられた第23条の7は本省令の該当条文ではなく、根拠にならない。",
+"v_fix": "",
+"v_cost": 0.00441,
+"confirmed": false,
+"unit_id": "420M60000800037|main|21|1|1|",
+"unit_label": "第21条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.08818324999999999,
+"errors": 0,
+"error_messages": []
+}

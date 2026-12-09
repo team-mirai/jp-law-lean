@@ -1,0 +1,46 @@
+{
+"law": "358M50000800040",
+"units": 205,
+"chars": 9020,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 194,
+"law": "358M50000800040",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "同項の表第一号の規定に係る承認にあつては",
+"fix": "第一項の表第一号の規定に係る承認にあつては",
+"explanation": "「同項」は前項である第二項を指すが、第二項に表はない。表があるのは第一項である。",
+"related": "U192,U193",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5d8df63b65",
+"check": "reading",
+"unit": 194,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "missing_target",
+"reason": "第二項は「前項の表第一号又は第三号」と書いており、「同項」は第二項が引く第一項を受けて読める。「同項の表」「同表第三号」は第一項の表を指すと理解でき、意味は一貫する。第二項自体に表はないが、法令の指示語の用法として許容される範囲で、適用を誤らせるほどの誤りではない。",
+"v_fix": "",
+"v_cost": 0.007588,
+"confirmed": false,
+"unit_id": "358M50000800040|main|28_2|3||",
+"unit_label": "第28の2条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0521465,
+"errors": 0,
+"error_messages": []
+}

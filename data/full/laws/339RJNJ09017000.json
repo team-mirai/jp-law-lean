@@ -1,0 +1,46 @@
+{
+"law": "339RJNJ09017000",
+"units": 10,
+"chars": 21180,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "339RJNJ09017000",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "自治大学校｜部長教授｜二種／｜部長｜三種",
+"fix": "自治大学校の部長について、区分の重複を解消する。",
+"explanation": "自治大学校の部長が、限定を付されないまま二種と三種の双方に掲げられている。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F9796bce589",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "抽出の誤り・別表の表記慣行",
+"reason": "別表の「区分」欄は、官職ごとに行を分けて種別を示す。「部長教授｜二種／｜部長｜三種」は、部長教授(部長と教授)が二種、部長が三種の意味に読める。ただし、同一官職が二重に掲げられる点は不自然で、抽出時に「部長」と「教授」の対応が崩れている可能性が高い。原文は、部長・教授を二種とし、別の官職(例:「統括教授」)を三種としていた可能性がある。本文だけでは確定できず、現行条文の誤りと断定する根拠が足りない。",
+"v_fix": "",
+"v_cost": 0.021356,
+"confirmed": false,
+"unit_id": "339RJNJ09017000|appdx:0||||",
+"unit_label": "別表第一",
+"scope": "appdx:0"
+}
+],
+"cost": 0.06371874999999999,
+"errors": 0,
+"error_messages": []
+}

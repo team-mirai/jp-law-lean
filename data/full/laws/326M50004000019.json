@@ -1,0 +1,46 @@
+{
+"law": "326M50004000019",
+"units": 85,
+"chars": 4882,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 70,
+"law": "326M50004000019",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "木造の建築物（耐火構造の建築物及び準耐火構造の建築物を除く。）である場合にあつては〇・一",
+"fix": "耐火構造でも準耐火構造でもない非木造の建築物について、乗率の定めが必要。",
+"explanation": "耐火構造でも準耐火構造でもない非木造の住宅は、いずれの場合にも該当せず、残存価額を算出できない。",
+"related": "U68",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffca981dea8",
+"check": "reading",
+"unit": 70,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(日本の建築物の区分上、規定漏れとはいえない)",
+"reason": "条文は耐火・準耐火構造の場合と、木造(耐火・準耐火を除く)の場合を定めている。公営住宅法施行令第3条第2項の償却期間の表も、耐火構造、準耐火構造、木造、簡易耐火構造などの区分が前提で、非木造かつ非耐火・非準耐火という住宅は、公営住宅として想定されていない。また、実質的に建築基準法上の構造区分では、公営住宅は耐火・準耐火または木造のいずれかに該当すると整理される。したがって指摘は、立法上の網羅性を過剰に読んだものであり、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004802,
+"confirmed": false,
+"unit_id": "326M50004000019|main|22|1||",
+"unit_label": "第22条第1項",
+"scope": "main"
+}
+],
+"cost": 0.032987499999999996,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "322CO0000000164",
+"units": 41,
+"chars": 2212,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "322CO0000000164",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "その期日場所及び時間は、少くとも五日前に、これを告示しなければならない。",
+"fix": "その期日、場所及び時間は、少くとも五日前に、これを告示しなければならない。",
+"explanation": "前段の「期日、場所及び時間」を受ける箇所で、期日と場所の間の読点が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F577b4cec9f",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "句読点の慣行",
+"reason": "「その期日場所及び時間」は、昭和22年前後の法令に見られる読点を省く表記である。同じ条の前段は「期日、場所及び時間」と読点を打つが、ここは並列の語が短く、読点を省いても意味は一義的に通じる。当時の法令では普通の書き方であり、現行条文としても改める必要のある誤りとは言えない。意味や適用に影響もない。",
+"v_fix": "",
+"v_cost": 0.00338,
+"confirmed": false,
+"unit_id": "322CO0000000164|main|13|1||",
+"unit_label": "第13条第1項",
+"scope": "main"
+}
+],
+"cost": 0.012763,
+"errors": 0,
+"error_messages": []
+}

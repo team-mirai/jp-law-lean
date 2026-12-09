@@ -1,0 +1,46 @@
+{
+"law": "335CO0000000292",
+"units": 82,
+"chars": 9275,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 77,
+"law": "335CO0000000292",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "とする。ト消防吏員及び消防団員チ在外公館（政府代表部を除く。）に勤務する外務公務員",
+"fix": "とする。",
+"explanation": "読み替え規定の末尾に、読み替え後の文言が重複して記載されている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9cfdeacda4",
+"check": "reading",
+"unit": 77,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出の重複(条文本体の誤りではない)",
+"reason": "附則第11項は「…「ト消防吏員及び消防団員チ在外公館(政府代表部を除く。)に勤務する外務公務員」とする。」で完結しており、読み替え規定として文言に欠陥はない。「とする。」の後ろに続く同じ文言は、別表の改正後文言などが取り込まれた抽出上のノイズとみられ、条文の誤記ではない。なお、この項は令和6年12月31日までの時限規定で、基準日の時点では適用期間が過ぎている。ただし、それは指摘された重複とは別の話である。",
+"v_fix": "",
+"v_cost": 0.010498,
+"confirmed": false,
+"unit_id": "335CO0000000292|suppl|-|11||",
+"unit_label": "附則第11項",
+"scope": "suppl"
+}
+],
+"cost": 0.04665025,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "423M60001800004",
+"units": 157,
+"chars": 12097,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "423M60001800004",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第三十六条に規定する行政指導（地方公共団体が同条の規定の例により行うものを含む。）",
+"fix": "第三十六条に規定する行政指導指針（地方公共団体が同条の規定の例により定めるものを含む。）",
+"explanation": "行政手続法第三十六条は行政指導指針を定め、公表することを規定している。「行政指導」ではなく「行政指導指針」を指すべきであり、括弧内もそれに合わせる必要がある。",
+"related": "行政手続法第36条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff2d7158f9b",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "reference_misreading",
+"reason": "行政手続法第36条は行政指導指針の策定・公表を定めるが、これは複数の者に対する行政指導の指針に関する規定である。本項は、環境影響評価法に基づく主務省令の定型表現を踏襲したもので、「同条に規定する行政指導」とは同条が対象とする複数の者への行政指導を指す。「法令、条例又は行政指導その他の措置」が規制又は目標の根拠となる点で意味は通じる。「行政指導指針」に改める必要はない。",
+"v_fix": "",
+"v_cost": 0.00847,
+"confirmed": false,
+"unit_id": "423M60001800004|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.064224,
+"errors": 0,
+"error_messages": []
+}

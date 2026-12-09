@@ -1,0 +1,50 @@
+{
+"law": "327M50000800002",
+"units": 57,
+"chars": 3354,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 30,
+"law": "327M50000800002",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第四条第二号に規定する高等学校又は中等教育学校",
+"fix": "第四条第一項第二号に規定する高等学校又は中等教育学校",
+"explanation": "第四条には第一項と第二項のそれぞれに第二号がある。高等学校等を規定するのは第一項第二号であり、項の指定が欠けている。",
+"related": "U6、U11",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2839b8c496",
+"check": "reading",
+"unit": 30,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "項の指定の欠落",
+"reason": "第4条には第1項第2号(高等学校又は中等教育学校の卒業者)と第2項第2号(上席登録官の要件)がある。第9条第1項第2号の「第四条第二号に規定する高等学校又は中等教育学校」は第1項第2号を指すことが明らかで、意味は通じる。ただし項の指定がなく、同条第3号の「第四条第一項第三号」とも書き方が揃っていない。そのため、参照の書き誤りとして直すのが適切。",
+"v_fix": "「第四条第一項第二号に規定する高等学校又は中等教育学校」に改める。",
+"v_cost": 0.007966,
+"r_verdict": "upheld",
+"r_reason": "第4条には第1項と第2項の両方に第2号が存在するため、「第四条第二号」という表記ではいずれの項であるか特定できません。同項第3号では「第四条第一項第三号」と項が明記されていることからも、第9条第1項第2号の「第四条第二号」は「第一項」の指定が欠落した明らかな誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.017488,
+"confirmed": true,
+"unit_id": "327M50000800002|main|9|1|2|",
+"unit_label": "第9条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.04111825,
+"errors": 0,
+"error_messages": []
+}

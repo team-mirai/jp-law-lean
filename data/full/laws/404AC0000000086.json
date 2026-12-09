@@ -1,0 +1,46 @@
+{
+"law": "404AC0000000086",
+"units": 91,
+"chars": 7185,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "404AC0000000086",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "（次に掲げる事業を行うものに限る。）",
+"fix": "（次に掲げるサービスを行う事業に限る。）",
+"explanation": "次に掲げるU5・U6は、介護保険法に規定するサービスであり、事業ではない。",
+"related": "U5、U6",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F330a43b3b6",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第2号の「次に掲げる事業」は、地域密着型サービス事業(介護保険法第8条第14項で「地域密着型サービスを行う事業」と定義)を絞り込む表現である。(1)(2)に列挙されたサービスを行う事業という趣旨で、サービス名で事業を特定する書き方は、第1号の「居宅サービス事業(訪問看護を行う事業に限る。)」とも整合する。サービスと事業を取り違えた誤りではない。",
+"v_fix": "",
+"v_cost": 0.006542,
+"confirmed": false,
+"unit_id": "404AC0000000086|main|2|2|2|",
+"unit_label": "第2条第2項第2号",
+"scope": "main"
+}
+],
+"cost": 0.0422855,
+"errors": 0,
+"error_messages": []
+}

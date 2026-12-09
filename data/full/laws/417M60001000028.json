@@ -1,0 +1,46 @@
+{
+"law": "417M60001000028",
+"units": 115,
+"chars": 6782,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 58,
+"law": "417M60001000028",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "法第十八条の二第三項において準用する法第十条の八第一号",
+"fix": "法第十八条の二第三項において準用する法第十条の八第一項第一号",
+"explanation": "法第十条の八は複数の項からなり、参照すべき号は第一項第一号である。",
+"related": "U23、法第十条の八第一項第一号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6366692e3d",
+"check": "reading",
+"unit": 58,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "準用条文の項省略(慣行どおり)",
+"reason": "法第十条の八は、第一項に「次の各号」として第一号を置き、第二項は有効期間の定めである。号を持つのは第一項だけなので、「法第十条の八第一号」と書けば第一項第一号を一意に指せる。法令の引用では、号を持つ項が一つだけなら項を省いて書くのが通例で、参照先が欠けているわけではない。第十八条の二第三項による準用も、読替え後の趣旨と整合する。",
+"v_fix": "",
+"v_cost": 0.004852,
+"confirmed": false,
+"unit_id": "417M60001000028|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.038633,
+"errors": 0,
+"error_messages": []
+}

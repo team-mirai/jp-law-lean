@@ -1,0 +1,15 @@
+{
+"law": "349M50010D40001",
+"units": 53,
+"chars": 2599,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.01295925,
+"errors": 0,
+"error_messages": []
+}

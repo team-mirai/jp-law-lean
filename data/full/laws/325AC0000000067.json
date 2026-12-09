@@ -1,0 +1,46 @@
+{
+"law": "325AC0000000067",
+"units": 337,
+"chars": 34514,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 21,
+"law": "325AC0000000067",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "その貨物の代金又は賃借料の全部又は一部を",
+"fix": "その貨物の代金の全部又は一部を",
+"explanation": "前払購入契約は貨物を購入する契約と定義されており、賃借料は購入の対価ではない。",
+"related": "U22",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe2efbe69b2",
+"check": "reading",
+"unit": 21,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "賃借料の語の当否",
+"reason": "第15項は購入契約を定義するのに「代金又は賃借料」とあり、購入の対価に賃借料は本来そぐわない。また他項は「賃貸料」を用いており、「賃借料」は不統一にも見える。ただ、本文が現行版そのものか、改正経緯でこの語が残った経緯があるかは、与えられた本文だけでは確認できない。意味への影響も小さい。",
+"v_fix": "「その貨物の代金の全部又は一部を」とするか、「賃借料」を「賃貸料」に改める。",
+"v_cost": 0.009956,
+"confirmed": false,
+"unit_id": "325AC0000000067|main|2|15||",
+"unit_label": "第2条第15項",
+"scope": "main"
+}
+],
+"cost": 0.14822125,
+"errors": 0,
+"error_messages": []
+}

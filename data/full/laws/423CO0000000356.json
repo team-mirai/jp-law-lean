@@ -1,0 +1,46 @@
+{
+"law": "423CO0000000356",
+"units": 187,
+"chars": 13599,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 138,
+"law": "423CO0000000356",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "前項第二号から第六号までに掲げる事項のいずれかを登録したときは",
+"fix": "前項第二号から第七号までに掲げる事項のいずれかを登録したときは",
+"explanation": "第七号の公益信託は受益者の定めのない信託であるが、受益者の氏名等の登録を不要とする範囲に含まれていない。第六号の信託には公益信託が含まれない。",
+"related": "U132、U133",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Feffdc6b9da",
+"check": "reading",
+"unit": 138,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(第七号を除外しても意味は通る)",
+"reason": "第2項は、受益者を特定できない場合や代理される場合に、第1号の受益者の氏名等の登録を省く規定である。公益信託には、そもそも登録すべき受益者がいない。第七号を加えなくても、受益者の登録を求める趣旨にはならず、適用を誤らせる不整合とは言えない。第七号の追加時に第2項を改めなかったことは立法上の選択とも読め、条文の誤りと断定できない。",
+"v_fix": "",
+"v_cost": 0.017326,
+"confirmed": false,
+"unit_id": "423CO0000000356|main|48|2||",
+"unit_label": "第48条第2項",
+"scope": "main"
+}
+],
+"cost": 0.07630500000000001,
+"errors": 0,
+"error_messages": []
+}

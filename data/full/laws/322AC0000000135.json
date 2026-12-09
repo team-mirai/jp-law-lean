@@ -1,0 +1,46 @@
+{
+"law": "322AC0000000135",
+"units": 114,
+"chars": 5464,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 36,
+"law": "322AC0000000135",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "これを当該事件を管轄する地方海難審判所に移送しなければならない。",
+"fix": "これを当該事件を管轄する海難審判所又は地方海難審判所に移送しなければならない。",
+"explanation": "第16条第1項は重大な海難を地方海難審判所の管轄に割り当てていない。そのような事件が地方海難審判所に申し立てられた場合、他の地方海難審判所への移送しか定めていない。",
+"related": "U33",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe48ef1c9b5",
+"check": "reading",
+"unit": 36,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(重大海難の管轄の位置づけ)",
+"reason": "第16条第1項は重大海難以外の事件を地方海難審判所の管轄とする規定で、重大海難は反対解釈により海難審判所(本審)の第一審管轄となる。重大海難が地方海難審判所に申し立てられた場合を第17条が扱わないのは、同条が地方海難審判所相互の管轄違いの移送に限った規定だからである。条文に欠落はなく、誤りではない。",
+"v_fix": "",
+"v_cost": 0.004246,
+"confirmed": false,
+"unit_id": "322AC0000000135|main|17|1||",
+"unit_label": "第17条第1項",
+"scope": "main"
+}
+],
+"cost": 0.035222,
+"errors": 0,
+"error_messages": []
+}

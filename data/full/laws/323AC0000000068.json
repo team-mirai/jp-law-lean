@@ -1,0 +1,46 @@
+{
+"law": "323AC0000000068",
+"units": 214,
+"chars": 19222,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 204,
+"law": "323AC0000000068",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第五十九条の罪は、日本国外において同条の罪を犯した者にも適用する。",
+"fix": "第五十九条の規定は、日本国外において同条の罪を犯した者にも適用する。",
+"explanation": "国外で罪を犯した者に適用するのは、罪そのものではなく、罰則の規定である。",
+"related": "U195",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fea9a33d2ef",
+"check": "reading",
+"unit": 204,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり",
+"reason": "「第五十九条の罪は、日本国外において同条の罪を犯した者にも適用する」は、国外犯規定の標準的な書き方である。主語の「罪」は罪を規定する条文の意と解され、「同条の罪を犯した者にも適用する」と続けて意味は明確。他法令にも同様の例が多く、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.003446,
+"confirmed": false,
+"unit_id": "323AC0000000068|main|64|1||",
+"unit_label": "第64条第1項",
+"scope": "main"
+}
+],
+"cost": 0.08728675,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "326M50010000047",
+"units": 213,
+"chars": 10805,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 152,
+"law": "326M50010000047",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "法第五十条第一号から第五号までに掲げる事項",
+"fix": "法第五十条第一項第一号から第五号までに掲げる事項",
+"explanation": "法第五十条には複数の項があり、参照する各号は同条第一項に置かれているため、項の指定が欠けている。",
+"related": "法第五十条第一項、U149",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fee418a3d5e",
+"check": "reading",
+"unit": 152,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "法令の書き方の慣行どおり(項の省略)",
+"reason": "法第五十条は本文が第一項と第二項で構成され、号を持つのは第一項のみである。第二項は号を持たない読替規定にすぎない。このため「法第五十条第一号から第五号まで」と書けば第一項の号を指すことは明白である。号を持つ項が一つしかない条では項の表示を省く書き方は通例であり、施行規則のこの書き方は誤りとはいえない。なお、同条第二項の読替えが「第五十条第一項第一号」と書くのは、他条の読替え文であり、別の文脈である。",
+"v_fix": "",
+"v_cost": 0.007788,
+"confirmed": false,
+"unit_id": "326M50010000047|main|38|1|2|",
+"unit_label": "第38条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.06799325,
+"errors": 0,
+"error_messages": []
+}

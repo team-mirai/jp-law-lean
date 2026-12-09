@@ -1,0 +1,50 @@
+{
+"law": "332M50000100016",
+"units": 49,
+"chars": 4768,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "332M50000100016",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "保険医療機関等は、患者に対し、",
+"fix": "保険薬局は、患者に対し、",
+"explanation": "本規則は保険薬局の療養の給付を規律しているが、「保険医療機関等」では病院や診療所も含まれる。",
+"related": "U0、健康保険法第3条第13項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F55b77af3eb",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "本規則は保険薬局と保険薬剤師の療養担当を定めるもので、第3条は主語を「保険薬局」としている。「保険医療機関等」は本規則内で定義されておらず、病院や診療所まで義務の主語に含めてしまう。本条は薬局による居宅療養管理指導などの給付時の要介護被保険者等の確認義務を定める趣旨なので、主語は「保険薬局」であるべきである。この点で指摘は妥当と判断した。",
+"v_fix": "「保険医療機関等は、患者に対し、」を「保険薬局は、患者に対し、」に改める。",
+"v_cost": 0.013272,
+"r_verdict": "upheld",
+"r_reason": "提示された条文には指摘の通り「保険医療機関等は」と記載されています。本規則は保険薬局及び保険薬剤師の療養担当を定めるものであり、病院や診療所を含む「保険医療機関等」を主語とすることは規則の対象と合致しません。したがって、主語は「保険薬局は」とするのが正しく、条文の誤りを指摘した校閲者の判断は妥当であり、どの観点からも崩すことはできません。",
+"r_decisive": "",
+"r_cost": 0.022186,
+"confirmed": true,
+"unit_id": "332M50000100016|main|3_2|1||",
+"unit_label": "第3の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06052975000000001,
+"errors": 0,
+"error_messages": []
+}

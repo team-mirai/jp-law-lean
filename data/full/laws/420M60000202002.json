@@ -1,0 +1,15 @@
+{
+"law": "420M60000202002",
+"units": 117,
+"chars": 6639,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.022093500000000002,
+"errors": 0,
+"error_messages": []
+}

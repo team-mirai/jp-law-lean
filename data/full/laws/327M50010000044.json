@@ -1,0 +1,46 @@
+{
+"law": "327M50010000044",
+"units": 48,
+"chars": 2442,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 42,
+"law": "327M50010000044",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "水産動植物の生産についてする場合は当該水産動植物の種苗の種類",
+"fix": "水産動植物の種苗の生産についてする場合は当該水産動植物の種苗の種類",
+"explanation": "法第三十一条が指示の対象とするのは水産動植物の種苗の生産であり、配付についても種苗を対象としている。",
+"related": "水産資源保護法第31条",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F37118ac510",
+"check": "reading",
+"unit": 42,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第14条第1項は「水産動植物の生産についてする場合は当該水産動植物の種苗の種類及び生産数量又は生産方法を」と書く。これは法第31条の「水産動植物の種苗の生産又は配付」を受けた表現で、「水産動植物の生産」は「水産動植物の種苗の生産」の略記と読める。後半の配付の部分は「水産動植物の種苗の配付」と明記され、記載事項も「当該水産動植物の種苗の種類」と種苗を前提にしているため、意味は通じ、適用を誤らせることもない。「種苗の」が脱けているとまでは断定できず、改めるべき誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004656,
+"confirmed": false,
+"unit_id": "327M50010000044|main|14|1||",
+"unit_label": "第14条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02041525,
+"errors": 0,
+"error_messages": []
+}

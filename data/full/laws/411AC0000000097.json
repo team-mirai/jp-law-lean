@@ -1,0 +1,46 @@
+{
+"law": "411AC0000000097",
+"units": 215,
+"chars": 11917,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 190,
+"law": "411AC0000000097",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "地方厚生局の所掌事務（前条第二項及び第三項に定めるものを除く。第五項において同じ。）",
+"fix": "第五項における除外対象の明示、又は「第五項において同じ。」の削除",
+"explanation": "第五項には「地方厚生局の所掌事務」という語はなく、「地方厚生支局の所掌事務」とあるため、この限定は第五項の文言に対応しない。",
+"related": "U194",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe3c7852dfb",
+"check": "reading",
+"unit": 190,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "括弧書きの「同じ」の読み違い",
+"reason": "第19条第1項の括弧書きは、地方厚生局の所掌事務から前条第二・三項の事務を除く範囲を示し、第五項の地方厚生支局の所掌事務(第一項で分掌される事務)にも同じ範囲が及ぶことを示す。語が完全一致しなくても趣旨は通じ、実質的な不整合はない。",
+"v_fix": "",
+"v_cost": 0.008588,
+"confirmed": false,
+"unit_id": "411AC0000000097|main|19|1||",
+"unit_label": "第19条第1項",
+"scope": "main"
+}
+],
+"cost": 0.063462,
+"errors": 0,
+"error_messages": []
+}

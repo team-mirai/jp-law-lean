@@ -1,0 +1,50 @@
+{
+"law": "325AC1000000233",
+"units": 11,
+"chars": 834,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "325AC1000000233",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "熱海国際観光温泉文化都市事業の状況を報告しなければならない。",
+"fix": "熱海国際観光温泉文化都市建設事業の状況を報告しなければならない。",
+"explanation": "第2条第2項で定義された事業の名称は「熱海国際観光温泉文化都市建設事業」であり、「建設」が欠けている。",
+"related": "U2、U5",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5f4e6b6482",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "定義語の脱字",
+"reason": "第2条第2項は「熱海国際観光温泉文化都市建設事業」を定義し、第5条第1項もその語を使っている。第2項だけが「熱海国際観光温泉文化都市事業」となっており、「建設」が抜けている。定義語に存在しない名称で、脱字とみられる。ただし文脈上、報告対象が建設事業であることは明らかで、意味は通じる。",
+"v_fix": "「熱海国際観光温泉文化都市事業の状況」を「熱海国際観光温泉文化都市建設事業の状況」に改める。",
+"v_cost": 0.007254,
+"r_verdict": "upheld",
+"r_reason": "第2条第2項で「熱海国際観光温泉文化都市建設事業」が定義され、第5条第1項でも同語が使用されています。第5条第2項の「熱海国際観光温泉文化都市事業」は「建設」が欠落しています。別の事業が定義されているわけではなく、文脈上も同一の事業を指していることは明らかであるため、制定時の脱字による不整合と断言でき、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.02186,
+"confirmed": true,
+"unit_id": "325AC1000000233|main|5|2||",
+"unit_label": "第5条第2項",
+"scope": "main"
+}
+],
+"cost": 0.03464575,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "327AC0000000184",
+"units": 132,
+"chars": 10581,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 120,
+"law": "327AC0000000184",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第二十二条第二項の規定による営業の停止の命令に違反した者",
+"fix": "第二十二条第二項の規定による事業の停止の命令に違反した者",
+"explanation": "第二十二条第二項が規定するのは「事業の停止」の命令であり、「営業の停止」ではない。",
+"related": "第22条第2項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe1f8c386cf",
+"check": "reading",
+"unit": 120,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第22条第2項は「六月以内の期間を定めて事業の停止を命じ」と定めており、「営業の停止」という文言は使っていない。第31条第1項第4号の「営業の停止の命令」は参照先と用語が一致しない。ただし、同じ命令を指すことは明らかで、第19条も「事業」を用いているので、意味は通じる。適用を誤らせる誤りではなく、用語の不統一にとどまる。",
+"v_fix": "第31条第1項第4号の「営業の停止の命令」を「事業の停止の命令」に改める。",
+"v_cost": 0.008994,
+"r_verdict": "upheld",
+"r_reason": "第31条第1項第4号は「第二十二条第二項の規定による営業の停止の命令」とするが、参照先の第22条第2項は「事業の停止を命じ」と規定しており、用語が一致していない。同一の処分を指すにもかかわらず「営業」と「事業」が混在しているのは法制執務上の用語の不統一であり、条文の誤りと言い切れるため。",
+"r_decisive": "1",
+"r_cost": 0.012782,
+"confirmed": true,
+"unit_id": "327AC0000000184|main|31|1|4|",
+"unit_label": "第31条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.07581125,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "321M30000040092",
+"units": 78,
+"chars": 3370,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 41,
+"law": "321M30000040092",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "旧勘定に属するものを大蔵大臣の定める基準により支払をなす場合",
+"fix": "旧勘定に属するものについて大蔵大臣の定める基準により支払をなす場合",
+"explanation": "「ものを」と「支払を」が続き、「を」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F37bb685506",
+"check": "reading",
+"unit": 41,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「債務で…旧勘定に属するものを…基準により支払をなす」の「ものを」は債務を受ける目的語、「支払をなす」は「支払(を)なす」というサ変名詞的表現で別の語句。助詞「を」が離れて現れるだけで重複誤りではなく、当時の法令文として自然。同条第1号・第1の2号・第3号にも同じ「支払をなす場合」の型がある。",
+"v_fix": "",
+"v_cost": 0.004278,
+"confirmed": false,
+"unit_id": "321M30000040092|main|12|1|2|",
+"unit_label": "第12条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.02800225,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "341M50000100019",
+"units": 198,
+"chars": 12949,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 147,
+"law": "341M50000100019",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第二十九条第三項に規定する事故の状況及び事故に際して採つた措置についての記録",
+"fix": "第二十九条第三項に規定する事故の状況及び事故に際して採つた処置についての記録",
+"explanation": "参照先の第二十九条第三項及び第九条第二項第五号では、事故に際して採った「処置」についての記録としている。",
+"related": "U187",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F965fdce2fb",
+"check": "reading",
+"unit": 147,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "「措置」と「処置」の表記差は参照先の条文に由来し、誤りではない",
+"reason": "第22条第1項第3号は「事故に際して採つた措置についての記録」とし、第29条第3項と第9条第2項第5号は「採つた処置」としている。表記は確かに違う。ただし、第29条第3項が参照する第2項の「必要な措置」と、実際に採った「処置」を言い分けた表現として読め、意味や適用は変わらない。第22条は「記録」を行う業務を指すだけで、条文として直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.006584,
+"confirmed": false,
+"unit_id": "341M50000100019|main|22|1|3|",
+"unit_label": "第22条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.061303,
+"errors": 0,
+"error_messages": []
+}

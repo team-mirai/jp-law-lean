@@ -1,0 +1,50 @@
+{
+"law": "414AC0000000172",
+"units": 63,
+"chars": 4124,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 57,
+"law": "414AC0000000172",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "経済産業省の独立行政法人評価委員会の意見を聴くとともに",
+"fix": "廃止された評価委員会への意見聴取の扱いを改める必要がある。",
+"explanation": "独立行政法人評価委員会は廃止されているが、前項だけでなく、回収終了まで適用される第一項についても意見聴取を求めている。",
+"related": "U55",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6752084e97",
+"check": "reading",
+"unit": 57,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "附則の経過規定に残る廃止済み機関名",
+"reason": "「経済産業省の独立行政法人評価委員会」は、独立行政法人通則法の平成26年改正で廃止された機関である。ただし附則第4条は債権回収終了までの国庫納付を定める経過措置であり、改正時に旧名称のまま残っている。第1項と第3項の対応は誤りではなく、第2項は平成20年3月31日までで失効済み。独立行政法人評価委員会は廃止済みでも、現行条文を直すべき誤りとは言い難く、役目を終えた経過規定の不整合にとどまる。",
+"v_fix": "",
+"v_cost": 0.004882,
+"r_verdict": "refuted",
+"r_reason": "既に適用対象となる事実が消滅し、実効性を喪失した経過措置については、その後に制度変更があっても文言の整理を行わず当時のまま残すことが法制執務の慣行である。第2項は期限経過済みであり、第1項の債権回収も終了して規定が役割を終えていると考えられるため、廃止された機関名が残存していても条文の誤りとは言えない。",
+"r_decisive": "2",
+"r_cost": 0.031458,
+"confirmed": false,
+"unit_id": "414AC0000000172|suppl|4|3||",
+"unit_label": "附則第4条第3項",
+"scope": "suppl"
+}
+],
+"cost": 0.052589250000000004,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "345M50000080026",
+"units": 347,
+"chars": 22551,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 253,
+"law": "345M50000080026",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "に係る著作物の題号、著作者名その他の当該著作物を特定するために必要な情報",
+"fix": "に係る著作物の題号、著作者名その他の当該著作物、実演、レコード、放送又は有線放送を特定するために必要な情報",
+"explanation": "この号の裁定には著作隣接権に係る裁定も含まれるが、記載事項は著作物を特定する情報に限られている。著作物を伴わない実演やレコード等について、裁定の対象を特定する情報が記載事項に含まれない。",
+"related": "著作権法第103条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb1dcd34cb4",
+"check": "reading",
+"unit": 253,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(準用規定の読替え)",
+"reason": "第6号の「著作物」は、法第67条・第67条の3の裁定が第103条で準用される場合を含む旨が括弧書で示されている。準用では「著作物」は実演・レコード・放送・有線放送に読み替えられるのが通例で、準用の読替えを一々書かない慣行どおりである。裁定対象を特定する情報の欠落とはいえず、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.007718,
+"confirmed": false,
+"unit_id": "345M50000080026|main|22_17|1|6|",
+"unit_label": "第22の17条第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.14542675,
+"errors": 0,
+"error_messages": []
+}

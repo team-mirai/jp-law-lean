@@ -1,0 +1,50 @@
+{
+"law": "420AC1000000080",
+"units": 58,
+"chars": 5170,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 56,
+"law": "420AC1000000080",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "（平成二十年法律第号）の公布の日",
+"fix": "法律番号の「第」と「号」の間の番号が欠けている。",
+"explanation": "法令番号の「第」と「号」の間に番号がありません。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F89c57bf713",
+"check": "reading",
+"unit": 56,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "施行日規定における法律番号の空欄(未成立法律の参照)",
+"reason": "この法律は平成20年に制定された。公布時点では、行政不服審査法の施行に伴う関係法律の整備等に関する法律はまだ成立しておらず、法律番号が確定していなかった。そのため番号は空欄のまま公布されたもので、脱字ではない。その整備法案は結局成立せず、行政不服審査法の整備法は平成26年法律第68号となった。この但書は施行日を定める役目をすでに終えた規定であり、現行条文として直すべき誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.008938,
+"r_verdict": "refuted",
+"r_reason": "法律番号の空欄は、公布当時に引用先の整備法が未成立であったため空白とされたものが、同法案の不成立によりそのまま残った歴史的経緯によるものです。脱字や誤植ではなく、直すべき誤りとは言えません。",
+"r_decisive": "4",
+"r_cost": 0.021862,
+"confirmed": false,
+"unit_id": "420AC1000000080|suppl|1|1||",
+"unit_label": "附則第1条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.0545185,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "425M60000008008",
+"units": 12,
+"chars": 1173,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "425M60000008008",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第十三条第一項において準用する法第七条第一項",
+"fix": "法第七条第一項を準用する正しい条項の指定が必要",
+"explanation": "法第十三条第一項は地方自治法の規定を適用しない旨の規定であり、法第七条第一項を準用していない。",
+"related": "法第十三条第一項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F01ee761e4d",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "抽出された参照先本文の取り違え",
+"reason": "法第13条は、特別区を包括する道府県における特別区の設置について第3条から前条までの規定を準用する旨の規定と理解されます。その場合、第7条第1項の投票は同条第1項の準用による投票となります。指摘が示す「地方自治法第281条の4第8項は適用しない」という本文は、法第13条の別項の内容か抽出の誤りとみられます。法第13条第1項が第7条第1項を準用するという規則の書き方は妥当で、条文の誤りとは認められません。",
+"v_fix": "",
+"v_cost": 0.012956,
+"confirmed": false,
+"unit_id": "425M60000008008|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.029505250000000004,
+"errors": 0,
+"error_messages": []
+}

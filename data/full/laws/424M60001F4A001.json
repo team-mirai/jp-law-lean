@@ -1,0 +1,50 @@
+{
+"law": "424M60001F4A001",
+"units": 20,
+"chars": 1608,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 18,
+"law": "424M60001F4A001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該法人がその株主等の議決権の一部を保有しているものに限る。",
+"fix": "当該法人がその総株主等の議決権の一部を保有しているものに限る。",
+"explanation": "同号本文及び対応する第一条第四号、第四条第四号では「総株主等の議決権」とされており、「総」が脱落している。",
+"related": "U4、U13",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdf582eab98",
+"check": "reading",
+"unit": 18,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第5条第1項第4号の括弧内だけが「その株主等の議決権の一部」となっている。同号本文や第1条・第4条の各第4号の対応部分は「総株主等の議決権」で統一されており、「総」の脱落とみられる。意味は通じるが用語が揺れている。",
+"v_fix": "「当該法人がその総株主等の議決権の一部を保有しているものに限る。」に改める。",
+"v_cost": 0.007868,
+"r_verdict": "upheld",
+"r_reason": "第1条第1項第1号で「総株主等の議決権」と定義されており、同条第4号や第4条第4号の同趣旨の規定でも「総株主等の議決権の一部」とされている。第5条第1項第4号の該当箇所のみ「総」が脱落しており、明らかな不整合であるため。",
+"r_decisive": "1",
+"r_cost": 0.014,
+"confirmed": true,
+"unit_id": "424M60001F4A001|main|5|1|4|",
+"unit_label": "第5条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.03145225,
+"errors": 0,
+"error_messages": []
+}

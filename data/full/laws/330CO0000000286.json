@@ -1,0 +1,46 @@
+{
+"law": "330CO0000000286",
+"units": 125,
+"chars": 10648,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "330CO0000000286",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "同一の等級に該当する介護を要する後遺障害が二存する場合",
+"fix": "同一の等級に該当する介護を要する後遺障害が二以上存する場合",
+"explanation": "「二存する」は数を示す表現として不自然であり、同条の他の規定と同様に「二以上存する」とすべきです。",
+"related": "U16、U17、U18、U19",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1c8bf04708",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(意図的な表現)",
+"reason": "第2号(1)のかっこ書は同一等級の介護を要する後遺障害が「二」存する場合を明示的に含める趣旨で、「二以上」とは意味が異なる。別表第二の複数後遺障害の規定(二以上)とは趣旨が別であり、「二存する」は脱字ではなく条文どおりの表現と考えられる。",
+"v_fix": "",
+"v_cost": 0.00922,
+"confirmed": false,
+"unit_id": "330CO0000000286|main|2|1|2|1",
+"unit_label": "第2条第1項第2号(1)",
+"scope": "main"
+}
+],
+"cost": 0.04975025,
+"errors": 0,
+"error_messages": []
+}

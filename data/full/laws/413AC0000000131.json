@@ -1,0 +1,46 @@
+{
+"law": "413AC0000000131",
+"units": 260,
+"chars": 17723,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 97,
+"law": "413AC0000000131",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "内閣総理大臣及び財務大臣は、当該職員をして総会に出席させ",
+"fix": "内閣総理大臣及び財務大臣は、その指名する職員をして総会に出席させ",
+"explanation": "「当該職員」が指す職員は、本文中で特定されていない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb3d7cbf421",
+"check": "reading",
+"unit": 97,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の慣行どおりの表現",
+"reason": "「当該職員」は、「当該職員をして~させる」という日本の法令でよく使う表現で、内閣総理大臣及び財務大臣の指揮下にある職員を指す。法令では行政庁の所属職員を指す際に「当該職員」と書く慣行があり、本文で職員を個別に特定しないのが通常である。第30条第1項は抽出された本文が一文だけで前後の文脈が見えないが、そのことは条文の誤りを意味しない。指示対象が不明確で意味が通らないとまでは言えず、誤検出と判断する。",
+"v_fix": "",
+"v_cost": 0.003882,
+"confirmed": false,
+"unit_id": "413AC0000000131|main|30|1||",
+"unit_label": "第30条第1項",
+"scope": "main"
+}
+],
+"cost": 0.08205525,
+"errors": 0,
+"error_messages": []
+}

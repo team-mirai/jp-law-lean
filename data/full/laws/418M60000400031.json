@@ -1,0 +1,46 @@
+{
+"law": "418M60000400031",
+"units": 28,
+"chars": 1298,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "418M60000400031",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "審査請求人又は利害関係人の代理人であって",
+"fix": "審査請求人、利害関係人又はこれらの代理人であって",
+"explanation": "この書き方では、利害関係人本人による証拠の提示・意見の陳述が認められない一方、その代理人には認められる。第4条は本人の出席も予定している。",
+"related": "U8",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F22ecbc454c",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(本文の解釈の範囲内)",
+"reason": "「審査請求人又は利害関係人の代理人」は、審査請求人と利害関係人の双方の代理人を指す通常の書き方です。審査請求人本人の陳述は第1項、第2項が定めています。第1条第2項の書面を出した者が意見を述べる枠組みの中で、この項が代理人に限る趣旨とも読めます。利害関係人本人の扱いに曖昧さは残りますが、条文自体の明白な誤記や脱字とまでは言えません。",
+"v_fix": "",
+"v_cost": 0.011758,
+"confirmed": false,
+"unit_id": "418M60000400031|main|5|3||",
+"unit_label": "第5条第3項",
+"scope": "main"
+}
+],
+"cost": 0.022671,
+"errors": 0,
+"error_messages": []
+}

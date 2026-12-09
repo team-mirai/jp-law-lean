@@ -1,0 +1,50 @@
+{
+"law": "329M50400000002",
+"units": 3,
+"chars": 320,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "329M50400000002",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "都道府県国家地方警察に関するものは都道府県市警察に関する定とする",
+"fix": "都道府県国家地方警察に関するものは都道府県警察に関する定とする",
+"explanation": "移行先の警察組織は「都道府県警察」であり、「市」が余分である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdd612243a0",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "新警察法で自治体警察は廃止され、国家地方警察の都道府県単位の組織は「都道府県警察」に移行した。「都道府県市警察」という組織は存在せず、直前の「都道府県国家地方警察」との対応から見ても「市」は余分である。意味は推測できるため、誤りの程度は軽い。ただし、この規則は経過措置であり、実質的な役目はほぼ終えている。",
+"v_fix": "「都道府県市警察に関する定とする」を「都道府県警察に関する定とする」に改める。",
+"v_cost": 0.009102,
+"r_verdict": "upheld",
+"r_reason": "下の本文第2項には確かに「都道府県市警察」と記載されており、指摘の前提は成り立つ（観点1）。新警察法（昭和29年法律第162号）により自治体警察は廃止され、「都道府県警察」に一本化された。したがって、国家地方警察の都道府県単位の組織からの移行先は「都道府県警察」とするのが制度の趣旨に合致する（観点3）。「市」は明らかに余分な誤記（混入エラー）であり、校閲者の指摘は妥当で崩せない。",
+"r_decisive": "3",
+"r_cost": 0.019594,
+"confirmed": true,
+"unit_id": "329M50400000002|main|-|2||",
+"unit_label": "第2項",
+"scope": "main"
+}
+],
+"cost": 0.03347025,
+"errors": 0,
+"error_messages": []
+}

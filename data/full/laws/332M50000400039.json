@@ -1,0 +1,50 @@
+{
+"law": "332M50000400039",
+"units": 113,
+"chars": 4377,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 52,
+"law": "332M50000400039",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第二十一条の規定より登録を消除され",
+"fix": "第二十一条の規定により登録を消除され",
+"explanation": "「規定より」は、根拠を示す「規定により」の「に」が欠けている。対応する審判員の欠格事由でも「規定により」とされている。",
+"related": "U22",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffdaf48e83a",
+"check": "reading",
+"unit": 52,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第16条第1項第4号の「第二十一条の規定より登録を消除され」は、根拠を示す「規定により」の「に」が脱落した形に読める。第21条は競輪振興法人が選手登録を消除できる根拠規定であり、「規定により」とするのが自然で、「規定より」では文法的に不自然である。ただし意味は通じるので影響は小さい。現行本文がこの表記のままなら、条文上の誤記と判断できる。",
+"v_fix": "「第二十一条の規定により登録を消除され」に改める。",
+"v_cost": 0.004976,
+"r_verdict": "upheld",
+"r_reason": "提供された本文においても「第二十一条の規定より」となっており、指摘の前提は成り立ちます。法制執務上、根拠条文を示す場合は「規定により」と表記するのが通例であり、「規定より」とする慣行や制度上の合理的な理由は見出せません。明らかな「に」の脱字（誤記）と認められるため、条文上の誤りとする指摘は妥当です。",
+"r_decisive": "2",
+"r_cost": 0.013666,
+"confirmed": true,
+"unit_id": "332M50000400039|main|16|1|4|",
+"unit_label": "第16条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.03506,
+"errors": 0,
+"error_messages": []
+}

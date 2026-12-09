@@ -1,0 +1,46 @@
+{
+"law": "412M50000002015",
+"units": 19,
+"chars": 1661,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "412M50000002015",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "計量法第七十一条の条件に合格した騒音計",
+"fix": "計量法第七十一条の検定に合格した騒音計",
+"explanation": "計量法第七十一条は、検定を行った計量器が各号に適合するときに合格とする規定であり、合格する対象は「検定」です。",
+"related": "計量法第71条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F398b189fda",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(古くからの慣用表現)",
+"reason": "計量法第71条は見出しが「検定の合格条件」で、特定計量器が合格となる条件(構造と器差)を定める規定である。「第七十一条の条件に合格した騒音計」は、この合格条件に適合した(検定に合格した)騒音計という意味で通じる。騒音規制関係の法令で古くから使われている言い回しで、誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.008952,
+"confirmed": false,
+"unit_id": "412M50000002015|main|5|1|1|",
+"unit_label": "第5条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.021575,
+"errors": 0,
+"error_messages": []
+}

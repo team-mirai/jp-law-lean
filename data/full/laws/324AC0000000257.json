@@ -1,0 +1,50 @@
+{
+"law": "324AC0000000257",
+"units": 28,
+"chars": 1783,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "324AC0000000257",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第六条及び第七条の規定によつてこれを処理することができる。",
+"fix": "第六条の規定によつてこれを処理することができる。",
+"explanation": "参照先の第七条は削除されている。",
+"related": "U22",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe0607a5de2",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "削除条文への参照の残存",
+"reason": "第5条第1項は「第六条及び第七条の規定によつて」処理すると定めるが、第七条は削除されて本文がない。制定時は正しかったが、第七条の削除で参照先が空になった。第六条による処理は引き続き読めるため、適用を誤らせるほどではない。",
+"v_fix": "「第六条及び第七条の規定によつて」を「第六条の規定によつて」と改める。",
+"v_cost": 0.008438,
+"r_verdict": "upheld",
+"r_reason": "第5条第1項には「第六条及び第七条の規定によつてこれを処理することができる」と規定されていますが、参照先の第7条は実際に「削除」となっています。参照先の条文が削除されたにもかかわらず参照元の文言が整理されずに残っているのは、法制執務上の典型的な改正漏れ（不整合）です。未提示の事情等を考慮してもこの矛盾は解消されず、現行法における条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.011508,
+"confirmed": true,
+"unit_id": "324AC0000000257|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0318315,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "323AC0000000124",
+"units": 144,
+"chars": 11523,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "323AC0000000124",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "都道府県知事に届け出て、当該職員の立会いの下に当該大麻を廃棄しなければならない。",
+"fix": "立会いをする職員の特定が必要。",
+"explanation": "「当該職員」が指す職員は、この項及び前項に示されていない。",
+"related": "U43",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb2edf83175",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "「当該職員」の指示対象の省略",
+"reason": "「当該職員」は、届出を受けた都道府県知事の下で廃棄の立会い事務を担当する職員を指すと文脈から読める。旧大麻取締法の廃棄規定や麻薬及び向精神薬取締法の廃棄規定にも同じ書き方があり、法令上の慣行である。脱字や参照ミスとは言えず、適用を誤らせるおそれもない。",
+"v_fix": "",
+"v_cost": 0.010356,
+"confirmed": false,
+"unit_id": "323AC0000000124|main|12|2||",
+"unit_label": "第12条第2項",
+"scope": "main"
+}
+],
+"cost": 0.06408875,
+"errors": 0,
+"error_messages": []
+}

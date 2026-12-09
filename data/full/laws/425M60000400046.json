@@ -1,0 +1,46 @@
+{
+"law": "425M60000400046",
+"units": 24,
+"chars": 1349,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "425M60000400046",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "同項第三号に掲げる事項を変更しようとするときは、あらかじめ、",
+"fix": "同項第三号に掲げる事項の変更（次条に定める軽微な変更を除く。）をしようとするときは、あらかじめ、",
+"explanation": "法第十三条第四項は軽微な変更を事前届出の対象から除き、第4条はその範囲を定めているが、本項は軽微な変更を除外せず、事前届出を求めている。",
+"related": "U22、法第十三条第四項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F7c627262df",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "法のただし書で除外される軽微変更を省令が再掲しない書き方",
+"reason": "法第十三条第四項が軽微な変更を事前届出の対象から除外し、その範囲は第4条が定めている。第3条第1項は届出の手続を定める規定であり、法の例外を繰り返していなくても、軽微変更は法の定めによって除外される。省令が法の例外を再掲しないのは通常の書き方で、条文間に矛盾はない。",
+"v_fix": "",
+"v_cost": 0.009246,
+"confirmed": false,
+"unit_id": "425M60000400046|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.022226500000000003,
+"errors": 0,
+"error_messages": []
+}

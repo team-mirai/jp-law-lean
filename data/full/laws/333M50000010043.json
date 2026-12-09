@@ -1,0 +1,46 @@
+{
+"law": "333M50000010043",
+"units": 95,
+"chars": 10192,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 56,
+"law": "333M50000010043",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "亡失し、又は著しく損傷したときは、年金証書再交付請求書（別記様式第十三号）に亡失の理由を明らかにする資料を添えて",
+"fix": "亡失し、又は著しく損傷したときは、年金証書再交付請求書（別記様式第十三号）に亡失又は損傷の理由を明らかにする資料を添えて",
+"explanation": "証書を損傷した場合にも、証書を亡失した理由を明らかにする資料の添付が求められている。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff7f54fa8be",
+"check": "reading",
+"unit": 56,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "法令の書き方の慣行・指摘の読み違い",
+"reason": "第3項は「亡失し、又は著しく損傷したとき」に再交付を請求できると定め、「亡失の理由を明らかにする資料」を添えるとする。損傷の場合に亡失理由の資料を求めると読むのは厳密すぎる。類似の再交付規定でも同様の簡略な書き方が慣行として多く、損傷の場合はその事情を示す資料や損傷証書で足りると解せる。意味が通じず適用を誤らせるほどの誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.00413,
+"confirmed": false,
+"unit_id": "333M50000010043|main|6|3||",
+"unit_label": "第6条第3項",
+"scope": "main"
+}
+],
+"cost": 0.044074,
+"errors": 0,
+"error_messages": []
+}

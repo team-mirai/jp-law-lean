@@ -1,0 +1,46 @@
+{
+"law": "416AC0000000078",
+"units": 186,
+"chars": 16090,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 104,
+"law": "416AC0000000078",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第二十条第二項又は第四項の規定によりこれらを取り消したときも",
+"fix": "第二十条第二項又は第四項の規定によりこれを取り消したときも",
+"explanation": "取消しの対象は、前文の「第一項の認定」であり、複数の対象を指す「これら」は文脈に合わない。",
+"related": "U108、U110",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5188feb3ce",
+"check": "reading",
+"unit": 104,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指示語の用法(「これら」)",
+"reason": "第18条第3項前段は、認定を「公示」し「関係都道府県知事に通知」するという複数の措置を定めている。後段の「これら」は、認定そのものではなく、その認定について行った公示と通知を含む一連の事柄を受ける表現として読める。第20条第2項・第4項は認定の取消しを定めており、取消しも同様に公示・通知するという趣旨は明確である。「これ」が前段の「これを公示する」に使われているのに対し、「これら」が使われているのは、単数の「第一項の認定」を受ける表現としては不自然だが、複数の認定(複数の者に対する認定)を含意するとも解せる。意味は通じ、適用を誤らせることはない。",
+"v_fix": "",
+"v_cost": 0.00582,
+"confirmed": false,
+"unit_id": "416AC0000000078|main|18|3||",
+"unit_label": "第18条第3項",
+"scope": "main"
+}
+],
+"cost": 0.064637,
+"errors": 0,
+"error_messages": []
+}

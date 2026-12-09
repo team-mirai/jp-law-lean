@@ -1,0 +1,50 @@
+{
+"law": "420M60000008040",
+"units": 20,
+"chars": 719,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "420M60000008040",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "地方公営企業等金融機構の組織",
+"fix": "地方公共団体金融機構の組織",
+"explanation": "事業計画書に記載する組織の名称が、U12にある「地方公共団体金融機構」と一致していない。",
+"related": "U12",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8727b6e0ed",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "旧名称の改め漏れ",
+"reason": "この省令の題名と第1条第1項柱書の「地方公共団体金融機構法」は新名称である。法人名は令和元年改正で「地方公営企業等金融機構」から「地方公共団体金融機構」に改められた。第4号だけが旧名称のまま残っており、改正時の改め漏れと考えられる。事業計画書の記載事項としての意味は通じるが、現行の法人名とは一致しない。",
+"v_fix": "第4号を「地方公共団体金融機構の組織」に改める。",
+"v_cost": 0.009716,
+"r_verdict": "upheld",
+"r_reason": "提示された本文において、第1条第1項第4号は「地方公営企業等金融機構の組織」となっている。同項柱書で「地方公共団体金融機構法」と規定されているとおり、現在の法人名は「地方公共団体金融機構」である。事業計画書に記載すべき現在の組織の名称として旧法人名がそのまま残っているのは、名称変更時の明らかな改め漏れであり、法令上の不整合である。したがって、指摘を崩すことはできず、条文の誤りと言い切れる。",
+"r_decisive": "",
+"r_cost": 0.02246,
+"confirmed": true,
+"unit_id": "420M60000008040|main|1|1|4|",
+"unit_label": "第1条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.03905775,
+"errors": 0,
+"error_messages": []
+}

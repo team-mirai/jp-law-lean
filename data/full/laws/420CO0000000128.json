@@ -1,0 +1,46 @@
+{
+"law": "420CO0000000128",
+"units": 31,
+"chars": 6073,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 30,
+"law": "420CO0000000128",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "郡山市田村郡のうち三春町",
+"fix": "郡山市、田村郡のうち三春町",
+"explanation": "郡山市と田村郡のうち三春町を区切る読点が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0da49c4fc4",
+"check": "reading",
+"unit": 30,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "表のセル区切りの抽出欠落",
+"reason": "別表は表形式の条文で、「郡山市」と「田村郡のうち三春町」は表中で別の行や段として並んでいると考えられる。テキスト化の際に区切りが失われ、読点がないように見えているだけで、原文の誤りとは言えない。同じ表の岩手県の欄は読点で区切られており、表記の揺れとも断定できない。",
+"v_fix": "",
+"v_cost": 0.006836,
+"confirmed": false,
+"unit_id": "420CO0000000128|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.03528075,
+"errors": 0,
+"error_messages": []
+}

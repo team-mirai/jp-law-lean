@@ -1,0 +1,46 @@
+{
+"law": "431M60000008035",
+"units": 7,
+"chars": 496,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "431M60000008035",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第六十一条第九項の規定により不在者投票管理者が投票に立ち会わせることとした者",
+"fix": "不在者投票管理者による投票の立会いに関する規定への参照が必要",
+"explanation": "第六十一条第九項は南極地域におけるファクシミリ投票を定める規定であり、投票に立ち会わせる者について定めていない。",
+"related": "日本国憲法の改正手続に関する法律第61条第9項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F32029e94f0",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "国民投票法第61条第9項は南極地域のファクシミリ投票の規定で、指摘のとおり立会人そのものは定めていない。しかし、第2条第1項の各号は公職選挙法の南極投票の規定、同法施行令第56条第3項、国民投票法施行令第70条第3項という並びである。これは、南極投票の不在者投票管理者が立ち会わせる者を一貫して指していると読める。法第61条第9項は、その投票方式の根拠として引かれているだけで、参照先の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.022418,
+"confirmed": false,
+"unit_id": "431M60000008035|main|2|1|2|",
+"unit_label": "第2条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.03356725,
+"errors": 0,
+"error_messages": []
+}

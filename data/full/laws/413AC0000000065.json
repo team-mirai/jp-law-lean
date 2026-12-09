@@ -1,0 +1,46 @@
+{
+"law": "413AC0000000065",
+"units": 112,
+"chars": 9832,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 75,
+"law": "413AC0000000065",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該廃棄に係る高濃度ポリ塩化ビフェニル使用製品については、第十条第三項第二号",
+"fix": "当該廃棄に係る高濃度ポリ塩化ビフェニル使用製品については、当該所有事業者を第十条第三項第二号",
+"explanation": "届出を行った保管事業者とみなす対象となる所有事業者が、文の主文に示されていない。",
+"related": "U67,U69",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6e8628bceb",
+"check": "reading",
+"unit": 75,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "主語の省略は文脈上明確(誤検出)",
+"reason": "第4項は「所有事業者が、…届出を行った場合において、…廃棄したときは、…高濃度ポリ塩化ビフェニル使用製品については、…届出を行った保管事業者とみなす」という構文である。みなす対象は「当該廃棄に係る高濃度ポリ塩化ビフェニル使用製品」について、その所有事業者が保管事業者とみなされるという趣旨で、文脈上明らかである。法令では主語や対象を重ねて書かない慣行があり、欠落語ではない。",
+"v_fix": "",
+"v_cost": 0.006894,
+"confirmed": false,
+"unit_id": "413AC0000000065|main|18|4||",
+"unit_label": "第18条第4項",
+"scope": "main"
+}
+],
+"cost": 0.0435375,
+"errors": 0,
+"error_messages": []
+}

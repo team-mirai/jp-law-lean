@@ -1,0 +1,50 @@
+{
+"law": "337AC0000000100",
+"units": 52,
+"chars": 5107,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 51,
+"law": "337AC0000000100",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "地域として政令で定めるもの内において建築物用地下水を採取している者",
+"fix": "地域として政令で定めるものの内において建築物用地下水を採取している者",
+"explanation": "「もの」と「内」をつなぐ「の」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fffe4b251c2",
+"check": "reading",
+"unit": 51,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "「政令で定めるもの内において」は「もの」と「内」の間に「の」がなく、日本語として不自然で、「もの(地域)の内において」の意と読める。意味は通じるので、適用を誤らせるほどの誤りではない。経過措置としては役目を終えている可能性が高いが、書き誤りの指摘自体は妥当。",
+"v_fix": "「政令で定めるものの内において建築物用地下水を採取している者」に改める。",
+"v_cost": 0.00917,
+"r_verdict": "refuted",
+"r_reason": "該当箇所の「内（ない）」は「地域内」などのように接尾語として用いられています。「地域として政令で定めるもの」という名詞句全体に直接接続して「政令で定めるもの内（ない）」となっているため、「の」を補って「ものの内（うち）」とする必要はありません。法制執務上、名詞句に接尾語を直接付ける表現は存在し、意味も明確に成立するため、誤りとは言えません。",
+"r_decisive": "2",
+"r_cost": 0.018202,
+"confirmed": false,
+"unit_id": "337AC0000000100|suppl|-|2||",
+"unit_label": "附則第2項",
+"scope": "suppl"
+}
+],
+"cost": 0.047340499999999994,
+"errors": 0,
+"error_messages": []
+}

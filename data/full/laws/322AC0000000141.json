@@ -1,0 +1,46 @@
+{
+"law": "322AC0000000141",
+"units": 321,
+"chars": 29498,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 257,
+"law": "322AC0000000141",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第五条の六第三項の規定による求めに対して事実に相違する報告をしたとき",
+"fix": "第五条の六第二項の規定による求めに対して事実に相違する報告をしたとき",
+"explanation": "第五条の六第三項は、前項の規定による求めに応じる義務を定めており、求めの根拠規定は第二項である。",
+"related": "第五条の六第三項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F83738eb64d",
+"check": "reading",
+"unit": 257,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "第五条の六第三項は「前項の規定による求めがあつたときは…その求めに応じなければならない」と定める。「第三項の規定による求め」という表現は、第三項が定める応答義務に基づく求めという意味で不自然ではなく、第三項の義務違反として是正勧告の対象とする構造である。後段の「第五条の六第三項の規定の違反」とも整合し、参照先の誤りではない。",
+"v_fix": "",
+"v_cost": 0.006878,
+"confirmed": false,
+"unit_id": "322AC0000000141|main|48_3|2||",
+"unit_label": "第48の3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.13668525,
+"errors": 0,
+"error_messages": []
+}

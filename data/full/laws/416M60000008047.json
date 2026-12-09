@@ -1,0 +1,46 @@
+{
+"law": "416M60000008047",
+"units": 38,
+"chars": 1841,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "416M60000008047",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "都道府県又は市町村（以下「都道府県等」という）に無償で使用させる",
+"fix": "都道府県又は市町村（以下「都道府県等」という。）に無償で使用させる",
+"explanation": "略称を定める括弧書きの末尾に句点が欠けている。",
+"related": "U2",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F83428f2369",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書きの句点の有無(慣行どおり)",
+"reason": "法令の略称を定める括弧書き「(以下「○○」という。)」では、括弧内の「という」の後に句点を付すのが通例で、「という」の後の句点が欠けると形式上は不統一になる。ただし、本件は同じ号内の「(以下「法」という。)」には句点があるのに「という」だけ句点がなく、確かに不揃いである。とはいえ、これは意味を変えない表記上の揺れにとどまる。なお、指摘は「括弧書きの末尾に句点が欠けている」とするが、現行の条文の表記は原文どおりで、改める必要がある誤りとまでは言い難い。",
+"v_fix": "",
+"v_cost": 0.005446,
+"confirmed": false,
+"unit_id": "416M60000008047|main|1|1|1|",
+"unit_label": "第1条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.0125165,
+"errors": 0,
+"error_messages": []
+}

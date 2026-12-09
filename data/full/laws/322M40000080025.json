@@ -1,0 +1,50 @@
+{
+"law": "322M40000080025",
+"units": 23,
+"chars": 934,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "322M40000080025",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "但し、第八条の場合は文部大臣とする。",
+"fix": "但し、第八条の場合は文部科学大臣とする。",
+"explanation": "文部大臣は現在置かれておらず、現行の監督庁の指定に旧称が残っている。",
+"related": "U19",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb7ef88f3a4",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "旧官職名の残存",
+"reason": "「文部大臣」は2001年の省庁再編で文部科学大臣に代わっており、旧称が残っていることは指摘のとおりである。ただしこの附則は制定当時(文部省・監督庁の時代)には正しい規定である。旧称の読み替えは整備法などの一般的な読替規定で処理されるのが通例で、この規程自体を改正していないために字句が残っているにすぎない。意味は通じ、適用を誤らせるほどではないため、現行の条文を直すべき誤りではなく、前提が変わって残った不整合と見るのが相当である。",
+"v_fix": "改正するなら「文部大臣」を「文部科学大臣」に改める。ただし実務上は読替えで足りる。",
+"v_cost": 0.007536,
+"r_verdict": "upheld",
+"r_reason": "省庁再編に伴う行政機関名の変更は、整備法や整備省令によって直接字句を改正するのが法制執務の原則である。一般的な読替規定に委ねて旧称を現行法令に残すことは通例ではない。したがって、本附則に「文部大臣」という旧称が残っているのは、改正漏れによる現行条文の明白な誤り・不整合である。どの観点からも現行条文として正しいとは言えず、指摘は崩れない。",
+"r_decisive": "",
+"r_cost": 0.048018,
+"confirmed": true,
+"unit_id": "322M40000080025|suppl|2|1||",
+"unit_label": "附則第2条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.06960575,
+"errors": 0,
+"error_messages": []
+}

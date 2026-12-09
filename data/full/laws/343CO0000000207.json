@@ -1,0 +1,46 @@
+{
+"law": "343CO0000000207",
+"units": 3,
+"chars": 260,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "343CO0000000207",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "船舶職員法（昭和二十六年法律第百四十九号）",
+"fix": "船舶職員及び小型船舶操縦者法（昭和二十六年法律第百四十九号）",
+"explanation": "適用を除外する現行法の名称が、改題前の名称のままとなっている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7614f297fd",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "旧題名の引用（改題）",
+"reason": "本政令は昭和43年の復帰時の政令で、「船舶職員法」は当時の法律名の引用。同法は後に「船舶職員及び小型船舶操縦者法」と改題されたが、改題は法令名の変更にすぎず、改題前の名称を用いた既存の引用は改正されないのが通例。昭和26年法律第149号で同一法令が特定されており、第18条・第21条も現行法に対応しているため、意味を誤らせる誤りではない。",
+"v_fix": "",
+"v_cost": 0.005676,
+"confirmed": false,
+"unit_id": "343CO0000000207|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01421025,
+"errors": 0,
+"error_messages": []
+}

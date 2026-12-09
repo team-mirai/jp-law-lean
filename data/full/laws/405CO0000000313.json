@@ -1,0 +1,46 @@
+{
+"law": "405CO0000000313",
+"units": 7,
+"chars": 374,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "405CO0000000313",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第二条に規定する福祉用具（次項において単に「福祉用具」という。）",
+"fix": "法第二条に規定する福祉用具（この項において単に「福祉用具」という。）",
+"explanation": "略称の適用先とされた次項には「福祉用具」が現れず、この項の後段で用いられている。",
+"related": "U4",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F65ad8b488e",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "略称の適用範囲の表記",
+"reason": "「次項において」とあるが、略称「福祉用具」は同項後段の「当該福祉用具の研究開発」で実際に使われている。第3項に語は現れないが、意味は明確で適用を誤らせるおそれはない。形式上のずれにとどまり、直すべき誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00943,
+"confirmed": false,
+"unit_id": "405CO0000000313|main|-|2||",
+"unit_label": "第2項",
+"scope": "main"
+}
+],
+"cost": 0.0160355,
+"errors": 0,
+"error_messages": []
+}

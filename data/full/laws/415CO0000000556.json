@@ -1,0 +1,46 @@
+{
+"law": "415CO0000000556",
+"units": 133,
+"chars": 6368,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 94,
+"law": "415CO0000000556",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "独立行政法人労働者健康福祉機構の理事長が指定し、その旨を官報により公告した独立行政法人労働者健康福祉機構の役員又は職員",
+"fix": "独立行政法人労働者健康安全機構の理事長が指定し、その旨を官報により公告した独立行政法人労働者健康安全機構の役員又は職員",
+"explanation": "承継した権利の登記手続に関する読み替え先で、機構の理事長及び役職員を旧名称で表している。",
+"related": "U3",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe3f849dcfb",
+"check": "reading",
+"unit": 94,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "旧名称の使用は経過措置として意図的",
+"reason": "附則第6条は旧独立行政法人労働者健康福祉機構から労働者健康安全機構への承継に伴う経過措置で、読み替え後の「独立行政法人労働者健康福祉機構」は承継時の旧法人名を指す書き方と解される。旧名称を用いること自体は誤記と断定できず、指摘は読み違いの可能性が高い。",
+"v_fix": "",
+"v_cost": 0.010166,
+"confirmed": false,
+"unit_id": "415CO0000000556|suppl|6|1||",
+"unit_label": "附則第6条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.04380325,
+"errors": 0,
+"error_messages": []
+}

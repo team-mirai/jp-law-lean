@@ -1,0 +1,50 @@
+{
+"law": "329M50000002050",
+"units": 108,
+"chars": 12259,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 103,
+"law": "329M50000002050",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "地形分類予察図及び自然地分類予察図の記号",
+"fix": "地形分類予察図及び自然地形分類予察図の記号",
+"explanation": "「自然地分類予察図」は「自然地形分類予察図」の「形」が脱落している。",
+"related": "第16条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F169115cb0e",
+"check": "reading",
+"unit": 103,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "別表第五の見出し「地形分類予察図及び自然地分類予察図の記号」のうち「自然地分類予察図」は、同じ別表の列見出し「自然地形分類図」や備考欄「自然地形分類予察図」、第16条の「自然地形分類予察図」と食い違う。「自然地分類予察図」という図は準則に存在せず、「形」の脱落と見るのが自然である。意味は通じるので影響は小さい。",
+"v_fix": "「自然地分類予察図の記号」を「自然地形分類予察図の記号」に改める。",
+"v_cost": 0.01561,
+"r_verdict": "upheld",
+"r_reason": "別表第五の列見出しには確かに「自然地分類予察図」と記載されています。しかし、第16条では「自然地形分類予察図」という名称で図面が規定され、同条第2項第2号で別表第五の記号に従うことが明記されています。また、別表第五自体の溶岩台地の欄にも「自然地形分類予察図」と記載されています。「自然地分類予察図」は正式な図面名と食い違う明白な脱字であり、慣行や趣旨などのいずれの観点からも正当化できず、条文の誤りと言い切れます。",
+"r_decisive": "",
+"r_cost": 0.021794,
+"confirmed": true,
+"unit_id": "329M50000002050|appdx:4||||",
+"unit_label": "別表第五",
+"scope": "appdx:4"
+}
+],
+"cost": 0.072806,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "347M50004C08001",
+"units": 84,
+"chars": 9793,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 57,
+"law": "347M50004C08001",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "出頭した当事者及び参加人並びにこれらの者の代理人及び補佐人（以下この項及び第三十項において「当事者等」と総称する。）",
+"fix": "当事者及び参加人並びにこれらの者の代理人及び補佐人（以下この項及び第三十項において「当事者等」と総称する。）のうち出頭した者",
+"explanation": "「当事者等」の定義に出頭した当事者及び参加人しか含まれないため、次号の「出頭しなかつた当事者等」に出頭しなかった当事者及び参加人が含まれない。",
+"related": "U58",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7f67387067",
+"check": "reading",
+"unit": 57,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第4号の「当事者等」は出頭した者に限った定義だが、第5号の「出頭しなかつた当事者等」は、当事者・参加人・代理人・補佐人のうち出頭しなかった者を指すという通常の読み方ができる。第5号は「当事者及びその代理人」と書き分けており、定義の対象は出頭の有無に関わらない当事者等と解せる。これは行政手続法施行規則等の聴聞調書規定と同様の一般的な書き方で、実務上も意味が通る。定義の字句が厳密さを欠くとはいえ、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.01124,
+"confirmed": false,
+"unit_id": "347M50004C08001|main|12|28|4|",
+"unit_label": "第12条第28項第4号",
+"scope": "main"
+}
+],
+"cost": 0.0494465,
+"errors": 0,
+"error_messages": []
+}

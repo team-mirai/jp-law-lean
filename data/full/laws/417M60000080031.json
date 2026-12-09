@@ -1,0 +1,46 @@
+{
+"law": "417M60000080031",
+"units": 29,
+"chars": 3433,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "417M60000080031",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "電子計算機その他の機器に表示及び書面を作成できる措置",
+"fix": "電子計算機その他の機器に表示すること及び書面を作成することができる措置",
+"explanation": "「表示」に述語が欠けており、機器への表示と書面の作成が文法上つながっていない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffc9ae8e8d7",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(標準的な法令の書きぶり)",
+"reason": "「電子計算機その他の機器に表示及び書面を作成できる措置」は、「電子計算機その他の機器に(表示し)、及び書面を作成できる」という意味。多くの省令で同じ定型表現が使われている。「表示」は「できる」に係る動作名詞で、「表示及び書面を作成」は「表示」と「書面の作成」を並列したものと読める。厳密には「表示し、及び」とも書けるが、定型的な書き方なので条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.006234,
+"confirmed": false,
+"unit_id": "417M60000080031|main|4|2||",
+"unit_label": "第4条第2項",
+"scope": "main"
+}
+],
+"cost": 0.021657,
+"errors": 0,
+"error_messages": []
+}

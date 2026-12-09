@@ -1,0 +1,46 @@
+{
+"law": "417M60000100021",
+"units": 317,
+"chars": 22210,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 262,
+"law": "417M60000100021",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該製品中に石綿がその重量の〇・一パーセントを超えて含有しないこと",
+"fix": "当該製品が石綿をその重量の〇・一パーセントを超えて含有しないこと",
+"explanation": "「含有する」の対象である石綿が、主語として書かれている。製品を主語とし、石綿を目的語とする必要がある。",
+"related": "U273",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd44553ab69",
+"check": "reading",
+"unit": 262,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「当該製品中に石綿がその重量の〇・一パーセントを超えて含有しない」は、「製品中に」という場所を示す句に続けて「石綿が…含有しない」と書いたもので、日本語として自然な表現。「含有する」は「石綿が製品中に含まれる」という自動詞的な用法で、石綿が主語になることに問題はない。冒頭の「製品が石綿を含有する」という書き方と言い換えは可能だが、どちらも誤りではない。意味が変わる誤りでもない。",
+"v_fix": "",
+"v_cost": 0.005018,
+"confirmed": false,
+"unit_id": "417M60000100021|main|46_2|1||",
+"unit_label": "第46の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.1074505,
+"errors": 0,
+"error_messages": []
+}

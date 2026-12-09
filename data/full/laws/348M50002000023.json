@@ -1,0 +1,46 @@
+{
+"law": "348M50002000023",
+"units": 25,
+"chars": 1628,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "348M50002000023",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "次の各号に掲げる事業の区分に応じ、当該各号に掲げる額とする。",
+"fix": "対象となる事業の範囲と、事業ごとに求めた額の集計方法を定める必要がある。",
+"explanation": "政令は労働保険事務組合ごとに加算する額を定めるが、事務組合に複数の事業が委託されている場合に、各事業に対応する額から加算額をどう算定するかが定められていない。",
+"related": "U11、U14",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F21c3444426",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "政令第2条第1項は「厚生労働省令で定める額」を加算額とする。省令第1条は事業の区分ごとに額を定めており、これは委託事業ごとの単価を示すものと読める。複数の事業が委託されている場合にそれらを合算して加算額を出す方法は、規定の趣旨から自然に導かれる。この点に明文がなくても条文の誤りではなく、立法上の不備ともいえない。また、政令は加算額を事務組合ごとに定めるのではなく、報奨金の額を事務組合ごとに定めている。",
+"v_fix": "",
+"v_cost": 0.005074,
+"confirmed": false,
+"unit_id": "348M50002000023|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02165575,
+"errors": 0,
+"error_messages": []
+}

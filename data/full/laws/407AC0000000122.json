@@ -1,0 +1,46 @@
+{
+"law": "407AC0000000122",
+"units": 43,
+"chars": 3174,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 38,
+"law": "407AC0000000122",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第九十九条の二第一項第二号の規定の適用については、それぞれ派遣先の機関の業務を公務とみなす。",
+"fix": "第九十九条の二第一項第二号に係る扱いを再検討する必要がある。",
+"explanation": "参照先の自衛隊法第九十九条の二第一項第二号は、自衛官としての在職期間に応じた償還額を定める規定であり、公務に関する要件を定めていない。派遣先の業務を公務とみなしても、同号の適用には作用しない。",
+"related": "自衛隊法第99条の2第1項第2号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F975624bcb5",
+"check": "reading",
+"unit": 38,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "自衛隊法第99条の2第1項は、留学を命ぜられた学生が一定期間内に離職した場合の償還義務を定める。同項ただし書に公務による災害での免職などを除外する規定があると考えられ、公務性が適用に関わる。第2号の本文は償還額の算定のみを示すが、条文引用は「第一項第二号」という項号単位で、ただし書や関連規定を含む適用の仕組みの一部とみなせる。第98条第4項、第99条第1項が公務災害を要件とすることと並べた立法で、参照先の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.006174,
+"confirmed": false,
+"unit_id": "407AC0000000122|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.029138249999999997,
+"errors": 0,
+"error_messages": []
+}

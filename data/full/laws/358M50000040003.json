@@ -1,0 +1,46 @@
+{
+"law": "358M50000040003",
+"units": 11,
+"chars": 1038,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "358M50000040003",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "当該額面金額から当該請求に係る金額を控除した金額",
+"fix": "実際の償還額と日本銀行の買取額を踏まえて控除額を定める規定が必要",
+"explanation": "前条は請求額の一部だけを償還する場合も含むが、この規定では請求額の全額を控除する。未償還額について日本銀行に買取りが命じられない場合にも、銀行に交付される債券の額面が減り過ぎる。",
+"related": "U6、U8",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5b4121f790",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第7条第1項は、通貨代用国庫債券の額面の一部について請求があったとき、元の債券と引換えに残額(額面から請求額を控除した額)を額面とする債券を交付する、という通常の分割・差替えの規定である。請求額の全額を控除するのは、請求額が支払われて債券が消滅するためで、論理的に整合している。指摘は、請求額の一部しか償還されない場合を前提とした推測にすぎず、条文本文からは裏付けられない。",
+"v_fix": "",
+"v_cost": 0.006776,
+"confirmed": false,
+"unit_id": "358M50000040003|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0184865,
+"errors": 0,
+"error_messages": []
+}

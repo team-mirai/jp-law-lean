@@ -1,0 +1,50 @@
+{
+"law": "347CO0000000186",
+"units": 226,
+"chars": 20146,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 47,
+"law": "347CO0000000186",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "漁船の改造、建造、又は取得に必要な資金",
+"fix": "漁船の改造、建造又は取得に必要な資金",
+"explanation": "「又は」の直前の読点が不要です。",
+"related": "U46",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff4b7ae6e70",
+"check": "reading",
+"unit": 47,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "不要な読点",
+"reason": "「改造、建造、又は取得」は三つの語を並べる並列で、法令の通例では最後の接続詞「又は」の直前に読点を打たない。同条の(1)「改良、造成又は復旧」や(14)「改良、造成、復旧又は取得」とも不統一である。意味は変わらないが、表記上の誤りである。",
+"v_fix": "「漁船の改造、建造又は取得に必要な資金」とする。",
+"v_cost": 0.020658,
+"r_verdict": "upheld",
+"r_reason": "法制執務の慣例上、3つ以上の語句を並列して結ぶ場合、「A、B又はC」のように最後の接続詞の直前には読点を打たないのが原則です。実際に、同項第1号(1)の「改良、造成又は復旧」や(14)の「改良、造成、復旧又は取得」では読点が打たれていません。一方、(15)にのみ「改造、建造、又は取得」と読点が存在しており、法制執務の原則に反し、条文内で不統一が生じています。したがって、現行法令の表記上の誤り・不整合であるとする校閲者の指摘は正当であり、覆すことはできません。",
+"r_decisive": "",
+"r_cost": 0.038746,
+"confirmed": true,
+"unit_id": "347CO0000000186|main|2|1|1|15",
+"unit_label": "第2条第1項第1号(15)",
+"scope": "main"
+}
+],
+"cost": 0.13564225,
+"errors": 0,
+"error_messages": []
+}

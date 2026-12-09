@@ -1,0 +1,50 @@
+{
+"law": "416AC0000000031",
+"units": 306,
+"chars": 30788,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 200,
+"law": "416AC0000000031",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "同項の規定により水域保管理者を選任すること。",
+"fix": "同項の規定により水域保安管理者を選任すること。",
+"explanation": "第三十八条第一項で選任を求めているのは「水域保安管理者」であり、「安」が欠けている。",
+"related": "U186",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc00b08179f",
+"check": "reading",
+"unit": 200,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "脱字(水域保安管理者の「安」の脱落)",
+"reason": "第38条第1項および同条第2項で定義される用語は「水域保安管理者」であり、第42条第1項第2号の「水域保管理者」は「安」が脱落した誤記である。同号の前半では「水域保安管理者」と正しく書かれており、用語の不一致が明白。意味は通じるが、現行条文の誤りとして直すべきである。",
+"v_fix": "「水域保管理者」を「水域保安管理者」に改める。",
+"v_cost": 0.005808,
+"r_verdict": "upheld",
+"r_reason": "条文第42条第1項第2号の後半において「水域保管理者」と表記されているのは、同号前半や第38条第1項の「水域保安管理者」と照らし合わせて明白な「安」の脱字であり、他の条項や法制執務の慣行等いずれの観点からも正当化できないため。",
+"r_decisive": "1",
+"r_cost": 0.015492,
+"confirmed": true,
+"unit_id": "416AC0000000031|main|42|1|2|",
+"unit_label": "第42条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.14356475,
+"errors": 0,
+"error_messages": []
+}

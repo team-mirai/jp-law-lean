@@ -1,0 +1,46 @@
+{
+"law": "402CO0000000258",
+"units": 13,
+"chars": 1652,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 8,
+"law": "402CO0000000258",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "（以下この項において「旧特許法」という。）",
+"fix": "（以下「旧特許法」という。）",
+"explanation": "「旧特許法」の定義がこの項内に限定されているが、次項でも定義なしに同じ語を用いている。",
+"related": "U9",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F10aa9fbcf4",
+"check": "reading",
+"unit": 8,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "defined_term_scope",
+"reason": "第1項の「この項において」という限定は、第2項で「旧特許法」を用いる点と一見食い違う。しかし第2項は第1項を受けた「前項の規定にかかわらず」の項であり、第1項で旧法の効力が存続するとされた「旧特許法」を指すことは文脈上明らかである。本項は施行時に制定された附則で、この種の書き方は慣行に反せず、解釈に疑義もない。条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004116,
+"confirmed": false,
+"unit_id": "402CO0000000258|suppl|2|1||",
+"unit_label": "附則第2条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.0170665,
+"errors": 0,
+"error_messages": []
+}

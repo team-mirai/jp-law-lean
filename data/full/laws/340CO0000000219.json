@@ -1,0 +1,46 @@
+{
+"law": "340CO0000000219",
+"units": 7,
+"chars": 49124,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "340CO0000000219",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "各下流の河川水面二新門司防波堤灯台",
+"fix": "二つの区域を区分し、又は接続する文言が必要",
+"explanation": "関門港の区域の記述中に「二」がありますが、先行する区域には対応する区分番号「一」がなく、そのままでは二つの区域の記述がつながりません。",
+"related": "別表第一（関門港）",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F127bd9fc72",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "区域の列挙番号の読み違い",
+"reason": "別表第一の関門港の区域は、区域を「一」「二」と番号を付けて列挙する書き方だと考えられる。「二」は第二の区域を示す区分番号であり、誤記ではない。指摘が「一」を見つけられないのは、「一」が別の位置にあるか、表の抽出で落ちたためと思われる。提示された本文は関門港の手前で切れており、「一」の有無は確認できないが、番号付き列挙の通常の形式なので条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.027068,
+"confirmed": false,
+"unit_id": "340CO0000000219|appdx:0||||",
+"unit_label": "別表第一",
+"scope": "appdx:0"
+}
+],
+"cost": 0.099407,
+"errors": 0,
+"error_messages": []
+}

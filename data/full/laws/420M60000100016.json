@@ -1,0 +1,46 @@
+{
+"law": "420M60000100016",
+"units": 105,
+"chars": 7350,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "420M60000100016",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "法第百三十九条第一項第二号に掲げる業務に関する事務の処理",
+"fix": "法第百三十九条第一項第二号及び第三号に掲げる業務に関する事務の処理",
+"explanation": "後期高齢者医療特別会計に属する業務には法第百三十九条第一項第三号の業務も含まれるが、その事務の処理に係る経理が明示されていない。",
+"related": "U3、法第124条の5第1項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffc5e6ae4d0",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第2条第2項第2号は、出産育児支援金・出産育児関係事務費拠出金の徴収と出産育児交付金の交付に係る経理を明示している。これらは法第139条第1項第3号の業務そのものである。第1項第2号も第2号及び第3号の業務を後期高齢者医療特別会計に区分している。末尾の「事務の処理に係る経理」が第2号業務しか挙げていないのは、第3号業務の事務費が拠出金の徴収に係る経理に含まれるためで、経理が欠落しているわけではない。なお指摘が引く法第124条の5第1項の事務費拠出金も同号に列挙済みである。",
+"v_fix": "",
+"v_cost": 0.012036,
+"confirmed": false,
+"unit_id": "420M60000100016|main|2|2|2|",
+"unit_label": "第2条第2項第2号",
+"scope": "main"
+}
+],
+"cost": 0.04444325,
+"errors": 0,
+"error_messages": []
+}

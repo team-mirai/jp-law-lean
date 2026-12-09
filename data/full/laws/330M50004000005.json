@@ -1,0 +1,46 @@
+{
+"law": "330M50004000005",
+"units": 346,
+"chars": 20971,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 312,
+"law": "330M50004000005",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "法第八十六条第一項の規定による認可書の謄本",
+"fix": "法第八十六条第一項の規定による認可書の謄本（施行者が個人施行者、組合、区画整理会社、市町村又は機構等である場合に限る。）",
+"explanation": "法第八十六条第一項は、国土交通大臣又は都道府県が施行者である場合には換地計画の認可を要するとしていない。一方、第百七条第一項の通知は施行者一般に求められるため、これらの場合には認可書を添付できない。",
+"related": "U311、土地区画整理法第86条第1項、第107条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F08ddd89ec8",
+"check": "reading",
+"unit": 312,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(認可不要の場合の書類添付)",
+"reason": "法第86条第1項は国土交通大臣・都道府県施行の換地計画に認可を要しないが、第22条第1項第1号は「同項の規定による認可書」を添付するもので、認可を受けた場合を前提とする。認可がない場合は添付すべき認可書が存在せず、当然に添付不要と解されるのが通常の読み方である。このような不要の場合を一々書かないのは法令の通例で、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.0046,
+"confirmed": false,
+"unit_id": "330M50004000005|main|22|1|1|",
+"unit_label": "第22条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.12934875,
+"errors": 0,
+"error_messages": []
+}

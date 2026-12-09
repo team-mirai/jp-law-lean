@@ -1,0 +1,50 @@
+{
+"law": "327R00000012002",
+"units": 51,
+"chars": 2661,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "327R00000012002",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "動議は、出席議員のうち五名以上の賛成がなければ",
+"fix": "動議は、出席委員のうち五名以上の賛成がなければ",
+"explanation": "国内委員会の構成員は「委員」であり、「議員」は誤りと考えられる。",
+"related": "U10",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F212cde8c9c",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "日本ユネスコ国内委員会の構成員は「委員」であり、会議の出席者も「出席委員」と呼ぶのが自然です。「議員」は国会や地方議会の構成員を指す語で、国内委員会には当てはまりません。文意は通じるため、誤記としては軽微です。ただし、この条文だけでは他条の用語を確認できないため、「議員」が当初からの用語である可能性は残ります。",
+"v_fix": "「出席議員のうち五名以上の賛成」を「出席委員のうち五名以上の賛成」に改める。",
+"v_cost": 0.007734,
+"r_verdict": "upheld",
+"r_reason": "日本ユネスコ国内委員会の構成員は「委員」であり（ユネスコ活動に関する法律第9条）、「議員」とするのは明白な誤りです。実際の『日本ユネスコ国内委員会運営規則』第11条第2項も「出席委員」と規定されており、与えられた条文テキストの誤記を修正する本指摘は正当です。したがって、いずれの観点からも指摘を崩すことはできません。",
+"r_decisive": "",
+"r_cost": 0.031204,
+"confirmed": true,
+"unit_id": "327R00000012002|main|11|2||",
+"unit_label": "第11条第2項",
+"scope": "main"
+}
+],
+"cost": 0.049368499999999996,
+"errors": 0,
+"error_messages": []
+}

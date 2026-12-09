@@ -1,0 +1,46 @@
+{
+"law": "331CO0000000248",
+"units": 182,
+"chars": 10335,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 152,
+"law": "331CO0000000248",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "再審査請求人に読み聞かせて誤りのないことを確認した上、再審査請求人とともに",
+"fix": "申立人に読み聞かせて誤りのないことを確認した上、申立人とともに",
+"explanation": "審理のための処分は、再審査請求人以外の当事者や法第三十六条の規定により指名された者も申し立てることができる。その口頭申立てについても、再審査請求人に読み聞かせ、氏名を記載させることになる。",
+"related": "U151、法第四十六条第一項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc93ca79e1a",
+"check": "reading",
+"unit": 152,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(条文の誤りではない)",
+"reason": "第30条第1項は、法第46条第1項の審理のための処分の申立てについて第13条を準用する。法第46条第1項は審理のための処分を求める主体を再審査請求人としているため、申立人は再審査請求人である。第2項が「再審査請求人に読み聞かせ、再審査請求人とともに氏名を記載」と定めるのは、準用に当たって「審査請求人」を読み替えた結果として整合している。他の当事者や法第36条の指名者が申し立てるという前提は条文上の根拠が乏しく、誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004586,
+"confirmed": false,
+"unit_id": "331CO0000000248|main|30|2||",
+"unit_label": "第30条第2項",
+"scope": "main"
+}
+],
+"cost": 0.056892500000000006,
+"errors": 0,
+"error_messages": []
+}

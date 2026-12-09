@@ -1,0 +1,46 @@
+{
+"law": "423CO0000000114",
+"units": 221,
+"chars": 22053,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 217,
+"law": "423CO0000000114",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前条第一項の規定により公示された工事の区間につき、",
+"fix": "前条第一項の規定により公示された工事の区域につき、",
+"explanation": "前条第一項で公示するのは工事の「区域」であり、「区間」ではない。",
+"related": "U198",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F714135355c",
+"check": "reading",
+"unit": 217,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "区域と区間の語の使い分けに関する指摘",
+"reason": "第26条第1項が公示するのは「工事の区域及び工事の開始の日」で、第27条第2項は「工事の区間」と書く。語は異なるが、同種の代行規定(河川法の工事区間など)では、公示された区域のうち工事を行う区間という意味で「区間」を使う例があり、意味は通じる。国の権限の行使期間を定めるという趣旨は変わらず、適用を誤らせるおそれもない。ただし同条の他の施行令の対応規定と照合しないと、「区間」が起草上の誤記かどうかは断定できない。現行条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.006462,
+"confirmed": false,
+"unit_id": "423CO0000000114|main|27|2||",
+"unit_label": "第27条第2項",
+"scope": "main"
+}
+],
+"cost": 0.12198075,
+"errors": 0,
+"error_messages": []
+}

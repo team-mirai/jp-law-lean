@@ -1,0 +1,46 @@
+{
+"law": "326AC1000000249",
+"units": 626,
+"chars": 52659,
+"requests": 12,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 518,
+"law": "326AC1000000249",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "前項の測量若しくは実地調査若しくは標識建設の支障となる",
+"fix": "前項の測量若しくは実地調査又はこの項の標識建設の支障となる",
+"explanation": "前項は測量及び実地調査を規定するが、標識の建設はこの項に規定されている。",
+"related": "U517",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb062a8928b",
+"check": "reading",
+"unit": 518,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "第3項の「前項の測量若しくは実地調査若しくは標識建設の支障となる立木竹」は、「前項の測量若しくは実地調査」と「(この項の)標識建設」を並べた表現である。「前項の」が係るのは測量・実地調査だけで、標識建設は同項前段で規定済みのものを指す。指摘は「前項の」が標識建設にまで係ると誤読しており、条文に誤りはない。",
+"v_fix": "",
+"v_cost": 0.004136,
+"confirmed": false,
+"unit_id": "326AC1000000249|main|188|3||",
+"unit_label": "第188条第3項",
+"scope": "main"
+}
+],
+"cost": 0.23035449999999996,
+"errors": 0,
+"error_messages": []
+}

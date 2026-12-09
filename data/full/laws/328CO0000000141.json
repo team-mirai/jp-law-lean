@@ -1,0 +1,46 @@
+{
+"law": "328CO0000000141",
+"units": 133,
+"chars": 9505,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 116,
+"law": "328CO0000000141",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "ただし、当該外国法人がその事業の全部を開始するまでに相当の期間を要すると認められるときは",
+"fix": "「当該外国法人」がどの法人を指すかを特定する文言が必要",
+"explanation": "この項にも委任元の法第六十九条第三項にも、外国法人の指示対象が示されていない。同条第二項には海外投資の相手方と関係外国法人が登場するが、どの法人を指すのか明らかでない。",
+"related": "貿易保険法第69条第2項、第3項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa32e4c2e02",
+"check": "reading",
+"unit": 116,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指示対象の読み違い",
+"reason": "「当該外国法人」は、海外投資保険の対象となる海外投資の相手方である外国法人を指すと読める。保険期間を定める本条の文脈と、法第六十九条の海外投資の定めから、指示対象は特定できる。施行令が委任元の法の概念を「当該」で受ける書き方は通例で、意味が変わる不備ではない。ただし、法第六十九条第二項の本文は示されておらず、確認できていない。",
+"v_fix": "",
+"v_cost": 0.012618,
+"confirmed": false,
+"unit_id": "328CO0000000141|main|23|1||",
+"unit_label": "第23条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06482075,
+"errors": 0,
+"error_messages": []
+}

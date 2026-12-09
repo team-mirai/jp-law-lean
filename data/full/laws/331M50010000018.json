@@ -1,0 +1,46 @@
+{
+"law": "331M50010000018",
+"units": 26,
+"chars": 18126,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 25,
+"law": "331M50010000018",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "事業所用のもの及び左記以外のもの｜四一",
+"fix": "事務所用のもの及び左記以外のもの｜四一",
+"explanation": "別表の他の建物の区分は「事務所用」で統一されており、別表一の同じ構造の建物の区分も「事務所用」となっている。",
+"related": "U25",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F36f759065e",
+"check": "reading",
+"unit": 25,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「事務所用のもの及び左記以外のもの」は別表の各構造区分(鉄骨鉄筋コンクリート造、金属造、木造、木骨モルタル造など)に共通する標準的な区分名で、耐用年数省令別表第一とも一致する。れんが造等の「四一」の行だけが異なるわけではなく、統一されていないという指摘は事実に反する。",
+"v_fix": "",
+"v_cost": 0.0247,
+"confirmed": false,
+"unit_id": "331M50010000018|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.06310225,
+"errors": 0,
+"error_messages": []
+}

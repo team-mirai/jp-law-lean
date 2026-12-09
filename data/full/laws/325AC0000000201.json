@@ -1,0 +1,46 @@
+{
+"law": "325AC0000000201",
+"units": 1419,
+"chars": 175999,
+"requests": 41,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 427,
+"law": "325AC0000000201",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "特定行政庁が安全上、防火上及び衛生上他の建築物の利便を妨げ",
+"fix": "特定行政庁が安全上、防火上及び衛生上支障がなく、かつ、他の建築物の利便を妨げ",
+"explanation": "「安全上、防火上及び衛生上」を受ける「支障がなく、かつ、」が欠けているため、許可の要件が正しく表されていない。",
+"related": "U426",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6a0a7dcd7f",
+"check": "reading",
+"unit": 427,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(条文は原文どおり)",
+"reason": "第44条第1項第4号は「安全上、防火上及び衛生上他の建築物の利便を妨げ、その他周囲の環境を害するおそれがない」という構文で、「安全上、防火上及び衛生上」は「害するおそれがない」にかかる。「支障がなく」を補う必要はない。第3号の「安全上、防火上及び衛生上支障がない」とは文型が異なるだけで、現行条文は原文どおりである。",
+"v_fix": "",
+"v_cost": 0.004304,
+"confirmed": false,
+"unit_id": "325AC0000000201|main|44|1|4|",
+"unit_label": "第44条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 1.0415732500000001,
+"errors": 0,
+"error_messages": []
+}

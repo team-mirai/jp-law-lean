@@ -1,0 +1,50 @@
+{
+"law": "413M60000800045",
+"units": 119,
+"chars": 6353,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 38,
+"law": "413M60000800045",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "応じて区分して同欄に掲げる事項を記載するものとする",
+"fix": "応じて区分して各号に掲げる事項を記載するものとする",
+"explanation": "この項は事項を各号に掲げており、「同欄」が指す表の欄はない。",
+"related": "第9条第1項各号",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fab1035e11b",
+"check": "reading",
+"unit": 38,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "存在しない欄への言及",
+"reason": "第9条第1項は第1号・第2号の各号列記で、表形式ではない。それにもかかわらず後段に「同欄に掲げる事項」とあり、指す欄がない。表を各号形式に改めた際の字句の残りと考えられる。何を記載するかは前段と各号から読み取れるため、意味は通じる書き誤りである。",
+"v_fix": "「区分して同欄に掲げる事項を記載する」を「区分して前各号に掲げる事項を記載する」に改める。",
+"v_cost": 0.011002,
+"r_verdict": "upheld",
+"r_reason": "条文には「同欄に掲げる事項を記載する」とあるが、第9条第1項は各号列記であって指し示すべき表が存在しない。起草時等に別の条文の表現が残った明白な書き誤りと考えられ、どの観点からも指摘を覆すことはできない。",
+"r_decisive": "1",
+"r_cost": 0.015196,
+"confirmed": true,
+"unit_id": "413M60000800045|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0541565,
+"errors": 0,
+"error_messages": []
+}

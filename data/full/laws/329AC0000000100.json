@@ -1,0 +1,46 @@
+{
+"law": "329AC0000000100",
+"units": 45,
+"chars": 3548,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "329AC0000000100",
+"category": "numbering",
+"type": "skipped",
+"family": "numbering",
+"kind": "skipped",
+"quote": "この法律の施行前になされた契約については、なお従前の例による。",
+"fix": "附則第3項：この法律の施行前になされた契約については、なお従前の例による。",
+"explanation": "直前の項は第2項であり、この項は第3項とすべきところ、第4項となっている。",
+"related": "U43",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F49d398d05b",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "numbering",
+"v_type": "附則の項番号の欠番(抽出上の欠落の可能性)",
+"reason": "提示された附則は第1項、第2項、第4項だけで、第3項が表示されていない。法令の項番号は連続して付されるのが通常で、条文自体が第4項を誤って付したと考えるより、第3項が省略・抽出漏れになっている可能性の方が高い。ただし、第3項の有無は提示された本文からは確認できず、誤りと断定も否定もできない。",
+"v_fix": "官報や法令データベースで附則第3項の有無を確認する。第3項が存在すれば指摘は誤検出であり、存在しなければ番号の付け直しを検討する。",
+"v_cost": 0.01438,
+"confirmed": false,
+"unit_id": "329AC0000000100|suppl|-|4||",
+"unit_label": "附則第4項",
+"scope": "suppl"
+}
+],
+"cost": 0.03450425,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "405M50000400037",
+"units": 8,
+"chars": 506,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "405M50000400037",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該特定商品の特定物象量がその量目公差を超えているかどうか",
+"fix": "当該特定商品の特定物象量の誤差がその量目公差を超えているかどうか",
+"explanation": "計量法第150条第1項では、量目公差と比較する対象は特定物象量そのものではなく、その誤差である。",
+"related": "計量法第150条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5008a7cd88",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(慣用的な省略表現)",
+"reason": "省令第2条第1項は「特定物象量が量目公差を超えているか」と簡略に書いているが、これは計量法第150条第1項の「特定物象量の誤差が量目公差を超える」ことを検査するという意味で通用する表現であり、意味の取り違えは生じない。表示量と実量の差(誤差)が公差を超えるかを見る趣旨は明らかなので、脱字などの条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.003874,
+"confirmed": false,
+"unit_id": "405M50000400037|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.009705749999999999,
+"errors": 0,
+"error_messages": []
+}

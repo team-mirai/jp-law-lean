@@ -1,0 +1,50 @@
+{
+"law": "423AC1000000076",
+"units": 33,
+"chars": 2798,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "423AC1000000076",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "東日本大震災復興対策本部の設置及び復興庁の設置に関する基本方針を定める",
+"fix": "復興庁の設置に関する基本方針を定める",
+"explanation": "東日本大震災復興対策本部は既に廃止され、設置に関する規定も削除されているが、目的規定には本部の設置を定める旨が残っている。",
+"related": "U23,U30",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc20477ffce",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "abolished_body",
+"reason": "復興庁の設置に伴い復興対策本部は廃止され、本部に関する本則の規定も削除されたとされる。しかし第1条の目的規定には「本部の設置及び復興庁の設置に関する基本方針を定める」という制定時の趣旨が残っている。制定当時は正確で、現在は前提を失った記述だが、意味は通じ、適用を誤らせない。目的規定は制定経緯を示すものとして改正せず残すのが通例であり、直すべき誤りとまでは言えない。",
+"v_fix": "改正するなら「東日本大震災復興対策本部の設置及び」を削り、復興庁の設置に関する部分だけにする。ただし必須ではない。",
+"v_cost": 0.010574,
+"r_verdict": "refuted",
+"r_reason": "第1条等の目的規定は法律制定時の趣旨や経緯を示すものであり、後に復興庁が設置され復興対策本部が廃止されたとしても、制定当時の事実として文言を残すことは法制執務の慣行として一般的です。このままで意味が通り、法律の適用を誤らせるものでもないため、直すべき「誤り」や「不整合」とは言えず、指摘は成り立ちません。",
+"r_decisive": "2",
+"r_cost": 0.010962,
+"confirmed": false,
+"unit_id": "423AC1000000076|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03814025,
+"errors": 0,
+"error_messages": []
+}

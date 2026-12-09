@@ -1,0 +1,46 @@
+{
+"law": "428CO0000000049",
+"units": 39,
+"chars": 5013,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "428CO0000000049",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "旧一般ガスみなしガス小売事業者以外の者となる場合を除く。）に関するものは、指定旧供給区域等",
+"fix": "旧一般ガスみなしガス小売事業者以外の者となる場合を除く。）は、指定旧供給区域等",
+"explanation": "経済産業大臣の権限を経済産業局長が行う旨の規定であり、「権限」に続く「に関するもの」は余分。",
+"related": "U9",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd96b6fd832",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extra_word誤検出",
+"reason": "第2項は「権限（…場合を除く。）に関するものは、…経済産業局長が行う」という構造で、「権限」を「に関するもの」が受ける。第1項も「権限であって、…旧一般ガスみなしガス小売事業者…に関するものは」と同じ型である。「に関するもの」は余分ではなく、除外の括弧書きを挟んだ通常の書き方で、文として成立している。",
+"v_fix": "",
+"v_cost": 0.00453,
+"confirmed": false,
+"unit_id": "428CO0000000049|main|5|2||",
+"unit_label": "第5条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0296885,
+"errors": 0,
+"error_messages": []
+}

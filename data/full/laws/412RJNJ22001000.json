@@ -1,0 +1,50 @@
+{
+"law": "412RJNJ22001000",
+"units": 22,
+"chars": 4716,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 21,
+"law": "412RJNJ22001000",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "自らが管理又は監督をする職員が違反行為を行った疑いがあると思料するに足りる事実を黙認すること",
+"fix": "自らが管理又は監督をする職員が違反行為を行った疑いがあると思料するに足りる事実を黙認すること。",
+"explanation": "別表の他の違反行為の記述と異なり、第二十三号の文末に句点がない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fff1d722016",
+"check": "reading",
+"unit": 21,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "句点の脱落",
+"reason": "別表の他の違反行為は第一号から第二十二号、第二十四号から第二十六号まで、すべて文末が「こと。」と句点で終わっている。第二十三号だけが「黙認すること」で句点がない。意味は通じるので適用に影響はないが、表記上の不統一であり、書き誤りとみてよい。",
+"v_fix": "第二十三号の文末を「黙認すること。」とする。",
+"v_cost": 0.01143,
+"r_verdict": "upheld",
+"r_reason": "提供された本文の別表（第三条関係）を確認すると、第一号から第二十六号までの違反行為の記載のうち、第二十三号のみ文末の句点（。）が欠落しています。他の号はすべて「こと。」等で終わっており、明らかな表記の不統一（脱字）であるため、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.014844,
+"confirmed": true,
+"unit_id": "412RJNJ22001000|appdx:0||||",
+"unit_label": "別表（第三条関係）",
+"scope": "appdx:0"
+}
+],
+"cost": 0.03833325,
+"errors": 0,
+"error_messages": []
+}

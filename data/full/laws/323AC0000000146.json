@@ -1,0 +1,50 @@
+{
+"law": "323AC0000000146",
+"units": 20,
+"chars": 4040,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 18,
+"law": "323AC0000000146",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "技術の抗告審判官若しくは審判官たる技術院参技官",
+"fix": "技術院の抗告審判官若しくは審判官たる技術院参技官",
+"explanation": "同じ職を掲げる第2条第3項では「技術院の抗告審判官」とされており、「院」が脱落している。",
+"related": "U6",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc041346131",
+"check": "reading",
+"unit": 18,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "附則第5条第1項の「技術の抗告審判官若しくは審判官たる技術院参技官」は、同じ職を掲げる第2条第3項で「技術院の抗告審判官若しくは審判官たる技術院参技官」とされている。「技術の」は「技術院の」の「院」が落ちた形とみられ、文意は推測できるが、書き誤りと考えられる。ただし当時の法文の原文がそのまま残っている可能性もある。",
+"v_fix": "「技術の抗告審判官若しくは審判官たる技術院参技官」を「技術院の抗告審判官若しくは審判官たる技術院参技官」に改める。",
+"v_cost": 0.007728,
+"r_verdict": "upheld",
+"r_reason": "附則第5条第1項には「技術の抗告審判官若しくは審判官たる技術院参技官」とありますが、第2条第3項では「技術院の抗告審判官若しくは審判官たる技術院参技官」となっています。かつて存在した国家機関は「技術院」であり、「技術の抗告審判官」という官職は存在しないため、「技術院の」の「院」が脱落した明白な誤植です。どの観点からもこの判断は崩せず、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.021866,
+"confirmed": true,
+"unit_id": "323AC0000000146|suppl|5|1||",
+"unit_label": "附則第5条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.0414795,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "508CO0000000091",
+"units": 32,
+"chars": 1293,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "508CO0000000091",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "事務局に、次の三課を置く。",
+"fix": "事務局に、次の三課を置く。\n総務課\n通信情報取得監理課\n危害防止監理課",
+"explanation": "「次の三課」としているが、課名の列挙がない。後続の条文には三課の名称が示されている。",
+"related": "U5、U26、U30",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fca73f639cc",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extraction_error",
+"reason": "政令の条文で「次の三課を置く。」とし、各課名を号に列挙するのは通常の書き方である。指摘は第3条第1項の本文だけを抽出したために、後続の各号(総務課、企画調整課など)が欠けて見えたことによる誤検出と考えられる。課名の列挙は第1号以下にあるはずで、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.003102,
+"confirmed": false,
+"unit_id": "508CO0000000091|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02307375,
+"errors": 0,
+"error_messages": []
+}

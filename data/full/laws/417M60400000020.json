@@ -1,0 +1,46 @@
+{
+"law": "417M60400000020",
+"units": 131,
+"chars": 38248,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "417M60400000020",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "同表の中欄に掲げる警備員を、同表の下欄に掲げる人数を配置して",
+"fix": "同表の中欄に掲げる警備員を、同表の下欄に掲げる人数配置して",
+"explanation": "「警備員を」と「人数を」が重複して「配置して」に係っている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa10ac280d5",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「警備員を、人数を配置して」は、配置する対象(どの資格の警備員か)と配置の数量(何人か)を別々に示す通常の書き方である。「人数を配置する」は目的語の重複ではなく、「同表の下欄に掲げる人数を配置して」は「その人数で配置して」の意で読める。表の中欄(資格)と下欄(人数)に対応しており、条文は意味が通り、誤りではない。",
+"v_fix": "",
+"v_cost": 0.003492,
+"confirmed": false,
+"unit_id": "417M60400000020|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0885155,
+"errors": 0,
+"error_messages": []
+}

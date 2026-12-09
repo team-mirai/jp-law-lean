@@ -1,0 +1,50 @@
+{
+"law": "417M60000200033",
+"units": 80,
+"chars": 5398,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "417M60000200033",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "臨床試験基準省令第二条第十四項に規定する製造販売後臨床試験実施計画書",
+"fix": "製造販売後臨床試験実施計画書",
+"explanation": "参照先の臨床試験基準省令第二条第十四項は「原資料」の定義であり、製造販売後臨床試験実施計画書を規定していない。",
+"related": "動物用医薬品の臨床試験の実施の基準に関する省令第2条第14項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9acea48abb",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第4条第2項第1号は「臨床試験基準省令第二条第十四項に規定する製造販売後臨床試験実施計画書」とする。しかし、参照先の同省令第2条第14項は「原資料」の定義で、製造販売後臨床試験実施計画書の規定ではない。臨床試験基準省令の改正で項番号がずれたのに追従していないとみられる。趣旨は読み取れるので意味は大きく変わらないが、参照先が合っていない。",
+"v_fix": "臨床試験基準省令第2条で製造販売後臨床試験実施計画書を規定する現行の項番号に改める。",
+"v_cost": 0.01441,
+"r_verdict": "upheld",
+"r_reason": "第4条第2項第1号は「臨床試験基準省令第二条第十四項に規定する製造販売後臨床試験実施計画書」としているが、提供された参照先の条文によれば、同省令第2条第14項は「原資料」の定義である。過去の改正による項ずれの修正漏れとみられ、現行条文における参照先の誤り・不整合であると言い切れるため、指摘は妥当である。",
+"r_decisive": "1",
+"r_cost": 0.017434,
+"confirmed": true,
+"unit_id": "417M60000200033|main|4|2|1|",
+"unit_label": "第4条第2項第1号",
+"scope": "main"
+}
+],
+"cost": 0.0550175,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "326CO0000000107",
+"units": 106,
+"chars": 7863,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "326CO0000000107",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "各年度において施行される災害復旧事業に係るものから当該各年度における工事雑費及び事務費を除いた額に",
+"fix": "各年度において施行される災害復旧事業に係る額に",
+"explanation": "第4条第1項は、国が費用の一部を負担する災害復旧事業の事業費に工事雑費及び事務費を含めている。法第8条第1項も事業費のうちこれらを除いて負担金を交付するとは定めていない。",
+"related": "U16、法第8条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8dca439eba",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(算定方法の規定)",
+"reason": "第4条第1項は、負担対象の事業費に工事雑費と事務費が含まれることを定めている。第6条の3第1項は、法第8条の年度ごとの負担金交付額の算定方法を定める規定である。法第8条は「負担率により負担金を交付する」とするだけで、算定の細目は政令に委ねている。ここで年度ごとの施行分から当該年度の工事雑費及び事務費を除くのは、これらを別枠で扱うための算定上の整理と読める。事業費の定義と矛盾する条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.014348,
+"confirmed": false,
+"unit_id": "326CO0000000107|main|6_3|1||",
+"unit_label": "第6の3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.05686775,
+"errors": 0,
+"error_messages": []
+}

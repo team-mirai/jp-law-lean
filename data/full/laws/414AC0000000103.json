@@ -1,0 +1,46 @@
+{
+"law": "414AC0000000103",
+"units": 299,
+"chars": 23065,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 73,
+"law": "414AC0000000103",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "正当な理由がなくて前条の栄養管理をしない",
+"fix": "正当な理由がなくて前条の指導に従わない",
+"explanation": "前条は栄養管理の実施に関する指導及び助言を規定している。前条の栄養管理をしない場合では、指導に従わない場合を対象とする文言にならない。",
+"related": "U72",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa659e813fc",
+"check": "reading",
+"unit": 73,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "前条の栄養管理という文言の読み違い",
+"reason": "第23条第1項の「前条の栄養管理」は、第22条が指導・助言の対象とする栄養管理、つまり第21条の栄養管理を指す表現と読める。「指導に従わない場合」を対象にする規定とは書かれていない。第22条は栄養管理の実施に関する指導・助言の規定であり、この文言でも参照は成り立つ。第21条違反と重複する印象はあるが、意味が変わる参照誤りとまでは言えない。ただし、本文の外にある立法経緯は確認していない。",
+"v_fix": "",
+"v_cost": 0.017418,
+"confirmed": false,
+"unit_id": "414AC0000000103|main|23|1||",
+"unit_label": "第23条第1項",
+"scope": "main"
+}
+],
+"cost": 0.09831675,
+"errors": 0,
+"error_messages": []
+}

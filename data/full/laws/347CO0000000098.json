@@ -1,0 +1,50 @@
+{
+"law": "347CO0000000098",
+"units": 18,
+"chars": 1932,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "347CO0000000098",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "内閣総理大臣、大蔵大臣、郵政大臣及び自治大臣",
+"fix": "廃止された各大臣に代わる現行の主務大臣の指定",
+"explanation": "主務大臣として指定された大蔵大臣、郵政大臣及び自治大臣は、現在は置かれていない。同項後段の文部大臣も同様である。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe2f6e623d7",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "abolished_body",
+"reason": "第4条第1項の大蔵・郵政・自治・文部大臣は、2001年の省庁再編で廃止された旧官職である。ただし制定当時(昭和47年)は正しく、復帰に伴う権利義務の承継という目的も実質的に完了している。旧大臣名は再編時の整備法令による読み替えで処理されるため、現行条文として直すべき誤りではなく、役目を終えた規定に残った旧名称といえる。",
+"v_fix": "",
+"v_cost": 0.008358,
+"r_verdict": "refuted",
+"r_reason": "本政令は沖縄復帰に伴う権利義務の承継等を定めた経過措置であり、その処理は既に完了しています。法制執務上、実効性を喪失し実質的な適用を終えた経過規定については、中央省庁再編時における旧官職名（大蔵大臣など）から新官職名への字句改正を省略し、そのまま存置する慣行があります。したがって、現行条文に旧大臣の名称が残っていても直すべき誤りや不整合とは言えず、指摘は当たりません。",
+"r_decisive": "4",
+"r_cost": 0.019028,
+"confirmed": false,
+"unit_id": "347CO0000000098|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.043145249999999996,
+"errors": 0,
+"error_messages": []
+}

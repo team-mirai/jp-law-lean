@@ -1,0 +1,46 @@
+{
+"law": "424M60000100029",
+"units": 140,
+"chars": 13989,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "424M60000100029",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "指定特定相談支援の事業における計画相談支援対象障害者等",
+"fix": "指定計画相談支援の事業における計画相談支援対象障害者等",
+"explanation": "同一事業所で一体的に運営する事業として、この項の前段では「指定計画相談支援の事業」を挙げている。",
+"related": "U22",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F6e03871b53",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第2項は「指定計画相談支援(…以下この項において同じ。)の事業」と定義した上で、指定障害児相談支援の事業と一体的に運営する場合を述べており、前段で「指定計画相談支援の事業」を挙げるのは定義どおりで正しい。後段の「指定特定相談支援の事業における計画相談支援対象障害者等」は、指定特定相談支援事業者が行う事業を指す表現で、計画相談支援対象障害者等の定義(指定計画相談支援基準第1条第13号)にも整合する。語の不一致に見えるが誤りではない。",
+"v_fix": "",
+"v_cost": 0.007984,
+"confirmed": false,
+"unit_id": "424M60000100029|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.06390175000000001,
+"errors": 0,
+"error_messages": []
+}

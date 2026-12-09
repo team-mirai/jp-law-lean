@@ -1,0 +1,46 @@
+{
+"law": "362M50000800016",
+"units": 74,
+"chars": 4604,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "362M50000800016",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該事案の関する土地を管轄する地方運輸局長",
+"fix": "当該事案に関する土地を管轄する地方運輸局長",
+"explanation": "「関する」の対象を示す助詞は「の」ではなく「に」とする必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fba3587a2a3",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "連体修飾節内の主格の「の」",
+"reason": "「事案の関する土地」の「の」は「が」と同じ主格を示す助詞で、「事案が関係する土地」という意味になる。文法上成立し、意味も明確である。法令では古くから「…の関する」「…の主として関する」の形が使われる。「事案に関する土地」とも書けるが、それは表現上の好みの問題で、条文の誤りではない。後段の括弧内も同じ構文で、全体として整合している。",
+"v_fix": "",
+"v_cost": 0.00563,
+"confirmed": false,
+"unit_id": "362M50000800016|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01849675,
+"errors": 0,
+"error_messages": []
+}

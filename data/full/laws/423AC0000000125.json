@@ -1,0 +1,46 @@
+{
+"law": "423AC0000000125",
+"units": 116,
+"chars": 8058,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 109,
+"law": "423AC0000000125",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "とする。防災庁設置法（令和八年法律第六十一号）第四条第二項",
+"fix": "とする。",
+"explanation": "「とする。」で規定が完結した後に、直前の読み替え後の文言の一部が重複して続いている。「とする。」の後から文末までを削除する。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F65711b2388",
+"check": "reading",
+"unit": 109,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出・構造変換の残骸",
+"reason": "「とする。」で文が完結した後に続く「防災庁設置法…防災庁」「復興庁設置法…復興庁」は、読み替え対象と読み替え後の字句を並べた形で、表の欄や注記の構造がテキスト化されたときに混入したものと見られる。法令の条文として本当にこの重複があるとは考えにくい。ただし与えられた本文だけでは、原データの構造までは確認できない。",
+"v_fix": "",
+"v_cost": 0.013244,
+"confirmed": false,
+"unit_id": "423AC0000000125|suppl|3|2||",
+"unit_label": "附則第3条第2項",
+"scope": "suppl"
+}
+],
+"cost": 0.0496725,
+"errors": 0,
+"error_messages": []
+}

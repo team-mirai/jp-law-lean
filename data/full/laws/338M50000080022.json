@@ -1,0 +1,46 @@
+{
+"law": "338M50000080022",
+"units": 2,
+"chars": 392,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "338M50000080022",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "国有財産法施行令（昭和二十三年政令第二百四十六号）第六条第八項の規定に基づき奈良県が",
+"fix": "国有財産法施行令（昭和二十三年政令第二百四十六号）第六条第七項の規定に基づき奈良県が",
+"explanation": "第六条第八項は、各省各庁の長による資料・報告の要求、実地監査等を定める規定であり、奈良県が維持及び保存を行う根拠としては文脈に合わない。同項は前項の事務に係る国有財産の維持及び保存に言及している。",
+"related": "国有財産法施行令第六条第八項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff4a035d35d",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(参照は適切)",
+"reason": "国有財産法施行令第六条第八項は、各省各庁の長による資料・報告の要求や実地監査等を定める規定である。ただし括弧書で「前項の事務に係る国有財産の場合にあつては維持及び保存に限る」とし、前項(第七項)の事務である維持・保存を都道府県が行う場面を前提に規定している。省令は、法第九条第三項と施行令第六条第八項に基づき県が維持及び保存を行う場合と述べており、参照は不動産登記令第七条第二項の指定の前提として整合する。参照先の誤りではない。",
+"v_fix": "",
+"v_cost": 0.006518,
+"confirmed": false,
+"unit_id": "338M50000080022|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.01430225,
+"errors": 0,
+"error_messages": []
+}

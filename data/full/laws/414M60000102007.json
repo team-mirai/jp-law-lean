@@ -1,0 +1,50 @@
+{
+"law": "414M60000102007",
+"units": 36,
+"chars": 3585,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 31,
+"law": "414M60000102007",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "書類を内閣総理大臣に及び厚生労働大臣に提出して",
+"fix": "書類を内閣総理大臣及び厚生労働大臣に提出して",
+"explanation": "提出先を並列する「及び」の直前の「に」は不要です。",
+"related": "U3、U22",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5b4ac8178c",
+"check": "reading",
+"unit": 31,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「内閣総理大臣に及び厚生労働大臣に提出して」は、「及び」で結ぶ名詞の直前に格助詞「に」を置いており、日本語として不自然である。同じ条の直前の「内閣総理大臣及び厚生労働大臣に提出すべき書類」と書き方も揃っていない。法令の通常の書き方では「内閣総理大臣及び厚生労働大臣に」とする。意味は通じるので影響は小さい。",
+"v_fix": "「内閣総理大臣及び厚生労働大臣に提出して」に改める。",
+"v_cost": 0.00485,
+"r_verdict": "upheld",
+"r_reason": "提示された第9条第1項の本文には「内閣総理大臣に及び厚生労働大臣に提出して」とあり、指摘の前提は成り立っています。法制執務の慣行上、名詞を「及び」で並列する場合、格助詞は最後の名詞の後にのみ置くのが原則です。また、同じ項の直前にある「内閣総理大臣及び厚生労働大臣に提出すべき書類」という表現とも不整合が生じています。したがって、「及び」の直前の「に」は不要な誤記であるとする指摘は妥当であり、判断は崩せません。",
+"r_decisive": "2",
+"r_cost": 0.0282,
+"confirmed": true,
+"unit_id": "414M60000102007|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.05000675,
+"errors": 0,
+"error_messages": []
+}

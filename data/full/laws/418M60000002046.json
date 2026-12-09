@@ -1,0 +1,46 @@
+{
+"law": "418M60000002046",
+"units": 151,
+"chars": 12188,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 78,
+"law": "418M60000002046",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "借入れの額を除いたものをいう。以下同じ。",
+"fix": "借入れの額を除いたものの上限をいう。以下同じ。",
+"explanation": "借入限度額を定める規定だが、現行文では除外後の借入残高そのものを限度額と定義しており、その上限を示していない。",
+"related": "U83",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff8617f9a97",
+"check": "reading",
+"unit": 78,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "定義規定の読み違い",
+"reason": "「借入限度額(借入残高から…弁済することとされている借入れの額を除いたものをいう。以下同じ。)」は、借入残高のうち、資産対応証券の発行による調達資金で弁済する予定のつなぎ借入れを除いた額を「借入限度額」と定義する規定である。借入限度額は資産流動化計画に定める上限額であり、これを借入残高ベースの額として定義することで上限の意味になる。上限を示す語が欠けているわけではなく、規定として通用する。",
+"v_fix": "",
+"v_cost": 0.007648,
+"confirmed": false,
+"unit_id": "418M60000002046|main|12|1|5|",
+"unit_label": "第12条第1項第5号",
+"scope": "main"
+}
+],
+"cost": 0.05969325,
+"errors": 0,
+"error_messages": []
+}

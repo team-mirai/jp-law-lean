@@ -1,0 +1,46 @@
+{
+"law": "427M60000400012",
+"units": 66,
+"chars": 3315,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "427M60000400012",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "毎事業年度、剰余金を生じたときは、前事業年度から繰り越した損失をうめ",
+"fix": "支出予算の繰越しに関する定めが欠けている。",
+"explanation": "第九条の見出しは「支出予算の繰越し」だが、本文は剰余金の処理を定めている。第十四条にも支出の繰越額が現れるが、その繰越しについての定めがない。",
+"related": "U35、U40",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fda14d564b1",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "抽出の誤り・見出しとの食い違いの誤認",
+"reason": "第9条の見出しが「支出予算の繰越し」と指摘されているが、提示された本文は剰余金の処理(損失補填と繰越し)のみで、見出しの内容は確認できない。実際の省令では、第9条は剰余金の処理、支出予算の繰越しは別の条(第8条など)にあると考えられる。条番号のずれや抽出時の見出しの取り違えの可能性が高く、第9条第1項の条文自体に誤りはない。第14条の繰越額に関する定めも別条で足りる。",
+"v_fix": "",
+"v_cost": 0.004976,
+"confirmed": false,
+"unit_id": "427M60000400012|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02341775,
+"errors": 0,
+"error_messages": []
+}

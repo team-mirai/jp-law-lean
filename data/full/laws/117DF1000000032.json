@@ -1,0 +1,15 @@
+{
+"law": "117DF1000000032",
+"units": 12,
+"chars": 659,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.004143,
+"errors": 0,
+"error_messages": []
+}

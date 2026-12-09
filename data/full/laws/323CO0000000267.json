@@ -1,0 +1,50 @@
+{
+"law": "323CO0000000267",
+"units": 275,
+"chars": 19858,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 185,
+"law": "323CO0000000267",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "固定資産の原価償却に充てるべき金額",
+"fix": "固定資産の減価償却に充てるべき金額",
+"explanation": "固定資産の取得原価を使用期間に配分する会計上の処理は「減価償却」であり、「原価償却」は誤り。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa956db7402",
+"check": "reading",
+"unit": 185,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "固定資産の取得原価を耐用期間に配分する会計処理を指す用語は「減価償却」である。「原価償却」は一般的な会計用語ではなく、旧い用語法か誤記と見られる。ただし「固定資産の…償却に充てるべき金額」という文脈から意味は通じ、適用を誤らせるほどではない。",
+"v_fix": "「固定資産の減価償却に充てるべき金額」と改める。",
+"v_cost": 0.010102,
+"r_verdict": "upheld",
+"r_reason": "提供された本文では「原価償却」となっているが、会計処理における正しい専門用語は「減価償却」である。実際の地方財政法施行令の条文も「減価償却」となっており、提示された本文の明らかな誤記と認められる。したがって、指摘の通り「減価償却」に修正すべきであり、指摘の判断は崩せない。",
+"r_decisive": "",
+"r_cost": 0.025284,
+"confirmed": true,
+"unit_id": "323CO0000000267|main|48|1|2|",
+"unit_label": "第48条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.13334849999999998,
+"errors": 0,
+"error_messages": []
+}

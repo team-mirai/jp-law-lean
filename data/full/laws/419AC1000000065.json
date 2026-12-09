@@ -1,0 +1,46 @@
+{
+"law": "419AC1000000065",
+"units": 9,
+"chars": 855,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "419AC1000000065",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "について、当該映画の影像の録画",
+"fix": "について、映画館等における当該映画の上映中に、当該映画の影像の録画",
+"explanation": "録画等を映画館等での上映中に行うとの限定がなく、映画館等の外で上映と無関係に行う録画等も映画の盗撮に含まれる。第1条は映画館等における盗撮の防止を目的としている。",
+"related": "U0",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F0763af88b0",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(定義の趣旨)",
+"reason": "第2条第1項第3号の「映画の盗撮」は、冒頭の「映画館等において観衆から料金を受けて上映が行われる映画」について録画・録音をすることと定めている。「映画館等において…上映が行われる映画」は録画等の対象となる映画の性質を限定するにとどまる。実際に映画館等での上映中の録画等に限るのは、第4条の禁止規定(「映画館等において、映画の盗撮をしてはならない」)であり、定義規定に場所の限定を重ねて書く必要はない。そのため、条文の欠落や誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.005326,
+"confirmed": false,
+"unit_id": "419AC1000000065|main|2|1|3|",
+"unit_label": "第2条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.01802775,
+"errors": 0,
+"error_messages": []
+}

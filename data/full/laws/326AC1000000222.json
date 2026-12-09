@@ -1,0 +1,46 @@
+{
+"law": "326AC1000000222",
+"units": 115,
+"chars": 9190,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "326AC1000000222",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "第一項の期間内に異議の申立てがないときは、前条の決定は、裁判上の和解と同一の効力を有する。",
+"fix": "第一項の期間内に異議の申立てがないとき、又は異議の申立てを却下する裁判が確定したときは、前条の決定は、裁判上の和解と同一の効力を有する。",
+"explanation": "期間内の不適法な異議が却下され、その裁判が確定した場合に、決定が和解と同一の効力を得る旨の規定がない。",
+"related": "U41、U43",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F23d316f3ee",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第5項は「第一項の期間内に異議の申立てがないとき」に和解と同一の効力が生じると定める。期間内に不適法な異議があり却下された場合も、適法な異議の申立てはないため第4項は働かず、決定は失効しない。「異議の申立て」は第4項が「適法な」と限定する語であり、第5項の「異議の申立てがない」も適法な異議がない場合を指すと解されるので、規定漏れではない。条文は現行のまま妥当である。",
+"v_fix": "",
+"v_cost": 0.00414,
+"confirmed": false,
+"unit_id": "326AC1000000222|main|18|5||",
+"unit_label": "第18条第5項",
+"scope": "main"
+}
+],
+"cost": 0.05146475,
+"errors": 0,
+"error_messages": []
+}

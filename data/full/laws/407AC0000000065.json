@@ -1,0 +1,46 @@
+{
+"law": "407AC0000000065",
+"units": 210,
+"chars": 15317,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 83,
+"law": "407AC0000000065",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "特定物質を運搬する者は、運搬証明書を携帯し、かつ、",
+"fix": "特定物質を運搬する者（船舶又は航空機により運搬する者を除く。）は、運搬証明書を携帯し、かつ、",
+"explanation": "第17条第1項は船舶又は航空機による運搬を届出・運搬証明書の交付の対象から除く一方、本項はその運搬を含む全ての運搬者に証明書の携帯を義務付けている。",
+"related": "U80",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F900f106935",
+"check": "reading",
+"unit": 83,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(条文の趣旨からの限定解釈)",
+"reason": "第4項の「特定物質を運搬する者」は、第1項により届出をして運搬証明書の交付を受けた運搬を前提にした規定である。同項は運搬証明書を前提にその携帯と記載内容の遵守を義務付けており、船舶・航空機による運搬は第1項で証明書制度の対象外とされている。そのため、証明書が存在しない運搬にまで携帯義務を課す趣旨とは読めない。文言がやや広いだけで、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.009512,
+"confirmed": false,
+"unit_id": "407AC0000000065|main|17|4||",
+"unit_label": "第17条第4項",
+"scope": "main"
+}
+],
+"cost": 0.07168775,
+"errors": 0,
+"error_messages": []
+}

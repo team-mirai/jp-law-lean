@@ -1,0 +1,46 @@
+{
+"law": "322AC0000000100",
+"units": 766,
+"chars": 58552,
+"requests": 13,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 594,
+"law": "322AC0000000100",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第一項又は第二項の規定による立入検査の権限は",
+"fix": "第一項の規定による立入検査の権限は",
+"explanation": "第二項は質問の権限を定めており、立入検査の権限を定めていない。",
+"related": "U591、U592",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F998f575a50",
+"check": "reading",
+"unit": 594,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "立入検査権限の定型的な規定の読み違い",
+"reason": "第4項は、第1項(立入検査・質問等)と第2項(旅客等への質問)の権限を併せて指し、「立入検査の権限」は一般に、質問を含む行政調査権限を総称する言い方である。同種の法令(労働基準法101条等)でも、立入検査権限の規定は犯罪捜査に用いてはならないという定型の書き方をしている。第2項が質問のみを定める点は、権限全体が捜査目的でないと確認する趣旨に影響しない。条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004574,
+"confirmed": false,
+"unit_id": "322AC0000000100|main|107|4||",
+"unit_label": "第107条第4項",
+"scope": "main"
+}
+],
+"cost": 0.29476925000000004,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "355CO0000000287",
+"units": 125,
+"chars": 7809,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "355CO0000000287",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "次に掲げる場合の障害等級は、次の各号のうち犯罪被害者に最も有利なものによる。",
+"fix": "次に掲げる場合の障害等級は、次の各号のうち犯罪被害者に最も有利なものによるものとし、第一級を超える場合には第一級とする。",
+"explanation": "第一級の障害と第十三級以上の別の障害がある場合、各号による繰上げは第一級を超えるが、第一級より上位の障害等級は定められていない。",
+"related": "U1,U2,U4,U5,U6",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F3f64b0b0d0",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case",
+"reason": "第一級の障害がある場合に「一級上位」が存在しない点は指摘のとおりである。しかし第3項は「最も有利なもの」を選ぶ規定で、第2項の等級が常に選択肢に残るため、第一級は第一級のまま扱われる。存在しない上位等級は選択肢にならないと読めるので、適用を誤らせる欠陥ではない。併合繰上げを定める他の制度でも同様の書き方であり、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.008092,
+"confirmed": false,
+"unit_id": "355CO0000000287|main|2|3||",
+"unit_label": "第2条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0461405,
+"errors": 0,
+"error_messages": []
+}

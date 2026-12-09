@@ -1,0 +1,46 @@
+{
+"law": "335M50000400036",
+"units": 95,
+"chars": 11323,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 47,
+"law": "335M50000400036",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第一表示部に更新登録申請の年月日、商品及び役務の区分並びに区分の数に変更があつたときは",
+"fix": "第一表示部に更新登録申請の年月日を、商品及び役務の区分並びに区分の数に変更があつたときは",
+"explanation": "「年月日」の後に「を」がないため、更新登録申請の年月日を常に記録する事項として読み取れません。隣の第八条第一項では、同様の箇所に「を」があります。",
+"related": "U48",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fea71f7e3b3",
+"check": "reading",
+"unit": 47,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "並列の読点による列挙(「を」の省略)",
+"reason": "「第一表示部に、更新登録申請の年月日、(変更があつたときは)変更後の区分及び区分の数を記録しなければならない」と、読点で並べた末尾の「を」で全体を受ける通常の構文です。年月日は常に記録する事項として読めます。第8条第1項は項目ごとに「を」を置く書き方なので体裁は違いますが、意味は変わりません。誤りとはいえません。",
+"v_fix": "",
+"v_cost": 0.008372,
+"confirmed": false,
+"unit_id": "335M50000400036|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.07061225,
+"errors": 0,
+"error_messages": []
+}

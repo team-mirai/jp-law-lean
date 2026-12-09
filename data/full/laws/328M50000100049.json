@@ -1,0 +1,46 @@
+{
+"law": "328M50000100049",
+"units": 47,
+"chars": 1579,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 30,
+"law": "328M50000100049",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "他人に対し著しく粗野その他の行為で迷惑をかけ",
+"fix": "他人に対し著しく粗野な言動その他の行為で迷惑をかけ",
+"explanation": "「粗野」は性質を表す語であり、「その他の行為」に先立つ行為を表す語が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3d00465ca6",
+"check": "reading",
+"unit": 30,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の慣行どおりの表現・指摘の読み違い",
+"reason": "「著しく粗野その他の行為」は「著しく粗野な行為その他の行為」の略した言い方で、「粗野」は行為の性質を示し「行為」に係る。「その他の」は「粗野」を例示として含む包括的な行為を指す。語の欠落とは言えず、旧い法令文として自然な表現なので、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004318,
+"confirmed": false,
+"unit_id": "328M50000100049|main|6|1|14|",
+"unit_label": "第6条第1項第14号",
+"scope": "main"
+}
+],
+"cost": 0.01707225,
+"errors": 0,
+"error_messages": []
+}

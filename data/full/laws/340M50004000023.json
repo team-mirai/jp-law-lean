@@ -1,0 +1,50 @@
+{
+"law": "340M50004000023",
+"units": 148,
+"chars": 9536,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 88,
+"law": "340M50004000023",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該賃貸住宅を貸付けを受けた従業員",
+"fix": "当該賃貸住宅の貸付けを受けた従業員",
+"explanation": "「住宅を貸付けを受けた」は助詞が不適切であり、同様の事項を定めるU80でも「住宅の貸付けを受けた」とされている。",
+"related": "U80",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbdd61ebdfd",
+"check": "reading",
+"unit": 88,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "助詞の誤り(「を」→「の」)",
+"reason": "第16の2条第2項第4号(3)の「当該賃貸住宅を貸付けを受けた従業員」は、「貸付けを受ける」という動作の対象が「賃貸住宅」なので「を」では文法的に不自然である。同条第1項第3号や第2項第3号は「当該賃貸住宅の貸付けを受けた」と書いており、(3)だけ表記が揺れている。意味は通じるため、影響の小さい書き誤りと見る。",
+"v_fix": "「当該賃貸住宅の貸付けを受けた従業員又は学校等に在学する者の支払うべき家賃を」に改める。",
+"v_cost": 0.00785,
+"r_verdict": "upheld",
+"r_reason": "提供された本文の第16の2条第2項第4号(3)に「当該賃貸住宅を貸付けを受けた」と記載されており、指摘の前提は完全に成り立ちます。同条の他の項（第1項第3号や第2項第3号）では「当該賃貸住宅の貸付けを受けた」と表記されており、本箇所のみ助詞が「を」となっているのは明白な誤記・不整合と言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.013928,
+"confirmed": true,
+"unit_id": "340M50004000023|main|16_2|2|4|3",
+"unit_label": "第16の2条第2項第4号(3)",
+"scope": "main"
+}
+],
+"cost": 0.06349275,
+"errors": 0,
+"error_messages": []
+}

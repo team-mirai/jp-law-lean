@@ -1,0 +1,50 @@
+{
+"law": "342M50004000002",
+"units": 50,
+"chars": 2575,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "342M50004000002",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第四条各号に掲げる施設を構成する工作物",
+"fix": "第六条各号に掲げる施設を構成する工作物",
+"explanation": "第四条には各号がなく、施設を列挙しているのは第六条各号である。",
+"related": "U18、U22",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F725fce6178",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "missing_target(条ずれによる参照先の誤り)",
+"reason": "第9条第1項は「第四条各号に掲げる施設」と定めるが、現行の第4条は令第五条第九号ヘ(4)のビニルハウス等を定める単項の条で、各号も施設の列挙もない。施設を各号で列挙しているのは第6条で、令第六条第一号ニ(9)の建築物について定めている。第9条は同条第四号ハ(9)の工作物について同じ施設を対象とするものと読める。条番号のずれで参照が残ったとみられ、現行文では対象工作物を特定できない。",
+"v_fix": "「第四条各号に掲げる施設」を「第六条各号に掲げる施設」に改める。",
+"v_cost": 0.009958,
+"r_verdict": "upheld",
+"r_reason": "第9条第1項は「第四条各号に掲げる施設」を引用しているが、現行の第4条は各号を含まない単項の規定である。施設を各号で列挙しているのは第6条（建築物に関する規定）であり、第9条（工作物に関する規定）の趣旨を踏まえると「第六条」を参照すべきところ、改正時の条ずれによる修正漏れが生じているものと認められる。条文上の明白な不整合であり、指摘は妥当である。",
+"r_decisive": "1",
+"r_cost": 0.015588,
+"confirmed": true,
+"unit_id": "342M50004000002|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04446025,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "343AC0000000101",
+"units": 18,
+"chars": 1744,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "343AC0000000101",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "新法第四条第六項に規定する市街地開発事業",
+"fix": "新法に規定する市街地開発事業",
+"explanation": "新法第四条第六項は「都市計画施設」の定義であり、「市街地開発事業」の定義ではない。",
+"related": "都市計画法第4条第6項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5b9e3c1898",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "改正による項ずれで参照先が合わなくなった規定",
+"reason": "現行の都市計画法第4条第6項は「都市計画施設」の定義で、「市街地開発事業」の定義は第7項にある。制定当時は第6項が市街地開発事業だったとみられ、後の改正で項がずれたのに本条の引用は更新されなかったと考えられる。また、対象の市街地改造法は都市再開発法の施行で廃止されており、本項は経過的な規定として役目を終えている。このため、今直すべき誤りというより、改正でずれた経過規定の不整合と判断する。",
+"v_fix": "",
+"v_cost": 0.009636,
+"r_verdict": "upheld",
+"r_reason": "提示された本文の通り、現在の都市計画法第4条第6項は「都市計画施設」の定義であり、「市街地開発事業」を規定していない。過去の都市計画法の改正で項ずれが起きた際、既に実質的な役目を終えていた本条の引用が更新されず放置された結果生じた不整合であり、指摘の通り現行条文における不整合・誤りであると言い切れるため。",
+"r_decisive": "1",
+"r_cost": 0.018168,
+"confirmed": true,
+"unit_id": "343AC0000000101|main|71|1||",
+"unit_label": "第71条第1項",
+"scope": "main"
+}
+],
+"cost": 0.041462,
+"errors": 0,
+"error_messages": []
+}

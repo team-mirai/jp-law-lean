@@ -1,0 +1,46 @@
+{
+"law": "327AC0000000165",
+"units": 351,
+"chars": 27135,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 350,
+"law": "327AC0000000165",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "風速計｜測定器｜超音波式風速計ピトー管差圧計",
+"fix": "風速計｜測定器｜超音波式風速計、ピトー管差圧計",
+"explanation": "異なる測定器である「超音波式風速計」と「ピトー管差圧計」の間に区切りがない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F846e62951a",
+"check": "reading",
+"unit": 350,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "表のセル内改行が抽出で失われたもの",
+"reason": "別表は表形式の条文である。「超音波式風速計」と「ピトー管差圧計」は、原文では同じセル内で段落や行を分けて並べられている可能性が高い。提示された本文は表をテキスト化する際に改行が落ち、二つが連結して見えたにすぎない。他の欄では「、」や「又は」を使っているが、セル内の改行による列挙はこの種の表の書き方として問題ない。条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.005844,
+"confirmed": false,
+"unit_id": "327AC0000000165|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.11462075000000001,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "412AC1000000149",
+"units": 513,
+"chars": 40730,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 390,
+"law": "412AC1000000149",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前二項の説明をするときは、説明の相手方に対し",
+"fix": "前二項の報告をするときは、報告の相手方に対し",
+"explanation": "前二項が定めているのは管理事務に関する「報告」であり、「説明」ではない。",
+"related": "U388、U389",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fed2c6ebb67",
+"check": "reading",
+"unit": 390,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第1項・第2項が定めるのは管理業務主任者による管理事務に関する「報告」で、第2項の「説明会」は報告の場にすぎない。第3項だけ「前二項の説明」「説明の相手方」と用語が違い、第1項の相手方は説明会の参加者でもない。ただ、報告の際に主任者証を提示するという趣旨は読み取れるので、意味が変わるほどではない。",
+"v_fix": "「前二項の報告をするときは、報告の相手方に対し、管理業務主任者証を提示しなければならない。」",
+"v_cost": 0.012464,
+"r_verdict": "upheld",
+"r_reason": "第77条第1項及び第2項を確認すると、管理業務主任者が行うべき行為は「当該管理事務に関する報告」と規定されています。第1項には「説明」の語はなく、第2項には「説明会」とあるものの行為は「報告」です。それにもかかわらず、第3項で「前二項の説明をするときは、説明の相手方に対し」としている点は、前項までの用語（報告）と明らかに不整合であり、起草ミスと言えます。よって指摘は崩せません。",
+"r_decisive": "1",
+"r_cost": 0.01486,
+"confirmed": true,
+"unit_id": "412AC1000000149|main|77|3||",
+"unit_label": "第77条第3項",
+"scope": "main"
+}
+],
+"cost": 0.20477099999999998,
+"errors": 0,
+"error_messages": []
+}

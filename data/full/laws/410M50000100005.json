@@ -1,0 +1,46 @@
+{
+"law": "410M50000100005",
+"units": 98,
+"chars": 8370,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 91,
+"law": "410M50000100005",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "消毒法（実習）の教員にあっては別表第三に掲げる衛生管理又は理容保健の教員と",
+"fix": "消毒法（実習）の教員にあっては別表第三に掲げる衛生管理又は保健の教員と",
+"explanation": "別表第三に掲げる課目は「保健」であり、「理容保健」ではない。",
+"related": "U94、U97",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4ac19084aa",
+"check": "reading",
+"unit": 91,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive",
+"reason": "別表第三の本文は示されておらず、「保健」であるという指摘は裏付けがない。理容師養成施設の課目には「衛生管理」と並んで「理容保健」があり、美容師側の「美容保健」とも対応するため、附則の「衛生管理又は理容保健」は課目名として自然である。誤字・誤記と判断する根拠はない。",
+"v_fix": "",
+"v_cost": 0.011342,
+"confirmed": false,
+"unit_id": "410M50000100005|suppl|5|1||",
+"unit_label": "附則第5条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.042332999999999996,
+"errors": 0,
+"error_messages": []
+}

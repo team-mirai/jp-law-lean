@@ -1,0 +1,46 @@
+{
+"law": "351M50000400004",
+"units": 268,
+"chars": 22695,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 86,
+"law": "351M50000400004",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第十四条から第十七条の規定にかかわらず、",
+"fix": "第十四条から第十七条までの規定にかかわらず、",
+"explanation": "「第十四条から第十七条」までの範囲を示す「まで」が欠けている。",
+"related": "U85",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff49d583972",
+"check": "reading",
+"unit": 86,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "範囲表記の「まで」省略",
+"reason": "「第十四条から第十七条の規定にかかわらず」は、範囲が明確で意味にも適用にも支障がない。法制執務上は「から…まで」とするのが通例で、「まで」を補えばより正確だが、軽微な表記の問題にすぎず、条文の誤りとして直すべきものとはいえない。",
+"v_fix": "",
+"v_cost": 0.014008,
+"confirmed": false,
+"unit_id": "351M50000400004|main|17_3|1||",
+"unit_label": "第17の3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.12213675000000002,
+"errors": 0,
+"error_messages": []
+}

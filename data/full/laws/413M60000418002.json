@@ -1,0 +1,46 @@
+{
+"law": "413M60000418002",
+"units": 121,
+"chars": 7873,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 102,
+"law": "413M60000418002",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "前項第一号から第三号までに掲げる帳簿書類は、当該帳簿書類に係る電子証明書の有効期間の満了日",
+"fix": "第三号に掲げる帳簿書類について、保存期間の起算日を別途定める必要がある。",
+"explanation": "第三号には業務全体の規程や手順等に関する記録が含まれ、特定の電子証明書に係るものとは限らない。その場合、保存期間の起算日を定められない。",
+"related": "U87、U88、U89",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe77ee4f042",
+"check": "reading",
+"unit": 102,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case",
+"reason": "第3号の組織管理書類は個別の証明書に直結しないとの指摘だが、「当該帳簿書類に係る電子証明書」は、その規程・委託・監査等が関係する認証業務で発行された電子証明書と解して運用できる。起算日を定められず適用不能になるとまでは言えず、明白な条文の誤りではない。立法上の精密さの問題にとどまる。",
+"v_fix": "",
+"v_cost": 0.01113,
+"confirmed": false,
+"unit_id": "413M60000418002|main|12|2||",
+"unit_label": "第12条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0454335,
+"errors": 0,
+"error_messages": []
+}

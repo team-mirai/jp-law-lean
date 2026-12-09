@@ -1,0 +1,46 @@
+{
+"law": "424CO0000000132",
+"units": 13,
+"chars": 2699,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "424CO0000000132",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "老人保健法（昭和五十七年法律第八十号。以下「平成二十年四月改正前老健法」という。以下同じ。）",
+"fix": "老人保健法（昭和五十七年法律第八十号。以下「平成二十年四月改正前老健法」という。）",
+"explanation": "「以下『平成二十年四月改正前老健法』という。」で略称を定めており、直後の「以下同じ。」は重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe2ae705456",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書きの略称定義と「以下同じ」の併用",
+"reason": "「以下『平成二十年四月改正前老健法』という。」は略称の定義であり、続く「以下同じ。」はその略称を以後も同じ意味で用いるという確認と読める。法令には同様の併記が見られ、意味が変わることも適用を誤ることもない。後半の引用部分の略称定義は読み替え後の文言として別に必要である。よって条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.00773,
+"confirmed": false,
+"unit_id": "424CO0000000132|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02808675,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "330CO0000000100",
+"units": 144,
+"chars": 21041,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 81,
+"law": "330CO0000000100",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該課税物品を原料又は材料として製造した製品の一部が輸出されないときは、当該製品中に含まれる",
+"fix": "当該課税物品を原料又は材料として製造した製品の一部が輸出されないときは、輸出された当該製品中に含まれる",
+"explanation": "「当該製品」は輸出されない部分を含む製造した製品を指すため、還付額の計算において輸出されない部分を除くことができない。",
+"related": "第16条第4項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F42f0df05a7",
+"check": "reading",
+"unit": 81,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「当該製品中に含まれることとなつた部分に応ずる額とする」は、製品の一部が輸出されない場合に、納付税額のうち輸出される部分に含まれる部分に対応する額に限る趣旨である。「当該製品」は製品全体を指すが、「含まれることとなつた部分」は輸出されない部分を除く意味と読め、文意は通っている。指摘の趣旨には誤りがある。なお、関係条とされた第16条は別の規定で、関連もない。",
+"v_fix": "",
+"v_cost": 0.005402,
+"confirmed": false,
+"unit_id": "330CO0000000100|main|23_2|1||",
+"unit_label": "第23の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.1251245,
+"errors": 0,
+"error_messages": []
+}

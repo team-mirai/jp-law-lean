@@ -1,0 +1,46 @@
+{
+"law": "323CO0000000164",
+"units": 3,
+"chars": 211,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "323CO0000000164",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "港域法施行の日（昭和二十三年七月十六日）",
+"fix": "港則法施行の日（昭和二十三年七月十六日）",
+"explanation": "港則法に基づく港の区域の特例を定める政令であり、「港域法」は「港則法」の誤記。",
+"related": "U0",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6293c41bb8",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "港域法は港則法の誤記との指摘の真偽が本文だけでは確認できない",
+"reason": "日付の昭和二十三年七月十六日は港則法の施行日と符合するため、誤記の可能性はあります。ただし、制定当時の官報原文や関連法令が提示されておらず、「港域法」が当時の別称や立案段階の名称だった可能性も排除できません。この附則は施行日を定めるだけの規定で、すでに役目を終えています。与えられた本文だけでは誤記と断定できません。",
+"v_fix": "",
+"v_cost": 0.013674,
+"confirmed": false,
+"unit_id": "323CO0000000164|suppl|-|1||",
+"unit_label": "附則第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.021642,
+"errors": 0,
+"error_messages": []
+}

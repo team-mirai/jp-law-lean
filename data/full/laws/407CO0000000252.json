@@ -1,0 +1,46 @@
+{
+"law": "407CO0000000252",
+"units": 18,
+"chars": 1381,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "407CO0000000252",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "土地区画整理事業及び土地改良法（昭和二十四年法律第百九十五号）による土地改良事業とする。",
+"fix": "土地区画整理事業及び土地改良事業以外の対象事業を定める必要がある。",
+"explanation": "法第二十四条は両事業を列挙した上で「その他の政令で定める事業」を委任しているが、本条は同じ両事業だけを定めており、追加の事業がない。",
+"related": "法第24条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F867ea24e7b",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "法第24条は土地区画整理事業と土地改良事業を例示した上で「その他の政令で定める事業」を委任している。政令が例示済みの両事業を確認的に定めるだけで、追加の事業を置かないことは、委任を受けた政令の書き方として問題ない。政令で定めるべき事業を現時点で他に指定しないという選択であり、規定が無意味になるわけでも、条文の誤りでもない。",
+"v_fix": "",
+"v_cost": 0.004192,
+"confirmed": false,
+"unit_id": "407CO0000000252|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0190675,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "410M50000800016",
+"units": 236,
+"chars": 16524,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 99,
+"law": "410M50000800016",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "船底構造を横置式構造とする場合には横置フレームの位置に",
+"fix": "船底構造を横式構造とする場合には横置フレームの位置に",
+"explanation": "同じ船底構造の区分について、第十三条第二項第五号では「横式構造」と表記している。",
+"related": "U57",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc2decc3756",
+"check": "reading",
+"unit": 99,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "用語の揺れ(実質的な誤りではない)",
+"reason": "第14条第5項第1号の「横置式構造」と第13条第2項第5号の「横式構造」は表記が異なる。ただし、どちらも船底構造を横肋骨式(横式)とする場合を指すことは文脈上明らかで、意味や適用に影響しない。第13条第2項第5号の「横式構造」は、縦式構造と対にした一般的な呼称である。第14条は「横置フレーム」など「横置」を多用しており、その流れの表記とも読める。両条で表記が揺れていても、条文として直すべき誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.008454,
+"confirmed": false,
+"unit_id": "410M50000800016|main|14|5|1|",
+"unit_label": "第14条第5項第1号",
+"scope": "main"
+}
+],
+"cost": 0.07342225000000001,
+"errors": 0,
+"error_messages": []
+}

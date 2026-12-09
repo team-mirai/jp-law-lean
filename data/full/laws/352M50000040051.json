@@ -1,0 +1,46 @@
+{
+"law": "352M50000040051",
+"units": 11,
+"chars": 969,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "352M50000040051",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "当該額面金額から当該請求に係る金額を控除した金額",
+"fix": "当該額面金額から当該請求に係る金額のうち償還又は日本銀行による買取りが行われた金額を控除した金額",
+"explanation": "前条は請求額の一部だけを償還する場合も含むが、この規定では請求額の全額を控除する。未償還部分の買取りは命ずることができるとされているにとどまり、命じられない場合は、その部分も控除される。",
+"related": "U6、U8",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb69a4d2c1a",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case の誤検出",
+"reason": "第7条第1項は請求が額面金額の一部に係る場合に、請求に係る金額を控除した残額で新債券を交付する通常の規定である。指摘が前提とする「請求額の一部のみ償還される場合」や買取命令の規定は、与えられた本文から確認できず、推測に基づく。本条の誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.008286,
+"confirmed": false,
+"unit_id": "352M50000040051|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.019829,
+"errors": 0,
+"error_messages": []
+}

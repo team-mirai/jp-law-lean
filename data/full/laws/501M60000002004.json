@@ -1,0 +1,46 @@
+{
+"law": "501M60000002004",
+"units": 23,
+"chars": 1285,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 18,
+"law": "501M60000002004",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "計画期間（法第十条第二項第三号に掲げる計画期間をいう。次条において同じ。）",
+"fix": "計画期間（法第十条第二項第三号に掲げる計画期間をいう。）",
+"explanation": "「次条において同じ」としているが、次条には「計画期間」の語が用いられていない。",
+"related": "U20、U21",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F133e63bd7a",
+"check": "reading",
+"unit": 18,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "次条における語の使用有無が未確認",
+"reason": "「次条において同じ」は、次条(第5条)に「計画期間」が出てくる場合の定義の書き方である。しかし第5条の本文が与えられておらず、その語が使われているか確認できない。次条に用例がなければ余分な語になり得るが、本文だけでは誤りと断定できない。",
+"v_fix": "",
+"v_cost": 0.007522,
+"confirmed": false,
+"unit_id": "501M60000002004|main|4|1|2|",
+"unit_label": "第4条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.01816375,
+"errors": 0,
+"error_messages": []
+}

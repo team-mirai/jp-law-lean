@@ -1,0 +1,46 @@
+{
+"law": "353AC0000000036",
+"units": 932,
+"chars": 81813,
+"requests": 19,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 526,
+"law": "353AC0000000036",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該労働者と協議をするものとする。",
+"fix": "協議の対象となる労働者の範囲を明示する。",
+"explanation": "「当該労働者」を受ける労働者の記載がそれ以前になく、協議の対象が明確でない。",
+"related": "会社分割に伴う労働契約の承継等に関する法律第2条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7f48c918da",
+"check": "reading",
+"unit": 526,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(誤検出)",
+"reason": "「当該労働者」は、準用する会社分割労働契約承継法第2条第1項に規定する通知を受ける労働者(同項各号の労働者)を指す。同項を引用する節の中で特定されており、前に労働者の記載がなくても協議の対象は明確。会社分割法制の同種規定(同法附則第5条の協議など)と同じ書き方で、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.00528,
+"confirmed": false,
+"unit_id": "353AC0000000036|main|88_7|1||",
+"unit_label": "第88の7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.46981325000000007,
+"errors": 0,
+"error_messages": []
+}

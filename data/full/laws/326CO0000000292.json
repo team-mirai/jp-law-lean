@@ -1,0 +1,50 @@
+{
+"law": "326CO0000000292",
+"units": 162,
+"chars": 9871,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 144,
+"law": "326CO0000000292",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "移転又は変更の移転の登録の申請と同時にしなければならない。",
+"fix": "移転又は変更の登録の申請と同時にしなければならない。",
+"explanation": "「変更の移転の登録」は、移転又は変更の登録という文脈では「移転の」が余分である。",
+"related": "U143",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fac8a900f8c",
+"check": "reading",
+"unit": 144,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "余分な語句(「移転の」の重複)",
+"reason": "「移転又は変更の移転の登録」では「変更の移転」という意味の通らない語になる。ここは信託財産でなくなる原因である「移転又は変更」に対応する登録を指すので、「移転又は変更の登録」とするのが自然である。「移転の」は余分で、意味は推測できるため影響は小さい。",
+"v_fix": "「についての移転又は変更の登録の申請と同時にしなければならない。」",
+"v_cost": 0.007888,
+"r_verdict": "upheld",
+"r_reason": "条文前半の「移転又は変更によつて」という原因に対応する登録を指すため、「移転又は変更の登録」とするのが論理的です。「変更の移転」という法概念は存在せず意味が通らないため、「移転の」は明白な誤記（余分な語）であり、指摘の通り条文の誤りと言い切れます。",
+"r_decisive": "",
+"r_cost": 0.02769,
+"confirmed": true,
+"unit_id": "326CO0000000292|main|54|1||",
+"unit_label": "第54条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0733915,
+"errors": 0,
+"error_messages": []
+}

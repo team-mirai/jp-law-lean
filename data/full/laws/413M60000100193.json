@@ -1,0 +1,46 @@
+{
+"law": "413M60000100193",
+"units": 62,
+"chars": 4891,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 56,
+"law": "413M60000100193",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第十二条第三項の規定により地域中小企業団体に委託して労働者の募集を行う中小企業者",
+"fix": "法第十二条第三項の規定による届出をした地域中小企業団体に委託して労働者の募集を行う中小企業者",
+"explanation": "法第十二条第三項は、地域中小企業団体が募集に従事しようとする際の届出を定める規定であり、中小企業者による委託を定める規定ではない。",
+"related": "法第十二条第三項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Faea5b397cd",
+"check": "reading",
+"unit": 56,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(参照の許容範囲)",
+"reason": "法第12条第3項は、第1項の地域中小企業団体が募集に従事する際の届出を定める。第13条第1項は、この届出を経て団体に委託し募集を行う中小企業者を指す表現と読める。施行規則第12条も「法第十二条第三項の募集に従事する地域中小企業団体」と同様に書いており、一貫している。第1項を引く方が厳密かもしれないが、参照先が無関係とは言えず、意味も通じるので条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.010318,
+"confirmed": false,
+"unit_id": "413M60000100193|main|13|1||",
+"unit_label": "第13条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0353935,
+"errors": 0,
+"error_messages": []
+}

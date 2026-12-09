@@ -1,0 +1,46 @@
+{
+"law": "328M50000800051",
+"units": 137,
+"chars": 7413,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 51,
+"law": "328M50000800051",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "期間における融資残高の存する日数に一日当たりの利子補給率を乗じてするものとする。",
+"fix": "期間における融資残高にその融資残高の存する日数及び一日当たりの利子補給率を乗じてするものとする。",
+"explanation": "日数に利子補給率を乗じるだけでは金額を算出できず、融資残高を乗じる旨が欠けている。",
+"related": "法第5条第1項、法第7条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2b5a06e2a1",
+"check": "reading",
+"unit": 51,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(日割計算の方法を定める規定)",
+"reason": "本項は、融資残高に利子補給率を乗じる計算(法第5条第1項・第7条)のうち、年率を日割りにする部分を定めるものである。「融資残高の存する日数に一日当たりの利子補給率を乗じて」は、期間中の融資残高が存する各日について、残高×一日当たりの率を計算し積算する趣旨と読める。法本則が既に融資残高に利子補給率を乗じると定めているため、残高を乗じる旨が欠けているとはいえない。省令の書き方として不自然ではない。",
+"v_fix": "",
+"v_cost": 0.007094,
+"confirmed": false,
+"unit_id": "328M50000800051|main|7_2|1||",
+"unit_label": "第7の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04102875,
+"errors": 0,
+"error_messages": []
+}

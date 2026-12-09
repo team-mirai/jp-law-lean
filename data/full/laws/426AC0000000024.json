@@ -1,0 +1,46 @@
+{
+"law": "426AC0000000024",
+"units": 144,
+"chars": 9114,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 126,
+"law": "426AC0000000024",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第四十条第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第四十条第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "適用する対象は「罪」ではなく、その罪を定める規定である。",
+"related": "U122",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0c958509bb",
+"check": "reading",
+"unit": 126,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行",
+"reason": "「〜の罪は、日本国外において〜の罪を犯した者にも適用する」は、国外犯規定の定型的な書き方である。刑法第2条の「この法律は、…すべての者に適用する」と同様に、罪を主語として「適用する」と書く例は他の法律にも多い。意味も明確で、誤りとはいえない。なお第2項の「前条第一項」は第41条第1項を指すため、この点は別途確認が要るが、本指摘の対象ではない。",
+"v_fix": "",
+"v_cost": 0.003982,
+"confirmed": false,
+"unit_id": "426AC0000000024|main|42|1||",
+"unit_label": "第42条第1項",
+"scope": "main"
+}
+],
+"cost": 0.042468,
+"errors": 0,
+"error_messages": []
+}

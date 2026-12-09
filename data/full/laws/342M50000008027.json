@@ -1,0 +1,46 @@
+{
+"law": "342M50000008027",
+"units": 233,
+"chars": 26807,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 225,
+"law": "342M50000008027",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "遺族補償年金前払一時金が支給される場合における",
+"fix": "遺族補償一時金が支給される場合における",
+"explanation": "見出し及び本文後段は、既に支給された遺族補償年金前払一時金の額を、遺族補償一時金の支給に係り計算する規定である。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb1fad388e5",
+"check": "reading",
+"unit": 225,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "指摘は見出し及び本文後段が遺族補償一時金に係る計算だと述べるが、提示された本文は遺族補償年金前払一時金の額を、現に支給された額に率を乗じて計算する規定である。「遺族補償年金前払一時金が支給される場合における」という文言は、本文全体の趣旨と整合しており、語の誤りは見当たらない。指摘は本文と一致せず、抽出または読み違いと考えられる。",
+"v_fix": "",
+"v_cost": 0.004012,
+"confirmed": false,
+"unit_id": "342M50000008027|suppl|5|1||",
+"unit_label": "附則第5条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.11409875000000001,
+"errors": 0,
+"error_messages": []
+}

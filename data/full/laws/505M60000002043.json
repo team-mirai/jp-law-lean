@@ -1,0 +1,46 @@
+{
+"law": "505M60000002043",
+"units": 18,
+"chars": 3741,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "505M60000002043",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該認定に係る保育所は、保育所における給食の外部搬入方式の容認事業を実施することができる。",
+"fix": "当該認定に係る保育所は、公立保育所における給食の外部搬入方式の容認事業を実施することができる。",
+"explanation": "第１条で定義された事業名は「公立保育所における給食の外部搬入方式の容認事業」であり、「公立」が欠けている。",
+"related": "U0",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F3a371205d2",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の前提が不確か(事業名の読み違い)",
+"reason": "指摘は第1条の事業名が「公立保育所における…」だとする。しかし提示された第1条は題名のみで、その根拠が本文からは確認できない。私の知識では、この特例は後に公立以外の保育所にも広げられ、現行の事業名は「保育所における給食の外部搬入方式の容認事業」のはずである。附則第3条第2項の「児童発達支援センターにおける…」とも書き方がそろっており、「公立」の脱落とは言えない。",
+"v_fix": "",
+"v_cost": 0.009348,
+"confirmed": false,
+"unit_id": "505M60000002043|suppl|3|1||",
+"unit_label": "附則第3条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.0314635,
+"errors": 0,
+"error_messages": []
+}
