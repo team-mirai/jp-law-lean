@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pilot"))
 from openrouter import chat, load_key  # noqa: E402
 import family as F  # noqa: E402
+F.FILL_TITLES = False  # 期間 1 の依頼文を変えない (py/pilot/family.py)
 from read import label, chunks, toc, ref_context, refs_by_unit, parse_json, unit_no  # noqa: E402
 from taxonomy import of_reading  # noqa: E402
 

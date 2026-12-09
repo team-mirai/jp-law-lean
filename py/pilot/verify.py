@@ -89,6 +89,8 @@ def claim_of(c, units):
         return (f"{loc} の「{c['raw']}」(前後: {c['ctx']}) を、{tl} の第{a.replace('_', 'の')}条"
                 f"{'第' + p + '項' if p else ''}{'第' + i.replace('_', 'の') + '号' if i else ''} と読んだが、"
                 f"現行版にその区分が無い ({c['status']})。参照先の条文として下の「関係する条の全文」に {tl} 第{a.replace('_', 'の')}条を示す。")
+    if c["check"] == "mech":
+        return f"{loc} の「{c['raw']}」(前後: {c['ctx']}) について、機械的な検査の指摘: {c['claim']}"
     if c["check"] == "reading":
         return f"{loc} の「{c['quote']}」について: {c['explanation']} (分類 {c['category']}/{c['type']}、関係: {c['related']})"
     if c["check"] == "stale_name":
@@ -104,7 +106,7 @@ def claim_of(c, units):
         return (f"{loc} の読み替え規定 (前後: {c['ctx']}) は、{tg} の中の「{c['phrase']}」を読み替えるとしているが、"
                 f"その参照先 (現行版) の条文にこの文言が見当たらない。参照先の条文: {c['target_text']}")
     if c["check"] == "definition":
-        defs = " / ".join(f"第{d['art'].replace('_', 'の')}条 (範囲: {d['scope_text']}): {d['body'][:200]}" for d in c["defs"])
+        defs = " / ".join(f"第{(d['art'] or '-').replace('_', 'の')}条 (範囲: {d['scope_text']}): {d['body'][:200]}" for d in c["defs"])
         if c.get("kind") == "cycle":
             return f"{F.titles()[c['law']]} の定義が循環している ({' → '.join(c['terms'])} → {c['terms'][0]}): {defs}"
         if c.get("kind") == "scope_leak":

@@ -44,10 +44,35 @@ def extracted(lid):
     return json.loads((EX / f"{lid}.json").read_text())
 
 
+# 期間 1 (py/survey/) は補わない版で依頼文を作ったので、保存した応答を使い回せるよう、そこでは False にする
+FILL_TITLES = True
+
+
+class _Titles(dict):
+    """法令 ID から題名。index.json は題名から ID を引く表なので、同じ題名の法令が複数あると 1 つしか残らない。
+    残らなかった ID は抽出結果の題名で補う"""
+
+    def __missing__(self, lid):
+        if not FILL_TITLES:
+            raise KeyError(lid)
+        try:
+            t = extracted(lid)["title"]
+        except (OSError, KeyError):
+            raise KeyError(lid) from None
+        self[lid] = t
+        return t
+
+    def get(self, k, default=None):
+        try:
+            return self[k]
+        except KeyError:
+            return default
+
+
 @lru_cache(maxsize=None)
 def titles():
     idx = json.loads((DATA / "index.json").read_text())["titles"]
-    return {v: k for k, v in idx.items()}
+    return _Titles({v: k for k, v in idx.items()})
 
 
 def members(fam):

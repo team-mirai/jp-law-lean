@@ -54,6 +54,7 @@ def build_pools(laws):
         pools[cls].append({
             "cls": cls, "src_law": n["src"], "src_title": T(n["src"]), "loc": n["loc"], "raw": n["raw"], "ctx": n["ctx"],
             "tgt_law": n["tgt"], "tgt_title": T(n["tgt"]), "tree": n["which"], "lean_thm": n["thm"],
+            "key": n["target"], "status": n["status"],
             "claim": f"「{n['raw']}」は {T(n['tgt'])} の{'附則の' if n['which']=='suppl' else ''}{tgt_desc(n['target'])} を指すと解析したが、現行版では{STJP[n['status']]}（Lean 定理 {n['thm']} で証明済み）"})
     for lid, d in laws.items():
         for r in d["refs"]:

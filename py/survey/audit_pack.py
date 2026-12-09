@@ -17,6 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pilot"))
 import family as F  # noqa: E402
+F.FILL_TITLES = False  # 期間 1 の依頼文を変えない (py/pilot/family.py)
 from read import label, refs_by_unit  # noqa: E402
 from confirm import context  # noqa: E402
 from verify import claim_of  # noqa: E402
