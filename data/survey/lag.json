@@ -1,0 +1,1587 @@
+{
+ "Sb1fdb0c1": {
+  "law": "413M60000202016",
+  "source_version": "20260701",
+  "targets": [
+   {
+    "law": "413AC0000000093",
+    "key": "54/4/17",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [
+   "令和八年内閣府・農林水産省令第六号",
+   "令和八年内閣府・農林水産省令第九号"
+  ],
+  "lag": true,
+  "why": "参照元に未施行の改正が登録されている"
+ },
+ "Seba5d37f": {
+  "law": "413M60000202016",
+  "source_version": "20260701",
+  "targets": [
+   {
+    "law": "417AC0000000086",
+    "key": "384//",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [
+   "令和八年内閣府・農林水産省令第六号",
+   "令和八年内閣府・農林水産省令第九号"
+  ],
+  "lag": true,
+  "why": "参照元に未施行の改正が登録されている"
+ },
+ "S0adfae7d": {
+  "law": "413M60000202016",
+  "source_version": "20260701",
+  "targets": [
+   {
+    "law": "356AC0000000059",
+    "key": "52_58/2/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [
+   "令和八年内閣府・農林水産省令第六号",
+   "令和八年内閣府・農林水産省令第九号"
+  ],
+  "lag": true,
+  "why": "参照元に未施行の改正が登録されている"
+ },
+ "S7ae5ff20": {
+  "law": "413M60000202016",
+  "source_version": "20260701",
+  "targets": [
+   {
+    "law": "322AC0000000132",
+    "key": "92_2/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "322AC0000000132",
+    "key": "92_4/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000242",
+    "key": "106/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000242",
+    "key": "108/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "324AC0000000183",
+    "key": "6_3/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "324AC0000000183",
+    "key": "6_4_2/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "326AC1000000238",
+    "key": "85_2/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "326AC1000000238",
+    "key": "89/5/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "16_5/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "17//",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "328AC0100000227",
+    "key": "89_3/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "328AC0100000227",
+    "key": "94/3/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_15/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_36/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_56/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_9/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_9/2/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "412AC0000000101",
+    "key": "12//",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "412AC0000000101",
+    "key": "38/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "412AC0000000101",
+    "key": "38/1/3",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "412AC0000000101",
+    "key": "38/1/4",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "413AC0000000093",
+    "key": "95_2/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "413AC0000000093",
+    "key": "95_4/1/",
+    "asof": "2026-07-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [
+   "令和八年内閣府・農林水産省令第六号",
+   "令和八年内閣府・農林水産省令第九号"
+  ],
+  "lag": true,
+  "why": "参照元に未施行の改正が登録されている"
+ },
+ "S856fa01a": {
+  "law": "417M60000200027",
+  "source_version": "20260731",
+  "targets": [
+   {
+    "law": "322AC0000000132",
+    "key": "10/6/6",
+    "asof": "2026-07-31",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [
+   "令和八年農林水産省令第四十八号",
+   "令和八年農林水産省令第五十四号"
+  ],
+  "lag": true,
+  "why": "参照元に未施行の改正が登録されている"
+ },
+ "S2ff1ef5d": {
+  "law": "417M60000200027",
+  "source_version": "20260731",
+  "targets": [
+   {
+    "law": "322AC0000000132",
+    "key": "11_68/1/",
+    "asof": "2026-07-31",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [
+   "令和八年農林水産省令第四十八号",
+   "令和八年農林水産省令第五十四号"
+  ],
+  "lag": true,
+  "why": "参照元に未施行の改正が登録されている"
+ },
+ "Sa33b7444": {
+  "law": "417M60000200027",
+  "source_version": "20260731",
+  "targets": [
+   {
+    "law": "322AC0000000132",
+    "key": "10/1/10",
+    "asof": "2026-07-31",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "322AC0000000132",
+    "key": "54_3/1/",
+    "asof": "2026-07-31",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "322AC0000000132",
+    "key": "54_3/2/",
+    "asof": "2026-07-31",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [
+   "令和八年農林水産省令第四十八号",
+   "令和八年農林水産省令第五十四号"
+  ],
+  "lag": true,
+  "why": "参照元に未施行の改正が登録されている"
+ },
+ "S92f07076": {
+  "law": "417M60000200027",
+  "source_version": "20260731",
+  "targets": [
+   {
+    "law": "322AC0000000132",
+    "key": "97//10",
+    "asof": "2026-07-31",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "322AC0000000132",
+    "key": "97//11",
+    "asof": "2026-07-31",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [
+   "令和八年農林水産省令第四十八号",
+   "令和八年農林水産省令第五十四号"
+  ],
+  "lag": true,
+  "why": "参照元に未施行の改正が登録されている"
+ },
+ "S8ef5d358": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "323AC0000000025",
+    "key": "185_22/1/1",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "2/24/3_2",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Sc1d100e7": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "323AC0000000025",
+    "key": "185_22/1/1",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "2/24/3_2",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S154c29ee": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/11/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/9/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Sc2ca0b44": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/10/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S72da26f5": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "16_4/7/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Saec33032": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "323AC0000000025",
+    "key": "185_23/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "2/8/11",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "2/8/12",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "2/8/14",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "2/8/15",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "2/8/17",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "2/8/7",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "340CO0000000321",
+    "key": "1_12//",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S266d2232": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/7/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S95378ece": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/10/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S6677f62b": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/10/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S39eaf97c": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/11/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/12/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/9/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S7b9fad0e": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "16_4/6/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "16_4/8/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Se6ac997c": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "16_4/7/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Sd6760010": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "16_4/6/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "16_4/8/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "16_4/9/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S81b37897": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "13_2/3/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Saaa0e174": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "16_4_2/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S711b31c3": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "16_4_2/5/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Scf73f605": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "16_4_2/4/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S207bd468": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "356AC0000000059",
+    "key": "20/2/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "20/3/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Sd2c35275": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "17//",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_45//3",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S6c250d4a": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "327AC0000000187",
+    "key": "16_4/6/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_24/4/4",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Sc3c98177": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "356AC0000000059",
+    "key": "52_24/7/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S1e8dadcd": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "356AC0000000059",
+    "key": "52_28/4/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S9ecfa2ea": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "324AC0000000181",
+    "key": "106/2/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "324AC0000000183",
+    "key": "6/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "324AC0000000183",
+    "key": "6_3/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "324AC0000000183",
+    "key": "6_5/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "27//",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "28//",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_56/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S79bd32ac": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "322AC0000000132",
+    "key": "92_2/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "322AC0000000132",
+    "key": "92_4/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000242",
+    "key": "106/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000242",
+    "key": "108/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "324AC0000000183",
+    "key": "6_3/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "324AC0000000183",
+    "key": "6_5/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "326AC1000000238",
+    "key": "85_2/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "326AC1000000238",
+    "key": "89/5/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "16_2_2/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "16_2_2/2/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "16_5/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "327AC0000000187",
+    "key": "17//",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "328AC0100000227",
+    "key": "89_3/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "328AC0100000227",
+    "key": "94/3/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_15/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_36/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_56/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_9/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_9/2/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "358AC1000000032",
+    "key": "24_6_4/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "358AC1000000032",
+    "key": "24_6_5/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "358AC1000000032",
+    "key": "3/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "358AC1000000032",
+    "key": "6/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "413AC0000000093",
+    "key": "95_2/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "413AC0000000093",
+    "key": "95_4/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Sd4faae6f": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "328AC0100000227",
+    "key": "94/3/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "328AC0100000227",
+    "key": "95/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_56/2/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S5a3771d4": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "324AC0000000183",
+    "key": "6/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "324AC0000000183",
+    "key": "6_5/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "27//",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "356AC0000000059",
+    "key": "52_56/2/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S6881dcb7": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "323AC0000000025",
+    "key": "34_2/4/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "34_3/12/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "34_4/3/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "34_4/6/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "323AC0000000025",
+    "key": "37_3/2/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S14988182": {
+  "law": "357M50000040013",
+  "source_version": "20250829",
+  "targets": [
+   {
+    "law": "323AC0000000025",
+    "key": "37_4/1/",
+    "asof": "2025-08-29",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Sead84685": {
+  "law": "414M60000800066",
+  "source_version": "20260401",
+  "targets": [
+   {
+    "law": "414AC0000000022",
+    "key": "46/14/2",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "414AC0000000022",
+    "key": "46/15/",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "414AC0000000022",
+    "key": "46/29/",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "S469eda73": {
+  "law": "414M60000800066",
+  "source_version": "20260401",
+  "targets": [
+   {
+    "law": "414AC0000000022",
+    "key": "46/19/1",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "S51a9f6af": {
+  "law": "414M60000800066",
+  "source_version": "20260401",
+  "targets": [
+   {
+    "law": "414AC0000000022",
+    "key": "46/2/6",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "Sb55e0ae2": {
+  "law": "414M60000800066",
+  "source_version": "20260401",
+  "targets": [
+   {
+    "law": "414AC0000000022",
+    "key": "46/25/",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "S8f759fc1": {
+  "law": "414M60000800066",
+  "source_version": "20260401",
+  "targets": [
+   {
+    "law": "414AC0000000022",
+    "key": "46/26/",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "Sb9eba86e": {
+  "law": "414M60000800066",
+  "source_version": "20260401",
+  "targets": [
+   {
+    "law": "414AC0000000022",
+    "key": "66/1/",
+    "asof": "2026-04-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "Sfe65f324": {
+  "law": "414M60000800066",
+  "source_version": "20260401",
+  "targets": [
+   {
+    "law": "414AC0000000022",
+    "key": "81/15/",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "Sd4165ef9": {
+  "law": "414M60000800066",
+  "source_version": "20260401",
+  "targets": [
+   {
+    "law": "343AC0000000100",
+    "key": "60/3/1",
+    "asof": "2026-04-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "414AC0000000022",
+    "key": "109_2/2/",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "414AC0000000022",
+    "key": "81/9/",
+    "asof": "2026-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "Scd17ff70": {
+  "law": "347M50000008028",
+  "source_version": "20211101",
+  "targets": [
+   {
+    "law": "332AC0000000177",
+    "key": "3/8/",
+    "asof": "2021-11-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S85417cc5": {
+  "law": "411CO0000000133",
+  "source_version": "19990331",
+  "targets": [
+   {
+    "law": "334CO0000000184",
+    "key": "9/2/",
+    "asof": "2017-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "334CO0000000184",
+    "key": "9/3/",
+    "asof": "2017-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": true
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "S8cb2e7f4": {
+  "law": "407AC0000000016",
+  "source_version": "20130920",
+  "targets": [
+   {
+    "law": "322AC0000000026",
+    "key": "1//",
+    "asof": "2017-04-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "322AC0000000026",
+    "key": "83/1/",
+    "asof": "2017-04-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "328AC0000000245",
+    "key": "14/1/",
+    "asof": "2017-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ },
+ "S0676832b": {
+  "law": "407AC0000000016",
+  "source_version": "20130920",
+  "targets": [
+   {
+    "law": "346AC0000000073",
+    "key": "20/1/",
+    "asof": "2017-04-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   },
+   {
+    "law": "346AC0000000073",
+    "key": "20/2/",
+    "asof": "2017-04-01",
+    "same": true,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": false,
+  "why": "参照先の本文は、参照元の現行版の施行日から変わっていない"
+ },
+ "S7b4afc47": {
+  "law": "407AC0000000016",
+  "source_version": "20130920",
+  "targets": [
+   {
+    "law": "346AC0000000035",
+    "key": "2/3/",
+    "asof": "2017-04-01",
+    "same": false,
+    "now_missing": false,
+    "then_missing": false
+   }
+  ],
+  "pending_amendments": [],
+  "lag": true,
+  "why": "参照先の本文が、参照元の現行版の施行日より後に変わった"
+ }
+}
