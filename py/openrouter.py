@@ -55,9 +55,13 @@ def chat(key, model, prompt, max_tokens, timeout):
             r = json.load(urllib.request.urlopen(req, timeout=timeout))
             if "error" in r:
                 raise RuntimeError(json.dumps(r["error"], ensure_ascii=False)[:500])
-            text = (r["choices"][0]["message"].get("content") or "").strip()
+            choice = r["choices"][0]
+            if choice.get("finish_reason") == "length":
+                last = f"max_tokens={max_tokens} で応答が途中で切れた"
+                break
+            text = (choice["message"].get("content") or "").strip()
             if not text:
-                raise RuntimeError(f"空の応答 (finish_reason={r['choices'][0].get('finish_reason')})")
+                raise RuntimeError(f"空の応答 (finish_reason={choice.get('finish_reason')})")
             u = r.get("usage") or {}
             return text, {"prompt_tokens": u.get("prompt_tokens"),
                           "completion_tokens": u.get("completion_tokens"),

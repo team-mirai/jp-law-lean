@@ -373,39 +373,6 @@
   "kind": "scope_leak",
   "category": "logic",
   "law": "327AC1000000180",
-  "term": "道路台帳",
-  "unit": 164,
-  "off": 0,
-  "defs": [
-   {
-    "u": 163,
-    "off": 27,
-    "art": "28",
-    "scope_text": "以下本条",
-    "form": "ika",
-    "body": "その管理する道路の台帳"
-   }
-  ],
-  "uses": [
-   {
-    "u": 164,
-    "off": 0,
-    "ctx": "道路台帳の記載事項その他その調製及び保管に関し必要な事項は、国土交通"
-   },
-   {
-    "u": 165,
-    "off": 7,
-    "ctx": "道路管理者は、道路台帳の閲覧を求められた場合においては、これを拒むことができない。"
-   }
-  ],
-  "n_uses": 2,
-  "id": "M0017"
- },
- {
-  "check": "definition",
-  "kind": "scope_leak",
-  "category": "logic",
-  "law": "327AC1000000180",
   "term": "損失を受けた者",
   "unit": 307,
   "off": 20,
@@ -437,7 +404,7 @@
    }
   ],
   "n_uses": 3,
-  "id": "M0018"
+  "id": "M0017"
  },
  {
   "check": "definition",
@@ -485,7 +452,7 @@
    }
   ],
   "n_uses": 13,
-  "id": "M0019"
+  "id": "M0018"
  },
  {
   "check": "definition",
@@ -513,7 +480,7 @@
    }
   ],
   "n_uses": 1,
-  "id": "M0020"
+  "id": "M0019"
  },
  {
   "check": "definition",
@@ -541,7 +508,7 @@
    }
   ],
   "n_uses": 1,
-  "id": "M0021"
+  "id": "M0020"
  },
  {
   "check": "definition",
@@ -569,7 +536,7 @@
    }
   ],
   "n_uses": 1,
-  "id": "M0022"
+  "id": "M0021"
  },
  {
   "check": "definition",
@@ -597,7 +564,7 @@
    }
   ],
   "n_uses": 1,
-  "id": "M0023"
+  "id": "M0022"
  },
  {
   "check": "definition",
@@ -625,7 +592,7 @@
    }
   ],
   "n_uses": 1,
-  "id": "M0024"
+  "id": "M0023"
  },
  {
   "check": "definition",
@@ -653,7 +620,7 @@
    }
   ],
   "n_uses": 1,
-  "id": "M0025"
+  "id": "M0024"
  },
  {
   "check": "definition",
@@ -681,6 +648,6 @@
    }
   ],
   "n_uses": 1,
-  "id": "M0026"
+  "id": "M0025"
  }
 ]

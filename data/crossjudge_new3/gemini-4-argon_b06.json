@@ -1,0 +1,27 @@
+{
+ "model": "google/gemini-4-argon",
+ "batch": "b06",
+ "ids": [
+  "M0048",
+  "M0049"
+ ],
+ "usage": {
+  "prompt_tokens": 2872,
+  "completion_tokens": 195,
+  "cost": 0.015388
+ },
+ "results": {
+  "M0048": {
+   "id": "M0048",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "原始附則の経過措置規定であり、制定当時の第1条第2項を指している。その後の本則改正に伴って原始附則の条項番号を改めないのは通常の法制執務の慣行である。"
+  },
+  "M0049": {
+   "id": "M0049",
+   "verdict": "not_error_convention",
+   "severity": "none",
+   "reason": "原始附則のみなし規定であり、制定当時の第4条第1項第5号を指している。その後の本則改正に伴って原始附則の条項番号を改めないのは通常の法制執務の慣行である。"
+  }
+ }
+}

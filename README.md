@@ -5,9 +5,11 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 
 - 対象: e-Gov 法令データの現行法令 8,999 件 (基準日 2026-12-08)
 - 方法: 条文の参照を抽出して Lean の値にし、参照先が存在することを定理として検証する。検証に失敗した参照と字句の候補は、複数のモデルで判定する
-- 結果: 法令本文の誤りは 113 件 (重い誤り 12 件、軽い書き誤り 101 件)。役目を終えた規定に古い条番号が残ったものが別に 47 件
+- 結果: 法令本文の誤りは 119 件 (重い誤り 12 件、軽い書き誤り 107 件)。古い規定に残った参照 (役目を終えた一回限りの規定が、改正された条を古い番号のまま引くもの) は、誤りとは別に 80 件
 
 手法・結果・限界は [REPORT.md](REPORT.md) にまとめています。
+
+判定はすべて LLM によるもので、法的な見解ではありません。
 
 ## 法令系統ごとの試行 (個人情報保護法)
 
@@ -21,6 +23,8 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 - 再現手順: [docs/pilot/REPRODUCE.md](docs/pilot/REPRODUCE.md)
 - コード: `py/pilot/`、`lean/JpLaw/Pilot/`、`tools/audit_pilot.sh`
 
+続けて道路の系統 (道路法・高速自動車国道法) を足し、「道路」の定義の循環 5 つを Lean の証拠つきで検出しました ([docs/pilot/ROAD.md](docs/pilot/ROAD.md))。
+
 判定は LLM と人の読みによるもので、法的な見解ではありません。
 
 ## 構成
@@ -29,37 +33,98 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 - `lean/` Lean 4 プロジェクト。`lean/JpLaw/Data/` と `lean/JpLaw/Check/` は `py/gen_lean.py` が生成したもの
 - `viz/` 可視化。`viz/index.html` は生成済みのページ
 
+## 法令 XML の入手
+
+e-Gov 法令検索の一括ダウンロード (https://laws.e-gov.go.jp/bulkdownload?file_section=1&only_xml_flag=true) から、全法令の XML を `all_xml.zip` として取得しました。
+使ったファイルは 276,973,430 バイト、SHA-256 は `4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15` で、2026-12-08 に取得したものです。
+一括ダウンロードの中身は日々更新されるので、後日取得すると版が変わり、件数も合わなくなります。
+
+```sh
+mkdir -p data/dl
+# ブラウザなどで取得した all_xml.zip を data/dl/ に置く
+shasum -a 256 data/dl/all_xml.zip
+unzip -q data/dl/all_xml.zip -d data/xml
+```
+
+展開すると、`data/xml/<法令ID>_<施行日>_<改正法令ID>/<法令ID>_<施行日>_<改正法令ID>.xml` の形の 10,327 版と、一覧の all_law_list.csv ができます。
+一つの法令に、基準日より後に施行される版も含まれます。
+`py/select_versions.py` が、法令ごとに施行日が基準日以前で最も新しい版を選びます。
+
 ## data/ に含めたもの
 
-判定の結果と中間データ (約 19MB) は `data/` に入れています。一括 XML からは作り直せないものが中心です。
+判定の結果と中間データ (約 21MB) は `data/` に入れています。
+一括 XML からは作り直せないもの (LLM の判定とラベル) と、作り直しに時間がかかるものです。
 
-- 判定した 739 件の候補とラベル: `candidates.json` (標本)、`newcands.json`・`newcands2.json` (修正後に新しく出た候補)
-- Claude の判定: `verified.json`、`verified_new_raw.json`
-- 3 モデルのパネル: `crossjudge/`、`crossjudge_new/`
-- 裁定と読み直し: `adjudicate/`
-- 最終の集計: `final.json`、`final_summary.json`
-- 発生時点の追跡: `origins.json`、`origins_new.json`
-- 実装レビューと修正の記録: `codereview/`
-- Lean の索引とビルドログ、変異テストの結果、修正前の状態 (`before_*.json`)
+版の選択と抽出
 
-一括 XML (`data/xml/`)、抽出結果 (`data/extracted/`)、e-Gov API のキャッシュ (`data/revcache/`) は重いので含めていません。
+- `current.txt` 基準日時点の版の一覧 (8,999 件)。`py/select_versions.py` が書く
+- `index.json` 題名と法令番号から法令 ID を引く表。`py/extract.py` が書く
+- `mis_titles.json` 法令名と法令番号が食い違う引用 (298 件)。`py/resolve.py` が書く
+- `future_ok.json` 現行版に無く将来施行版にある参照 (116 件)。`py/future.py` が書く
+- `textchecks.json` 字句の機械チェック (括弧・語の重複など) の結果。`py/textchecks.py` が書く
+
+Lean
+
+- `lean_index.json` 定理と参照の対応。`py/gen_lean.py` が書く
+- `lean_build.log` `lean/` のクリーンビルドのログ
+
+候補と判定
+
+- 判定した候補は 789 件 (標本 483 件のうち 475 件と、修正で新しく出た候補 314 件)
+- `candidates.json` 修正前の候補から引いた標本。`candidates_summary.json` は標本を引いたときの各クラスの母集団と標本の大きさ
+- `newcands.json`・`newcands2.json` 1 回目の修正で新しく出た候補 (259 件と 5 件)、`newcands3.json` 2 回目の修正で新しく出た候補 (50 件)
+- `batches/`・`batches_new/` Claude の読み手に渡した候補の束 (標本と、1 回目の修正で出た候補)
+- `verified.json`・`verified_new_raw.json`・`verified_new3_raw.json` Claude の読み手の判定
+- `crossjudge/`・`crossjudge_new/`・`crossjudge_new3/` 3 モデルのパネルの票
+- `adjudicate/` 裁定と読み直し
+- `final.json`・`final_summary.json` 最終の集計。2 回目の修正で母集団から外れた候補は `in_pool` が false で (89 件)、件数と推定から除いている
+- `origins.json` 誤りと古い規定の発生時点。`py/origin.py` が書く
+- `viz_cache.json` 可視化に使う集計。`viz/precompute.py` が書く
+
+検査と修正の記録
+
+- `mutation_results.json` 変異テストの結果。`py/mutate_test.py` が書く
+- `newlaw_lint.txt` 令和7〜8年の新法に `py/lint.py` をかけた出力
+- `codereview/` 実装レビューと修正の記録
+- `before_*.json` 1 回目の修正前の Lean の索引、参照の状態、変異テストの結果
+- `newly_bad.json` 1 回目の修正で、別の読み方による「解決」から不存在・削除済みに移った参照 (104 件)
+- `fixcheck/` 修正の前後の比較
+  - `empty_before.json` 条を置かない本則の法令で、1 回目の修正前は本則から参照を取っていなかったもの (1,200 法令)
+  - `pools_before_round3.json` 2 回目の修正前の候補のキー (クラス・参照元の法令・位置・文字列の組)。LNIF と STRUCT を除く 8 クラスで 6,952 個。同じ位置の同じ文字列を 1 個と数えるので、クラスごとの母集団の大きさとは合わない。`py/newcands3.py` が新しい候補を見分けるのに使う
+  - `seamA_newly_bad.json`・`seamA_no_longer_bad.json` 2 回目の修正で不存在・削除済みになった参照 (78 件) と、そうでなくなった参照 (898 件)
+
+一括 XML (`data/xml/`)、抽出結果 (`data/extracted/`)、e-Gov API のキャッシュ (`data/revcache/`)、ダウンロードした zip (`data/dl/`) は重いので含めていません。
 
 ## 再現手順
 
-1. e-Gov 法令検索から法令 XML を一括ダウンロードし、`data/xml/<法令ID_版>/<法令ID_版>.xml` の形に展開する
-2. 参照を抽出する: `python3 py/extract.py`
-3. Lean を生成して検証する: `python3 py/gen_lean.py`、続けて `cd lean && lake build` (toolchain は `lean/lean-toolchain`)
-4. 字句を検査する: `python3 py/textchecks.py`
-5. 集計と可視化: `python3 py/finalize.py`、`python3 viz/precompute.py && python3 viz/build.py`
+1. 上の手順で法令 XML を `data/xml/` に展開する
+2. 基準日時点の版を選ぶ: `python3 py/select_versions.py`
+3. 参照を抽出する: `python3 py/extract.py`、続けて他の法令への参照を解決する: `python3 py/resolve.py` (`data/extracted/` を書き換える。飛ばすと他法令への参照が Lean に入らない)
+4. 未施行条への参照を将来施行版と照合する: `python3 py/future.py`
+5. Lean を生成して検証する: `python3 py/gen_lean.py`、続けて `cd lean && lake build` (toolchain は `lean/lean-toolchain`。同梱の `data/lean_build.log` は `lean/.lake` を消してからのクリーンビルドのもの)
+6. 字句を検査する: `python3 py/textchecks.py`
+7. 候補を作って判定する (下の注意を参照。同梱のラベルを使うなら飛ばす)
+8. 集計する: `python3 py/finalize.py`
+9. 発生時点を追う: `python3 py/origin.py` (e-Gov API を呼び、応答を `data/revcache/` に保存する)
+10. リンターと変異テスト: 法令 1 本には `python3 py/lint.py <XML のパス>`、変異テストは `python3 py/mutate_test.py` (乱数の種は 42、種類ごとに 40 回)
+11. 可視化: `python3 viz/precompute.py && python3 viz/build.py`
+12. 文書の数を照合する: `python3 py/check_docs.py`
 
-`py/finalize.py` と `viz/precompute.py` は母集団の大きさを数えるのに抽出結果を使うので、2 を先に済ませてください。
+`py/finalize.py` と `viz/precompute.py` は、抽出結果 (3)、`data/lean_index.json` (5)、`data/textchecks.json` (6) から母集団を数えるので、3〜6 を先に済ませてください。
 可視化だけなら、同梱の `data/viz_cache.json` から `python3 viz/build.py` で作り直せます。
+
+`py/check_docs.py` は、README・REPORT・`viz/index.html` に書いた数を `data/` と `lean/` から数え直して照合し、一つでも合わなければ 0 以外で終わります。
+1 回目の修正後の値は commit `1fa9993` の `data/` から読むので、この commit を含む git の履歴が要ります。浅い clone や git の履歴の無いアーカイブでは、その旨を表示して止まります。
+抽出結果と一括 XML が無いときは、それらを使う照合を飛ばして SKIP と表示します。
+`data/dl/all_xml.zip` があれば、その大きさと SHA-256 も照合します (別の場所にあるときは、zip のパスを引数に渡す)。
 
 次のスクリプトは同梱のラベルファイルを上書きします。ラベルを残したまま再実行するときは、先に退避してください。
 
-- `py/candidates.py` は `data/candidates.json` を作り直す (標本を引き直す)
-- `py/newcands.py` は `data/newcands.json` を作り直す。現在の抽出結果で動かすと、判定済みの 259 件に `newcands2.json` の 5 件が混ざって 264 件になり、番号がずれる
-- `py/crossjudge.py` は `data/crossjudge/` を書き換える (実行には `OPENROUTER_API_KEY` が要る)
+- `py/candidates.py` は `data/candidates.json` と `data/candidates_summary.json` を作り直す (標本を引き直す)
+- `py/newcands.py` は `data/newcands.json` を作り直す。1 回目の修正の直後の抽出結果で作ったものなので、いまの抽出結果で動かすと、判定済みの候補と件数も番号も合わない
+- `py/newcands3.py` は `data/newcands3.json` を作り直す。いまの抽出結果からは同じ候補ができる
+- `py/crossjudge.py` は `data/crossjudge/` を書き換える。`--new` を付けると `data/crossjudge_new/`、`--new3` を付けると `data/crossjudge_new3/` を書き換える (実行には `OPENROUTER_API_KEY` が要る)
+- `py/codereview.py` は `data/codereview/` に他社 2 席の実装レビューを書く (実行には `OPENROUTER_API_KEY` が要る)
 
 Claude による読み取り判定と裁定はエージェントのワークフローで行ったため、スクリプトとしては含まれていません。
 その結果は上記の JSON として同梱しています。

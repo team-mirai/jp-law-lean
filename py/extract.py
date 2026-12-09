@@ -108,9 +108,17 @@ def lawnum_from_text(s):
     return f"{m.group(1)}{y}年{m.group(3)}第{kanji_num(m.group(4))}号"
 
 
+def own_articles(el):
+    for c in el:
+        if c.tag == "Article":
+            yield c
+        elif c.tag not in ("AmendProvision", "NewProvision"):
+            yield from own_articles(c)
+
+
 def build_articles(provision_el):
     arts = []
-    for art in provision_el.iter("Article"):
+    for art in own_articles(provision_el):
         lo, hi = parse_num_range(art.get("Num", "0"))
         n = Node(lo, hi, "article", text_of(art.find("ArticleTitle")))
         paras = art.findall("Paragraph")
@@ -189,15 +197,14 @@ CHAIN_RE = re.compile(
 START_RE = re.compile(r"(?:" + REL.replace("?P<reln>", "").replace("?P<relu>", "") + r")|附則第|第" + K + r"(?:条|項|号)|別表|第" + K + r"(?:編|章|節|款|目)|同(?:編|章|節|款|目)")
 STRUCT_RE = re.compile(r"(?:同(?:編|章|節|款|目))?(?:第" + K + r"(?:編|章|節|款|目)" + BR + r"*)*")
 APPDX_RE = re.compile(r"別表(?:第(" + K + r")(?:の(" + K + r"))?)?")
-CONNECTOR_RE = re.compile(r"^(?:及び|又は|並びに|若しくは|並ニ|又ハ|若ハ|若クハ|及ビ|及|並|又|ヨリ|迄|ニ|、|・|から|まで|ないし|乃至|，|ただし書|本文|前段|後段|中段|各号列記以外の部分|各号|柱書|[イロハニホヘトチリヌルヲワカヨタレソツネナラムウヰノオクヤマケフコエテアサキユメミシヱヒモセス])*$")
+CONNECTOR_RE = re.compile(r"^(?:及び|又は|並びに|若しくは|および|または|ならびに|もしくは|並ニ|又ハ|若ハ|若クハ|及ビ|及|並|又|ヨリ|迄|ニ|、|・|から|まで|ないし|乃至|，|ただし書|本文|前段|後段|中段|各号列記以外の部分|各号|柱書|[イロハニホヘトチリヌルヲワカヨタレソツネナラムウヰノオクヤマケフコエテアサキユメミシヱヒモセス])*$")
 LAWISH_END = ("法", "令", "規則", "法律", "条約", "協定", "規程", "条例", "憲章", "議定書", "細則", "勅令", "布告", "基準", "要綱", "定款", "規約", "協約", "指針", "要領", "告示", "訓令", "通達", "規格", "準則", "約款", "宣言", "決議")
-TABLE_PREFIX = re.compile(r"(の項|欄|同表の|表の|の項の|の部)$")
+TABLE_PREFIX = re.compile(r"(の項|欄|欄の|同表の|表の|の項の|の部)$")
 LAWNUM_TAIL = re.compile(r"(明治|大正|昭和|平成|令和)(元|" + K + r")年" + LAWKIND + r"第" + K + r"号$")
 BARE_LAWNUM_TAIL = re.compile(r"(法律|政令|勅令|省令|府令|規則|告示|太政官布告)第" + K + r"号$")
 JUNYO_RE = re.compile(r"^(?:の規定)?(?:において|により|によって)(?:読み替えて|読替えて)?(?:準用|適用)(?:する|される)$")
-APPX_PREFIX = re.compile(r"(別表|様式|別記|別紙|備考|付表|附表|別図|書式|別添|別冊|表|図)(第?" + K + r"(?:[のノ]" + K + r")*)?(?:の" + K + r")?$")
+APPX_PREFIX = re.compile(r"(別表|様式|別記|別紙|備考|付表|附表|附録|付録|別図|書式|別添|別冊|表|図)(第?" + K + r"(?:[のノ]" + K + r")*)?(?:の" + K + r")?の?$")
 EXT_NUMBERED = re.compile(r"(規則|告示|訓令|通達|規程|指令)[〇一二三四五六七八九十百千]+[―－\-][〇一二三四五六七八九十百千―－\-]+$")
-STALE_MARK = re.compile(r"(旧|改正前の|廃止前の|改正前|廃止前|削除前の|失効前の|新)$")
 STALE_ANY = re.compile(r"(改正前|廃止前|失効前|削除前|改正する前|廃止される前)")
 SCOPE_NOTE = re.compile(r"(?:(?:及び|又は|並びに|、|から|まで|ただし書|本文|前段|後段|各号列記以外の部分|[イロハニホヘトチリヌルヲワカヨタレソツネナラム]|（[０-９0-9一二三四五六七八九十]+）|第" + K + r"(?:条|項|号)(?:[のノ]" + K + r")*)*)(?:において|に限り|を除き)(?:単に)?(?:「|〓|同じ)")
 PAREN_LEAD = re.compile(r"^(?:及び|又は|並びに|若しくは|、|から|まで|ただし書|本文|前段|後段|各号列記以外の部分|各号|の規定|各号に掲げる[^、。（）]{0,20}|に規定する[^、。（）]{0,20}|に掲げる[^、。（）]{0,20})*(?:の規定)?$")
@@ -249,7 +256,7 @@ def classify_prefix(text, start, ctx):
         return ("unknown_external", seg[-12:])
     for tok in ("同法", "同令", "同規則", "同条約", "同省令", "同政令", "同府令", "同協定", "同告示", "同訓令"):
         if seg.endswith(tok) and not (len(seg) > len(tok) and is_ideograph(seg[-len(tok) - 1])):
-            return ("same_external", None)
+            return ("same_external", tok)
     for tok in ("この法律", "この政令", "この省令", "この府令", "この規則", "この命令", "本法", "この条約", "この告示", "この訓令"):
         if seg.endswith(tok) and not (tok == "本法" and len(seg) > 2 and is_ideograph(seg[-3])):
             return ("internal", None)
@@ -267,7 +274,7 @@ def classify_prefix(text, start, ctx):
             break
     if best:
         kind, name, L = best
-        if STALE_MARK.search(seg[:-L]) or STALE_ANY.search(seg[:-L]):
+        if STALE_ANY.search(seg[:-L]):
             return ("unknown_external", seg[-L - 6:])
         val = ctx["abbrev"][name] if kind == "abbrev" else ctx["titles"][name]
         return ("external", val)
@@ -286,7 +293,7 @@ def law_abbrevs(alltext, own_title, own_id, titles, lawnums):
         ln = lawnum_from_text(m.group(1))
         if ln:
             ab.setdefault(m.group(2), lawnums.get(ln, "LN:" + ln))
-    for m in re.finditer(r"([^、。「」（）]{2,60}?)（以下(?:単に)?「([^」]{1,40})」という。?）", alltext):
+    for m in re.finditer(r"([^、。「」（）]{2,}?)（以下(?:単に)?「([^」]{1,40})」という。?）", alltext):
         name = m.group(1)
         for L in range(min(len(name), longest), 1, -1):
             if name[-L:] in titles:
@@ -368,6 +375,7 @@ def paren_groups(text):
 
 class Unit:
     main_nodes = None
+    bare_to_main = False
 
     def __init__(self, scope, art_node, art_idx, art_nodes, pi, pnum, item_idx, item_num, tag, text, raw, no_article):
         self.scope, self.a, self.art_idx, self.art_nodes = scope, art_node, art_idx, art_nodes
@@ -385,6 +393,17 @@ def covered(nodes):
     return sum(span(n) for n in nodes)
 
 
+def prev_all_deleted(nodes, need, every):
+    n = 0
+    for x in reversed(nodes):
+        if not x.deleted:
+            return False
+        n += span(x)
+        if n >= need and not every:
+            break
+    return True
+
+
 def relative_base(u, rel, reln, relu):
     a, arts = u.a, u.art_nodes
     if rel == "次条" or rel in ("前条", "前各条") or relu == "条":
@@ -399,7 +418,8 @@ def relative_base(u, rel, reln, relu):
         if covered(arts[:u.art_idx]) < need:
             return {"status": "no_antecedent", "target": f"prev-{need}-article"}, None
         if need > 1 or rel == "前各条":
-            return {"status": "ok", "target": f"prev-{need}-article"}, None
+            st = "deleted_article" if prev_all_deleted(arts[:u.art_idx], need, rel == "前各条") else "ok"
+            return {"status": st, "target": f"prev-{need}-article"}, None
         t = arts[u.art_idx - 1]
         return {"status": "deleted_article" if t.deleted else "ok", "target": key_str((t.lo, None, None))}, (t.lo, None, None)
     if rel == "次項" or rel in ("前項", "前各項") or relu == "項":
@@ -412,7 +432,8 @@ def relative_base(u, rel, reln, relu):
         if covered(a.children[:u.pi]) < need:
             return {"status": "no_antecedent", "target": f"prev-{need}-paragraph"}, None
         if need > 1 or rel == "前各項":
-            return {"status": "ok", "target": f"prev-{need}-paragraph"}, None
+            st = "deleted_paragraph" if prev_all_deleted(a.children[:u.pi], need, rel == "前各項") else "ok"
+            return {"status": st, "target": f"prev-{need}-paragraph"}, None
         t = a.children[u.pi - 1]
         return {"status": "deleted_paragraph" if t.deleted else "ok", "target": str(t.lo[0])}, (a.lo, t.lo[0], None)
     if rel == "次号" or rel in ("前号", "前各号") or relu == "号":
@@ -430,12 +451,14 @@ def relative_base(u, rel, reln, relu):
         if need == 1 and rel == "前号":
             t = p.children[u.item_idx - 1]
             return {"status": "deleted_item" if t.deleted else "ok", "target": "_".join(map(str, t.lo))}, (a.lo, u.pnum, t.lo)
-        return {"status": "ok", "target": f"prev-{need}-item"}, None
+        st = "deleted_item" if prev_all_deleted(p.children[:u.item_idx], need, rel == "前各号") else "ok"
+        return {"status": st, "target": f"prev-{need}-item"}, None
     return None, None
 
 
 TERM_OK_AFTER = set("及又並若中本前後各柱列括第乃至迄等以但")
 LAWNUM_PART = re.compile(r"(年|法律|政令|勅令|省令|府令|規則|告示|条約|布告|太政官達|令|訓令|号外|号)$")
+NOT_REF_PRE = re.compile(r"台風$|第[0-9０-９]+(?:条|項)(?:[のノ][0-9０-９]+)*$")
 MISSING_DAI = re.compile(r"(?<![第〇一二三四五六七八九十百千])" + K + r"条(?:[のノ]" + K + r")*$")
 
 
@@ -461,6 +484,7 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
     gid, parent, open_pos = paren_groups(text)
     last_by_gid = {}
     recent = {"art": None, "para": None, "item": None, "any": None, "struct": None}
+    xart_hist = []
     seen_ext = []
     loc = {"scope": u.scope, "art": "-" if u.no_article else key_str((u.a.lo, None, None)).split("/")[0],
            "para": u.pnum, "item": "_".join(map(str, u.item_num)) if u.item_num else None, "unit": u.tag}
@@ -512,6 +536,9 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
         if g["item"] and not (g["rel"] or g["art"] or g["para"]) and LAWNUM_PART.search(text[max(0, s - 12):s]):
             last_by_gid[gid[s]] = {"end": cm.end(), "full": None, "ctx": ("lawnum", None), "suppl": False, "xart": False, "main": False}
             continue
+        if not (g["rel"] or g["art"]) and NOT_REF_PRE.search(text[max(0, s - 12):s]):
+            last_by_gid[gid[s]] = {"end": cm.end(), "full": None, "ctx": ("not_ref", None), "suppl": False, "xart": False, "main": False}
+            continue
         if text.startswith("の項", cm.end()):
             last_by_gid[gid[s]] = {"end": cm.end(), "full": None, "ctx": ("appendix", None), "suppl": False, "xart": False, "main": False}
             continue
@@ -527,6 +554,7 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
         inherit = None
         inherit_paren = False
         ctx_only = None
+        same_law = None
         L = last_by_gid.get(my_gid)
         if L is not None and L["end"] <= s:
             btw = remove_parens(text[L["end"]:s])
@@ -562,6 +590,8 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
             rel = g["rel"]
             if rel.startswith("同"):
                 src = {"同条": recent["art"], "同項": recent["para"], "同号": recent["item"]}[rel]
+                if inherit is not None and rel in inherit.get("same", ()) and "（" in text[inherit["end"]:s]:
+                    src = inherit
                 if src is None:
                     last_by_gid[my_gid] = {"end": cm.end(), "full": None, "ctx": ("unknown_external", "同"), "suppl": False}
                     continue
@@ -573,7 +603,7 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
                 main_flag = src.get("main", False)
             else:
                 rec, base = relative_base(u, rel, g["reln"], g["relu"])
-                if rec is not None and not relative_only_skip(u):
+                if rec is not None:
                     result["refs"].append({"loc": loc, "raw": raw_s, "ctx": ctx_s, "kind": "relative", "rel": rel, **rec})
                 if base is None:
                     last_by_gid[my_gid] = {"end": cm.end(), "full": None, "ctx": ("internal", None), "suppl": False}
@@ -609,7 +639,8 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
                 if cls == "internal" and ctx_only is not None and not explicit_internal(text, s):
                     cls, val = ctx_only
                 if cls == "same_external":
-                    src = recent["art"] or recent["any"]
+                    same_law = val
+                    src = same_law_antecedent(xart_hist, recent["any"], val, ctx)
                     if src is not None and src["ctx"][0] == "external":
                         cls, val = src["ctx"]
                     else:
@@ -618,29 +649,32 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
             only_rel = False
             main_flag = bool(g["art"]) and not suppl
             if art_key is None:
-                if cls != "internal" or u.no_article:
+                if cls != "internal":
                     last_by_gid[my_gid] = {"end": cm.end(), "full": None, "ctx": (cls, val), "suppl": suppl}
                     continue
                 art_key = u.a.lo
-                if para_key is None and item_key is not None:
-                    para_key = u.pnum
                 implicit = "current-article"
+                if u.bare_to_main:
+                    main_flag = True
+                    implicit = "main-provision"
+                elif para_key is None and item_key is not None:
+                    para_key = u.pnum
         full = (art_key, para_key, item_key)
         if suppl:
             main_flag = False
         self_ref = cls == "internal" and (scope_note or explicit_internal(text, s) or bool(inherit and inherit.get("self")))
         ext_chain = inherit is not None and inherit["ctx"][0] != "internal"
         paren_origin = inherit is not None and (inherit_paren or inherit.get("paren", False))
+        same = {"同条": explicit_art, "同項": explicit_para or (explicit_art and para_key is not None), "同号": item_key is not None}
         entry = {"end": cm.end(), "full": full, "ctx": (cls, val), "suppl": suppl, "xart": explicit_art, "main": main_flag,
-                 "self": self_ref, "paren": paren_origin}
+                 "self": self_ref, "paren": paren_origin, "same": [k for k, v in same.items() if v]}
         last_by_gid[my_gid] = entry
         recent["any"] = entry
-        if explicit_art:
-            recent["art"] = entry
-        if explicit_para or (explicit_art and para_key is not None):
-            recent["para"] = entry
-        if item_key is not None:
-            recent["item"] = entry
+        for k, slot in (("同条", "art"), ("同項", "para"), ("同号", "item")):
+            if same[k]:
+                recent[slot] = entry
+        if same["同条"]:
+            xart_hist.append(entry)
         if g["rel"] and only_rel:
             continue
         if relative_only:
@@ -656,29 +690,31 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
                                    "status": st, "implicit": implicit})
             continue
         rec = {"loc": loc, "raw": raw_s, "ctx": ctx_s, "kind": cls, "target": key_str(full), "implicit": implicit, "suppl": suppl}
-        direct = implicit is None and inherit is None and ctx_only is None
+        direct = implicit is None and inherit is None and ctx_only is None and same_law is None
         alts = []
         if not direct or cls == "internal":
-            if cls != "internal":
+            if cls != "internal" and same_law is None:
                 alts.append(["internal", key_str(full)])
             if not self_ref:
                 for lawv in seen_ext[-3:]:
-                    if lawv != (val if cls == "external" else None):
+                    if lawv != (val if cls == "external" else None) and (same_law is None or same_kind(same_law, lawv, ctx)):
                         alts.append([lawv, key_str(full)])
-            if item_key is not None and not g["para"] and not g["art"]:
+            if item_key is not None and not g["para"] and not g["art"] and (paren_origin or not (explicit_art or ext_chain)):
                 src = recent["para"]
                 if src is not None and src["full"] is not None and src is not entry:
                     sc = src["ctx"]
                     alts.append(["internal" if sc[0] == "internal" else sc[1], key_str((src["full"][0], src["full"][1], item_key))])
-                if paren_origin or not (explicit_art or ext_chain):
-                    alts.append(["internal", key_str((u.a.lo, u.pnum, item_key))])
+                alts.append(["internal", key_str((u.a.lo, u.pnum, item_key))])
         rec["alts"] = alts
         if cls == "external" and val not in seen_ext:
             seen_ext.append(val)
         if cls == "internal":
             if suppl:
                 rec["kind"] = "suppl_internal"
-                rec["status"] = resolve_in_tree(suppl_arts, full) if suppl_arts else "no_original_suppl"
+                if result.get("suppl_extract"):
+                    rec["status"] = "suppl_extract_skip"
+                else:
+                    rec["status"] = resolve_in_tree(suppl_arts, full) if suppl_arts else "no_original_suppl"
             else:
                 rec["status"] = resolve_in_tree(u.art_nodes, full)
         elif cls == "external":
@@ -691,13 +727,26 @@ def extract_unit(result, ctx, u, suppl_arts, relative_only):
         result["refs"].append(rec)
 
 
+SAME_LAW_KIND = {"同法": "法", "同令": "令", "同政令": "令", "同省令": "令", "同府令": "令", "同規則": "令"}
+
+
+def same_kind(tok, law, ctx):
+    """False when 同法/同令 cannot name this law: 同令 never names an Act, 同法 never names an order."""
+    title = ctx["title_of"].get(law) or ""
+    kind = "法" if title.endswith(("法", "法律")) else "令" if title.endswith(("令", "規則")) else None
+    return kind is None or SAME_LAW_KIND.get(tok, kind) == kind
+
+
+def same_law_antecedent(xart_hist, latest, tok, ctx):
+    for e in reversed(xart_hist):
+        if e["ctx"][0] != "external" or same_kind(tok, e["ctx"][1], ctx):
+            return e
+    return None if xart_hist else latest
+
+
 def explicit_internal(text, s):
     seg = re.split(r"[、。「」（）〓]", text[max(0, s - 12):s])[-1]
     return seg.endswith(("この法律", "この政令", "この省令", "この府令", "この規則", "この命令"))
-
-
-def relative_only_skip(u):
-    return False
 
 
 def iter_units(scope, arts, art_nodes, no_article=False):
@@ -725,7 +774,7 @@ def structural_checks(result, arts):
                 result["structural"].append({"kind": "article_gap", "key": key_str((a.lo, None, None)), "prev": prev, "title": a.title})
             prev = max(prev, a.hi[0])
         if a.title and ":" not in el.get("Num", ""):
-            mt = re.match(r"第(" + K + r"条(?:の" + K + r")*)", a.title)
+            mt = re.match(r"第(" + K + r"条(?:[のノ]" + K + r")*)", a.title)
             if mt and branch_num(mt.group(1).replace("条", "")) != a.lo:
                 result["structural"].append({"kind": "title_num_mismatch", "key": key_str((a.lo, None, None)), "title": a.title})
         pseen, pprev = set(), 0
@@ -751,7 +800,7 @@ def structural_checks(result, arts):
                         result["structural"].append({"kind": "item_gap", "key": key_str((a.lo, p.lo[0], it.lo)), "prev": iprev})
                     iprev = max(iprev, it.hi[0])
                 ititle = text_of(iel.find("ItemTitle"))
-                if ititle and ":" not in iel.get("Num", "") and re.fullmatch(K + r"(?:の" + K + r")*", ititle):
+                if ititle and ":" not in iel.get("Num", "") and re.fullmatch(K + r"(?:[のノ]" + K + r")*", ititle):
                     if branch_num(ititle) != it.lo:
                         result["structural"].append({"kind": "itemtitle_mismatch", "key": key_str((a.lo, p.lo[0], it.lo)), "shown": ititle})
 
@@ -777,10 +826,11 @@ def process_law(args):
     main = root.find(".//MainProvision")
     if main is None:
         return result
-    body_text = strip_quotes_light(text_of(root.find("LawBody")))
+    body_text = text_of(root.find("LawBody"))
     abbrev = law_abbrevs(body_text, title, law_id, titles, lawnums)
     result["abbrev"] = abbrev
-    ctx = {"abbrev": abbrev, "titles": titles, "lawnums": lawnums, "max_title": max(map(len, titles), default=0)}
+    ctx = {"abbrev": abbrev, "titles": titles, "lawnums": lawnums, "max_title": max(map(len, titles), default=0),
+           "title_of": {v: k for k, v in titles.items()}}
 
     arts, main_no_article = provision_articles(main)
     art_nodes = [a for a, _ in arts]
@@ -811,12 +861,9 @@ def process_law(args):
             if u.raw:
                 u.text = strip_quotes(u.raw)
                 u.main_nodes = art_nodes
+                u.bare_to_main = s_no_article and main_no_article
                 extract_unit(result, ctx, u, None, relative_only=True)
     return result
-
-
-def strip_quotes_light(s):
-    return s
 
 
 def build_index(files):
@@ -830,22 +877,15 @@ def build_index(files):
             ln = lawnum_from_text(m.group(1))
             if ln:
                 lawnums[ln] = law_id
-        t = re.search(r"<LawTitle([^>]*)>(.*?)</LawTitle>", head, re.S)
+        t = re.search(r"<LawTitle[^>]*>(.*?)</LawTitle>", head, re.S)
         if t:
-            title = re.sub(r"<Rt>.*?</Rt>", "", t.group(2))
+            title = re.sub(r"<Rt>.*?</Rt>", "", t.group(1))
             title = re.sub(r"<[^>]+>|\s", "", title)
             if title in titles and titles[title] != law_id:
                 dup.add(title)
             titles[title] = law_id
-            ab = re.search(r'Abbrev="([^"]+)"', t.group(1))
-            if ab:
-                for a in ab.group(1).split(","):
-                    a = a.strip()
-                    if len(a) >= 3 and a not in titles:
-                        titles.setdefault("ABBR:" + a, law_id)
     for d in dup:
         titles.pop(d, None)
-    titles = {k: v for k, v in titles.items() if not k.startswith("ABBR:")}
     return titles, lawnums, sorted(dup)
 
 

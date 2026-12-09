@@ -15,7 +15,7 @@ CHUNK = 400
 OK = {"ok", "ok_ambiguous"}
 BAD = {"missing_article": "missingArticle", "deleted_article": "deletedArticle", "missing_paragraph": "missingPara",
        "deleted_paragraph": "deletedPara", "missing_item": "missingItem", "deleted_item": "deletedItem"}
-TREE_KINDS = {"internal": "main", "suppl_to_main": "main", "external": "main", "suppl_internal": "suppl", "suppl_local": "suppl-self"}
+TREE_KINDS = {"internal", "suppl_to_main", "external", "suppl_internal", "suppl_local"}
 
 
 def lst(xs):
@@ -73,10 +73,6 @@ def span(lo, hi):
     return 1
 
 
-def lean_list(xs):
-    return "[" + ",".join(str(x) for x in xs) + "]"
-
-
 def noante_claim(tree, tname_, r):
     loc, tgt = r["loc"], r["target"]
     if loc["scope"] != "main":
@@ -86,7 +82,7 @@ def noante_claim(tree, tname_, r):
     if ai is None:
         return None, "source article not found in the main tree"
     a = tree[ai]
-    ak = lean_list(art)
+    ak = lst(art)
     pn = loc["para"]
     pi = next((n for n, p in enumerate(a["p"]) if p["lo"] <= pn <= p["hi"]), None)
     if tgt.startswith("prev-"):
@@ -119,7 +115,7 @@ def noante_claim(tree, tname_, r):
             ii = find_idx(items, ik)
             if ii is None:
                 return None, "source item not found by number in the main tree"
-            ikl = lean_list(ik)
+            ikl = lst(ik)
             if need is None:
                 holds = ii + 1 == len(items)
                 stmt = f"(itemIndex {tname_} {ak} {pn} {ikl}).any (fun i => i + 1 == itemCount {tname_} {ak} {pn}) = true"
@@ -183,7 +179,12 @@ def main():
             if which == "suppl" and (st in OK or st in BAD):
                 need_suppl.add(law)
         groups[lid] = g
-        alt_groups[lid] = ga
+        alt_groups[lid] = {}
+        for lw, keys in ga.items():
+            proved = set(g.get(lw, ()))
+            rest = [k for k in keys if k not in proved]
+            if rest:
+                alt_groups[lid][lw] = rest
 
     if (LEAN / "Data").exists():
         shutil.rmtree(LEAN / "Data")
@@ -238,17 +239,20 @@ def main():
                 body.append(f"/-- {laws[lid]['title']}: {nalt} references resolve only under an alternative reading -/")
                 body.append(f"theorem alt_ok_{lid} : checkGroupsT [{', '.join(pairs)}] = true := by native_decide")
             names = set()
+            neg = {}
             for (_, law, which, r) in fails_by_src.get(lid, []):
                 if law not in laws:
                     continue
                 thm = f"fail_{lid}_{h8(law, which, r['target'], r['status'])}"
-                if thm in names:
+                if thm in neg:
+                    if r["loc"] not in neg[thm]["locs"]:
+                        neg[thm]["locs"].append(r["loc"])
                     continue
-                names.add(thm)
                 deps.add(data_mod[law])
-                index["negative"].append({"thm": thm, "module": mname, "src": lid, "tgt": law, "which": which,
-                                          "target": r["target"], "status": r["status"], "raw": r["raw"], "ctx": r["ctx"],
-                                          "loc": r["loc"], "kind": r["kind"]})
+                neg[thm] = {"thm": thm, "module": mname, "src": lid, "tgt": law, "which": which,
+                            "target": r["target"], "status": r["status"], "raw": r["raw"], "ctx": r["ctx"],
+                            "loc": r["loc"], "locs": [r["loc"]], "kind": r["kind"]}
+                index["negative"].append(neg[thm])
                 body.append(f"/-- {laws[lid]['title']} {r['loc']['art']}条{r['loc']['para']}項: 「{r['raw']}」 → {laws[law]['title']} -/")
                 body.append(f"theorem {thm} : resolve {tname(law, which)} {key_term(r['target'])} = .{BAD[r['status']]} := by decide +kernel")
             for r in noante_by_src.get(lid, []):

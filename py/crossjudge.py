@@ -6,21 +6,22 @@ import concurrent.futures as cf
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+from finalize import GONE
 from openrouter import load_key, chat
 
-NEW = "--new" in sys.argv
-OUT = ROOT / "data" / ("crossjudge_new" if NEW else "crossjudge")
+ROUND3 = "--new3" in sys.argv
+NEW = "--new" in sys.argv or ROUND3
+OUT = ROOT / "data" / ("crossjudge_new3" if ROUND3 else "crossjudge_new" if NEW else "crossjudge")
 MODELS = ["google/gemini-4-argon", "openai/gpt-6.2-astra", "anthropic/claude-fable-5.2"]
 BATCH = 8
 WINDOW = 5000
-GONE = {"C0012", "C0144", "C0146", "C0151", "C0157", "C0184", "C0200", "C0203"}
 NEGATIVE_QUOTA = {"R-INT": 10, "R-EXT": 20, "CITE": 15, "TXT-BR": 10, "R-SUP": 5}
 VERDICTS = ["real_error", "not_error_convention", "false_positive_parser", "data_issue_egov", "unclear"]
 
 
 def show(*args):
-    r = subprocess.run([sys.executable, "-I", str(ROOT / "py" / "show.py"), *args], capture_output=True, text=True, cwd=ROOT)
-    return (r.stdout or r.stderr).strip()
+    r = subprocess.run([sys.executable, "-I", str(ROOT / "py" / "show.py"), *args], capture_output=True, text=True, cwd=ROOT, check=True)
+    return r.stdout.strip()
 
 
 def clip(text, needle):
@@ -86,18 +87,25 @@ def sample():
     return pos, neg
 
 
-def parse(text):
+def parse(text, ids):
     s = text[text.find("["): text.rfind("]") + 1]
-    return {x["id"]: x for x in json.loads(s)}
+    res = {x["id"]: x for x in json.loads(s)}
+    if sorted(res) != sorted(ids) or any(x.get("verdict") not in VERDICTS for x in res.values()):
+        raise ValueError(f"応答の ID か verdict が不正: {sorted(set(res) ^ set(ids))}")
+    return res
 
 
 def run_batch(key, model, name, items):
     dest = OUT / f"{model.split('/')[-1]}_{name}.json"
+    ids = [c["id"] for c in items]
     if dest.exists():
-        return json.loads(dest.read_text())
+        res = json.loads(dest.read_text())
+        if sorted(res.get("ids", res["results"])) != sorted(ids):
+            raise ValueError(f"{dest.name} の ID がバッチと一致しない")
+        return res
     prompt = PROMPT + "\n\n".join(packet(c) for c in items)
     text, usage = chat(key, model, prompt, 20000, 900)
-    res = {"model": model, "batch": name, "usage": usage, "results": parse(text)}
+    res = {"model": model, "batch": name, "ids": ids, "usage": usage, "results": parse(text, ids)}
     dest.write_text(json.dumps(res, ensure_ascii=False, indent=1))
     return res
 
@@ -105,15 +113,15 @@ def run_batch(key, model, name, items):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     if NEW:
-        items = [dict(c, group="new") for c in json.load(open(ROOT / "data" / "newcands.json"))]
+        items = [dict(c, group="new") for c in json.load(open(ROOT / "data" / ("newcands3.json" if ROUND3 else "newcands.json")))]
     else:
         pos, neg = sample()
         items = [dict(c, group="confirmed") for c in pos] + [dict(c, group="rejected") for c in neg]
-    (OUT / "items.json").write_text(json.dumps([{k: c[k] for k in ("id", "cls", "group")} for c in items], ensure_ascii=False))
     batches = [(f"b{i // BATCH:02d}", items[i:i + BATCH]) for i in range(0, len(items), BATCH)]
     if "--dump" in sys.argv:
         print(PROMPT + "\n\n".join(packet(c) for c in batches[0][1]))
         return
+    (OUT / "items.json").write_text(json.dumps([{k: c[k] for k in ("id", "cls", "group")} for c in items], ensure_ascii=False))
     key = load_key()
     jobs = [(m, n, b) for m in MODELS for n, b in batches]
     with cf.ThreadPoolExecutor(12) as ex:
