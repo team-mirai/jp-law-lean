@@ -1,0 +1,18 @@
+{
+ "id": "I014_read",
+ "model": "anthropic/claude-sonnet-5.5",
+ "usage": {
+  "prompt_tokens": 1630,
+  "completion_tokens": 558,
+  "cost": 0.00884
+ },
+ "response": "{\"verdict\":\"real_error\",\"severity\":\"strong\",\"category\":\"logic\",\"type\":\"inverted_wording\",\"reason\":\"施行令第2条第1項第1号の現行条文は「精神障害（発達障害を含む。）」です。発達障害も要配慮個人情報の対象とする趣旨で、規則第5条の障害の範囲とも整合します。提示本文の「除く」では発達障害が対象外となり、適用範囲が逆転して意味が変わります。\",\"fix\":\"「精神障害（発達障害を除く。）」を「精神障害（発達障害を含む。）」に改める。\"}",
+ "parsed": {
+  "verdict": "real_error",
+  "severity": "strong",
+  "category": "logic",
+  "type": "inverted_wording",
+  "reason": "施行令第2条第1項第1号の現行条文は「精神障害（発達障害を含む。）」です。発達障害も要配慮個人情報の対象とする趣旨で、規則第5条の障害の範囲とも整合します。提示本文の「除く」では発達障害が対象外となり、適用範囲が逆転して意味が変わります。",
+  "fix": "「精神障害（発達障害を除く。）」を「精神障害（発達障害を含む。）」に改める。"
+ }
+}

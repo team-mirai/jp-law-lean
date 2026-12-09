@@ -1,0 +1,16 @@
+{
+ "model": "google/gemini-3.1-pro-preview",
+ "units": [
+  828,
+  829
+ ],
+ "usage": {
+  "prompt_tokens": 5383,
+  "completion_tokens": 1040,
+  "cost": 0.023246
+ },
+ "response": "{\"faults\": []}",
+ "parsed": {
+  "faults": []
+ }
+}

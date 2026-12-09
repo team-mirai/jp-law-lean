@@ -1,0 +1,982 @@
+{
+ "refs_linked": 1219,
+ "refs_target_only": 0,
+ "refs_skipped": [],
+ "lawrefs": 28,
+ "lawrefs_own": 4,
+ "lawrefs_rejected": [],
+ "lawref_list": [
+  {
+   "law": "415AC0000000057",
+   "ref": 485,
+   "u": 449,
+   "off": 93,
+   "raw": "第十一条第二項",
+   "tgt": "426AC0000000068",
+   "which": "main",
+   "key": [
+    [
+     11
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    10,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "行政不服審査法",
+   "poff": 69,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 486,
+   "u": 449,
+   "off": 251,
+   "raw": "第十三条第一項",
+   "tgt": "426AC0000000068",
+   "which": "main",
+   "key": [
+    [
+     13
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    12,
+    0,
+    null
+   ],
+   "via": "title",
+   "name": "行政不服審査法",
+   "poff": 69,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 487,
+   "u": 449,
+   "off": 260,
+   "raw": "第二項",
+   "tgt": "426AC0000000068",
+   "which": "main",
+   "key": [
+    [
+     13
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    12,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "行政不服審査法",
+   "poff": 69,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     251,
+     "第十三条第一項"
+    ]
+   ]
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 488,
+   "u": 449,
+   "off": 283,
+   "raw": "第二十五条第七項",
+   "tgt": "426AC0000000068",
+   "which": "main",
+   "key": [
+    [
+     25
+    ],
+    7,
+    null
+   ],
+   "pos": [
+    24,
+    6,
+    null
+   ],
+   "via": "title",
+   "name": "行政不服審査法",
+   "poff": 69,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 489,
+   "u": 449,
+   "off": 353,
+   "raw": "第四十四条",
+   "tgt": "426AC0000000068",
+   "which": "main",
+   "key": [
+    [
+     44
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    43,
+    null,
+    null
+   ],
+   "via": "title",
+   "name": "行政不服審査法",
+   "poff": 69,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 490,
+   "u": 449,
+   "off": 575,
+   "raw": "第五十条第一項第四号",
+   "tgt": "426AC0000000068",
+   "which": "main",
+   "key": [
+    [
+     50
+    ],
+    1,
+    [
+     4
+    ]
+   ],
+   "pos": [
+    49,
+    0,
+    3
+   ],
+   "via": "title",
+   "name": "行政不服審査法",
+   "poff": 69,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 608,
+   "u": 541,
+   "off": 16,
+   "raw": "第五条",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    4,
+    null,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 7,
+   "alias": 0,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 609,
+   "u": 541,
+   "off": 32,
+   "raw": "第五条",
+   "tgt": "413AC0000000140",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    4,
+    null,
+    null
+   ],
+   "via": "alias",
+   "name": "独立行政法人等情報公開法",
+   "poff": 20,
+   "alias": 1,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 827,
+   "u": 644,
+   "off": 106,
+   "raw": "第七条第一項",
+   "tgt": "414AC0000000151",
+   "which": "main",
+   "key": [
+    [
+     7
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    6,
+    0,
+    null
+   ],
+   "via": "title",
+   "name": "情報通信技術を活用した行政の推進等に関する法律",
+   "poff": 8,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 828,
+   "u": 644,
+   "off": 120,
+   "raw": "第六条第一項",
+   "tgt": "414AC0000000151",
+   "which": "main",
+   "key": [
+    [
+     6
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    5,
+    0,
+    null
+   ],
+   "via": "title",
+   "name": "情報通信技術を活用した行政の推進等に関する法律",
+   "poff": 8,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 288,
+   "u": 256,
+   "off": 490,
+   "raw": "第二条第二項",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    1,
+    1,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 481,
+   "alias": 0,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 300,
+   "u": 262,
+   "off": 9,
+   "raw": "第三条",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     3
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    2,
+    null,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 0,
+   "alias": 0,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 301,
+   "u": 262,
+   "off": 36,
+   "raw": "第二条第一項",
+   "tgt": "413AC0000000140",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    1,
+    0,
+    null
+   ],
+   "via": "alias",
+   "name": "独立行政法人等情報公開法",
+   "poff": 24,
+   "alias": 1,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 302,
+   "u": 262,
+   "off": 128,
+   "raw": "第三条",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     3
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    2,
+    null,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 119,
+   "alias": 0,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 303,
+   "u": 262,
+   "off": 144,
+   "raw": "第三条",
+   "tgt": "413AC0000000140",
+   "which": "main",
+   "key": [
+    [
+     3
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    2,
+    null,
+    null
+   ],
+   "via": "alias",
+   "name": "独立行政法人等情報公開法",
+   "poff": 132,
+   "alias": 1,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 304,
+   "u": 264,
+   "off": 9,
+   "raw": "第十三条第一項",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     13
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    13,
+    0,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 0,
+   "alias": 0,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 305,
+   "u": 264,
+   "off": 20,
+   "raw": "第二項",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     13
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    13,
+    1,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 0,
+   "alias": 0,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     9,
+     "第十三条第一項"
+    ]
+   ]
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 306,
+   "u": 264,
+   "off": 36,
+   "raw": "第十四条第一項",
+   "tgt": "413AC0000000140",
+   "which": "main",
+   "key": [
+    [
+     14
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    13,
+    0,
+    null
+   ],
+   "via": "alias",
+   "name": "独立行政法人等情報公開法",
+   "poff": 24,
+   "alias": 1,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 307,
+   "u": 264,
+   "off": 47,
+   "raw": "第二項",
+   "tgt": "413AC0000000140",
+   "which": "main",
+   "key": [
+    [
+     14
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    13,
+    1,
+    null
+   ],
+   "via": "alias",
+   "name": "独立行政法人等情報公開法",
+   "poff": 24,
+   "alias": 1,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     36,
+     "第十四条第一項"
+    ]
+   ]
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 308,
+   "u": 264,
+   "off": 68,
+   "raw": "第十三条第一項",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     13
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    13,
+    0,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 59,
+   "alias": 0,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 309,
+   "u": 264,
+   "off": 77,
+   "raw": "第二項",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     13
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    13,
+    1,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 59,
+   "alias": 0,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     68,
+     "第十三条第一項"
+    ]
+   ]
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 290,
+   "u": 260,
+   "off": 80,
+   "raw": "第五条",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    4,
+    null,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 71,
+   "alias": 0,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 291,
+   "u": 260,
+   "off": 94,
+   "raw": "同条第一号",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    [
+     1
+    ]
+   ],
+   "pos": [
+    4,
+    0,
+    0
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 71,
+   "alias": 0,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     80,
+     "第五条"
+    ]
+   ]
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 292,
+   "u": 260,
+   "off": 109,
+   "raw": "同条第二号",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    [
+     2
+    ]
+   ],
+   "pos": [
+    4,
+    0,
+    2
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 71,
+   "alias": 0,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     80,
+     "第五条"
+    ],
+    [
+     94,
+     "同条第一号"
+    ]
+   ]
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 293,
+   "u": 260,
+   "off": 155,
+   "raw": "第五条",
+   "tgt": "413AC0000000140",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    4,
+    null,
+    null
+   ],
+   "via": "alias",
+   "name": "独立行政法人等情報公開法",
+   "poff": 143,
+   "alias": 1,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 294,
+   "u": 260,
+   "off": 169,
+   "raw": "同条第一号",
+   "tgt": "413AC0000000140",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    [
+     1
+    ]
+   ],
+   "pos": [
+    4,
+    0,
+    0
+   ],
+   "via": "alias",
+   "name": "独立行政法人等情報公開法",
+   "poff": 143,
+   "alias": 1,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     155,
+     "第五条"
+    ]
+   ]
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 295,
+   "u": 260,
+   "off": 184,
+   "raw": "同条第二号",
+   "tgt": "413AC0000000140",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    [
+     2
+    ]
+   ],
+   "pos": [
+    4,
+    0,
+    2
+   ],
+   "via": "alias",
+   "name": "独立行政法人等情報公開法",
+   "poff": 143,
+   "alias": 1,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     155,
+     "第五条"
+    ],
+    [
+     169,
+     "同条第一号"
+    ]
+   ]
+  },
+  {
+   "law": "415AC0000000057",
+   "ref": 296,
+   "u": 260,
+   "off": 314,
+   "raw": "第五条",
+   "tgt": "411AC0000000042",
+   "which": "main",
+   "key": [
+    [
+     5
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    4,
+    null,
+    null
+   ],
+   "via": "alias",
+   "name": "行政機関情報公開法",
+   "poff": 305,
+   "alias": 0,
+   "status": "ok",
+   "link": "adjacent",
+   "same_word": null,
+   "chain": []
+  }
+ ],
+ "aliases_used": [
+  0,
+  1
+ ],
+ "target_only": [],
+ "ref_theorems": [
+  "refs_000",
+  "refs_001",
+  "refs_002",
+  "refs_003",
+  "refs_004",
+  "refs_005",
+  "refs_006",
+  "refs_007",
+  "refs_008",
+  "refs_009",
+  "refs_010",
+  "refs_011",
+  "refs_012",
+  "lawrefs_000"
+ ],
+ "faults": [
+  "M0002",
+  "M0003",
+  "M0004",
+  "M0005",
+  "M0006",
+  "M0008",
+  "M0010",
+  "M0011",
+  "R0005",
+  "R0008",
+  "R0015"
+ ],
+ "norms": 1556,
+ "norm_units_covered": 1438,
+ "units": 1438,
+ "norms_cover_theorem": true,
+ "defn_theorems": [
+  "defns_0",
+  "defns_1"
+ ],
+ "cycle_theorems": [],
+ "trees": [
+  "211AC0000000070:main",
+  "314AC0000000073:main",
+  "322AC0000000026:main",
+  "322AC0000000067:main",
+  "322AC0000000070:main",
+  "322AC0000000120:main",
+  "323AC0000000120:main",
+  "323AC0000000168:main",
+  "323AC0000000205:main",
+  "325AC0000000261:main",
+  "326AC0000000267:main",
+  "326CO0000000319:main",
+  "328AC0000000245:main",
+  "329AC0000000162:main",
+  "333AC0000000128:main",
+  "333AC0000000192:main",
+  "334AC0000000141:main",
+  "335AC0000000105:main",
+  "337AC0000000152:main",
+  "342AC0000000081:main",
+  "350M50002000003:main",
+  "357AC0000000080:main",
+  "359AC0000000086:main",
+  "360AC0000000088:main",
+  "403AC0000000071:main",
+  "404AC0000000051:main",
+  "405AC0000000088:main",
+  "408AC0000000109:main",
+  "409AC0000000123:main",
+  "410AC0000000083:main",
+  "410AC0000000114:main",
+  "411AC0000000042:main",
+  "411AC0000000089:main",
+  "411AC0000000103:main",
+  "411AC0000000162:main",
+  "411AC0000000198:main",
+  "412CO0000000041:main",
+  "413AC0000000140:main",
+  "414AC0000000099:main",
+  "414AC0000000145:main",
+  "414AC0000000151:main",
+  "415AC0000000057:main",
+  "415AC0000000097:main",
+  "415AC0000000110:main",
+  "415AC0000000118:main",
+  "415CO0000000507:main",
+  "416AC0000000135:main",
+  "416AC0000000135:suppl",
+  "416AC1000000167:main",
+  "417AC0000000123:main",
+  "425AC0000000027:main",
+  "425AC0100000111:main",
+  "426AC0000000049:main",
+  "426AC0000000068:main",
+  "428M60020000003:main",
+  "503AC0000000036:main",
+  "508AC0000000061:main"
+ ]
+}

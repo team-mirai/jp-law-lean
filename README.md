@@ -11,6 +11,22 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 
 判定はすべて LLM によるもので、法的な見解ではありません。
 
+## 法令系統ごとの試行 (個人情報保護法)
+
+米国版に比べて足りなかった点 (`native_decide` に頼らないカーネル検査、誤りを Lean の値にすること、失効の検査、
+全条文の読解による論理の誤りと規範の抽出、CSV などの出力と再現手順、実装のテスト) を、
+まず個人情報保護法の系統 (法律・施行令・施行規則と関係する省令の 4 法令) で一通り通しました。
+新しく見つかった誤り 1 件 (施行令が引く種苗法の準用関係が、種苗法の改正に追随していない) を含め、確定した誤りは 2 件です。
+
+- 結果と手法: [docs/pilot/README.md](docs/pilot/README.md)
+- 出力の列の定義: [docs/pilot/SCHEMA.md](docs/pilot/SCHEMA.md)
+- 再現手順: [docs/pilot/REPRODUCE.md](docs/pilot/REPRODUCE.md)
+- コード: `py/pilot/`、`lean/JpLaw/Pilot/`、`tools/audit_pilot.sh`
+
+続けて道路の系統 (道路法・高速自動車国道法) を足し、「道路」の定義の循環 5 つを Lean の証拠つきで検出しました ([docs/pilot/ROAD.md](docs/pilot/ROAD.md))。
+
+判定は LLM と人の読みによるもので、法的な見解ではありません。
+
 ## 構成
 
 - `py/` 抽出・Lean 生成・候補作成・判定・集計のスクリプト (Python 3 の標準ライブラリだけで動きます)

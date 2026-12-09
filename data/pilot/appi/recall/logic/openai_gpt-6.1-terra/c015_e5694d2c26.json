@@ -1,0 +1,29 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  1083,
+  1084,
+  1085,
+  1086,
+  1087
+ ],
+ "usage": {
+  "prompt_tokens": 1855,
+  "completion_tokens": 664,
+  "cost": 0.005638
+ },
+ "response": "{\"faults\":[{\"u\":\"U1083\",\"type\":\"inverted_wording\",\"quote\":\"別紙書式の納付書を添付してはならない。ただし、行政機関等の事務所のうち\",\"other_u\":\"\",\"other_quote\":\"\",\"explanation\":\"手数料の納付を証明する納付書を添付させ、指定事務所で現金納付した場合には添付を不要とする趣旨に反し、本文が添付を禁止している。\",\"severity\":\"strong\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U1083",
+    "type": "inverted_wording",
+    "quote": "別紙書式の納付書を添付してはならない。ただし、行政機関等の事務所のうち",
+    "other_u": "",
+    "other_quote": "",
+    "explanation": "手数料の納付を証明する納付書を添付させ、指定事務所で現金納付した場合には添付を不要とする趣旨に反し、本文が添付を禁止している。",
+    "severity": "strong"
+   }
+  ]
+ }
+}

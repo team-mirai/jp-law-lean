@@ -1,0 +1,18 @@
+{
+ "id": "I015_read",
+ "model": "anthropic/claude-sonnet-5.5",
+ "usage": {
+  "prompt_tokens": 2064,
+  "completion_tokens": 170,
+  "cost": 0.005828
+ },
+ "response": "{\"verdict\": \"real_error\", \"severity\": \"weak\", \"category\": \"wording\", \"type\": \"typo\", \"reason\": \"「記碌」は「記録」の誤字。同じ号の直前の「記録されている」や第5号の「記録されている個人情報」と照らしても、ここだけ「記碌」とする根拠はない。「記碌」という語は法令用語として存在せず、意味は通じるが明白な誤記である。\", \"fix\": \"「当該情報が記録されている部分に限る。」に改める。\"}",
+ "parsed": {
+  "verdict": "real_error",
+  "severity": "weak",
+  "category": "wording",
+  "type": "typo",
+  "reason": "「記碌」は「記録」の誤字。同じ号の直前の「記録されている」や第5号の「記録されている個人情報」と照らしても、ここだけ「記碌」とする根拠はない。「記碌」という語は法令用語として存在せず、意味は通じるが明白な誤記である。",
+  "fix": "「当該情報が記録されている部分に限る。」に改める。"
+ }
+}

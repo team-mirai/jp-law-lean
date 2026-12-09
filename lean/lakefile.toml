@@ -3,3 +3,5 @@ defaultTargets = ["JpLaw"]
 
 [[lean_lib]]
 name = "JpLaw"
+# 1 プロセスあたりのメモリ上限 (MB)。並列ビルドで物理メモリを使い切らないため
+moreLeanArgs = ["-M", "8192"]

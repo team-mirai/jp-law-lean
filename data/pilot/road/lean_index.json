@@ -1,0 +1,1183 @@
+{
+ "refs_linked": 2843,
+ "refs_target_only": 1,
+ "refs_skipped": [],
+ "lawrefs": 31,
+ "lawrefs_own": 0,
+ "lawrefs_rejected": [],
+ "lawref_list": [
+  {
+   "law": "327AC1000000180",
+   "ref": 177,
+   "u": 106,
+   "off": 93,
+   "raw": "第十九条",
+   "tgt": "339AC0000000167",
+   "which": "main",
+   "key": [
+    [
+     19
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    23,
+    null,
+    null
+   ],
+   "via": "title",
+   "name": "河川法",
+   "poff": 15,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 1116,
+   "u": 1625,
+   "off": 64,
+   "raw": "第二条第二項",
+   "tgt": "325AC0000000303",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    1,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "毒物及び劇物取締法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 798,
+   "u": 1404,
+   "off": 67,
+   "raw": "第二条第六号",
+   "tgt": "344AC0000000038",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    null,
+    [
+     6
+    ]
+   ],
+   "pos": [
+    1,
+    0,
+    5
+   ],
+   "via": "title",
+   "name": "都市再開発法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 817,
+   "u": 1420,
+   "off": 27,
+   "raw": "第三条第二項",
+   "tgt": "332AC0000000177",
+   "which": "main",
+   "key": [
+    [
+     3
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    3,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "水道法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 818,
+   "u": 1420,
+   "off": 44,
+   "raw": "同条第四項",
+   "tgt": "332AC0000000177",
+   "which": "main",
+   "key": [
+    [
+     3
+    ],
+    4,
+    null
+   ],
+   "pos": [
+    3,
+    3,
+    null
+   ],
+   "via": "title",
+   "name": "水道法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     27,
+     "第三条第二項"
+    ]
+   ]
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 819,
+   "u": 1421,
+   "off": 31,
+   "raw": "第二条第四項",
+   "tgt": "333AC0000000084",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    4,
+    null
+   ],
+   "pos": [
+    1,
+    3,
+    null
+   ],
+   "via": "title",
+   "name": "工業用水道事業法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 820,
+   "u": 1424,
+   "off": 29,
+   "raw": "第二条第十一項",
+   "tgt": "329AC0000000051",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    11,
+    null
+   ],
+   "pos": [
+    1,
+    10,
+    null
+   ],
+   "via": "title",
+   "name": "ガス事業法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 821,
+   "u": 1424,
+   "off": 54,
+   "raw": "同条第二項",
+   "tgt": "329AC0000000051",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    1,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "ガス事業法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     29,
+     "第二条第十一項"
+    ]
+   ]
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 823,
+   "u": 1425,
+   "off": 32,
+   "raw": "第二条第一項第十七号",
+   "tgt": "339AC0000000170",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    1,
+    [
+     17
+    ]
+   ],
+   "pos": [
+    1,
+    0,
+    21
+   ],
+   "via": "title",
+   "name": "電気事業法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 826,
+   "u": 1426,
+   "off": 40,
+   "raw": "第百二十条第一項",
+   "tgt": "359AC0000000086",
+   "which": "main",
+   "key": [
+    [
+     120
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    198,
+    0,
+    null
+   ],
+   "via": "title",
+   "name": "電気通信事業法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "327CO0000000479",
+   "ref": 827,
+   "u": 1427,
+   "off": 34,
+   "raw": "第二条第三項",
+   "tgt": "347AC0000000105",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    3,
+    null
+   ],
+   "pos": [
+    1,
+    2,
+    null
+   ],
+   "via": "title",
+   "name": "石油パイプライン事業法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 85,
+   "u": 2572,
+   "off": 55,
+   "raw": "第七十三条第一項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     73
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    191,
+    0,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 86,
+   "u": 2572,
+   "off": 65,
+   "raw": "第三項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     73
+    ],
+    3,
+    null
+   ],
+   "pos": [
+    191,
+    2,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     55,
+     "第七十三条第一項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 87,
+   "u": 2572,
+   "off": 91,
+   "raw": "同条第二項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     73
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    191,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 0,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     55,
+     "第七十三条第一項"
+    ],
+    [
+     65,
+     "第三項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 147,
+   "u": 2606,
+   "off": 89,
+   "raw": "第二条第二項第二号",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    2,
+    [
+     2
+    ]
+   ],
+   "pos": [
+    2,
+    1,
+    1
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 148,
+   "u": 2606,
+   "off": 99,
+   "raw": "第五号",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    2,
+    [
+     5
+    ]
+   ],
+   "pos": [
+    2,
+    1,
+    4
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     89,
+     "第二条第二項第二号"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 149,
+   "u": 2606,
+   "off": 103,
+   "raw": "第七号",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    2,
+    [
+     7
+    ]
+   ],
+   "pos": [
+    2,
+    1,
+    6
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     89,
+     "第二条第二項第二号"
+    ],
+    [
+     99,
+     "第五号"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 150,
+   "u": 2606,
+   "off": 108,
+   "raw": "第八号",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     2
+    ],
+    2,
+    [
+     8
+    ]
+   ],
+   "pos": [
+    2,
+    1,
+    7
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     89,
+     "第二条第二項第二号"
+    ],
+    [
+     99,
+     "第五号"
+    ],
+    [
+     103,
+     "第七号"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 151,
+   "u": 2606,
+   "off": 148,
+   "raw": "第二十四条の二第一項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     24,
+     2
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    30,
+    0,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 152,
+   "u": 2606,
+   "off": 159,
+   "raw": "第三十九条第二項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     39
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    48,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     148,
+     "第二十四条の二第一項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 153,
+   "u": 2606,
+   "off": 168,
+   "raw": "第三十九条の二第五項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     39,
+     2
+    ],
+    5,
+    null
+   ],
+   "pos": [
+    49,
+    4,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     148,
+     "第二十四条の二第一項"
+    ],
+    [
+     159,
+     "第三十九条第二項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 154,
+   "u": 2606,
+   "off": 179,
+   "raw": "第四十八条の三十五第一項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     48,
+     35
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    130,
+    0,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     148,
+     "第二十四条の二第一項"
+    ],
+    [
+     159,
+     "第三十九条第二項"
+    ],
+    [
+     168,
+     "第三十九条の二第五項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 155,
+   "u": 2606,
+   "off": 193,
+   "raw": "第六十一条第二項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     61
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    177,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     148,
+     "第二十四条の二第一項"
+    ],
+    [
+     159,
+     "第三十九条第二項"
+    ],
+    [
+     168,
+     "第三十九条の二第五項"
+    ],
+    [
+     179,
+     "第四十八条の三十五第一項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 156,
+   "u": 2606,
+   "off": 252,
+   "raw": "第二十四条の三",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     24,
+     3
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    31,
+    null,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 157,
+   "u": 2606,
+   "off": 297,
+   "raw": "第四十四条第一項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     44
+    ],
+    1,
+    null
+   ],
+   "pos": [
+    62,
+    0,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 158,
+   "u": 2606,
+   "off": 307,
+   "raw": "第七十三条第二項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     73
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    191,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     297,
+     "第四十四条第一項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 159,
+   "u": 2606,
+   "off": 351,
+   "raw": "第四十四条の二第二項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     44,
+     2
+    ],
+    2,
+    null
+   ],
+   "pos": [
+    63,
+    1,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 160,
+   "u": 2606,
+   "off": 416,
+   "raw": "同条第三項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     44,
+     2
+    ],
+    3,
+    null
+   ],
+   "pos": [
+    63,
+    2,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     351,
+     "第四十四条の二第二項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 161,
+   "u": 2606,
+   "off": 423,
+   "raw": "第五項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     44,
+     2
+    ],
+    5,
+    null
+   ],
+   "pos": [
+    63,
+    4,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "carried",
+   "same_word": null,
+   "chain": [
+    [
+     351,
+     "第四十四条の二第二項"
+    ],
+    [
+     416,
+     "同条第三項"
+    ]
+   ]
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 162,
+   "u": 2606,
+   "off": 453,
+   "raw": "第四十七条の二第四項",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     47,
+     2
+    ],
+    4,
+    null
+   ],
+   "pos": [
+    69,
+    3,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  },
+  {
+   "law": "332AC0000000079",
+   "ref": 163,
+   "u": 2606,
+   "off": 550,
+   "raw": "第百九条",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     109
+    ],
+    null,
+    null
+   ],
+   "pos": [
+    226,
+    null,
+    null
+   ],
+   "via": "title",
+   "name": "道路法",
+   "poff": 50,
+   "alias": null,
+   "status": "ok",
+   "link": "same",
+   "same_word": "同法",
+   "chain": []
+  }
+ ],
+ "aliases_used": [],
+ "target_only": [
+  {
+   "law": "327AC1000000180",
+   "ref": 13,
+   "u": 24,
+   "off": 0,
+   "raw": "第三条第二号",
+   "tgt": "327AC1000000180",
+   "which": "main",
+   "key": [
+    [
+     3
+    ],
+    null,
+    [
+     2
+    ]
+   ],
+   "pos": [
+    3,
+    0,
+    1
+   ],
+   "status": "ok",
+   "why": "文字列の直後に番号が続く"
+  }
+ ],
+ "ref_theorems": [
+  "refs_000",
+  "refs_001",
+  "refs_002",
+  "refs_003",
+  "refs_004",
+  "refs_005",
+  "refs_006",
+  "refs_007",
+  "refs_008",
+  "refs_009",
+  "refs_010",
+  "refs_011",
+  "refs_012",
+  "refs_013",
+  "refs_014",
+  "refs_015",
+  "refs_016",
+  "refs_017",
+  "refs_018",
+  "refs_019",
+  "refs_020",
+  "refs_021",
+  "refs_022",
+  "refs_023",
+  "refs_024",
+  "refs_025",
+  "refs_026",
+  "refs_027",
+  "refs_028",
+  "targets_000",
+  "lawrefs_000",
+  "lawrefs_001",
+  "lawrefs_002"
+ ],
+ "faults": [],
+ "norms": 0,
+ "norm_units_covered": 0,
+ "units": 2865,
+ "norms_cover_theorem": false,
+ "defn_theorems": [
+  "defns_0",
+  "defns_1",
+  "defns_2"
+ ],
+ "cycle_theorems": [
+  "cycle_0_ok",
+  "cycle_1_ok",
+  "cycle_2_ok",
+  "cycle_3_ok",
+  "cycle_4_ok"
+ ],
+ "trees": [
+  "129AC0000000089:main",
+  "322AC0000000067:main",
+  "322AC0000000165:main",
+  "323AC0000000073:main",
+  "323AC0000000109:main",
+  "323AC1000000186:main",
+  "325AC0000000149:main",
+  "325AC0000000201:main",
+  "325AC0000000218:main",
+  "325AC0000000218:suppl",
+  "325AC0000000303:main",
+  "325AC1000000137:main",
+  "326AC0000000183:main",
+  "326AC0000000185:main",
+  "326AC0000000204:main",
+  "326AC0100000219:main",
+  "326M50000800074:main",
+  "326M50000800075:main",
+  "327AC1000000180:main",
+  "327CO0000000479:main",
+  "327M50004000025:main",
+  "329AC0000000051:main",
+  "332AC0000000079:main",
+  "332AC0000000106:main",
+  "332AC0000000177:main",
+  "332AC1000000068:main",
+  "332CO0000000151:main",
+  "332CO0000000205:main",
+  "333AC0000000084:main",
+  "334CO0000000306:main",
+  "335AC0000000105:main",
+  "336AC0000000195:main",
+  "336AC0000000223:main",
+  "336CO0000000265:main",
+  "338AC0000000081:main",
+  "339AC0000000167:main",
+  "339AC0000000170:main",
+  "341AC0000000045:main",
+  "341CO0000000103:main",
+  "343AC0000000100:main",
+  "344AC0000000038:main",
+  "345AC0000000082:main",
+  "345CO0000000320:main",
+  "346M50004000019:main",
+  "347AC0000000105:main",
+  "355AC1000000087:main",
+  "359AC0000000086:main",
+  "401AC0000000083:main",
+  "407AC0000000039:main",
+  "407CO0000000256:main",
+  "410AC0000000117:main",
+  "410AC1000000007:main",
+  "411AC1000000117:main",
+  "412M50000400111:main",
+  "414AC0000000022:main",
+  "423AC0000000051:main",
+  "428AC1000000112:main",
+  "506AC0000000037:main"
+ ]
+}

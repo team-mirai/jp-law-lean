@@ -1,0 +1,33 @@
+{
+ "units": {
+  "n": 1438,
+  "text_mismatch": []
+ },
+ "refs": {
+  "n": 1245,
+  "target_not_found": []
+ },
+ "broken_refs": {
+  "n": 5,
+  "actually_present": []
+ },
+ "quotes": {
+  "n": 1567,
+  "not_found": []
+ },
+ "norm_cover": {
+  "uncovered": []
+ },
+ "subst": {
+  "n": 2,
+  "present": []
+ },
+ "lawrefs": {
+  "n": 28,
+  "problems": []
+ },
+ "defs": {
+  "n": 210,
+  "not_found": []
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  1135
+ ],
+ "usage": {
+  "prompt_tokens": 2710,
+  "completion_tokens": 389,
+  "cost": 0.00533175
+ },
+ "response": "{\"norms\":[{\"u\":\"U1135\",\"kind\":\"definition\",\"subject\":\"電子情報処理組織\",\"quote\":\"個人情報保護委員会の使用に係る電子計算機と届出を行う者の使用に係る電子計算機とを電気通信回線で接続した電子情報処理組織をいう。\"}],\"faults\":[]}",
+ "parsed": {
+  "norms": [
+   {
+    "u": "U1135",
+    "kind": "definition",
+    "subject": "電子情報処理組織",
+    "quote": "個人情報保護委員会の使用に係る電子計算機と届出を行う者の使用に係る電子計算機とを電気通信回線で接続した電子情報処理組織をいう。"
+   }
+  ],
+  "faults": []
+ }
+}
