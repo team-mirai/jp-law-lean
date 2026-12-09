@@ -1,0 +1,49 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  13291,
+  13292,
+  13293,
+  13294,
+  13295,
+  13296,
+  13297,
+  13298,
+  13299,
+  13300,
+  13301,
+  13302,
+  13303,
+  13304,
+  13305,
+  13306,
+  13307,
+  13308,
+  13309,
+  13310,
+  13311,
+  13312,
+  13313
+ ],
+ "usage": {
+  "prompt_tokens": 8290,
+  "completion_tokens": 376,
+  "cost": 0.01224175
+ },
+ "response": "{\"faults\":[{\"u\":\"U13292\",\"category\":\"wording\",\"type\":\"missing_word\",\"quote\":\"平成十六改正法附則第五条第一項の規定\",\"fix\":\"平成十六年改正法附則第五条第一項の規定\",\"explanation\":\"同じ法令を指す直前の「平成十六年改正法」と異なり、「年」が欠けている。\",\"related\":\"U13291\",\"severity\":\"weak\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U13292",
+    "category": "wording",
+    "type": "missing_word",
+    "quote": "平成十六改正法附則第五条第一項の規定",
+    "fix": "平成十六年改正法附則第五条第一項の規定",
+    "explanation": "同じ法令を指す直前の「平成十六年改正法」と異なり、「年」が欠けている。",
+    "related": "U13291",
+    "severity": "weak",
+    "confidence": "high"
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "Sa6bcc0ff",
+ "model": "anthropic/claude-sonnet-5.5",
+ "usage": {
+  "prompt_tokens": 1086,
+  "completion_tokens": 175,
+  "cost": 0.003922
+ },
+ "response": "{\"verdict\": \"real_error\", \"severity\": \"weak\", \"category\": \"wording\", \"type\": \"extra_word\", \"reason\": \"「提出してしなければならない」は「提出して」と「しなければならない」が混ざった重複で、文法的に不自然。正しくは「提出しなければならない」。他条の同種規定も「提出しなければならない」と書かれる。意味は通じるため軽微な誤記である。\", \"fix\": \"「別記様式第十四号による申請書を農林水産大臣に提出しなければならない。」\"}",
+ "parsed": {
+  "verdict": "real_error",
+  "severity": "weak",
+  "category": "wording",
+  "type": "extra_word",
+  "reason": "「提出してしなければならない」は「提出して」と「しなければならない」が混ざった重複で、文法的に不自然。正しくは「提出しなければならない」。他条の同種規定も「提出しなければならない」と書かれる。意味は通じるため軽微な誤記である。",
+  "fix": "「別記様式第十四号による申請書を農林水産大臣に提出しなければならない。」"
+ }
+}

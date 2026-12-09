@@ -1,0 +1,39 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  22755,
+  22756,
+  22757,
+  22758,
+  22759,
+  22760,
+  22761,
+  22762,
+  22763,
+  22764,
+  22765,
+  22766,
+  22767
+ ],
+ "usage": {
+  "prompt_tokens": 8205,
+  "completion_tokens": 1696,
+  "cost": 0.0187355
+ },
+ "response": "{\"faults\":[{\"u\":\"U22760\",\"category\":\"wording\",\"type\":\"missing_word\",\"quote\":\"当該基準日被保険者が受けた療養に係る前項各号に掲げる額\",\"fix\":\"当該基準日被保険者が受けた療養に係る前項各号に掲げる額を合算した額\",\"explanation\":\"前項各号の額を合算する旨がないため、複数の号に該当する額がある場合に、定義された合算額を算定できない。\",\"related\":\"U22756, U22759\",\"severity\":\"strong\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U22760",
+    "category": "wording",
+    "type": "missing_word",
+    "quote": "当該基準日被保険者が受けた療養に係る前項各号に掲げる額",
+    "fix": "当該基準日被保険者が受けた療養に係る前項各号に掲げる額を合算した額",
+    "explanation": "前項各号の額を合算する旨がないため、複数の号に該当する額がある場合に、定義された合算額を算定できない。",
+    "related": "U22756, U22759",
+    "severity": "strong",
+    "confidence": "high"
+   }
+  ]
+ }
+}

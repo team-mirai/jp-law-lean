@@ -1,0 +1,54 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  23236,
+  23237,
+  23238,
+  23239,
+  23240,
+  23241
+ ],
+ "usage": {
+  "prompt_tokens": 2200,
+  "completion_tokens": 2209,
+  "cost": 0.01379425
+ },
+ "response": "{\"faults\":[{\"u\":\"U23237\",\"category\":\"reference\",\"type\":\"wrong_target\",\"quote\":\"第九条第二項又は第三項の規定の例により算定した額\",\"fix\":\"第三項を額の算定に係る適切な規定への参照に改める。\",\"explanation\":\"参照先の国民年金法施行令第九条第三項は、還付の請求をしたものとみなす規定であり、額の算定規定ではない。\",\"related\":\"国民年金法施行令第九条第三項\",\"severity\":\"strong\",\"confidence\":\"high\"},{\"u\":\"U23238\",\"category\":\"reference\",\"type\":\"wrong_target\",\"quote\":\"第九条第二項又は第三項の規定の例により算定した額\",\"fix\":\"第三項を額の算定に係る適切な規定への参照に改める。\",\"explanation\":\"参照先の国民年金法施行令第九条第三項は、還付の請求をしたものとみなす規定であり、額の算定規定ではない。\",\"related\":\"国民年金法施行令第九条第三項\",\"severity\":\"strong\",\"confidence\":\"high\"},{\"u\":\"U23240\",\"category\":\"outdated\",\"type\":\"abolished_body\",\"quote\":\"社会保険庁長官は、第一項に規定する額を告示するものとする。\",\"fix\":\"告示を行う現行の権限主体を明記する。\",\"explanation\":\"社会保険庁は廃止されており、その長官は存在しない。\",\"related\":\"U23236\",\"severity\":\"strong\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U23237",
+    "category": "reference",
+    "type": "wrong_target",
+    "quote": "第九条第二項又は第三項の規定の例により算定した額",
+    "fix": "第三項を額の算定に係る適切な規定への参照に改める。",
+    "explanation": "参照先の国民年金法施行令第九条第三項は、還付の請求をしたものとみなす規定であり、額の算定規定ではない。",
+    "related": "国民年金法施行令第九条第三項",
+    "severity": "strong",
+    "confidence": "high"
+   },
+   {
+    "u": "U23238",
+    "category": "reference",
+    "type": "wrong_target",
+    "quote": "第九条第二項又は第三項の規定の例により算定した額",
+    "fix": "第三項を額の算定に係る適切な規定への参照に改める。",
+    "explanation": "参照先の国民年金法施行令第九条第三項は、還付の請求をしたものとみなす規定であり、額の算定規定ではない。",
+    "related": "国民年金法施行令第九条第三項",
+    "severity": "strong",
+    "confidence": "high"
+   },
+   {
+    "u": "U23240",
+    "category": "outdated",
+    "type": "abolished_body",
+    "quote": "社会保険庁長官は、第一項に規定する額を告示するものとする。",
+    "fix": "告示を行う現行の権限主体を明記する。",
+    "explanation": "社会保険庁は廃止されており、その長官は存在しない。",
+    "related": "U23236",
+    "severity": "strong",
+    "confidence": "high"
+   }
+  ]
+ }
+}

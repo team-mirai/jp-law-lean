@@ -1,0 +1,39 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  19215,
+  19216,
+  19217,
+  19218,
+  19219,
+  19220,
+  19221,
+  19222,
+  19223,
+  19224,
+  19225,
+  19226,
+  19227
+ ],
+ "usage": {
+  "prompt_tokens": 5749,
+  "completion_tokens": 623,
+  "cost": 0.0103005
+ },
+ "response": "{\"faults\":[{\"u\":\"U19215\",\"category\":\"wording\",\"type\":\"wrong_word\",\"quote\":\"当該申請書の提出に際し当該登録に係る手数料の納付をしているときは\",\"fix\":\"当該申請書の提出に際し当該認定に係る手数料の納付をしているときは\",\"explanation\":\"申請書は認定に係るものであり、この項には「当該登録」の対象となる登録が示されていない。\",\"related\":\"\",\"severity\":\"strong\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U19215",
+    "category": "wording",
+    "type": "wrong_word",
+    "quote": "当該申請書の提出に際し当該登録に係る手数料の納付をしているときは",
+    "fix": "当該申請書の提出に際し当該認定に係る手数料の納付をしているときは",
+    "explanation": "申請書は認定に係るものであり、この項には「当該登録」の対象となる登録が示されていない。",
+    "related": "",
+    "severity": "strong",
+    "confidence": "high"
+   }
+  ]
+ }
+}

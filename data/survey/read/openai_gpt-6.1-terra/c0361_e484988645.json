@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  20304
+ ],
+ "usage": {
+  "prompt_tokens": 12174,
+  "completion_tokens": 455,
+  "cost": 0.01749175
+ },
+ "response": "{\"faults\":[{\"u\":\"U20304\",\"category\":\"wording\",\"type\":\"missing_word\",\"quote\":\"及び同泊地に入るため針路を転じようとする時に汽笛を用いて\",\"fix\":\"及び同港の区域又は同泊地に入るため針路を転じようとする時に汽笛を用いて\",\"explanation\":\"三十号は坂出港の区域又はバンノ州泊地に入ろうとする船舶を対象とするが、針路を転じようとする時の信号は泊地に入る場合しか定めていない。\",\"related\":\"別表第二第三十号\",\"severity\":\"strong\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U20304",
+    "category": "wording",
+    "type": "missing_word",
+    "quote": "及び同泊地に入るため針路を転じようとする時に汽笛を用いて",
+    "fix": "及び同港の区域又は同泊地に入るため針路を転じようとする時に汽笛を用いて",
+    "explanation": "三十号は坂出港の区域又はバンノ州泊地に入ろうとする船舶を対象とするが、針路を転じようとする時の信号は泊地に入る場合しか定めていない。",
+    "related": "別表第二第三十号",
+    "severity": "strong",
+    "confidence": "high"
+   }
+  ]
+ }
+}

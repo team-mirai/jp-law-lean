@@ -1,0 +1,77 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  5593,
+  5594,
+  5595,
+  5596,
+  5597,
+  5598,
+  5599,
+  5600,
+  5601,
+  5602,
+  5603,
+  5604,
+  5605,
+  5606,
+  5607,
+  5608,
+  5609,
+  5610,
+  5611,
+  5612,
+  5613,
+  5614,
+  5615,
+  5616,
+  5617,
+  5618,
+  5619,
+  5620,
+  5621
+ ],
+ "usage": {
+  "prompt_tokens": 20458,
+  "completion_tokens": 1449,
+  "cost": 0.03281675
+ },
+ "response": "{\"faults\":[{\"u\":\"U5599\",\"category\":\"wording\",\"type\":\"wrong_word\",\"quote\":\"保険契約者、被保険者、保険金額を受け取るべき者\",\"fix\":\"保険契約者、被保険者、保険金を受け取るべき者\",\"explanation\":\"保険契約に基づき受け取るものは保険金であり、「保険金額」ではない。\",\"related\":\"\",\"severity\":\"weak\",\"confidence\":\"high\"},{\"u\":\"U5618\",\"category\":\"wording\",\"type\":\"missing_word\",\"quote\":\"以外の信託に係る信託財産である株式又は持分\",\"fix\":\"以外の信託に係る信託財産である株式又は持分に係る議決権\",\"explanation\":\"柱書は議決権を列挙しているが、この号は株式又は持分を掲げている。\",\"related\":\"U5616\",\"severity\":\"strong\",\"confidence\":\"high\"},{\"u\":\"U5620\",\"category\":\"wording\",\"type\":\"missing_word\",\"quote\":\"取得し、若しくは所有する株式又は持分\",\"fix\":\"取得し、又は所有する株式又は持分に係る議決権\",\"explanation\":\"柱書は議決権を列挙しているが、この号は株式又は持分を掲げている。\",\"related\":\"U5616\",\"severity\":\"strong\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U5599",
+    "category": "wording",
+    "type": "wrong_word",
+    "quote": "保険契約者、被保険者、保険金額を受け取るべき者",
+    "fix": "保険契約者、被保険者、保険金を受け取るべき者",
+    "explanation": "保険契約に基づき受け取るものは保険金であり、「保険金額」ではない。",
+    "related": "",
+    "severity": "weak",
+    "confidence": "high"
+   },
+   {
+    "u": "U5618",
+    "category": "wording",
+    "type": "missing_word",
+    "quote": "以外の信託に係る信託財産である株式又は持分",
+    "fix": "以外の信託に係る信託財産である株式又は持分に係る議決権",
+    "explanation": "柱書は議決権を列挙しているが、この号は株式又は持分を掲げている。",
+    "related": "U5616",
+    "severity": "strong",
+    "confidence": "high"
+   },
+   {
+    "u": "U5620",
+    "category": "wording",
+    "type": "missing_word",
+    "quote": "取得し、若しくは所有する株式又は持分",
+    "fix": "取得し、又は所有する株式又は持分に係る議決権",
+    "explanation": "柱書は議決権を列挙しているが、この号は株式又は持分を掲げている。",
+    "related": "U5616",
+    "severity": "strong",
+    "confidence": "high"
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "S037ac12f",
+ "model": "anthropic/claude-sonnet-5.5",
+ "usage": {
+  "prompt_tokens": 800,
+  "completion_tokens": 406,
+  "cost": 0.00566
+ },
+ "response": "{\"verdict\":\"real_error\",\"severity\":\"weak\",\"category\":\"wording\",\"type\":\"extra_word\",\"reason\":\"「提出してしなければならない」は「提出して」と「しなければならない」が重なっており、「して」が余分である。「提出しなければならない」が正しい形で、他の条文もこの形で書かれる。意味は通じるので適用を誤らせるほどではないが、文言の誤りである。\",\"fix\":\"「農林水産大臣に提出しなければならない。」に改める。\"}",
+ "parsed": {
+  "verdict": "real_error",
+  "severity": "weak",
+  "category": "wording",
+  "type": "extra_word",
+  "reason": "「提出してしなければならない」は「提出して」と「しなければならない」が重なっており、「して」が余分である。「提出しなければならない」が正しい形で、他の条文もこの形で書かれる。意味は通じるので適用を誤らせるほどではないが、文言の誤りである。",
+  "fix": "「農林水産大臣に提出しなければならない。」に改める。"
+ }
+}
