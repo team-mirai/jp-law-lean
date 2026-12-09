@@ -17,7 +17,8 @@ from gen_lean import parse_key  # noqa: E402
 from read import FAULT_TYPES  # noqa: E402
 
 KEEP = {"real_error", "spent_provision"}
-TYPES = {t for ts in FAULT_TYPES.values() for t in ts} | {"missing_target"}
+TYPES = {t for ts in FAULT_TYPES.values() for t in ts} | {"missing_target", "scope_leak", "broken_substitution"}
+DEF_TYPES = {"conflict": "overlapping_definition", "cycle": "circular_definition", "scope_leak": "scope_leak"}
 
 
 def norm_type(c, cat):
@@ -27,8 +28,11 @@ def norm_type(c, cat):
             return t
     if c["check"] == "broken_ref":
         return "stale_numbering" if c["verdict"] == "spent_provision" else "missing_target"
+    if c["check"] == "definition":
+        return DEF_TYPES.get(c.get("kind"), "overlapping_definition")
     return {"bracket": "bracket", "item_gap": "missing_word", "stale_name": "abolished_body",
-            "expired": "expired_deadline", "definition": "overlapping_definition"}.get(c["check"], "wrong_target")
+            "expired": "expired_deadline", "definition": "overlapping_definition",
+            "yomikae": "stale_numbering" if c["verdict"] == "spent_provision" else "wrong_target"}.get(c["check"], "wrong_target")
 CATS = {"reference", "wording", "logic", "outdated"}
 
 
@@ -49,11 +53,33 @@ def evidence(c, units):
         return {"kind": "staleName", "u": c["unit"], "off": c["off"], "abolished": c["abolished"]}
     if k == "expired":
         return {"kind": "expired", "u": c["unit"], "off": c["off"], "era": c["era"], "y": c["y"], "m": c["m"], "d": c["d"]}
+    if k == "yomikae" and c.get("target_units"):
+        return {"kind": "substMissing", "u": c["unit"], "off": c["off"], "x": c["phrase"], "targets": c["target_units"]}
+    if k == "reading" and c.get("other_u") is not None and c.get("other_quote"):
+        return {"kind": "reading2", "category": c.get("v_category") if c.get("v_category") in CATS else c["category"],
+                "u": c["unit"], "off": c["off"], "quote": c["quote"], "u2": c["other_u"], "off2": c["other_off"],
+                "quote2": c["other_quote"]}
     if k == "definition":
         t = units[c["unit"]]["text"]
-        q = "「" + c["term"] + "」"
-        return {"kind": "reading", "category": "logic", "u": c["unit"], "off": t.find(q), "quote": q}
+        q = c["term"] if c.get("kind") == "scope_leak" else ("「" + c["term"] + "」" if "「" + c["term"] + "」" in t else c["term"])
+        off = c["off"] if t.startswith(q, c["off"]) else t.find(q)
+        return {"kind": "reading", "category": "logic", "u": c["unit"], "off": off, "quote": q}
     return {"kind": "reading", "category": c["category"], "u": c["unit"], "off": c["off"], "quote": c["quote"]}
+
+
+def adjudicate(d, items):
+    """二次読解の判定を、独立した反証の試みの結果で上書きする (adjudicated.json。区分と引用で照合)"""
+    adj = json.loads((d / "adjudicated.json").read_text())["items"] if (d / "adjudicated.json").exists() else []
+    used = set()
+    for c in items:
+        for i, a in enumerate(adj):
+            if c.get("unit") == a["unit"] and (c.get("quote") == a["quote"] or c.get("raw") == a["quote"]):
+                c["verdict"], c["adjudicated"] = a["verdict"], a["reason"]
+                used.add(i)
+    for i in sorted(set(range(len(adj))) - used):
+        # 再実行で候補が出なくなった項目は、上書きするものが無いだけなので止めずに知らせる
+        print("adjudicated.json の項目に当たる候補が今回は無い:", adj[i]["unit"], adj[i]["quote"], file=sys.stderr)
+    return items
 
 
 def main():
@@ -61,6 +87,7 @@ def main():
     d = F.out_dir(fam)
     units = json.loads((d / "units.json").read_text())
     ver = json.loads((d / "verified.json").read_text())
+    adjudicate(d, ver["items"])
     out = []
     for c in ver["items"]:
         if c["verdict"] not in KEEP:

@@ -1,0 +1,260 @@
+{
+ "cases": 273,
+ "controls": 5,
+ "mutants": 268,
+ "by_operator": {
+  "control:cycle": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:use_offset_shifted": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:period_before_use": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_inside_quotes": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_inside_longer_word": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:paren_closes_before_use": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:next_definition_before_use": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_after_other_law_ref": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_is_next_definition": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_in_other_term_inclusion": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_in_container_ni": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_in_container_ni_list": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_after_bare_mo": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_in_container_ni_noun": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_in_container_ni_counter": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_in_container_he": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_old_version": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_in_coordinate_clause": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_in_coordinate_clause_paren": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:use_in_treaty_title": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_after_old_article": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_after_ordinance": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_followed_by_paren": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_inside_law_name": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_in_paren_of_next_definition": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_after_same_law": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_in_shared_head": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_in_reverse_definition": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_is_next_definition_paren": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:longer_term_listed": {
+   "n": 6,
+   "as_expected": 6
+  },
+  "cycle:use_after_definition_verb": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:use_after_verb_toshi": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:use_after_verb_soushou": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:toha_shared_body": {
+   "n": 7,
+   "as_expected": 7
+  },
+  "cycle:toha_respective_head": {
+   "n": 7,
+   "as_expected": 7
+  },
+  "cycle:body_niatsuteha": {
+   "n": 7,
+   "as_expected": 7
+  },
+  "cycle:body_nitsuiteha": {
+   "n": 7,
+   "as_expected": 7
+  },
+  "cycle:edges_rotated": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:single_def": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:repeated_def": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:ref_target_moved": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:target_item_extended": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_after_other_law": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_tail_right_column": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_tail_scope_phrase": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_after_treaty": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_after_law_number": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_old_version": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_next_to_prev": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_next_article_omitted": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_next_from_suppl": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_target_other_paragraph": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_target_subitem": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_target_lead_paragraph": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_target_item_paren": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:ref_target_item_column": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:edge_relabelled_use": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "cycle:bare_toha_missing": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "cycle:bare_prefix_not_ref": {
+   "n": 3,
+   "as_expected": 3
+  },
+  "cycle:lawref_law_id_changed": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:defined_by_ref_tail_broken": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:lawref_old_version": {
+   "n": 1,
+   "as_expected": 1
+  },
+  "cycle:ref_tail_term_inside_longer_word": {
+   "n": 1,
+   "as_expected": 1
+  }
+ },
+ "unexpected": []
+}

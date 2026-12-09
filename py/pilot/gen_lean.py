@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import family as F  # noqa: E402
 from checks import build_index, unit_of_loc, find_offset, ABOLISHED, paren_ok  # noqa: E402
+from lawrefs import link_ok, key_tuple, raw_end, quote_depth, raw_shape  # noqa: E402
 
 LEAN = F.ROOT / "lean" / "JpLaw" / "Pilot"
 REF_KINDS = {"internal", "external", "suppl_to_main", "suppl_internal"}
@@ -248,7 +249,7 @@ def ref_list(fam, units):
             if pos is None:
                 skipped.append({"law": lid, "ref": ri, "reason": "位置が見つからない"})
                 continue
-            u = unit_of_loc(idx, lid, r["loc"])
+            u = unit_of_loc(idx, lid, r["loc"], units, r["ctx"])
             off = find_offset(units[u]["text"], r["raw"], r["ctx"]) if u is not None else None
             rec = {"law": lid, "ref": ri, "u": u, "off": off, "raw": r["raw"], "tgt": law, "which": which, "key": key,
                    "pos": pos, "status": r["status"]}
@@ -256,12 +257,188 @@ def ref_list(fam, units):
             if sig in seen:
                 continue
             seen.add(sig)
-            if u is not None and off is not None and agrees(r["raw"], key):
+            if u is not None and off is not None and agrees(r["raw"], key) and raw_end(units[u]["text"], off, len(r["raw"])):
                 refs.append(rec)
             else:
-                rec["why"] = "区分が見つからない" if u is None else ("文字列が原文に無い" if off is None else "文字列の番号と抽出の番号が食い違う")
+                rec["why"] = ("区分が見つからない" if u is None else "文字列が原文に無い" if off is None
+                              else "文字列の番号と抽出の番号が食い違う" if not agrees(r["raw"], key)
+                              else "文字列の直後に番号が続く")
                 target_only.append(rec)
     return refs, target_only, skipped
+
+
+def lawref_list(fam, units):
+    """略称・題名・「同法」を経由する他法令への参照 (lawrefs.py の結果)。
+    via = own (一般語の「法令」の括弧書の中、この法律自身) は通常の Ref に回す"""
+    p = F.out_dir(fam) / "lawrefs.json"
+    if not p.exists():
+        return [], [], [], [], {}
+    d = json.loads(p.read_text())
+    al = d["aliases"]
+    lawrefs, own, bad = [], [], []
+    for r in d["refs"]:
+        key = parse_key(r["key"])
+        pos = find_pos(tree_of(r["target"], "main"), key)
+        rec = {"law": r["law_src"], "ref": r["ref"], "u": r["u"], "off": r["off"], "raw": r["raw"], "tgt": r["target"],
+               "which": "main", "key": key, "pos": pos, "via": r["via"], "name": r.get("name") or "",
+               "poff": r.get("poff"), "alias": r.get("alias"), "status": "ok", "link": r.get("link"),
+               "same_word": r.get("same_word"), "chain": r.get("chain") or []}
+        text = units[r["u"]]["text"]
+        ok = pos is not None and text.startswith(r["raw"], r["off"]) and agrees(r["raw"], key)
+        if r["via"] == "own":
+            (own if ok else bad).append(rec)
+            continue
+        num = F.extracted(r["target"]).get("lawnum") or ""
+        ok = ok and link_ok(rec, text, d["names"][r["law_src"]], num, key_tuple(key))
+        if r["via"] == "alias":
+            a = al[r["alias"]]
+            at = units[a["u"]]["text"]
+            ok = ok and a["off"] >= 1 and at[a["off"] - 1] == "（" and at.startswith(a["text"], a["off"]) and \
+                a["text"] == a["num"] + "。以下" + a["mid"] + "「" + a["name"] + "」という" and \
+                a["num"].endswith("号") and not set(a["num"]) & set("（）「」。、") and \
+                not set(a["mid"]) & set("（）「」。") and a["name"] and not set(a["name"]) & set("「」") and \
+                a["name"] == rec["name"] and a["num"] == num and a["lo"] <= a["u"] < a["hi"] and \
+                quote_depth(at[:a["off"]]) == 0 and \
+                (a["u"] < r["u"] or (a["u"] == r["u"] and a["off"] + len(a["text"]) <= r["poff"])) and \
+                a["lo"] <= r["u"] < a["hi"]
+        else:
+            ok = ok and rec["name"] == F.titles().get(r["target"])
+        (lawrefs if ok else bad).append(rec)
+    used = sorted({r["alias"] for r in lawrefs if r["via"] == "alias"})
+    return lawrefs, own, bad, [(i, al[i]) for i in used], d.get("names", {})
+
+
+WORD_RE = re.compile(r"[一-鿿々ァ-ー]")
+INLINE_TAILS = ("をいう。",)
+LIMIT_TAILS = ("に限る。", "を除く。", "を含む。")
+OTHER_TAILS = ("。",)
+
+
+def balanced(s):
+    return paren_ok(s)
+
+
+def dot_free(s):
+    d = 0
+    for c in s:
+        if c == "（":
+            d += 1
+        elif c == "）":
+            d = max(d - 1, 0)
+        elif c == "。" and d == 0:
+            return False
+    return True
+
+
+def tail_ok(s):
+    return (not set(s) & set("「」") and balanced(s)
+            and ((s.endswith("同じ") and dot_free(s)) or (s.endswith("同じ。") and dot_free(s[:-1]))))
+
+
+def paren_def_ok(t, x, tails):
+    p = x["off"] + len(x["term"])
+    e, m = x.get("e", 0), x.get("m", 0)
+    return (t.startswith(x["term"] + "（", x["off"]) and len(x["term"]) >= 2 and bool(WORD_RE.fullmatch(x["term"][0]))
+            and "、" not in x["term"]
+            and (x["off"] == 0 or not WORD_RE.fullmatch(t[x["off"] - 1]) or t[:x["off"]].endswith("その他"))
+            and not t[:x["off"] + 1].endswith("その他")
+            and p < m < e and t[e:e + 1] == "）" and balanced(t[p + 1:e])
+            and any(t.startswith(w, m) and tail_ok(t[m + len(w):e]) for w in tails))
+
+
+def defn_ok(x, units):
+    """Lean の Defn.check を写したもの"""
+    if not 0 <= x["u"] < len(units):
+        return False  # Lean では区分の文言が空になり通らない
+    t = units[x["u"]]["text"]
+    term = x["term"]
+    if not term or set(term) & set("「」（）"):
+        return False
+    off = x["off"]
+    if quote_depth(t[:off]) != 0:
+        return False
+    if x["form"] == "toha":
+        return t.startswith("「" + term + "」とは", off)
+    if x["form"] == "ika":
+        return ((t.startswith("「" + term + "」という", off) or t.startswith("「" + term + "」と総称する", off))
+                and t[:off].endswith(("以下", "において", "単に")))
+    if x["form"] == "inline":
+        return paren_def_ok(t, x, INLINE_TAILS)
+    if x["form"] == "limit":
+        return paren_def_ok(t, x, LIMIT_TAILS)
+    if x["form"] == "other":
+        return paren_def_ok(t, x, OTHER_TAILS) and not t[:x.get("m", 0) + 1].endswith(INLINE_TAILS + LIMIT_TAILS)
+    if x["form"] == "bare":
+        p, e = off + len(term), x.get("e", 0)
+        return (t.startswith(term, off) and len(term) >= 2 and all(WORD_RE.fullmatch(c) for c in term)
+                and quote_depth(t[:off]) == 0 and balanced(t[:off])
+                and ((not sent_tail(t[:off]) and term[0] not in "〇一二三四五六七八九十百千")
+                     or (sent_tail(t[:off]).endswith("の") and raw_shape(sent_tail(t[:off])[:-1])))
+                and t.startswith("とは、", e)
+                and (e == p or (t.startswith("（", p) and p + 2 <= e and t[e - 1:e] == "）" and balanced(t[p + 1:e - 1]))))
+    e = x.get("e", 0)
+    if x["form"] != "kakugo" or not 0 <= e < x["u"]:
+        return False
+    fu, fe = _fields(units, x["u"]), _fields(units, e)
+    return (off == 0 and t.startswith(term + "　")
+            and not free_of(["次の各号に掲げる用語の意義は"], units[e]["text"])
+            and fu[:4] == fe[:4] and _fget(fu, 4) != "" and _fget(fe, 4) == "" and _fget(fu, 5) == "" and _fget(fe, 5) == "")
+
+
+def free_of(names, s, d=0):
+    """Lean の freeOf: 「」の外 (深さ 0) に names のどれも現れない"""
+    for i, c in enumerate(s):
+        if d == 0 and any(s.startswith(n, i) for n in names):
+            return False
+        d = d + 1 if c == "「" else (max(d - 1, 0) if c == "」" else d)
+    return True
+
+
+def _fields(units, u):
+    """Lean の fields: id を | で区切る (id が無い区分は空)"""
+    return units[u].get("id", "").split("|") if units[u].get("id") else []
+
+
+def _fget(f, i):
+    return f[i] if i < len(f) else ""
+
+
+def sent_tail(s):
+    """Lean の sentTail: 最後の句点より後"""
+    return s[s.rfind("。") + 1:]
+
+
+def defn_term(x):
+    return f"⟨{x['u']}, {x['off']}, {cl(x['term'])}, .{x['form']}, {x.get('e', 0)}, {x.get('m', 0)}⟩"
+
+
+def edge_term(e):
+    """定義の循環の辺。lawref は CL_<参照先>・cnames_<参照元> を使う"""
+    if e["kind"] == "use":
+        return f".use {e['p']}"
+    if e["kind"] == "lawref":
+        r = e["r"]
+        assert r["via"] == "title" and r["link"] == "adjacent", r
+        lr = (f"⟨{r['u']}, {r['off']}, {cl(r['raw'])}, {r['poff']}, {cl(r['name'])}, CL_{r['tgt']}, .title, .adjacent, "
+              f"{pos_term(tuple(r['pos']))}, {key_term(tuple(r['key']))}⟩")
+        return f".lawref {lr} {cl(e['lid'] if 'lid' in e else r['tgt'])} {e['v']} {e['q']}"
+    return f".ref {e['p']} {cl(e['raw'])} {e['v']} {e['q']}"
+
+
+def cycle_names(d):
+    """Cycle.check の names: lawrefs.json の法令ごとの法令名の和"""
+    p = d / "lawrefs.json"
+    return sorted({x for v in (json.loads(p.read_text()).get("names", {}) if p.exists() else {}).values() for x in v})
+
+
+def cycle_term(ds, edges):
+    return "⟨[" + ", ".join(defn_term(x) for x in ds) + "], [" + ", ".join(edge_term(e) for e in edges) + "]⟩"
+
+
+def link_term(r):
+    if r["link"] == "carried":
+        return ".carried [" + ", ".join(f"({o}, {cl(x)})" for o, x in r["chain"]) + "]"
+    return ".adjacent" if r["link"] == "adjacent" else f".same {cl(r['same_word'])}"
 
 
 def fault_term(f, units):
@@ -281,6 +458,11 @@ def fault_term(f, units):
         return f".expired {ev['u']} {ev['off']} .{ERA[ev['era']]} {ev['y']} {ev['m']} {ev['d']}"
     if k == "reading":
         return f".reading .{ev['category']} {ev['u']} {ev['off']} {cl(ev['quote'])}"
+    if k == "reading2":
+        return (f".reading2 .{ev['category']} {ev['u']} {ev['off']} {cl(ev['quote'])} "
+                f"{ev['u2']} {ev['off2']} {cl(ev['quote2'])}")
+    if k == "substMissing":
+        return f".substMissing {ev['u']} {ev['off']} {cl(ev['x'])} {lst(ev['targets'])}"
     raise ValueError(k)
 
 
@@ -302,6 +484,16 @@ def check_fault_py(f, units):
         return True
     if k == "reading":
         return bool(ev["quote"]) and t.startswith(ev["quote"], ev["off"])
+    if k == "reading2":
+        return (bool(ev["quote"]) and units[ev["u"]]["text"].startswith(ev["quote"], ev["off"]) and bool(ev["quote2"])
+                and units[ev["u2"]]["text"].startswith(ev["quote2"], ev["off2"])
+                and (ev["u"] != ev["u2"] or ev["off"] + len(ev["quote"]) <= ev["off2"]
+                     or ev["off2"] + len(ev["quote2"]) <= ev["off"]))
+    if k == "substMissing":
+        x = ev["x"]
+        return (bool(x) and not set(x) & set("「」") and quote_depth(units[ev["u"]]["text"][:ev["off"]]) == 0
+                and units[ev["u"]]["text"].startswith("「" + x + "」とあるのは", ev["off"]) and bool(ev["targets"])
+                and all(units[t]["text"] and x not in units[t]["text"] for t in ev["targets"]))
     return False
 
 
@@ -331,10 +523,16 @@ def main():
             "open JpLaw JpLaw.Pilot", ""]
 
     refs, target_only, skipped = ref_list(fam, units)
+    lawrefs, own, lawref_bad, aliases, law_names = lawref_list(fam, units)
+    refs += own
     faults = [f for f in faults if check_fault_py(f, units) or print("Lean で通らない誤りを外した", f["id"])]
-    trees = {(r["tgt"], r["which"]) for r in refs + target_only}
+    trees = {(r["tgt"], r["which"]) for r in refs + target_only + lawrefs}
     trees |= {(f["evidence"]["tgt"], f["evidence"]["which"]) for f in faults if f["evidence"]["kind"] == "brokenRef"}
     trees |= {(f["law"], "main") for f in faults if f["evidence"]["kind"] == "itemGap"}
+    dp0 = d / "defs.json"
+    if dp0.exists():  # 定義の循環の、他法令への参照の参照先
+        trees |= {(e["r"]["tgt"], "main") for c in json.loads(dp0.read_text()).get("cycles", [])
+                  for e in c.get("edges", []) if e["kind"] == "lawref"}
 
     # 木
     lines = hdr + opts
@@ -382,6 +580,37 @@ def main():
         lines.append(f"/-- 文字列と照合できない参照 (前項・同条など): 参照先が現存することだけを確かめる -/")
         lines.append(f"def {n}_data : List Ref := [\n  {body}]")
         lines.append(f"theorem {n} : {n}_data.all Ref.checkTarget = true := by decide +kernel\n")
+    # 略称・題名・「同法」を経由する他法令への参照
+    if lawrefs:
+        lines.append("/-! ## 略称・題名・「同法」を経由する他法令への参照 -/\n")
+        for lid in sorted({r["tgt"] for r in lawrefs}):
+            lines.append(f"/-- {F.titles()[lid]} ({F.extracted(lid)['lawnum']}) -/")
+            lines.append(f"def L_{lid} : LawTree := ⟨{cl(F.extracted(lid)['lawnum'])}, {cl(F.titles()[lid])}, {tname(lid, 'main')}⟩")
+        for i, a in aliases:
+            lines.append(f"/-- 略称「{a['name']}」の定義 ({units[a['u']]['id']}) -/")
+            lines.append(f"def alias_{i} : Alias := ⟨{a['u']}, {a['off']}, {cl(a['num'])}, {cl(a['mid'])}, {cl(a['name'])}, "
+                         f"{a['lo']}, {a['hi']}⟩")
+        lines.append("")
+        k = 0
+        for src in sorted({r["law"] for r in lawrefs}):
+            lines.append(f"/-- {F.titles()[src]} で使われる法令名 (系統の文言に現れる 3 字以上の題名、この法令の略称、"
+                         "「この法律」の類)。生成器が作る一覧で、信頼の前提 -/")
+            lines.append(f"def names_{src} : List (List Char) := [" + ", ".join(cl(x) for x in law_names[src]) + "]")
+            terms = []
+            for r in [r for r in lawrefs if r["law"] == src]:
+                via = f".alias alias_{r['alias']}" if r["via"] == "alias" else ".title"
+                terms.append(f"⟨{r['u']}, {r['off']}, {cl(r['raw'])}, {r['poff']}, {cl(r['name'])}, L_{r['tgt']}, {via}, "
+                             f"{link_term(r)}, {pos_term(r['pos'])}, {key_term(r['key'])}⟩")
+            for i in range(0, len(terms), REFS_PER_THM):
+                n = f"lawrefs_{k:03d}"
+                k += 1
+                thms.append(n)
+                lines.append("/-- 法令名を略称・題名・「同法」で示す参照: 法令を示す語が「」の外で参照の手前にあり (直後、"
+                             "種類の合う「同法」の先行詞、条を書いた参照から続くもののどれかで、間に他の法令名が無く、長い題名の一部でもない)、"
+                             "略称の定義 (法令番号・定義の文の形・適用範囲) か題名で法令に結び付き、文字列が参照の形で原文にあって"
+                             "番号と食い違わず (引き継いだ番号も一致し)、参照先が現存する -/")
+                lines.append(f"def {n}_data : List LawRef := [\n  " + ",\n  ".join(terms[i:i + REFS_PER_THM]) + "]")
+                lines.append(f"theorem {n} : {n}_data.all (LawRef.check units names_{src}) = true := by decide +kernel\n")
     lines.append(f"end JpLaw.Pilot.{mod}")
     (out / "Refs.lean").write_text("\n".join(lines))
 
@@ -420,22 +649,85 @@ def main():
     lines.append(f"end JpLaw.Pilot.{mod}")
     (out / "Norms.lean").write_text("\n".join(lines))
 
+    # 定義
+    dp = d / "defs.json"
+    dparts, cparts = [], []
+    if dp.exists():
+        dd = json.loads(dp.read_text())["defs"]
+        ok_defs = [x for x in dd if defn_ok(x, units)]
+        lines = imp + opts
+        terms = [defn_term(x) for x in ok_defs]
+        defs_, dparts = chunked_defs("defns", "Defn", terms, NORMS_PER_THM)
+        lines += defs_[:-1]
+        for p_ in dparts:
+            lines.append(f"/-- 拾った定義の用語が、原文のその位置に定義の形で書かれている (「」とは・以下「」という・"
+                         "用語に続く括弧書が「をいう。」「に限る。」などと範囲の語「…同じ。」で閉じる・各号型) -/")
+            lines.append(f"theorem {p_}_ok : {p_}.all (Defn.check units) = true := by decide +kernel")
+        lines.append(defs_[-1])
+        lines.append(f"end JpLaw.Pilot.{mod}")
+        (out / "Defs.lean").write_text("\n".join(lines))
+        if len(ok_defs) != len(dd):
+            print("Lean で通らない定義を外した", len(dd) - len(ok_defs))
+        # 定義の循環
+        import cycles as CY
+        dj = json.loads(dp.read_text())
+        cterms = sorted({x["term"] for x in dd})
+        cyc = [c for c in dj.get("cycles", []) if "edges" in c and CY.cycle_ok(units, cterms, cycle_names(d), dd, c, defn_ok)]
+        if len(cyc) != len(dj.get("cycles", [])):
+            print("Lean で通らない循環を外した", len(dj.get("cycles", [])) - len(cyc))
+        if cyc:
+            lines = imp + opts
+            lines.append("/-- 系統の定義の用語の一覧 (用語が、より長い用語の一部として現れているのでないことを確かめるのに使う。"
+                         "生成器が作る一覧で、信頼の前提) -/")
+            lines.append("def defTerms : List (List Char) := [" + ", ".join(cl(x) for x in cterms) + "]")
+
+            lr_t = sorted({e["r"]["tgt"] for c in cyc for e in c["edges"] if e["kind"] == "lawref"})
+            lnames = cycle_names(d)
+            for lid in lr_t:
+                lines.append(f"/-- {F.titles()[lid]} ({F.extracted(lid)['lawnum']}) -/")
+                lines.append(f"def CL_{lid} : LawTree := ⟨{cl(F.extracted(lid)['lawnum'])}, {cl(F.titles()[lid])}, {tname(lid, 'main')}⟩")
+            lines.append("/-- 系統の各法令で使われる法令名の和 (Refs.lean の names_<法令ID> を合わせたもの。生成器が作る一覧で、信頼の前提) -/")
+            lines.append("def lawNames : List (List Char) := [" + ", ".join(cl(x) for x in lnames) + "]")
+
+            for i, c in enumerate(cyc):
+                ds = [dd[k] for k in c["defs"]]
+                desc = " → ".join(f"{x['term']} ({units[x['u']]['id']})" for x in ds) + f" → {ds[0]['term']}"
+                bor = [f"{ds[(k + 1) % len(ds)]['term']} ({units[ds[(k + 1) % len(ds)]['u']]['id']}) の定義を "
+                       f"{units[e['v'] if e['kind'] != 'use' else ds[k]['u']]['id']} で借りる"
+                       for k, e in enumerate(c["edges"]) if e.get("borrowed")]
+                if bor:
+                    desc += "。借用 (信頼の前提。使われた区分の法令が用語を定義しておらず、題名で引き合う系統の別の法令の定義を使う): " + "、".join(bor)
+                lines.append(f"/-- 定義の循環: {desc} -/")
+                lines.append(f"def cycle_{i} : Cycle := {cycle_term(ds, c['edges'])}")
+                lines.append(f"theorem cycle_{i}_ok : cycle_{i}.check units defTerms lawNames = true := by decide +kernel\n")
+                cparts.append(f"cycle_{i}_ok")
+            lines.append(f"end JpLaw.Pilot.{mod}")
+            (out / "Cycles.lean").write_text("\n".join(lines))
+
     # 公理の表示
     sample = ["JpLaw.Pilot.holdsAt_sound", "JpLaw.Pilot.missingArticle_sound", "JpLaw.Pilot.Ref.check_sound",
+              "JpLaw.Pilot.LawRef.check_sound",
               "JpLaw.Pilot.Fault.brokenRef_sound", f"JpLaw.Pilot.{mod}.units_length", f"JpLaw.Pilot.{mod}.faults_length"]
     sample += [f"JpLaw.Pilot.{mod}.{t}" for t in thms]
     sample += [f"JpLaw.Pilot.{mod}.{n}_ok" for _, n in names]
     sample += [f"JpLaw.Pilot.{mod}.{p}_ok" for p in parts] + ([f"JpLaw.Pilot.{mod}.norms_cover"] if full else [])
-    lines = [f"import JpLaw.Pilot.{mod}.{x}" for x in ("Refs", "Faults", "Norms")] + [""] + [f"#print axioms {s}" for s in sample]
+    sample += [f"JpLaw.Pilot.{mod}.{p}_ok" for p in dparts]
+    sample += [f"JpLaw.Pilot.{mod}.{p}" for p in cparts]
+    mods = ("Refs", "Faults", "Norms") + (("Defs",) if dparts else ()) + (("Cycles",) if cparts else ())
+    lines = [f"import JpLaw.Pilot.{mod}.{x}" for x in mods] + [""] + [f"#print axioms {s}" for s in sample]
     (out / "Axioms.lean").write_text("\n".join(lines))
-    (LEAN / f"{mod}.lean").write_text("\n".join(f"import JpLaw.Pilot.{mod}.{x}" for x in ("Refs", "Faults", "Norms")) + "\n")
+    (LEAN / f"{mod}.lean").write_text("\n".join(f"import JpLaw.Pilot.{mod}.{x}" for x in mods) + "\n")
 
     idx = {"refs_linked": len(refs), "refs_target_only": len(target_only), "refs_skipped": skipped,
+           "lawrefs": len(lawrefs), "lawrefs_own": len(own), "lawrefs_rejected": lawref_bad,
+           "lawref_list": lawrefs, "aliases_used": [i for i, _ in aliases],
            "target_only": target_only, "ref_theorems": thms, "faults": [i for i, _ in names], "norms": len(norms),
            "norm_units_covered": len(covered), "units": len(units), "norms_cover_theorem": full,
+           "defn_theorems": dparts, "cycle_theorems": cparts,
            "trees": sorted(f"{a}:{w}" for a, w in trees)}
     (d / "lean_index.json").write_text(json.dumps(idx, ensure_ascii=False, indent=1))
-    print(f"参照 (文字列とも照合) {len(refs)}  参照先だけ {len(target_only)}  位置なし {len(skipped)}  木 {len(trees)}  "
+    print(f"参照 (文字列とも照合) {len(refs)} (うち一般語の「法令」の括弧書 {len(own)})  参照先だけ {len(target_only)}  "
+          f"位置なし {len(skipped)}  略称・題名経由 {len(lawrefs)} (外した {len(lawref_bad)})  木 {len(trees)}  "
           f"誤り {len(names)}  規範 {len(norms)} (区分 {len(covered)}/{len(units)})")
 
 

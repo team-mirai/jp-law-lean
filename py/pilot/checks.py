@@ -21,8 +21,6 @@ for _a in ABOLISHED:
     # 法令番号の中の旧省名 (「昭和五十年労働省令第三号」) は正しい書き方なので除く
     _a["excl"] = _a["excl"] + [[f"年{_a['name']}令第", 1], [f"年{_a['name']}告示第", 1]]
 
-ABBR_RE = re.compile(r"([^（）「」、。]{2,60}?)(?:（[^（）]*）)?(?:をいう)?。以下(この(?:章|節|款|条|項)(?:及び[^「]{1,20}?)?において)?(?:単に)?「([^」]{1,30})」という")
-DEF_RE = re.compile(r"(この(?:法律|政令|省令|府令|規則|命令|編|章|節|款|目|条|項)(?:及び[^、。「]{1,40}?)?)において(?:、)?「([^」]{1,40})」とは、(.{1,300}?)をいう")
 
 K = "[一二三四五六七八九十百千〇]+"
 DATE_RE = re.compile(r"(明治|大正|昭和|平成|令和)(元|" + K + r")年(" + K + r")月(" + K + r")日")
@@ -51,10 +49,19 @@ def paren_ok(s):
     return d == 0 and q == 0
 
 
-def unit_of_loc(index, lid, loc):
+def unit_of_loc(index, lid, loc, units=None, ctx=None):
+    """参照の位置 (loc) の区分。細分の中の参照は、units と ctx があれば、文脈を含む細分の区分を返す"""
     scope = "main" if loc["scope"] == "main" else "suppl"
     key = (lid, scope, loc["art"], str(loc["para"]), loc.get("item") or "")
-    return index.get(key)
+    n = index.get(key)
+    if n is None or units is None or not ctx or ctx in units[n]["text"]:
+        return n
+    m = n + 1
+    while m < len(units) and units[m]["law"] == lid and units[m]["art"] == loc["art"] and units[m]["sub"]:
+        if ctx in units[m]["text"]:
+            return m
+        m += 1
+    return n
 
 
 def build_index(units):
@@ -67,13 +74,28 @@ def build_index(units):
     return idx
 
 
+# 抽出 (py/extract.py) は、参照の文字列の前 45 字・後 30 字 (相対参照は前 40 字・後 20 字) を文脈 ctx に切り出す
+CTX_BEFORE = (45, 40)
+CTX_AFTER = (30, 20)
+
+
 def find_offset(text, raw, ctx):
-    """参照の文字列の位置。ctx の中の位置を手がかりに、同じ文字列が複数あるときも正しい方を選ぶ"""
+    """参照の文字列の、区分の文の中での位置。同じ文字列が複数あるときは、文脈の切り出し幅から正しい出現を選ぶ"""
     if ctx and ctx in text:
         base = text.index(ctx)
+        cands = []
         i = ctx.find(raw)
-        if i >= 0:
-            return base + i
+        while i >= 0:
+            cands.append(i)
+            i = ctx.find(raw, i + 1)
+        if cands:
+            for i in cands:
+                if i in CTX_BEFORE:
+                    return base + i
+            for i in cands:
+                if len(ctx) - (i + len(raw)) in CTX_AFTER and (base == 0 or i < max(CTX_BEFORE)):
+                    return base + i
+            return base + cands[0]
     i = text.find(raw)
     return i if i >= 0 else None
 
@@ -84,13 +106,24 @@ def broken_refs(fam, units, idx):
         for ri, r in enumerate(F.extracted(lid)["refs"]):
             if r["kind"] not in REF_KINDS or r["status"] not in BAD:
                 continue
-            u = unit_of_loc(idx, lid, r["loc"])
+            u = unit_of_loc(idx, lid, r["loc"], units, r["ctx"])
             off = find_offset(units[u]["text"], r["raw"], r["ctx"]) if u is not None else None
             tgt = r.get("law") if r["kind"] == "external" else lid
             which = "suppl" if (r["kind"] == "suppl_internal" or (r["kind"] == "external" and r.get("suppl"))) else "main"
             out.append({"check": "broken_ref", "category": "reference", "law": lid, "ref_index": ri, "unit": u, "off": off,
                         "raw": r["raw"], "ctx": r["ctx"], "target_law": tgt, "tree": which, "key": r["target"],
                         "status": r["status"], "implicit": r.get("implicit")})
+    # 略称・題名・「同法」を経由して法令に結び付けた参照 (lawrefs.py) のうち、参照先が無いもの
+    lp = F.out_dir(fam) / "lawrefs.json"
+    if lp.exists():
+        from gen_lean import resolve, parse_key, tree_of
+        for r in json.loads(lp.read_text())["refs"]:
+            st = resolve(tree_of(r["target"], "main"), parse_key(r["key"]))
+            if st != "ok":
+                out.append({"check": "broken_ref", "category": "reference", "law": r["law_src"], "ref_index": r["ref"],
+                            "unit": r["u"], "off": r["off"], "raw": r["raw"], "ctx": r["ctx"], "target_law": r["target"],
+                            "tree": "main", "key": r["key"], "status": st, "implicit": r.get("implicit"),
+                            "via": r["via"], "law_word": r.get("name")})
     return out
 
 
@@ -148,34 +181,201 @@ def expired(units):
     return out
 
 
-def definitions(units):
-    """同じ法令の中で、適用範囲の重なる同じ用語の定義が、食い違う内容で複数ある"""
-    defs = {}
-    for n, u in enumerate(units):
-        if u["scope"] != "main":
-            continue
-        for m in DEF_RE.finditer(u["text"]):
-            defs.setdefault((u["law"], m.group(2)), []).append(
-                {"unit": n, "off": m.start(2) - 1, "scope": m.group(1), "body": m.group(3), "struct": u.get("struct", ""),
-                 "art": u["art"]})
-        for m in ABBR_RE.finditer(u["text"]):
-            sc = m.group(2) or "以下"
-            defs.setdefault((u["law"], m.group(3)), []).append(
-                {"unit": n, "off": m.start(3) - 1, "scope": sc, "body": m.group(1), "struct": u.get("struct", ""),
-                 "art": u["art"]})
+def definitions(fam, units):
+    """定義の突き合わせ (defs.py の結果) から候補を作る: 食い違う定義、循環、範囲外の使用"""
+    p = F.out_dir(fam) / "defs.json"
+    if not p.exists():
+        return []
+    d = json.loads(p.read_text())
+    D = d["defs"]
+
+    def brief(k):
+        x = D[k]
+        u = units[x["u"]]
+        return {"u": x["u"], "off": x["off"], "art": u["art"], "scope_text": x["scope_text"] or "(範囲の語なし)",
+                "form": x["form"], "body": x["body"][:300]}
     out = []
-    for (lid, term), ds in defs.items():
-        for i in range(len(ds)):
-            for j in range(i + 1, len(ds)):
-                a, b = ds[i], ds[j]
-                if a["body"] == b["body"]:
+    for c in d["conflicts"]:
+        a = D[c["defs"][0]]
+        out.append({"check": "definition", "kind": "conflict", "category": "logic", "law": c["law"], "term": c["term"],
+                    "unit": a["u"], "off": a["off"], "defs": [brief(k) for k in c["defs"]]})
+    for c in d["cycles"]:
+        a = D[c["defs"][0]]
+        out.append({"check": "definition", "kind": "cycle", "category": "logic", "law": a["law"], "term": a["term"],
+                    "unit": a["u"], "off": a["off"], "defs": [brief(k) for k in c["defs"]], "terms": c["terms"]})
+    for g in d["leak_groups"]:
+        x = g["uses"][0]
+        out.append({"check": "definition", "kind": "scope_leak", "category": "logic", "law": g["law"], "term": g["term"],
+                    "unit": x["u"], "off": x["off"], "defs": [brief(k) for k in x["defs"]],
+                    "uses": [{"u": y["u"], "off": y["off"], "ctx": y["ctx"]} for y in g["uses"][:5]], "n_uses": len(g["uses"])})
+    return out
+
+
+YOMIKAE_RE = re.compile(r"中「([^」]{1,120})」とあ(?:るのは|り)")
+# 並ぶ参照の間の語。参照の文字列そのものは含めない (by_unit に無い参照を、つなぎの語として読み飛ばさない)
+YOMIKAE_GAP = re.compile(r"^(?:及び|並びに|、|から|まで|の規定)*(?:ただし書|本文|後段|前段|各号列記以外の部分|柱書|表)?$")
+
+
+def provision_text(units_of_law, key):
+    """法令の区分の並びから、参照先 (条/項/号) とその下の区分の文をつないだもの"""
+    a, p, i = key
+    art = "_".join(map(str, a))
+    out = []
+    for u in units_of_law:
+        if u["scope"] != "main" or u["art"] != art:
+            continue
+        if p is not None and u["para"] != str(p):
+            continue
+        if i is not None and (u["item"] or "") != "_".join(map(str, i)):
+            continue
+        out.append(u["text"])
+    return "\n".join(out)
+
+
+def unit_matches(u, key):
+    a, p, i = key
+    return (u["art"] == "_".join(map(str, a)) and (p is None or u["para"] == str(p))
+            and (i is None or (u["item"] or "") == "_".join(map(str, i))))
+
+
+def unit_key(u):
+    """区分の (条, 項, 号) の番号。target_units の照合に使う"""
+    a = [int(x) for x in u["art"].split("_")]
+    p = int(u["para"]) if u.get("para") and str(u["para"]).isdigit() else None
+    i = [int(x) for x in u["item"].split("_")] if u.get("item") and all(x.isdigit() for x in u["item"].split("_")) else None
+    return (a, p, i)
+
+
+def target_units(units, chain, extra=()):
+    """参照先がすべて系統の中にあるとき、参照先の区分の番号 (Lean の substMissing の証拠に使う)。無ければ None。
+    extra は範囲 (「第一号から第三号まで」) の間の号の (法令, 番号)"""
+    out = []
+    for tgt, key in [(r["tgt"], r["key"]) for r in chain] + list(extra):
+        a, p, i = key
+        art = "_".join(map(str, a))
+        ns = [n for n, u in enumerate(units) if u["law"] == tgt and u["scope"] == "main" and u["art"] == art
+              and (p is None or u["para"] == str(p))
+              and (i is None or (u["item"] or "") == "_".join(map(str, i)))]
+        if not ns:
+            return None
+        out += ns
+    return sorted(set(out))
+
+
+def yomikae(fam, units):
+    """読み替え規定: 「<参照先>中「X」とあるのは「Y」と」の X が、参照先の条文に実在するか"""
+    from gen_lean import ref_list, lawref_list
+    import units as U
+    refs, _, _ = ref_list(fam, units)
+    lawrefs, own, _, _, _ = lawref_list(fam, units)
+    by_unit = {}
+    for r in refs + own + lawrefs:
+        if r["u"] is not None and r["off"] is not None and r["which"] == "main":
+            by_unit.setdefault(r["u"], []).append(r)
+    # 「前項」「前条第二項」のような相対参照 (Lean の参照の証明には入れていないもの) も、読み替えの参照先として使う
+    from gen_lean import parse_key
+    from lawrefs import parse_ref
+    idx = build_index(units)
+    for lid in F.members(fam):
+        for r in F.extracted(lid)["refs"]:
+            if r["kind"] != "relative" or r["status"] not in ("ok", "ok_ambiguous") or r["target"].count("/") != 2:
+                continue
+            n = unit_of_loc(idx, lid, r["loc"], units, r["ctx"])
+            if n is None:
+                continue
+            off = find_offset(units[n]["text"], r["raw"], r["ctx"])
+            if off is not None and units[n]["scope"] == "main":
+                # 抽出の相対参照は項・号を落としていることがある (「次条第一項」→ 8//): 文字列から補う
+                a, p, i = parse_key(r["target"])
+                _, rp, ri = parse_ref(r["raw"])
+                p = p if p is not None else rp
+                i = i if i is not None else ri
+                by_unit.setdefault(n, []).append({"u": n, "off": off, "raw": r["raw"], "tgt": lid, "which": "main",
+                                                  "key": (a, p, i)})
+    same_re = re.compile(r"(同条|同項)((?:第[一二三四五六七八九十百千〇]+項)?)((?:第[一二三四五六七八九十百千〇]+号)?)"
+                         r"(?:の規定)?(?:ただし書|本文|後段|前段|各号列記以外の部分|柱書)?$")
+    texts = {}
+
+    def law_units(lid):
+        if lid not in texts:
+            fam_us = [u for u in units if u["law"] == lid]
+            texts[lid] = fam_us if fam_us else U.law_units(lid)
+        return texts[lid]
+    out, pend, stats = [], [], {"clauses": 0, "checked": 0, "no_ref": 0}
+    for n, u in enumerate(units):
+        t = u["text"]
+        for m in YOMIKAE_RE.finditer(t):
+            stats["clauses"] += 1
+            x = m.group(1)
+            # 「中」の手前に、つなぎの語だけを挟んで並ぶ参照
+            rs = sorted((r for r in by_unit.get(n, []) if r["off"] + len(r["raw"]) <= m.start()), key=lambda r: -r["off"])
+            seen_off = set()
+            rs = [r for r in rs if not (r["off"] in seen_off or seen_off.add(r["off"]))]  # 同じ位置の重複 (内部参照と相対参照)
+            chain, end = [], m.start()
+            for r in rs:
+                gap = t[r["off"] + len(r["raw"]):end]
+                if YOMIKAE_GAP.match(gap):
+                    chain.append(r)
+                    end = r["off"]
+                else:
+                    break
+            if not chain:
+                # 「同項中」「同条第二項中」: 手前で最も近い参照の条・項を引き継ぐ
+                sm = same_re.search(t[:m.start()])
+                if sm and rs:
+                    from defs import kanji_num
+                    r0 = rs[0] if rs[0]["off"] + len(rs[0]["raw"]) <= sm.start() else (rs[1] if len(rs) > 1 else None)
+                    if r0 is not None:
+                        a0, p0, _ = r0["key"]
+                        p = kanji_num(sm.group(2)[1:-1]) if sm.group(2) else (p0 if sm.group(1) == "同項" else None)
+                        i = [kanji_num(sm.group(3)[1:-1])] if sm.group(3) else None
+                        if sm.group(1) == "同項" and p0 is None:
+                            r0 = None
+                        else:
+                            chain = [dict(r0, key=(a0, p, i), raw=sm.group(0), off=sm.start(), same_of=r0["raw"])]
+            if not chain:
+                stats["no_ref"] += 1
+                continue
+            stats["checked"] += 1
+            body = "\n".join(provision_text(law_units(r["tgt"]), r["key"]) for r in chain)
+            # 範囲 (「第一号から第三号までの規定中」「第三十条から第三十二条まで及び第五号の規定中」) は両端だけを拾っているので、
+            # 「から」で結ばれた隣り合う二つ (chain は「中」に近い順) ごとに、参照先の法令の区分の並びで両端の間の区分を足す
+            extra = []
+            for j in range(len(chain) - 1):
+                a0, a1 = chain[j + 1], chain[j]
+                if (t[a0["off"] + len(a0["raw"]):a1["off"]] != "から" or not t.startswith("まで", a1["off"] + len(a1["raw"]))
+                        or a0["tgt"] != a1["tgt"]):
                     continue
-                wide = any(x["scope"].startswith(("この法律", "この政令", "この省令", "この府令", "この規則", "この命令", "以下"))
-                           for x in (a, b))
-                same = a["struct"] == b["struct"] and a["scope"][:3] == b["scope"][:3]
-                if wide or same or a["art"] == b["art"]:
-                    out.append({"check": "definition", "category": "logic", "law": lid, "term": term, "unit": a["unit"],
-                                "off": a["off"], "defs": [a, b]})
+                lu = [u for u in law_units(a0["tgt"]) if u["scope"] == "main"]
+                ins = [k for k, u in enumerate(lu) if unit_matches(u, a0["key"])]
+                ine = [k for k, u in enumerate(lu) if unit_matches(u, a1["key"])]
+                if not ins or not ine or ins[0] > ine[-1]:
+                    continue
+                for u in lu[ins[0]:ine[-1] + 1]:
+                    extra.append((a0["tgt"], unit_key(u)))
+                    body += "\n" + u["text"]
+            if x in body:
+                continue
+            pend.append((n, m, x, chain, body, extra))
+    # 「第百十条の規定により読み替えて適用する第七十五条第一項」のような重ねた読み替えでは、
+    # 先の読み替えの後の文言 (「Y」) に X があればよい
+    ys = {}
+    for n, u in enumerate(units):
+        for m in re.finditer(r"とあるのは、?「([^」]{1,200})」", u["text"]):
+            ys.setdefault(u["law"], []).append(m.group(1))
+    for n, m, x, chain, body, extra in pend:
+        u = units[n]
+        t = u["text"]
+        if "読み替えて適用する" in t[:m.start()] and any(x in y for y in ys.get(u["law"], [])):
+            stats["chained_ok"] = stats.get("chained_ok", 0) + 1
+            continue
+        if True:
+            out.append({"check": "yomikae", "category": "reference", "law": u["law"], "unit": n, "off": m.start(1) - 1,
+                        "quote": "「" + x + "」", "phrase": x, "ctx": t[max(0, m.start() - 40):m.end() + 20],
+                        "targets": [{"law": r["tgt"], "raw": r["raw"], "key": r["key"], "off": r["off"]} for r in reversed(chain)],
+                        "target_units": target_units(units, chain, extra),
+                        "target_text": body[:1500]})
+    print("読み替え", stats, "参照先に文言が無い", len(out))
     return out
 
 
@@ -185,7 +385,7 @@ def main():
     units = json.loads((d / "units.json").read_text())
     idx = build_index(units)
     cands = (broken_refs(fam, units, idx) + brackets(units) + item_gaps(fam) + stale_names(units) + expired(units)
-             + definitions(units))
+             + definitions(fam, units) + yomikae(fam, units))
     for n, c in enumerate(cands):
         c["id"] = f"M{n:04d}"
     (d / "mech.json").write_text(json.dumps(cands, ensure_ascii=False, indent=1))

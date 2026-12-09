@@ -14,6 +14,9 @@ EX = DATA / "extracted"
 
 FAMILIES = {
     "appi": {"title": "個人情報の保護に関する法律", "name": "個人情報保護法"},
+    # 道路関係の法律。titles の順に一つずつ広げる (先頭が親。各題名の施行令・施行規則も含む)
+    "road": {"title": "道路法", "name": "道路法",
+             "titles": ["道路法", "高速自動車国道法"]},
 }
 
 # 基準日。未施行の版は data/current.txt に含まれない。
@@ -46,12 +49,18 @@ def titles():
 
 
 def members(fam):
-    t = FAMILIES[fam]["title"]
-    ids = [lid for lid, title in titles().items() if title == t or title.startswith(t + "施行")]
+    ts = FAMILIES[fam].get("titles") or [FAMILIES[fam]["title"]]
+    cur = current_paths()
+    ids = [lid for lid, title in titles().items() if lid in cur
+           and any(title == t or (title.startswith(t + "施行") and not title.startswith(t + "施行法")) for t in ts)]
     if not ids:
         sys.exit(f"系統 {fam} の法令が見つかりません")
-    # 法律を先頭に、続けて法令番号順
-    return sorted(ids, key=lambda i: (titles()[i] != t, i))
+    # 題名の並びの順 (親の法律を先頭に)、同じ題名の中は法律を先に、続けて法令番号順
+    def rank(i):
+        title = titles()[i]
+        k = next(n for n, t in enumerate(ts) if title == t or title.startswith(t + "施行"))
+        return (k, title != ts[k], i)
+    return sorted(ids, key=rank)
 
 
 def arg_family():

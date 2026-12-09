@@ -171,7 +171,7 @@ def refs_by_unit(units, fam):
         for r in F.extracted(lid)["refs"]:
             if r["status"] not in ("ok", "ok_ambiguous") or r["kind"] not in ("internal", "external", "suppl_to_main"):
                 continue
-            n = unit_of_loc(idx, lid, r["loc"])
+            n = unit_of_loc(idx, lid, r["loc"], units, r["ctx"])
             tl = r.get("law") if r["kind"] == "external" else lid
             if n is not None and tl:
                 out.setdefault(n, []).append((tl, r["target"]))

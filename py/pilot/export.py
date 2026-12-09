@@ -21,8 +21,10 @@ TABLES = {
     "candidates": ["candidate_id", "check", "law_id", "unit_id", "category", "claim", "verdict", "severity", "reason",
                    "verifier"],
     "norms": ["norm_id", "unit", "unit_id", "law_id", "kind", "subject", "offset", "quote"],
+    "defs": ["def_id", "law_id", "unit", "unit_id", "offset", "term", "form", "scope_text", "scope_units", "scope_partial",
+             "body", "borrowed_by", "lean_check"],
     "refs": ["ref_id", "law_id", "unit_id", "offset", "raw", "target_law_id", "target_tree", "target_key", "status",
-             "lean_check"],
+             "lean_check", "law_word", "law_word_offset", "via", "link"],
 }
 
 
@@ -38,10 +40,19 @@ def rows(fam):
     ver = json.loads((d / "verified.json").read_text())["items"]
     reading = json.loads((d / "reading.json").read_text())
     idx = json.loads((d / "lean_index.json").read_text())
-    from gen_lean import ref_list
+    from gen_lean import ref_list, lawref_list
     linked, target_only, _ = ref_list(fam, units)
+    lawrefs, own, _, _, _ = lawref_list(fam, units)
+    linked += own
     t = F.titles()
-    out = {"units": [], "faults": [], "candidates": [], "norms": [], "refs": []}
+    out = {"units": [], "faults": [], "candidates": [], "norms": [], "defs": [], "refs": []}
+    dp = d / "defs.json"
+    if dp.exists():
+        from gen_lean import defn_ok
+        for i, x in enumerate(json.loads(dp.read_text())["defs"]):
+            out["defs"].append([f"D{i:04d}", x["law"], x["u"], units[x["u"]]["id"], x["off"], x["term"], x["form"],
+                                x["scope_text"], len(x["scope"]), int(x["partial"]), x["body"], x.get("borrowed_by") or "",
+                                "Defn.check" if defn_ok(x, units) else ""])
     for n, u in enumerate(units):
         out["units"].append([n, u["id"], u["law"], t[u["law"]], u["scope"], u["art"], u["para"], u["item"],
                              "/".join(u["sub"]), label(u), u["caption"], u["text"]])
@@ -63,7 +74,13 @@ def rows(fam):
     for i, r in enumerate(linked + target_only):
         out["refs"].append([f"F{i:05d}", r["law"], units[r["u"]]["id"] if r["u"] is not None else None, r["off"], r["raw"],
                             r["tgt"], r["which"], key_str(r["key"]), r["status"],
-                            "Ref.check" if i < len(linked) else "Ref.checkTarget"])
+                            "Ref.check" if i < len(linked) else "Ref.checkTarget",
+                            "" if r.get("via") != "own" else "法令（", None, r.get("via") or "", ""])
+    n0 = len(linked) + len(target_only)
+    for i, r in enumerate(lawrefs):
+        out["refs"].append([f"F{n0 + i:05d}", r["law"], units[r["u"]]["id"], r["off"], r["raw"], r["tgt"], r["which"],
+                            key_str(r["key"]), r["status"], "LawRef.check", r["name"], r["poff"], r["via"],
+                            r["link"] + (":" + r["same_word"] if r["link"] == "same" else "")])
     return out
 
 

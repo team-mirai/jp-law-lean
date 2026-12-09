@@ -1,7 +1,7 @@
 {
- "cases": 363,
- "controls": 82,
- "mutants": 281,
+ "cases": 1299,
+ "controls": 146,
+ "mutants": 1153,
  "by_operator": {
   "control:ref": {
    "n": 40,
@@ -35,6 +35,10 @@
    "n": 15,
    "as_expected": 15
   },
+  "text:raw_continues": {
+   "n": 15,
+   "as_expected": 15
+  },
   "ref:offset_shifted": {
    "n": 15,
    "as_expected": 15
@@ -52,12 +56,280 @@
    "as_expected": 15
   },
   "tree:item_deleted": {
+   "n": 9,
+   "as_expected": 9
+  },
+  "tree:item_number": {
+   "n": 9,
+   "as_expected": 9
+  },
+  "control:lawref": {
+   "n": 28,
+   "as_expected": 28
+  },
+  "lawref:tree:article_number": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:tree:article_deleted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:text:char_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:text:truncated": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:text:raw_continues": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:ref:offset_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:ref:position_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:ref:key_article_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:name_offset_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:name_after_ref": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:name_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:law_number_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:name_part_of_longer_left": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:raw_with_other_text": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:raw_without_number": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:raw_continues": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:adjacent_with_gap": {
+   "n": 13,
+   "as_expected": 13
+  },
+  "lawref:alias_number_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:alias_name_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:alias_offset_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:alias_text_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:alias_definition_with_paren": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:alias_inside_quotes": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:alias_after_ref": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:alias_later_in_same_unit": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:via_title_instead_of_alias": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:ref_outside_alias_range": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:alias_outside_own_range": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:tree:paragraph_deleted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:tree:paragraph_number": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:tree:paragraph_removed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:ref:key_paragraph_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:ref_inside_quotes": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:other_law_between": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:name_part_of_longer_right": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:chain_dropped": {
+   "n": 8,
+   "as_expected": 8
+  },
+  "lawref:carried_crosses_paren": {
+   "n": 4,
+   "as_expected": 4
+  },
+  "lawref:carried_across_suppl": {
+   "n": 8,
+   "as_expected": 8
+  },
+  "lawref:chain_head_shifted": {
+   "n": 8,
+   "as_expected": 8
+  },
+  "lawref:inherited_article_changed": {
+   "n": 8,
+   "as_expected": 8
+  },
+  "lawref:carried_as_adjacent": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "lawref:law_title_changed": {
+   "n": 8,
+   "as_expected": 8
+  },
+  "lawref:name_inside_quotes": {
+   "n": 7,
+   "as_expected": 7
+  },
+  "lawref:same_word_kind_mismatch": {
+   "n": 7,
+   "as_expected": 7
+  },
+  "lawref:tree:item_deleted": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "lawref:tree:item_number": {
+   "n": 5,
+   "as_expected": 5
+  },
+  "lawref:chain_element_in_quotes": {
+   "n": 2,
+   "as_expected": 2
+  },
+  "lawref:raw_without_level": {
    "n": 11,
    "as_expected": 11
   },
-  "tree:item_number": {
-   "n": 11,
-   "as_expected": 11
+  "control:defn": {
+   "n": 36,
+   "as_expected": 36
+  },
+  "defn:offset_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:term_char_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:term_extended": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:text_char_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:form_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:toha_missing": {
+   "n": 8,
+   "as_expected": 8
+  },
+  "defn:relabelled_as_other": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:term_starts_inside_sonota": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:term_with_comma": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:term_starts_with_kana": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:term_suffix_only": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:paren_end_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:tail_shifted": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:tail_with_period": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:tail_scope_changed": {
+   "n": 15,
+   "as_expected": 15
+  },
+  "defn:ika_lead_missing": {
+   "n": 8,
+   "as_expected": 8
+  },
+  "defn:ika_toiu_missing": {
+   "n": 8,
+   "as_expected": 8
   },
   "control:norm": {
    "n": 30,
@@ -106,6 +378,22 @@
   "fault:status_changed": {
    "n": 5,
    "as_expected": 5
+  },
+  "fault:phrase_present_in_target": {
+   "n": 2,
+   "as_expected": 2
+  },
+  "fault:targets_empty": {
+   "n": 2,
+   "as_expected": 2
+  },
+  "fault:toarunoha_missing": {
+   "n": 2,
+   "as_expected": 2
+  },
+  "fault:subst_inside_quotes": {
+   "n": 2,
+   "as_expected": 2
   },
   "fault:bracket_on_balanced": {
    "n": 6,

@@ -1,10 +1,12 @@
 import JpLaw.Pilot.Appi.Refs
 import JpLaw.Pilot.Appi.Faults
 import JpLaw.Pilot.Appi.Norms
+import JpLaw.Pilot.Appi.Defs
 
 #print axioms JpLaw.Pilot.holdsAt_sound
 #print axioms JpLaw.Pilot.missingArticle_sound
 #print axioms JpLaw.Pilot.Ref.check_sound
+#print axioms JpLaw.Pilot.LawRef.check_sound
 #print axioms JpLaw.Pilot.Fault.brokenRef_sound
 #print axioms JpLaw.Pilot.Appi.units_length
 #print axioms JpLaw.Pilot.Appi.faults_length
@@ -20,18 +22,19 @@ import JpLaw.Pilot.Appi.Norms
 #print axioms JpLaw.Pilot.Appi.refs_009
 #print axioms JpLaw.Pilot.Appi.refs_010
 #print axioms JpLaw.Pilot.Appi.refs_011
-#print axioms JpLaw.Pilot.Appi.targets_000
+#print axioms JpLaw.Pilot.Appi.refs_012
+#print axioms JpLaw.Pilot.Appi.lawrefs_000
 #print axioms JpLaw.Pilot.Appi.f_M0002_ok
 #print axioms JpLaw.Pilot.Appi.f_M0003_ok
 #print axioms JpLaw.Pilot.Appi.f_M0004_ok
 #print axioms JpLaw.Pilot.Appi.f_M0005_ok
 #print axioms JpLaw.Pilot.Appi.f_M0006_ok
+#print axioms JpLaw.Pilot.Appi.f_M0008_ok
+#print axioms JpLaw.Pilot.Appi.f_M0010_ok
+#print axioms JpLaw.Pilot.Appi.f_M0011_ok
 #print axioms JpLaw.Pilot.Appi.f_R0005_ok
-#print axioms JpLaw.Pilot.Appi.f_R0007_ok
 #print axioms JpLaw.Pilot.Appi.f_R0008_ok
-#print axioms JpLaw.Pilot.Appi.f_R0012_ok
-#print axioms JpLaw.Pilot.Appi.f_R0013_ok
-#print axioms JpLaw.Pilot.Appi.f_R0014_ok
+#print axioms JpLaw.Pilot.Appi.f_R0015_ok
 #print axioms JpLaw.Pilot.Appi.norms_0_ok
 #print axioms JpLaw.Pilot.Appi.norms_1_ok
 #print axioms JpLaw.Pilot.Appi.norms_2_ok
@@ -44,3 +47,5 @@ import JpLaw.Pilot.Appi.Norms
 #print axioms JpLaw.Pilot.Appi.norms_9_ok
 #print axioms JpLaw.Pilot.Appi.norms_10_ok
 #print axioms JpLaw.Pilot.Appi.norms_cover
+#print axioms JpLaw.Pilot.Appi.defns_0_ok
+#print axioms JpLaw.Pilot.Appi.defns_1_ok

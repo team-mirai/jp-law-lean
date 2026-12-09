@@ -99,9 +99,21 @@ def claim_of(c, units):
         return f"{loc} の括弧が対応していない"
     if c["check"] == "item_gap":
         return f"{F.titles()[c['law']]} {c['art']} の号の番号が {c['prev']} から {c['next']} に飛んでいる"
+    if c["check"] == "yomikae":
+        tg = "、".join(f"{F.titles().get(x['law'], x['law'])} {x['raw']}" for x in c["targets"])
+        return (f"{loc} の読み替え規定 (前後: {c['ctx']}) は、{tg} の中の「{c['phrase']}」を読み替えるとしているが、"
+                f"その参照先 (現行版) の条文にこの文言が見当たらない。参照先の条文: {c['target_text']}")
     if c["check"] == "definition":
-        return f"{F.titles()[c['law']]} で用語「{c['term']}」の定義が複数あり、内容が食い違う: " + " / ".join(
-            f"第{d['art']}条 {d['scope']}: {d['body']}" for d in c["defs"])
+        defs = " / ".join(f"第{d['art'].replace('_', 'の')}条 (範囲: {d['scope_text']}): {d['body'][:200]}" for d in c["defs"])
+        if c.get("kind") == "cycle":
+            return f"{F.titles()[c['law']]} の定義が循環している ({' → '.join(c['terms'])} → {c['terms'][0]}): {defs}"
+        if c.get("kind") == "scope_leak":
+            uses = " / ".join(f"{label(units[x['u']])}: …{x['ctx']}…" for x in c["uses"])
+            return (f"{F.titles()[c['law']]} の用語「{c['term']}」は {defs} と定義されているが、その適用範囲の外で、"
+                    f"覆う定義なしに使われている ({c['n_uses']} か所): {uses}。範囲外での使い方が定義と同じ意味なら、"
+                    "読み手が定義を当てはめられないため誤り (定義の範囲の書き漏らし)。一般語として使っているだけ、"
+                    "または他法令の同名の語を指しているなら誤りではない")
+        return f"{F.titles()[c['law']]} で用語「{c['term']}」の定義が複数あり、適用範囲が重なり、内容が食い違う: {defs}"
     return json.dumps(c, ensure_ascii=False)
 
 
@@ -111,7 +123,42 @@ def candidates(d):
     out = list(mech)
     for i, f in enumerate(reading["faults"]):
         out.append({"id": f"R{i:04d}", "check": "reading", "law": None, "unit": f["u"], **f})
+    if (d / "logic.json").exists():
+        units = json.loads((d / "units.json").read_text())
+        for i, f in enumerate(json.loads((d / "logic.json").read_text())["candidates"]):
+            rel = f"{label(units[f['other_u']])}「{f['other_quote']}」" if f.get("other_u") is not None else ""
+            out.append({"id": f"L{i:04d}", "check": "reading", "law": None, "unit": f["u"], **f, "related": rel,
+                        "model": "+".join(f["found_by"])})
     return out
+
+
+def verify_candidate(key, model, c, units, rbu, by_law, cache):
+    """候補 1 件を二次読解する (応答は cache に保存し、同じプロンプトなら保存済みを使う)"""
+    n = c.get("unit")
+    art = article_text(units, n) if n is not None else ""
+    refs = "\n".join(f"{F.titles().get(tl, tl)} {k}: {target_text(units, by_law, tl, k)}"
+                     for tl, k in dict.fromkeys(rbu.get(n, [])))[:8000] if n is not None else ""
+    rel = []
+    if c["check"] == "broken_ref":
+        rel.append(f"{F.titles().get(c['target_law'], c['target_law'])} 第{c['key'].split('/')[0]}条:\n"
+                   + whole_article(units, c["target_law"], c["key"].split("/")[0]))
+    for ra in related_arts(c.get("related", "") + " " + c.get("explanation", "")):
+        rel.append(f"{F.titles()[c['law']]} 第{ra}条:\n" + whole_article(units, c["law"], ra))
+    prompt = PROMPT.format(title=F.titles()[c["law"]], claim=claim_of(c, units), category=c["category"],
+                           article=art or "(なし)", refs=refs or "(なし)", related="\n\n".join(rel)[:12000] or "(なし)")
+    h = hashlib.sha1(prompt.encode()).hexdigest()[:10]
+    path = cache / f"{c['id']}_{h}.json"
+    if path.exists():
+        return json.loads(path.read_text())
+    try:
+        text, usage = chat(key, model, prompt, 4000, 600)
+        rec = {"id": c["id"], "model": model, "usage": usage, "response": text}
+        rec["parsed"] = parse_json(text)
+    except Exception as e:  # noqa: BLE001
+        return {"id": c["id"], "model": model, "error": str(e)}
+    path.write_text(json.dumps(rec, ensure_ascii=False, indent=1))
+    return rec
+
 
 
 def main():
@@ -136,30 +183,7 @@ def main():
     key = load_key()
 
     def run(c):
-        n = c.get("unit")
-        art = article_text(units, n) if n is not None else ""
-        refs = "\n".join(f"{F.titles().get(tl, tl)} {k}: {target_text(units, by_law, tl, k)}"
-                         for tl, k in dict.fromkeys(rbu.get(n, [])))[:8000] if n is not None else ""
-        rel = []
-        if c["check"] == "broken_ref":
-            rel.append(f"{F.titles().get(c['target_law'], c['target_law'])} 第{c['key'].split('/')[0]}条:\n"
-                       + whole_article(units, c["target_law"], c["key"].split("/")[0]))
-        for ra in related_arts(c.get("related", "") + " " + c.get("explanation", "")):
-            rel.append(f"{F.titles()[c['law']]} 第{ra}条:\n" + whole_article(units, c["law"], ra))
-        prompt = PROMPT.format(title=F.titles()[c["law"]], claim=claim_of(c, units), category=c["category"],
-                               article=art or "(なし)", refs=refs or "(なし)", related="\n\n".join(rel)[:12000] or "(なし)")
-        h = hashlib.sha1(prompt.encode()).hexdigest()[:10]
-        path = cache / f"{c['id']}_{h}.json"
-        if path.exists():
-            return json.loads(path.read_text())
-        try:
-            text, usage = chat(key, a.model, prompt, 4000, 600)
-            rec = {"id": c["id"], "model": a.model, "usage": usage, "response": text}
-            rec["parsed"] = parse_json(text)
-        except Exception as e:  # noqa: BLE001
-            return {"id": c["id"], "model": a.model, "error": str(e)}
-        path.write_text(json.dumps(rec, ensure_ascii=False, indent=1))
-        return rec
+        return verify_candidate(key, a.model, c, units, rbu, by_law, cache)
 
     with ThreadPoolExecutor(a.workers) as ex:
         recs = list(ex.map(run, cands))

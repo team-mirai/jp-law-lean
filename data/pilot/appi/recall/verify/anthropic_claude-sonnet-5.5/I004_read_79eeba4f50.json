@@ -1,0 +1,18 @@
+{
+ "id": "I004_read",
+ "model": "anthropic/claude-sonnet-5.5",
+ "usage": {
+  "prompt_tokens": 1018,
+  "completion_tokens": 528,
+  "cost": 0.007316
+ },
+ "response": "{\"verdict\":\"real_error\",\"severity\":\"strong\",\"category\":\"wording\",\"type\":\"numeric_mismatch\",\"reason\":\"第48条第1項第3号(1)の欠格期間「十二年」は、同項第1号、第2号、第3号(2)の「二年」と整合しない。同号は役員について第1号と同じ事由を定める規定であり、期間も二年であるはずである。「十二年」では欠格期間が不当に長くなり、適用を誤らせる。指摘は妥当と判断する。\", \"fix\":\"「十二年を経過しない者」を「二年を経過しない者」に改める。\"}",
+ "parsed": {
+  "verdict": "real_error",
+  "severity": "strong",
+  "category": "wording",
+  "type": "numeric_mismatch",
+  "reason": "第48条第1項第3号(1)の欠格期間「十二年」は、同項第1号、第2号、第3号(2)の「二年」と整合しない。同号は役員について第1号と同じ事由を定める規定であり、期間も二年であるはずである。「十二年」では欠格期間が不当に長くなり、適用を誤らせる。指摘は妥当と判断する。",
+  "fix": "「十二年を経過しない者」を「二年を経過しない者」に改める。"
+ }
+}
