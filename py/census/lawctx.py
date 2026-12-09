@@ -21,6 +21,25 @@ from units import law_units  # noqa: E402
 R.other_units = lru_cache(maxsize=400)(R.other_units.__wrapped__)
 
 
+def parse_loose(text):
+    """応答から最初の JSON の値を読む。後ろに続く文字 (2 つ目の JSON や説明文) は捨てる"""
+    import json
+    try:
+        return R.parse_json(text)
+    except (ValueError, json.JSONDecodeError):
+        i = text.find("{")
+        if i < 0:
+            raise
+        return json.JSONDecoder().raw_decode(text[i:])[0]
+
+
+def loose_judges():
+    """二次読解 (verify) と反証 (confirm) の応答の読み取りを parse_loose にする (全法令の段でだけ使う)"""
+    import verify as V
+    import confirm as C
+    V.parse_json = C.parse_json = parse_loose
+
+
 class BoundedDict(OrderedDict):
     """target_text が参照先の法令の本則の区分を取り置く dict。上限を超えたら古いものから捨てる"""
 

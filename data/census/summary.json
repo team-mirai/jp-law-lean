@@ -35,21 +35,19 @@
   "defs": 235202,
   "conflicts": 1199,
   "cycles": 86,
-  "leak_groups": 11367,
+  "leak_groups": 11368,
   "verify": {
-   "cycle:not_error": 20,
-   "scope_leak:not_error": 1695,
-   "scope_leak:spent_provision": 4,
-   "cycle:None": 66,
-   "scope_leak:None": 9649,
-   "scope_leak:real_error": 16,
-   "scope_leak:unsure": 3
+   "cycle:not_error": 86,
+   "scope_leak:not_error": 11221,
+   "scope_leak:spent_provision": 21,
+   "scope_leak:unsure": 26,
+   "scope_leak:real_error": 100
   },
-  "cost_usd": 16.6
+  "cost_usd": 123.31
  },
- "confirmed": 923,
- "confirmed_current": 436,
- "confirmed_stale": 487,
+ "confirmed": 977,
+ "confirmed_current": 487,
+ "confirmed_stale": 490,
  "by_cls": {
   "R-EXT": {
    "current": 135,
@@ -77,7 +75,8 @@
    "current": 4
   },
   "DEF-scope_leak": {
-   "current": 10
+   "current": 61,
+   "stale": 3
   }
  },
  "by_family_kind": {
@@ -87,11 +86,11 @@
   "reference/mismatch": 55,
   "wording/missing_word": 35,
   "wording/extra_word": 4,
-  "logic/ambiguous_term": 10
+  "logic/ambiguous_term": 64
  },
  "by_basis": {
   "proved": 759,
-  "mechanical": 164
+  "mechanical": 218
  },
- "laws": 430
+ "laws": 462
 }

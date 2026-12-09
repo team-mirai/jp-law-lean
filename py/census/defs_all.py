@@ -28,7 +28,9 @@ from units import law_units  # noqa: E402
 from read import refs_by_unit  # noqa: E402
 from verify import verify_candidate  # noqa: E402
 from confirm import refute  # noqa: E402
-from lawctx import BoundedDict  # noqa: E402
+from lawctx import BoundedDict, loose_judges  # noqa: E402
+
+loose_judges()
 
 F.FILL_TITLES = True
 D = F.DATA / "census"
@@ -179,7 +181,7 @@ def main():
                "defs": sum(r["defs"] for r in allr), "conflicts": sum(r["conflicts"] for r in allr),
                "nested": sum(r["nested"] for r in allr), "cycles": sum(r["cycles"] for r in allr),
                "leak_groups": sum(r["leak_groups"] for r in allr),
-               "judged": dict(Counter((c["kind"], c.get("verdict")) for c in cands)) if a.judge else None,
+               "judged": dict(Counter(f"{c['kind']}:{c.get('verdict')}" for c in cands)) if a.judge else None,
                "confirmed": dict(Counter(c["kind"] for c in cands if c.get("confirmed"))),
                "cost_usd": round(sum(c.get("v_cost", 0) + c.get("r_cost", 0) for c in cands), 2)}
     (D / "defs_summary.json").write_text(json.dumps({str(k): v for k, v in summary.items()}, ensure_ascii=False, indent=1,

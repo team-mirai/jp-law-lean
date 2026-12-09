@@ -1,0 +1,4 @@
+候補 {'R-INT': 1752, 'R-EXT': 3403, 'R-REL': 43, 'CITE': 298, 'TXT-DAI': 46, 'TXT-BR': 158, 'TXT-REP': 4} 判定済み 602 未判定 (今回) 5102
+二次読解 {'spent_provision': 1198, 'real_error': 332, 'not_error': 3480, 'unsure': 92}
+反証 1530 {'refuted': 810, 'upheld': 714, 'unsure': 5, 'error': 1}
+確定 913 {('R-EXT', False): 135, ('R-EXT', True): 431, ('TXT-BR', False): 35, ('R-INT', False): 147, ('CITE', False): 55, ('CITE', True): 25, ('R-INT', True): 25, ('R-REL', False): 15, ('R-REL', True): 6, ('TXT-DAI', False): 35, ('TXT-REP', False): 4} 費用 二次読解 $64.58 反証 $45.24

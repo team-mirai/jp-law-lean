@@ -27,10 +27,11 @@ sys.path.insert(0, str(HERE.parent / "survey"))
 from openrouter import load_key  # noqa: E402
 import family as F  # noqa: E402
 from candidates import build_pools, load_laws  # noqa: E402
-from lawctx import Law, BoundedDict  # noqa: E402
+from lawctx import Law, BoundedDict, loose_judges  # noqa: E402
 from verify import verify_candidate  # noqa: E402
 from confirm import refute  # noqa: E402
 
+loose_judges()
 F.FILL_TITLES = True  # confirm を読み込むと False になる (期間 1 用) ので戻す
 
 D = F.DATA / "census"
