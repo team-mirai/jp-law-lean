@@ -1,0 +1,45 @@
+{
+"law": "308AC0000000011",
+"units": 333,
+"chars": 22953,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 55,
+"law": "308AC0000000011",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第一項ノ規定ニ依ル船舶検査証書ノ交付ヲ受クルコトヲ得ベキ船舶",
+"fix": "船舶検査証書ノ交付ヲ受クルコトヲ得ベキ船舶",
+"explanation": "第一項は船舶検査証書の有効期間を定めており、証書の交付を定める規定ではない。",
+"related": "U53",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8ac93358c1",
+"check": "reading",
+"unit": 55,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(参照の趣旨)",
+"reason": "第10条第3項は「第一項ノ規定ニ依ル船舶検査証書」、すなわち第一項で定める有効期間の船舶検査証書の交付を受けるべき船舶という意味である。第一項が交付そのものを定めていなくても、「第一項の規定による有効期間の証書」と読めば参照は適切で、後段の「同項ノ規定ニ拘ラズ」とも整合する。参照先の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005662,
+"confirmed": false,
+"unit_id": "308AC0000000011|main|10|3||",
+"unit_label": "第10条第3項",
+"scope": "main"
+}
+],
+"cost": 0.11364574999999999,
+"errors": 0
+}

@@ -1,0 +1,45 @@
+{
+"law": "326CO0000000291",
+"units": 120,
+"chars": 11390,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 106,
+"law": "326CO0000000291",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "同項第三号から第五号までに掲げる事務を行った場合には",
+"fix": "同項第三号から第五号までに掲げる事務を行った場合であって、次の各号に掲げる場合に該当するときは",
+"explanation": "例えば都道府県知事が都道府県内取扱業者に関する事務を行った場合、報告を求める本文には該当するが、各号のいずれにも該当せず、報告先が定まらない。",
+"related": "U107-U109",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1b687a1737",
+"check": "reading",
+"unit": 106,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "意図的な報告範囲の限定",
+"reason": "第5項第1号は都道府県内取扱業者と指定都市内取扱業者を除いており、都道府県知事が自らの都道府県内取扱業者について事務を行った場合は、報告先を定める必要のない場面として意図的に報告義務の対象外になっている。指示・命令の権限を持つ知事自身が結果を把握しているため、指摘は読み違いである。",
+"v_fix": "",
+"v_cost": 0.019944,
+"confirmed": false,
+"unit_id": "326CO0000000291|main|21|5||",
+"unit_label": "第21条第5項",
+"scope": "main"
+}
+],
+"cost": 0.06954675,
+"errors": 0
+}

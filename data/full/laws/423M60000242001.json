@@ -1,0 +1,45 @@
+{
+"law": "423M60000242001",
+"units": 19,
+"chars": 1985,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "423M60000242001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "と、同令第六条中「及び危機対応勘定」とあるのは",
+"fix": "と、同規則第六条中「及び危機対応勘定」とあるのは",
+"explanation": "参照しているのは農水産業協同組合貯金保険法施行規則第六条であり、「同令」ではなく「同規則」とすべきである。",
+"related": "農水産業協同組合貯金保険法施行規則第6条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc27cdb930a",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "「同令」の用法（省令を指す慣行的表現）",
+"reason": "「同令」は直前の農水産業協同組合貯金保険法施行規則を受けた表現です。省令を「同令」と受ける書き方は法令上珍しくなく、命令を総称する趣旨で読めます。参照先の第六条に「及び危機対応勘定」の文言があり、置換は正しく成立するため、意味を誤らせる誤りではありません。",
+"v_fix": "",
+"v_cost": 0.009062,
+"confirmed": false,
+"unit_id": "423M60000242001|main|7|2||",
+"unit_label": "第7条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0204125,
+"errors": 0
+}

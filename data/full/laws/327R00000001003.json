@@ -1,0 +1,14 @@
+{
+"law": "327R00000001003",
+"units": 493,
+"chars": 46263,
+"requests": 10,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.21492875,
+"errors": 0
+}

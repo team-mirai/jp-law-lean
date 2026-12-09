@@ -1,0 +1,45 @@
+{
+"law": "407M50000100050",
+"units": 12,
+"chars": 877,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "407M50000100050",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "者の氏名及び住所（法人の場合は、その名称及び所在地並びに代表者の氏名）",
+"fix": "者の氏名及び住所（法人の場合は、その名称及び所在地並びに代表者の氏名）を記載した書類",
+"explanation": "第2項では各号に掲げる書類を添付することとしているが、第1号には氏名及び住所しか掲げられていない。",
+"related": "U5",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdac2e37a55",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive_list_item_phrasing",
+"reason": "第2項柱書は「次に掲げる書類を添付」とし、第1号は「…している者の氏名及び住所（法人の場合は…）」と書類の内容を名詞句で示している。これは当該者の氏名・住所を記載した書類を指す通常の書き方で、第2号も「…書類」で終わるが、号の体裁が揃わないことは誤りではない。第1号に「書類」が無いことで意味が通じなくなるわけではなく、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.005184,
+"confirmed": false,
+"unit_id": "407M50000100050|main|2|2|1|",
+"unit_label": "第2条第2項第1号",
+"scope": "main"
+}
+],
+"cost": 0.011664500000000001,
+"errors": 0
+}

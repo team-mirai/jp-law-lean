@@ -1,0 +1,45 @@
+{
+"law": "402M50000100021",
+"units": 108,
+"chars": 4959,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 64,
+"law": "402M50000100021",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "法第三条の十第一項の規定による受験を停止させたときは",
+"fix": "法第三条の十第一項の規定により受験を停止させたときは",
+"explanation": "法第三条の十第一項は受験の停止について定めているため、「規定による」は「受験」ではなく「停止させた」に係るべきです。",
+"related": "法第三条の十第一項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd8b918f845",
+"check": "reading",
+"unit": 64,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「法第三条の十第一項の規定による受験を停止させたとき」は、同項の規定による「受験の停止」をさせたときという意味で、法令では「〜の規定による〜をしたとき」という形が普通に使われる。法第3条の10第1項は「その受験を停止させることができる」と定めており、「受験を停止させた」という表現は条文と一致している。「規定による」を「停止させた」にだけ係らせる必要はなく、意味も通じるので、誤りではない。",
+"v_fix": "",
+"v_cost": 0.004334,
+"confirmed": false,
+"unit_id": "402M50000100021|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02682825,
+"errors": 0
+}

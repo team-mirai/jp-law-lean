@@ -1,0 +1,45 @@
+{
+"law": "412M5000100A008",
+"units": 74,
+"chars": 3394,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "412M5000100A008",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "総務大臣が特に必要と認められる場合を除き",
+"fix": "総務大臣が特に必要と認める場合を除き",
+"explanation": "総務大臣が必要性を判断する趣旨であれば、「認められる」ではなく「認める」とする必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F06f2fca539",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の慣行表現",
+"reason": "「総務大臣が特に必要と認められる場合」は「…が必要と認められる場合」という表現で、「認められる」は自発・受身の形として、「総務大臣が(その必要を)認める場合」という意味を表す。「特に必要と認める場合」という書き方が多いのは確かだが、「認められる場合」でも意味は通じ、適用を誤らせることはない。「総務大臣が」は主語ではなく、「認められる」の判断主体を示す。許容される書き方であり、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004084,
+"confirmed": false,
+"unit_id": "412M5000100A008|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.021420750000000002,
+"errors": 0
+}

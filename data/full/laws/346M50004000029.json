@@ -1,0 +1,45 @@
+{
+"law": "346M50004000029",
+"units": 152,
+"chars": 8438,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 45,
+"law": "346M50004000029",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "振替口座簿に記載又は記録された金額。）の百分の九十五",
+"fix": "振替口座簿に記載又は記録された金額）の百分の九十五",
+"explanation": "括弧内は「額面金額」の内容を示す一続きの文言であり、閉じ括弧の直前の句点は不要。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4d44f3bdc0",
+"check": "reading",
+"unit": 45,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧内の句点は法令の書き方の慣行どおり",
+"reason": "括弧内が「…にあつては、振替口座簿に記載又は記録された金額。」と文として完結する場合、閉じ括弧の直前に句点を付すのは日本の法令の慣行である。営業保証金関係の他の規則でも同様の形が使われており、誤りではない。",
+"v_fix": "",
+"v_cost": 0.003804,
+"confirmed": false,
+"unit_id": "346M50004000029|main|15|1|1|",
+"unit_label": "第15条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.04686625,
+"errors": 0
+}

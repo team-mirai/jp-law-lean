@@ -1,0 +1,45 @@
+{
+"law": "427M60000010030",
+"units": 340,
+"chars": 19556,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 96,
+"law": "427M60000010030",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "なるべく長い時間帯を、定めるものとする。",
+"fix": "なるべく長い時間帯を定めるものとする。",
+"explanation": "助詞「を」と、それを受ける「定める」との間に不要な読点がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F13cb662452",
+"check": "reading",
+"unit": 96,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "punctuation_false_positive",
+"reason": "「なるべく長い時間帯を、定めるものとする」の読点は、「矯正教育の適切な実施に支障のない範囲内で、なるべく長い時間帯を」と続く長い修飾部分の後で、目的語と述語の間を区切って読みやすくしたもの。法令でも目的語の後に読点を打つ例は珍しくなく、文法上も意味上も誤りではない。条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.00454,
+"confirmed": false,
+"unit_id": "427M60000010030|main|23|2||",
+"unit_label": "第23条第2項",
+"scope": "main"
+}
+],
+"cost": 0.096482,
+"errors": 0
+}

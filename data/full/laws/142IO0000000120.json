@@ -1,0 +1,14 @@
+{
+"law": "142IO0000000120",
+"units": 3,
+"chars": 113,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.00289175,
+"errors": 0
+}

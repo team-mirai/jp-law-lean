@@ -1,0 +1,49 @@
+{
+"law": "503AC0000000034",
+"units": 117,
+"chars": 12305,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 104,
+"law": "503AC0000000034",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "その代理人、使用人、その他の従業者",
+"fix": "その代理人、使用人その他の従業者",
+"explanation": "「使用人その他の従業者」の途中に不要な読点がある。同法の同様の表現では読点を置いていない。",
+"related": "U103、U114",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F15f49e5760",
+"check": "reading",
+"unit": 104,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "不要な読点",
+"reason": "第27条第2項の「代理人、使用人、その他の従業者」は「使用人」の後に読点があるが、同条第1項は「代理人、使用人その他の従業者」と読点なしで書かれている。法令の並列表現では「A、B その他のC」と最後の「その他」の前には読点を置かないのが通例である。意味は通じるので影響は小さいが、表記の不統一であり、直すべき誤りと考えられる。",
+"v_fix": "「その代理人、使用人その他の従業者」に改める。",
+"v_cost": 0.004482,
+"r_verdict": "upheld",
+"r_reason": "提示された本文の第27条第2項には「使用人、その他の従業者」とあり、指摘の前提となる読点の存在が確認できます。法制執務上、複数の語を並列する「A、Bその他のC」という表現では、特段の事情がない限り「その他」の前に読点を置かないのが通例です。同条第1項の「代理人、使用人その他の従業者」と表記が不統一であることも事実であり、いずれの観点からも指摘を崩すことはできません。",
+"r_decisive": "",
+"r_cost": 0.054228,
+"confirmed": true,
+"unit_id": "503AC0000000034|main|27|2||",
+"unit_label": "第27条第2項",
+"scope": "main"
+}
+],
+"cost": 0.1173815,
+"errors": 0
+}

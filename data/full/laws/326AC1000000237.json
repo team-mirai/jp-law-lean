@@ -1,0 +1,49 @@
+{
+"law": "326AC1000000237",
+"units": 455,
+"chars": 35514,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 243,
+"law": "326AC1000000237",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "本店所在地の税理士会を経由して",
+"fix": "主たる事務所の所在地の税理士会を経由して",
+"explanation": "税理士法人の所在地は、合併の登記及び公告について「主たる事務所の所在地」とされており、「本店所在地」は整合しない。",
+"related": "U242、U248",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8a08b41a9e",
+"check": "reading",
+"unit": 243,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "同条第2項は合併の登記地を「主たる事務所の所在地」とし、税理士法人は会社と異なり「本店」を持たない。第3項だけ「本店所在地の税理士会」とあり、用語が不統一で不正確である。ただし意味は通じ、実務上は主たる事務所の所在地と解されるため、適用を誤らせるほどではない。",
+"v_fix": "「本店所在地の税理士会」を「主たる事務所の所在地の税理士会」に改める。",
+"v_cost": 0.009972,
+"r_verdict": "upheld",
+"r_reason": "提示された本文には「本店所在地の税理士会」と記載されており、指摘の前提は成り立つ。同条第2項で合併の登記地を「主たる事務所の所在地」としている点や、税理士法人は会社と異なり「主たる事務所」を設ける点に照らすと、第3項で「本店」という用語を用いるのは法制執務上不統一かつ不正確な誤りである。意味は通じるとしても条文の明らかな不整合と言い切れ、校閲者の判断は崩れない。",
+"r_decisive": "",
+"r_cost": 0.08351,
+"confirmed": true,
+"unit_id": "326AC1000000237|main|48_19|3||",
+"unit_label": "第48の19条第3項",
+"scope": "main"
+}
+],
+"cost": 0.24989475000000003,
+"errors": 0
+}

@@ -67,6 +67,28 @@ PROMPT = RD.PROMPT.replace("- 示された本文に根拠が無いもの。", EX
 assert PROMPT != RD.PROMPT
 
 
+class Breaker:
+    """依頼の失敗が続くとき (API 側の障害) に、新しい法令を始めるのを止めて待つ。
+    直近 60 秒に失敗した法令が LIMIT を超えたら、PAUSE 秒待ってから再開する"""
+    LIMIT, PAUSE = 20, 120
+
+    def __init__(self):
+        self.times, self.lock, self.until = [], threading.Lock(), 0.0
+
+    def hit(self):
+        now = time.time()
+        with self.lock:
+            self.times = [t for t in self.times if now - t < 60] + [now]
+            if len(self.times) > self.LIMIT and now > self.until:
+                self.until = now + self.PAUSE
+                self.times = []
+                log(f"依頼の失敗が 60 秒に {self.LIMIT} 法令を超えたので、{self.PAUSE} 秒待つ")
+
+    def wait(self):
+        while time.time() < self.until:
+            time.sleep(5)
+
+
 class Spend:
     def __init__(self, budget):
         self.budget, self.total, self.lock = budget, 0.0, threading.Lock()
@@ -136,11 +158,15 @@ def process(lid, a, key, api, by_law, spend):
     errors = [0]
     cost = [0.0]
 
+    msgs = []
+
     def track(rec):
         spend.add(rec)
         cost[0] += ((rec or {}).get("usage") or {}).get("cost") or 0
         if (rec or {}).get("error"):
             errors[0] += 1
+            if len(msgs) < 3:
+                msgs.append(str(rec["error"])[:300])
         return rec
 
     # 1. 読解
@@ -227,7 +253,7 @@ def process(lid, a, key, api, by_law, spend):
         items.append({k: v for k, v in c.items() if k not in ("off",)} | {"unit_id": u["id"], "unit_label": label(u),
                                                                           "scope": u["scope"]})
     return {"law": lid, "units": len(units), "chars": sum(len(u["text"]) for u in units), "requests": len(cs),
-            "dropped": dropped, "items": items, "cost": cost[0], "errors": errors[0]}
+            "dropped": dropped, "items": items, "cost": cost[0], "errors": errors[0], "error_messages": msgs}
 
 
 def wrong_segment_fixed(quote, fix, seg):
@@ -273,6 +299,8 @@ def main():
     t0 = time.time()
     lock = threading.Lock()
 
+    breaker = Breaker()
+
     def snapshot():
         PROGRESS.write_text(json.dumps({
             "updated": time.strftime("%Y-%m-%d %H:%M:%S"), "laws_total": len(lids),
@@ -283,6 +311,7 @@ def main():
     def one(lid):
         if spend.over():
             return
+        breaker.wait()
         t1 = time.time()
         try:
             r = process(lid, a, key, api, by_law, spend)
@@ -307,7 +336,8 @@ def main():
             done["confirmed"] += conf
             n = done["ok"] + done["error"] + done["fail"]
         if r["errors"]:
-            append_jsonl(FAIL_LOG, {**rec, "kind": "request_errors"})
+            append_jsonl(FAIL_LOG, {**rec, "kind": "request_errors", "messages": r.get("error_messages", [])})
+            breaker.hit()
             log(f"依頼失敗あり {lid} errors={r['errors']} (結果は書かず、再実行でやり直す)")
         else:
             append_jsonl(DONE_LOG, rec)

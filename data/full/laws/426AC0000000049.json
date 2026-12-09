@@ -1,0 +1,45 @@
+{
+"law": "426AC0000000049",
+"units": 67,
+"chars": 4848,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 65,
+"law": "426AC0000000049",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "附則第一条ただし書に規定する規定の施行前にした行為",
+"fix": "対象となる規定及びその施行日を特定する文言が必要",
+"explanation": "附則第一条には、参照先となるただし書がない。",
+"related": "U54",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F38fbd92d2c",
+"check": "reading",
+"unit": 65,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "附則の参照先を確認できていない誤検出",
+"reason": "参照先は本則第1条ではなく附則第1条である。提示された「関係する条」は本則第1条だけで、附則第1条の本文は含まれていない。そのため「ただし書がない」とは言えない。罰則の経過措置で「附則第一条ただし書に規定する規定の施行前にした行為」と書くのは、施行期日にただし書がある法律の通常の書き方である。",
+"v_fix": "",
+"v_cost": 0.008766,
+"confirmed": false,
+"unit_id": "426AC0000000049|suppl|6|1||",
+"unit_label": "附則第6条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.03119525,
+"errors": 0
+}

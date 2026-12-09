@@ -1,0 +1,45 @@
+{
+"law": "340M50010000043",
+"units": 146,
+"chars": 15494,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "340M50010000043",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "果糖含有率が五十五パーセントとする",
+"fix": "果糖含有率が五十五パーセントであるものとする",
+"explanation": "「果糖含有率が」に対応する述語と、規格を示す語が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbafe5903ff",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「とする」は規格の定め方の通常の書き方)",
+"reason": "「規格は、果糖含有率が五十五パーセントとする」は、省令で規格を定める際の通常の書き方である。「規格は〜とする」という定義の形で述語は「とする」が担っており、「果糖含有率が五十五パーセント(の異性化糖)」の意味は明確に通じる。述語や規格を示す語が欠けているわけではなく、適用を誤らせる箇所もない。法9条3項1号の「農林水産省令で定める規格」との対応も取れている。",
+"v_fix": "",
+"v_cost": 0.004664,
+"confirmed": false,
+"unit_id": "340M50010000043|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.08686474999999999,
+"errors": 0
+}

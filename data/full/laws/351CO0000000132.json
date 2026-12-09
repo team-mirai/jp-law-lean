@@ -1,0 +1,45 @@
+{
+"law": "351CO0000000132",
+"units": 40,
+"chars": 2477,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "351CO0000000132",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "法第八条第一項の融資機関は、銀行、信用金庫及び信用協同組合とする。",
+"fix": "法第八条第一項の政令で定める金融機関は、銀行、信用金庫及び信用協同組合とする。",
+"explanation": "法第八条第一項は、漁業協同組合等及び農林中央金庫も「融資機関」に含めている。本条は融資機関を三種類に限定しており、法の定義と一致しない。",
+"related": "漁業経営の改善及び再建整備に関する特別措置法第8条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F10b0bbf606",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(委任規定の構造)",
+"reason": "法第8条第1項は、融資機関を「漁業協同組合、漁業協同組合連合会、農林中央金庫その他政令で定める金融機関」と定めている。漁協等と農林中央金庫は法律自身が直接列挙しており、施行令はそれ以外の「政令で定める金融機関」として銀行、信用金庫、信用協同組合を定めているにすぎない。したがって令が三種類に限定しても法と矛盾せず、指摘は委任規定の読み違いである。",
+"v_fix": "",
+"v_cost": 0.004988,
+"confirmed": false,
+"unit_id": "351CO0000000132|main|10|1||",
+"unit_label": "第10条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02178225,
+"errors": 0
+}

@@ -1,0 +1,45 @@
+{
+"law": "417M60000040016",
+"units": 42,
+"chars": 7183,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 33,
+"law": "417M60000040016",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "ファイルへの記録を出力することによる書面を作成することができる",
+"fix": "ファイルへの記録を出力することにより書面を作成することができる",
+"explanation": "出力によって書面を作成できることを定める文脈なので、「による」は「により」とするのが適切です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1a47b7e800",
+"check": "reading",
+"unit": 33,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(慣行どおりの表現)",
+"reason": "「ファイルへの記録を出力することによる書面」は、「出力することによる」が名詞「書面」を修飾する連体修飾であり、「による」で正しい。「により」は連用的な語で、「書面」の前に置くと文が不自然になる。同種の電子化関係規則でも「出力することにより書面を作成することができる」と「出力することによる書面」の両形があり、本条は慣行どおりの表現である。",
+"v_fix": "",
+"v_cost": 0.004594,
+"confirmed": false,
+"unit_id": "417M60000040016|main|11|2||",
+"unit_label": "第11条第2項",
+"scope": "main"
+}
+],
+"cost": 0.040661249999999996,
+"errors": 0
+}

@@ -1,0 +1,45 @@
+{
+"law": "329AC0000000205",
+"units": 167,
+"chars": 7938,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 117,
+"law": "329AC0000000205",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "借入金をしようとするときは",
+"fix": "借入れをしようとするときは",
+"explanation": "「借入金」は借り入れた金銭を指す語であり、借入れという行為を表すには「借入れ」を用いる。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4b83852f7e",
+"check": "reading",
+"unit": 117,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令用語の慣行どおり",
+"reason": "「借入金をする」は法令で「資金を借り入れる」意味に使われる定型表現で、他の法令にも例が多い。送り仮名の通則上「借入金」は名詞としての複合語で、行為を表す「借入れ」とは別の語。条文は現行の表記として誤りではなく、直す必要はない。",
+"v_fix": "",
+"v_cost": 0.00296,
+"confirmed": false,
+"unit_id": "329AC0000000205|main|24|1||",
+"unit_label": "第24条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0324835,
+"errors": 0
+}

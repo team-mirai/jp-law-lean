@@ -1,0 +1,45 @@
+{
+"law": "414AC0000000099",
+"units": 174,
+"chars": 11724,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 120,
+"law": "414AC0000000099",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "その運送方法により貨物に添付する無封の添え状又は送り状",
+"fix": "その運送する貨物に添付する無封の添え状又は送り状",
+"explanation": "運送営業者が運送する貨物に添付する添え状等を指す文脈であり、「運送方法により貨物に添付する」では対象となる貨物が明確にならない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe6ece8bbb3",
+"check": "reading",
+"unit": 120,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第36条第1項第1号は「運送営業者がその運送方法により貨物に添付する無封の添え状又は送り状」と規定しており、主語の運送営業者が自らの運送方法で運送する貨物に添付する、という意味が文脈上明確である。「その」は運送営業者を受けており、貨物の対象も特定できる。これは旧郵便法第4条等にも見られる通常の法令表現で、誤りではない。",
+"v_fix": "",
+"v_cost": 0.003804,
+"confirmed": false,
+"unit_id": "414AC0000000099|main|36|1|1|",
+"unit_label": "第36条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.052450500000000004,
+"errors": 0
+}

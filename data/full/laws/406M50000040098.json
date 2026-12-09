@@ -1,0 +1,45 @@
+{
+"law": "406M50000040098",
+"units": 38,
+"chars": 2821,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 25,
+"law": "406M50000040098",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "聴聞の期日に出頭した当事者及び参加人又はこれらの者の代理人若しくは補佐人（以下この項において「当事者等」という。）",
+"fix": "当事者及び参加人又はこれらの者の代理人若しくは補佐人（以下この項において「当事者等」という。）であって聴聞の期日に出頭したもの",
+"explanation": "「当事者等」を聴聞の期日に出頭した者に限って定義しているが、次号では出頭しなかった当事者等について定めている。",
+"related": "U26",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F116ab01d62",
+"check": "reading",
+"unit": 25,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義語の読み違い",
+"reason": "「当事者等」の定義は括弧直前の「当事者及び参加人又はこれらの者の代理人若しくは補佐人」を指し、「出頭した」はこれを第4号の記載対象として絞る修飾と読める。したがって第5号の「出頭しなかった当事者等」とも矛盾せず、行政手続法系の聴聞規則に通例の書き方であるため、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.008448,
+"confirmed": false,
+"unit_id": "406M50000040098|main|11|1|4|",
+"unit_label": "第11条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.023543500000000002,
+"errors": 0
+}

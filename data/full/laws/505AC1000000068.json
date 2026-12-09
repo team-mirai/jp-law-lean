@@ -1,0 +1,14 @@
+{
+"law": "505AC1000000068",
+"units": 24,
+"chars": 2898,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.006878,
+"errors": 0
+}

@@ -1,0 +1,45 @@
+{
+"law": "403M50000400054",
+"units": 15,
+"chars": 697,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "403M50000400054",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "国内で製造されるガラス容器のカレット利用率が令和七年度までに七十六パーセントに向上することを目標とするものとする。",
+"fix": "基準日以降を期限とする目標年度及び目標値の設定が必要。",
+"explanation": "目標の期限である令和七年度は、基準日には既に終了している。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdb7055907c",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "expired_target_year_in_goal",
+"reason": "令和七年度は基準日(2026年12月8日)時点で既に終了しているが、本項は事業者が努力する目標年度を定めた規定であり、改正されない限り条文は有効な現行規定である。期限が過ぎたことだけでは条文の誤りとはいえない。新しい目標への改定は政策判断であり、校閲上の誤りではない。ただし、目標年度が経過した状態であり、今後の改正が望まれる点はある。",
+"v_fix": "",
+"v_cost": 0.004002,
+"confirmed": false,
+"unit_id": "403M50000400054|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.00892625,
+"errors": 0
+}

@@ -1,0 +1,49 @@
+{
+"law": "322IO0000000190",
+"units": 23,
+"chars": 1405,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 19,
+"law": "322IO0000000190",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "防火その他の施設の新設改良したものについては",
+"fix": "防火その他の施設を新設改良したものについては",
+"explanation": "「神社又は寺院が」新設改良した対象を示す箇所であり、「施設の」は「施設を」が適切です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Feba4d458bf",
+"check": "reading",
+"unit": 19,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "「神社又は寺院が」が主語として立っているため、「施設の新設改良したもの」の「の」は主格にならず、「施設を新設改良したもの」とするのが文法上自然。ただし意味は十分に通じ、原文由来の古い表記とも考えられるので、影響は小さい。",
+"v_fix": "「防火その他の施設を新設改良したものについては」と改める。",
+"v_cost": 0.00705,
+"r_verdict": "refuted",
+"r_reason": "原文の「施設の新設改良したもの」は、「施設の新設改良」という名詞句にサ変動詞「した」が接続した構造（「施設の新設改良（を）したもの」の助詞省略）と読めるため、「施設の」のままで文法的に正しく、意味も明確に通じます。したがって「を」に修正する必要はありません。",
+"r_decisive": "3",
+"r_cost": 0.017224,
+"confirmed": false,
+"unit_id": "322IO0000000190|main|5|1|2|",
+"unit_label": "第5条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.0342245,
+"errors": 0
+}

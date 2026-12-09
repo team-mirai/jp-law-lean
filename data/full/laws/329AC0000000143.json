@@ -1,0 +1,45 @@
+{
+"law": "329AC0000000143",
+"units": 34,
+"chars": 2949,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 18,
+"law": "329AC0000000143",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "へき地学校等が当該学校に勤務する教員及び職員に対し地域手当が支給される地域に所在する場合",
+"fix": "へき地学校等が当該へき地学校等に勤務する教員及び職員に対し地域手当が支給される地域に所在する場合",
+"explanation": "「へき地学校等」には共同調理場も含まれるが、「当該学校」では共同調理場を指すことが明確でない。",
+"related": "U16",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F613738efb5",
+"check": "reading",
+"unit": 18,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "not_error",
+"reason": "第1項で「へき地学校等」は、へき地学校、これに準ずる学校及び共同調理場を指すと定義されている。第3項の「当該学校」は、へき地学校等に属する学校を指す通常の書き方である。共同調理場に勤務する職員の扱いは、「へき地学校等」との対応や運用で読める。条文全体の意味は通じ、適用を誤らせるほどの曖昧さもない。立法技術上の不備として直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.004336,
+"confirmed": false,
+"unit_id": "329AC0000000143|main|5_2|3||",
+"unit_label": "第5の2条第3項",
+"scope": "main"
+}
+],
+"cost": 0.02335775,
+"errors": 0
+}

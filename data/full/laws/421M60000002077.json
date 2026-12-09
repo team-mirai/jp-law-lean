@@ -1,0 +1,49 @@
+{
+"law": "421M60000002077",
+"units": 150,
+"chars": 10056,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 40,
+"law": "421M60000002077",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "次号及び第十四条第二項において同じ",
+"fix": "次号において同じ",
+"explanation": "第十四条第二項には、ここで定義する「総株主等の議決権」の語が使われていない。",
+"related": "第14条第2項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd6841b10f1",
+"check": "reading",
+"unit": 40,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "誤った条項参照(条ずれの疑い)",
+"reason": "第6条第3項第1号は「総株主等の議決権」の定義を「次号及び第十四条第二項において同じ」とする。しかし現行の第14条第2項は法第156条の50第9項第6号の記録事項(申立ての内容、特別調停案、和解の内容)を定めるだけで、この語を使っていない。使用箇所は次号などで、第14条第2項を挙げる理由がない。改正による条ずれか旧規定の名残とみられ、参照先の誤りである。ただし意味は通じるので影響は小さい。",
+"v_fix": "「次号及び第十四条第二項において同じ」を、実際にこの語を用いる条項(次号のみなら「次号において同じ」)に改める。",
+"v_cost": 0.01447,
+"r_verdict": "upheld",
+"r_reason": "第14条第2項の規定には「総株主等の議決権」という語が存在せず、定義の適用先として引用することは現行の条文と矛盾する明確な不整合であるため。",
+"r_decisive": "1",
+"r_cost": 0.014598,
+"confirmed": true,
+"unit_id": "421M60000002077|main|6|3|1|",
+"unit_label": "第6条第3項第1号",
+"scope": "main"
+}
+],
+"cost": 0.082167,
+"errors": 0
+}

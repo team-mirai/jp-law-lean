@@ -1,0 +1,45 @@
+{
+"law": "337CO0000000097",
+"units": 437,
+"chars": 23355,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 110,
+"law": "337CO0000000097",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "申告者の住所及び氏名",
+"fix": "申告者の住所及び氏名又は名称",
+"explanation": "U109の個人に限る旨は譲渡者に係るものであり、申告者である譲受者は法人の場合もある。その場合の名称が記載事項に含まれていない。",
+"related": "U109",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F89108520e1",
+"check": "reading",
+"unit": 110,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive",
+"reason": "第18条第1項は、譲渡者を「酒類製造者等(個人に限る。)」としているだけで、譲受者は個人に限られていない。ただ、申告者の「住所及び氏名」に法人の名称が明記されていないのは、法令上の慣行として問題ない。酒税法施行令には、法人の場合に名称や住所を読み替える規定が各所にある。また、他の申請書の記載事項でも、法人の場合を特に書かない書き方が通例である。したがって、条文の誤りとは言えず、指摘は誤検出である。",
+"v_fix": "",
+"v_cost": 0.005508,
+"confirmed": false,
+"unit_id": "337CO0000000097|main|18|1|1|",
+"unit_label": "第18条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.12406725,
+"errors": 0
+}

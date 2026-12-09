@@ -1,0 +1,45 @@
+{
+"law": "333AC0000000034",
+"units": 73,
+"chars": 8055,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "333AC0000000034",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第十三条第一項第六号に規定する貸付料をいう。",
+"fix": "第六号を、貸付料を規定する号に改める。",
+"explanation": "参照先の機構法第十三条第一項第六号は、災害復旧費用に係る債務の限度額についての規定であり、貸付料の規定ではない。",
+"related": "独立行政法人日本高速道路保有・債務返済機構法第13条第1項第6号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F988e1e7d53",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "参照先の号の確認",
+"reason": "与えられた機構法第13条第1項第6号の本文は災害復旧費用に係る債務の限度額を述べており、貸付料ではない。ただし、同項の他の号が示されておらず、貸付料が第何号に当たるかを確認できない。抽出された本文が号番号とずれている可能性もあり、機構法の号構成を見ないと誤りとは断定できない。",
+"v_fix": "機構法第13条第1項の現行の号構成を確認し、貸付料の規定が第6号以外にあるなら本条の号番号を改める。",
+"v_cost": 0.023454,
+"confirmed": false,
+"unit_id": "333AC0000000034|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0728275,
+"errors": 0
+}

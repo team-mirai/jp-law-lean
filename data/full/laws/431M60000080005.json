@@ -1,0 +1,45 @@
+{
+"law": "431M60000080005",
+"units": 325,
+"chars": 16352,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 48,
+"law": "431M60000080005",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "租税特別措置法第七十条の六の七第三項第七号に定める登録を取り消された場合若しくは抹消された場合又は事由が生じた場合",
+"fix": "租税特別措置法第七十条の六の七第三項第七号に掲げる事由が生じた場合",
+"explanation": "参照先は登録の取消し・抹消又は指定の取消しを定めているが、原文では「事由が生じた場合」の事由が特定されていない。",
+"related": "租税特別措置法第70条の6の7第3項第7号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F96465473e6",
+"check": "reading",
+"unit": 48,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「事由」は参照先第7号が定める事由を指す)",
+"reason": "租税特別措置法第70条の6の7第3項第7号は、登録の取消し・抹消又は指定の取消しの場合に「これらの事由が生じた日」と定める。省令の「定める登録を取り消された場合若しくは抹消された場合又は事由が生じた場合」は、同号が定める登録の取消し・抹消と、同号に定める指定取消しの事由を簡略に受けたもの。「事由」は同号の用語で特定されており、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.00635,
+"confirmed": false,
+"unit_id": "431M60000080005|main|4|3|3|",
+"unit_label": "第4条第3項第3号",
+"scope": "main"
+}
+],
+"cost": 0.092927,
+"errors": 0
+}

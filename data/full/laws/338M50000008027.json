@@ -1,0 +1,45 @@
+{
+"law": "338M50000008027",
+"units": 9,
+"chars": 330,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "338M50000008027",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "依頼に応じ、消防の用に供する機械器具等に関する評価に関すること。",
+"fix": "依頼に応じて行う消防の用に供する機械器具等に関する評価に関すること。",
+"explanation": "「依頼に応じ」に続く、評価を行う旨の語が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F49a95d4763",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive",
+"reason": "本省令は各号を「〜に関すること」の形で列挙する体裁で、第1号から第5号も同じ形である。第6号の「依頼に応じ、…に関する評価に関すること」は文として完結しており、「評価を行う」といった語が抜けているわけではない。「行うこと」は法の業務規定の書き方で、業務方法書の記載事項を定める本省令の書き方とは異なる。したがって誤りではない。",
+"v_fix": "",
+"v_cost": 0.005742,
+"confirmed": false,
+"unit_id": "338M50000008027|main|-|1|6|",
+"unit_label": "第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.01541375,
+"errors": 0
+}

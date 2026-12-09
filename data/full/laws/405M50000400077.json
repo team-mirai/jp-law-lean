@@ -1,0 +1,49 @@
+{
+"law": "405M50000400077",
+"units": 49,
+"chars": 5845,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 21,
+"law": "405M50000400077",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "検査記録簿の記載した特定計量器の",
+"fix": "検査記録簿に記載した特定計量器の",
+"explanation": "特定計量器を記載する先は検査記録簿なので、「検査記録簿に記載した」とすべきである。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F935dde543c",
+"check": "reading",
+"unit": 21,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "「検査記録簿の記載した特定計量器」は、記録簿が記載する主体のように読めて不自然である。特定計量器は検査記録簿に記載される対象なので、「検査記録簿に記載した特定計量器」とするのが正しい。意味は推測できるため、適用を誤らせるほどではない軽微な助詞の誤りである。",
+"v_fix": "「検査記録簿の記載した特定計量器の」を「検査記録簿に記載した特定計量器の」に改める。",
+"v_cost": 0.007034,
+"r_verdict": "upheld",
+"r_reason": "条文は原文どおり「検査記録簿の記載した」となっています。しかし、連体修飾節において助詞「の」は主格（が）の代用にはなりますが、場所や対象を示す「に」の代用にはなりません。現状では「検査記録簿が自ら記載した」のように読めて文法的に不自然であり、「検査記録簿に記載した（あるいは記載された）」等とすべき法令の誤記と認められます。したがって指摘は妥当であり、反証できません。",
+"r_decisive": "",
+"r_cost": 0.018686,
+"confirmed": true,
+"unit_id": "405M50000400077|main|7|1|7|",
+"unit_label": "第7条第1項第7号",
+"scope": "main"
+}
+],
+"cost": 0.052671,
+"errors": 0
+}

@@ -1,0 +1,45 @@
+{
+"law": "415M60000040085",
+"units": 4,
+"chars": 264,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "415M60000040085",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "同条第四項の規定による組入金及び同条第五項の規定による繰入金",
+"fix": "同条第四項の規定による補足金及び同条第五項の規定による繰入金",
+"explanation": "法第九十二条第四項は資金から不足を補足する規定であり、組入金は同条第三項で資金に組み入れる金額を指す。",
+"related": "特別会計に関する法律第92条第3項・第4項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F96edf896e7",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(用語の許容範囲)",
+"reason": "第2条第1項は、資金の受け入れを法92条2項(繰入金)と3項(剰余金の組入れ)、払い出しを同条4項(不足の補足)と5項(電源開発促進勘定への繰入れ)と整理しており、項の対応は整合している。第4項の資金からの補足を「組入金」と呼ぶのは、勘定の歳入側から見た組入れとして読めるので、語の選択として不自然とまでは言えない。第3項の「組入れ」と語が重なる点は紛らわしいが、参照先や意味を誤らせる誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.015256,
+"confirmed": false,
+"unit_id": "415M60000040085|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0244265,
+"errors": 0
+}

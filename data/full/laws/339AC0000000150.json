@@ -1,0 +1,45 @@
+{
+"law": "339AC0000000150",
+"units": 88,
+"chars": 4279,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "339AC0000000150",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "理事長及び専務理事に事故があるときはその職務を代理し、理事長及び専務理事が欠員のときはその職務を行なう。",
+"fix": "理事長と専務理事の一方に事故があり、他方が欠員の場合について、理事による職務の代行を定める必要がある。",
+"explanation": "両者に事故がある場合と両者が欠員の場合は定められているが、一方に事故があり、他方が欠員の場合は含まれていない。",
+"related": "U23",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7cf16015e1",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "intended_drafting_convention",
+"reason": "第3項は、理事長と専務理事の両方に事故がある場合と両方が欠員の場合に理事が代理・職務を行うと定める。これは各種法人法の通例の書きぶりである。一方に事故があり他方が欠員という混合ケースは明文にないが、その場合は専務理事が理事長を代理し、または理事長の職務を行う、という第2項の定めが働く。理事の出番は両者とも職務を行えないときに限られ、条文の欠落とはいえない。混合ケースを追加すべき誤りでもない。",
+"v_fix": "",
+"v_cost": 0.004278,
+"confirmed": false,
+"unit_id": "339AC0000000150|main|12|3||",
+"unit_label": "第12条第3項",
+"scope": "main"
+}
+],
+"cost": 0.026326000000000002,
+"errors": 0
+}

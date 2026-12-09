@@ -1,0 +1,49 @@
+{
+"law": "425CO0000000042",
+"units": 50,
+"chars": 10794,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 39,
+"law": "425CO0000000042",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "二項の特別区の区長又は道府県の知事は、同項の規定による",
+"fix": "第二項の特別区の区長又は道府県の知事は、同項の規定による",
+"explanation": "第2項を指す箇所で、項番号の「第」が欠けている。",
+"related": "U36",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F586a6cdd4f",
+"check": "reading",
+"unit": 39,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第5項冒頭の「二項の特別区の区長又は道府県の知事は」は、第4項の「第二項の特別区の区長又は道府県の知事は」と同じ型の文であり、項番号の「第」が脱落している。意味は第2項と読み取れるため影響は小さいが、書き誤りである。",
+"v_fix": "「二項の特別区の区長又は道府県の知事は」を「第二項の特別区の区長又は道府県の知事は」に改める。",
+"v_cost": 0.00773,
+"r_verdict": "upheld",
+"r_reason": "法制執務の慣行上、条文中で特定の項を引用する際は必ず「第二項」のように「第」を付ける。同条第4項で「第二項の特別区の区長」と正しく表記されているのに対し、第5項の冒頭のみ「第」を省略して「二項」とする合理的な理由は存在しない。また、直後に「同項の規定による」とあることから、内容としても第2項を指していることは明らかである。したがって、「二項」は法令作成時の明らかな脱字（誤植）であり、現行の条文の誤りとする指摘は妥当である。いずれの観点からもこの判断を崩すことはできない。",
+"r_decisive": "",
+"r_cost": 0.07213,
+"confirmed": true,
+"unit_id": "425CO0000000042|main|20|5||",
+"unit_label": "第20条第5項",
+"scope": "main"
+}
+],
+"cost": 0.13427025,
+"errors": 0
+}

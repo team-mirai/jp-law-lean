@@ -1,0 +1,45 @@
+{
+"law": "326M50004000012",
+"units": 33,
+"chars": 1859,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "326M50004000012",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "工事の設計、施行の方法又は設計上若しくは施工上の基準の作成",
+"fix": "工事の設計、施工の方法又は設計上若しくは施工上の基準の作成",
+"explanation": "工事の方法を指す語は「施行」ではなく「施工」。同じ号の後段でも「施工上」と記されている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9cd8e0b33d",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "工事の「施行」は法令上の正当な用法",
+"reason": "「工事の施行」は河川法や道路法など古い法令で、工事を実施する意味として普通に使われる。「施行の方法」は「工事の施行の方法」と読めて意味が通る。同じ号の後段に「施工上」があるのは、基準の語として併用されているだけで、表記の不統一ではあっても誤用とは言えない。条文を直す必要はない。",
+"v_fix": "",
+"v_cost": 0.006218,
+"confirmed": false,
+"unit_id": "326M50004000012|main|2|1|2|",
+"unit_label": "第2条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.01357475,
+"errors": 0
+}

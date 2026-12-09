@@ -1,0 +1,49 @@
+{
+"law": "212M10000040030",
+"units": 13,
+"chars": 979,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "212M10000040030",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "収入金ハ大蔵省主管トシ諸収入収納取扱規程ニ依リ",
+"fix": "収入金ハ財務省主管トシ諸収入収納取扱規程ニ依リ",
+"explanation": "大蔵省は廃止され、財務省が設置されている。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F31844ab5c4",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "abolished_body",
+"reason": "「大蔵省」は2001年の省庁再編で財務省となり廃止されている。本細則は戦前の体制を前提とした規定で、改正されず旧名称が残ったものである。「諸収入収納取扱規程」も旧規程とみられる。書かれた当時は正しかったが前提が変わった不整合で、財務省と読み替えれば意味は通じる。",
+"v_fix": "「大蔵省」を「財務省」に改め、収納取扱規程も現行の歳入徴収に関する規定に合わせて整理する。",
+"v_cost": 0.010162,
+"r_verdict": "refuted",
+"r_reason": "本細則は昭和12年に制定された省令であり、平成13年の中央省庁再編に伴う個別の字句改正が行われていないため、現行の条文テキストに「大蔵省」と表記されているのが正しい原文である。実務上の法的効力については、中央省庁等改革関係法施行法などの包括的な読替規定により「財務省」と読み替えて適用される。したがって、条文上に旧省名が残存していても制度上は意図どおりに機能しており、現行条文の誤りとは言えない。",
+"r_decisive": "4",
+"r_cost": 0.021874,
+"confirmed": false,
+"unit_id": "212M10000040030|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.051244,
+"errors": 0
+}

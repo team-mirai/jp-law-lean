@@ -1,0 +1,45 @@
+{
+"law": "323AC0000000048",
+"units": 47,
+"chars": 3049,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 29,
+"law": "323AC0000000048",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "火葬許可証に、省令の定める事項を記入し、火葬を求めた者に返さなければならない。",
+"fix": "火葬許可証又は改葬許可証に、省令の定める事項を記入し、火葬を求めた者に返さなければならない。",
+"explanation": "第十四条第三項は改葬許可証を受理して火葬することを認めるが、本項は火葬許可証への記入と返還しか規定していない。",
+"related": "U25",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F6ce6366f09",
+"check": "reading",
+"unit": 29,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第16条第2項は、火葬場の管理者が火葬を行った後に許可証へ記入し、火葬を求めた者に返す手続を定めたものである。第14条第3項の改葬許可証による火葬は、受理の要件を定める別の規定である。改葬許可証で火葬する場合も、法の趣旨や運用上は同様に扱えるが、本項の「火葬許可証」という文言を誤りとすべき根拠はない。第1項は許可証の保存義務を定めており、本項と矛盾しない。したがって条文の誤りではなく、立法上の議論の余地にとどまる。",
+"v_fix": "",
+"v_cost": 0.004556,
+"confirmed": false,
+"unit_id": "323AC0000000048|main|16|2||",
+"unit_label": "第16条第2項",
+"scope": "main"
+}
+],
+"cost": 0.023139,
+"errors": 0
+}

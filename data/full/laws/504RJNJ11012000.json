@@ -1,0 +1,14 @@
+{
+"law": "504RJNJ11012000",
+"units": 62,
+"chars": 3857,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.012198,
+"errors": 0
+}

@@ -1,0 +1,45 @@
+{
+"law": "326R00000011003",
+"units": 11,
+"chars": 416,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "326R00000011003",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "予定対価が金銭以外のものであるときは、これを時価を基準とした金銭に見積つた額",
+"fix": "予定対価が金銭以外のものであるときは、これを時価を基準として金銭に見積つた額",
+"explanation": "「時価を基準とした」では「金銭」を修飾する形となる。文化財保護法第四十六条第一項では、時価を基準として金銭に見積もる旨が規定されている。",
+"related": "文化財保護法第46条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2e65d6a934",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「これを時価を基準とした金銭に見積つた額」は、「時価を基準とした」が「見積つた」を修飾する連用的な表現であり、「金銭」だけを修飾するものではない。「時価を基準として」と「基準とした」の違いは、連体・連用の読みを分ける程度で、意味は通じ、文化財保護法第46条第1項(時価を基準として金銭に見積る)の趣旨にも合致する。条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004468,
+"confirmed": false,
+"unit_id": "326R00000011003|main|1|1|7|",
+"unit_label": "第1条第1項第7号",
+"scope": "main"
+}
+],
+"cost": 0.00921725,
+"errors": 0
+}

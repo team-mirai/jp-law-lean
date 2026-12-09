@@ -1,0 +1,45 @@
+{
+"law": "342AC0000000114",
+"units": 55,
+"chars": 4935,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 29,
+"law": "342AC0000000114",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "第二項第三号若しくは第四号に該当する者であるときは、その者のこれらの号の地域に生活の本拠を有していた期間",
+"fix": "第二項第四号のうち、生活の本拠を有していた期間の算定に係る日がない者について、年齢の算定基準日を定める。",
+"explanation": "第二条第二項第四号の後段は、第一項第五号の合意による引揚げの途中で死亡した者について、一定期間の生活の本拠を要件としていない。そのため、本項のいう期間の算定に係る日を定められない場合がある。",
+"related": "U6, U11",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F79cf597b9e",
+"check": "reading",
+"unit": 29,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case_misreading",
+"reason": "第二条第二項第四号後段の者も、前項第五号の合意による引揚げの途中で死亡した者であり、同号の連合国在住者(開戦日又は政令で定める日まで引き続き一年以上生活の本拠を有した者)を前提とする。第六条第三項の「これらの号に定める日」は第一項第五号の開戦日又は政令で定める日と読め、日が定まらない場合は生じない。立法上の欠缺ではなく、指摘は読み過ぎである。",
+"v_fix": "",
+"v_cost": 0.015832,
+"confirmed": false,
+"unit_id": "342AC0000000114|main|6|3||",
+"unit_label": "第6条第3項",
+"scope": "main"
+}
+],
+"cost": 0.03821125,
+"errors": 0
+}

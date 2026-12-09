@@ -1,0 +1,45 @@
+{
+"law": "335M50000800015",
+"units": 25,
+"chars": 1505,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "335M50000800015",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "事業の種類（事業用自動車以外の自動車が事業の用に供する場合に限る。）",
+"fix": "事業の種類（事業用自動車以外の自動車を事業の用に供する場合に限る。）",
+"explanation": "事業の用に供される対象は自動車なので、「自動車が」ではなく「自動車を」とする必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F66a87216a4",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「事業の用に供する」は「自動車が事業の用に供される」という趣旨で、主語を「自動車が」とする「事業用自動車以外の自動車が事業の用に供する場合」は、「(自動車を)事業の用に供する」の主体を省略した慣用的な書き方。ただし厳密には、主体が事業者のとき「自動車を」とするのが自然とも読める。しかし「事業の用に供する」は「～が～の用に供される」の意で使われる例も多く、意味は明確で適用を誤らせない。条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00439,
+"confirmed": false,
+"unit_id": "335M50000800015|main|5|1|1|",
+"unit_label": "第5条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.014702999999999999,
+"errors": 0
+}

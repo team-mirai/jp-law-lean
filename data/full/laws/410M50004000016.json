@@ -1,0 +1,45 @@
+{
+"law": "410M50004000016",
+"units": 339,
+"chars": 35958,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 109,
+"law": "410M50004000016",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "当該市の長が、第一項の書類の送付を受けたときは",
+"fix": "当該市の長が、第一項の書面の送付を受けたときは",
+"explanation": "第一項の「書類」は配慮書の案について一般の意見を求めた場合に添付するものであり、常に送付される「書面」とは異なる。第二項も書面の送付を条件としている。",
+"related": "U105、U106",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7a45d08e72",
+"check": "reading",
+"unit": 109,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "法の文言を踏襲した書き方で、実質的な不整合なし",
+"reason": "第5項は環境影響評価法第10条第4項の「前条の書類の送付」に対応した規定である。第1項の書面に書類を添えて送付する一連の行為を指すと読め、書面の送付と同時に行われるため、第2項との間に適用上のずれは生じない。したがって条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.0103,
+"confirmed": false,
+"unit_id": "410M50004000016|main|14|5||",
+"unit_label": "第14条第5項",
+"scope": "main"
+}
+],
+"cost": 0.155409,
+"errors": 0
+}

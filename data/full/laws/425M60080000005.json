@@ -1,0 +1,45 @@
+{
+"law": "425M60080000005",
+"units": 298,
+"chars": 25504,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 157,
+"law": "425M60080000005",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "原子炉停止系統その他系統と併せて機能することにより",
+"fix": "原子炉停止系統その他の系統と併せて機能することにより",
+"explanation": "「その他系統」は「その他の系統」の脱語と考えられる。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F362e9cc71e",
+"check": "reading",
+"unit": 157,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "原文どおりの表記",
+"reason": "第24条第1項第1号の「原子炉停止系統その他系統と併せて機能することにより」は、現行規則の原文でもこの表記だと考えられる。「その他系統」は「その他の系統」の脱語にも見えるが、法令では「Aその他B」を、Bが例示でなく並列的な名詞句のときに使う慣行があり、意味は通じる。直すべき条文の誤りとは言えない。なお、条文の改正履歴は手元で確認できていない。",
+"v_fix": "",
+"v_cost": 0.00483,
+"confirmed": false,
+"unit_id": "425M60080000005|main|24|1|1|",
+"unit_label": "第24条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.09415549999999999,
+"errors": 0
+}

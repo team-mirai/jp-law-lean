@@ -1,0 +1,45 @@
+{
+"law": "351CO0000000295",
+"units": 121,
+"chars": 16993,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 78,
+"law": "351CO0000000295",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "第二十三条第一項前段」とあり、及び「法第八条第一項前段",
+"fix": "第二十三条第一項前段」及び「法第八条第一項前段",
+"explanation": "二つの字句を同じ文言に読み替える箇所であり、「とあり、」は不要。",
+"related": "第7条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F68f798b8af",
+"check": "reading",
+"unit": 78,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "読み替え規定の通常の書き方",
+"reason": "第7条には役員側の「同条第一項前段又は法第十五条第一項前段若しくは第二十三条第一項前段」と使用人側の「法第八条第一項前段、第十五条第一項前段又は第二十三条第一項前段」という文言の異なる二つの字句があり、それぞれを同じ語に読み替えている。「Aとあり、及びBとあるのは」は複数の読み替え対象を示す通常の書き方で、「とあり、」は不要でない。",
+"v_fix": "",
+"v_cost": 0.009472,
+"confirmed": false,
+"unit_id": "351CO0000000295|main|36|1||",
+"unit_label": "第36条第1項",
+"scope": "main"
+}
+],
+"cost": 0.10594649999999999,
+"errors": 0
+}

@@ -1,0 +1,49 @@
+{
+"law": "410M50004000015",
+"units": 343,
+"chars": 37745,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 342,
+"law": "410M50004000015",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "文献その他の資料及び現在調査による情報",
+"fix": "文献その他の資料及び現地調査による情報",
+"explanation": "他の調査手法の記載と同様、「現地調査」の誤記と認められる。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0e60f38a87",
+"check": "reading",
+"unit": 342,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤記(現地→現在)",
+"reason": "別表第二の振動(資材及び機械の運搬に用いる車両の運行)の調査の基本的な手法に「文献その他の資料及び現在調査による情報」とある。他の欄はすべて「現地調査による情報」であり、「現在調査」という調査は存在しない。「現地」の誤記と認められる。意味は通じるが、条文の書き誤りである。",
+"v_fix": "「現在調査による情報」を「現地調査による情報」に改める。",
+"v_cost": 0.019658,
+"r_verdict": "upheld",
+"r_reason": "提供された条文の「振動（資材及び機械の運搬に用いる車両の運行）」の項において、指摘どおり「現在調査による情報」と記載されています。他のすべての項目では「現地調査による情報」と統一されており、環境影響評価の用語としても「現地調査」が適切であるため、法制執務や制度趣旨の観点からも正当化できず、明らかな誤記と言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.023204,
+"confirmed": true,
+"unit_id": "410M50004000015|appdx:1||||",
+"unit_label": "別表第二",
+"scope": "appdx:1"
+}
+],
+"cost": 0.18866225,
+"errors": 0
+}

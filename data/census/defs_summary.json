@@ -1,0 +1,12 @@
+{
+ "batches": 51,
+ "laws": 8999,
+ "defs": 235202,
+ "conflicts": 1199,
+ "nested": 8323,
+ "cycles": 86,
+ "leak_groups": 11367,
+ "judged": null,
+ "confirmed": {},
+ "cost_usd": 0
+}

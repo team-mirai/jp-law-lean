@@ -1,0 +1,45 @@
+{
+"law": "331AC0000000101",
+"units": 267,
+"chars": 25624,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 199,
+"law": "331AC0000000101",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "第三条第四項中「都道府県知事」とあるのは「主務大臣」と、",
+"fix": "第三条第四項中「都道府県知事」とあるのは「主務大臣」と、「公示するとともに、その旨を主務大臣に報告しなければならない」とあるのは「公示しなければならない」と、",
+"explanation": "第三条第四項をこのように読み替えると、主務大臣が海岸保全区域を指定又は廃止する際に、自らに報告することになる。",
+"related": "第三条第四項、U197",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fea0ce577f3",
+"check": "reading",
+"unit": 199,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "読替規定の機械的適用",
+"reason": "第37条の2第3項で、指定海岸の海岸保全区域の指定・廃止は主務大臣が行う。読替え後の第3条第4項は「主務大臣は、…公示するとともに、その旨を主務大臣に報告しなければならない」となり、自己への報告という形式上の違和感はある。しかし読替規定は主体を置き換える機械的な技術であり、公示義務は意味を持つ。報告部分は実務上空文化するだけで、適用を誤らせる解釈上の問題は生じない。立法技術上は許容される書き方であり、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.00784,
+"confirmed": false,
+"unit_id": "331AC0000000101|main|37_2|5||",
+"unit_label": "第37の2条第5項",
+"scope": "main"
+}
+],
+"cost": 0.117983,
+"errors": 0
+}

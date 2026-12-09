@@ -1,0 +1,45 @@
+{
+"law": "404AC0000000070",
+"units": 173,
+"chars": 19052,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 141,
+"law": "404AC0000000070",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "対象自動車を使用する事業者に対し、その使用する対象自動車の台数",
+"fix": "第三十三条に規定する対象自動車（以下この項において「対象自動車」という。）を使用する事業者に対し、その使用する対象自動車の台数",
+"explanation": "第三十三条の「対象自動車」の定義は同条内に限られているが、本項では同条の定義を引用せずに用いている。",
+"related": "第33条",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc625e959da",
+"check": "reading",
+"unit": 141,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "定義の適用範囲の読み違い",
+"reason": "第33条第1項の「対象自動車」は「この条において」と定義されているが、第41条第1項は「第三十三条の規定の施行に必要な限度において」と同条の施行を目的とした権限規定であり、同条の対象自動車を指すことは文脈上明らかである。法令では、特定の条の施行に関する規定が当該条の用語を再利用することは通常行われ、定義の引用がなくても解釈に支障はない。条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.006578,
+"confirmed": false,
+"unit_id": "404AC0000000070|main|41|1||",
+"unit_label": "第41条第1項",
+"scope": "main"
+}
+],
+"cost": 0.101433,
+"errors": 0
+}

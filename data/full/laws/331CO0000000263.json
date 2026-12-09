@@ -1,0 +1,45 @@
+{
+"law": "331CO0000000263",
+"units": 2,
+"chars": 121,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "331CO0000000263",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "債務者に属する権利を代位して行うことにより受領すべき",
+"fix": "債務者に属する権利を代位して行使することにより受領すべき",
+"explanation": "「権利を行う」ではなく、「権利を行使する」とすべきです。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F66de26d191",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の誤り(慣用表現)",
+"reason": "「権利を行う」は法令上不自然ではなく、民法旧第423条でも「債務者に属する権利を行使することができる」とされるが、「代位して行う」は「代位して〜する」という動詞の連用形的表現として通用する。当該政令は「代位して行う」と書かれており、意味は明確で、誤りとはいえない。「行使」への修正は不要。",
+"v_fix": "",
+"v_cost": 0.00373,
+"confirmed": false,
+"unit_id": "331CO0000000263|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.008949249999999999,
+"errors": 0
+}

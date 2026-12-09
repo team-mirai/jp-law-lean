@@ -1,0 +1,45 @@
+{
+"law": "428AC1000000101",
+"units": 286,
+"chars": 23297,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 262,
+"law": "428AC1000000101",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "又はこれらの規定による検査を拒み、妨げ、若しくは忌避した者",
+"fix": "又は同項の規定による検査を拒み、妨げ、若しくは忌避した者",
+"explanation": "この号で対象としている検査の根拠は第四十四条第一項の規定のみであり、「これらの規定」と複数形で受けるのは不整合である。",
+"related": "U251",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa096f80edc",
+"check": "reading",
+"unit": 262,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行",
+"reason": "第四十四条第一項の質問・検査に係る罰則であり、「これらの規定による検査」は、質問や検査など同項の規定による作用をまとめて受ける罰則規定に見られる慣行的な表現である。意味は明確で、適用を誤らせる不整合ではない。指摘は複数形を字義どおりに読み過ぎた誤検出と考えられる。",
+"v_fix": "",
+"v_cost": 0.009472,
+"confirmed": false,
+"unit_id": "428AC1000000101|main|59|1|4|",
+"unit_label": "第59条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.11086074999999998,
+"errors": 0
+}

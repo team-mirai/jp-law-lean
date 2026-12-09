@@ -1,0 +1,45 @@
+{
+"law": "403M50000040025",
+"units": 11,
+"chars": 1036,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "403M50000040025",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該額面金額から当該請求に係る金額を控除した金額を額面金額とする",
+"fix": "当該額面金額から、当該請求に係る金額のうち償還を行った金額及び日本銀行が買い取った金額を控除した金額を額面金額とする",
+"explanation": "前条は請求額の一部のみを償還する場合も含む。日本銀行による残額の買取りも必須ではないため、請求額全額を控除すると、未償還かつ未買取りの額も新たな債券の額面から除かれる。",
+"related": "U6、U8",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa2431342ce",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "本項は、請求が債券額面の一部に係る場合に、請求に係る金額を控除した残額を額面とする新債券を交付するという規定で、請求額分は前条により支払(償還等)がされ、残額が新債券に引き継がれるという通常の構成と読める。「控除」は請求額を基準にしており文言として自然である。前条が請求額の一部のみの償還を認めるという指摘の前提は、前条本文が示されておらず確認できない。よって誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.008506,
+"confirmed": false,
+"unit_id": "403M50000040025|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.020759,
+"errors": 0
+}

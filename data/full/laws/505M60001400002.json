@@ -1,0 +1,45 @@
+{
+"law": "505M60001400002",
+"units": 18,
+"chars": 1407,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "505M60001400002",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "規定により示すべき交付等の相手方に示すべき方法の種類及び内容",
+"fix": "規定により交付等の相手方に示すべき方法の種類及び内容",
+"explanation": "「示すべき」が重複しており、最初の「示すべき」は不要。",
+"related": "U15, U16",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcae54c05ea",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extraction_misread",
+"reason": "「施行令第二条第一項の規定により示すべき」は、施行令が「あらかじめ…相手方に対し…方法の種類及び内容を示し」と定めていることを指し、「交付等の相手方に示すべき方法の種類及び内容」と続く。前の「示すべき」は規定により示すべきこと、後ろは相手方に示すべき方法の種類及び内容を修飾しており、重複ではあるが文意は通る。同種の省令で定型的に用いられる表現であり、誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004458,
+"confirmed": false,
+"unit_id": "505M60001400002|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01912725,
+"errors": 0
+}

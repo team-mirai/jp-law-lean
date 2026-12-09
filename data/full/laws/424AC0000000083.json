@@ -1,0 +1,45 @@
+{
+"law": "424AC0000000083",
+"units": 161,
+"chars": 11064,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 140,
+"law": "424AC0000000083",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第四十二条第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第四十二条第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "罪自体ではなく、罪を定めた規定を国外で罪を犯した者にも適用する旨とすべきである。",
+"related": "第42条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8058f472cf",
+"check": "reading",
+"unit": 140,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "罪の国外適用を定める定型表現",
+"reason": "「第○条の罪は、日本国外において同項の罪を犯した者にも適用する」は、国外犯規定で広く使われる定型の書き方である。「罪を…者に適用する」という言い方は慣行として定着しており、意味も明確で、誤りではない。「罪を定めた規定」と書き直す必要はない。",
+"v_fix": "",
+"v_cost": 0.006632,
+"confirmed": false,
+"unit_id": "424AC0000000083|main|44|1||",
+"unit_label": "第44条第1項",
+"scope": "main"
+}
+],
+"cost": 0.055104749999999994,
+"errors": 0
+}

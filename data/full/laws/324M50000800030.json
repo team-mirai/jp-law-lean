@@ -1,0 +1,45 @@
+{
+"law": "324M50000800030",
+"units": 277,
+"chars": 14422,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 260,
+"law": "324M50000800030",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "二以上の場合には一万二千百五十円に一を増すごとに二千七百円を加算した額",
+"fix": "二以上の場合には一万二千百五十円に地点の数が一を増すごとに二千七百円を加算した額",
+"explanation": "「一を増す」対象は地点の数であるが、その語が欠けている。",
+"related": "U256",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5c06bea12b",
+"check": "reading",
+"unit": 260,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "手数料加算規定の慣行的な書き方",
+"reason": "「一万二千百五十円に一を増すごとに二千七百円を加算した額」は、直前の「地点の数が…」を受けた手数料規定の定型表現である。「一を増す」が地点の数を指すことは文脈上明らかで、「地点の数」が欠けているとは言えない。同種の規定にも見られる書き方で、意味に曖昧さもないため、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.003894,
+"confirmed": false,
+"unit_id": "324M50000800030|main|28_5|1||",
+"unit_label": "第28の5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06769349999999999,
+"errors": 0
+}

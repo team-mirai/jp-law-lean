@@ -1,0 +1,14 @@
+{
+"law": "424AC0100000049",
+"units": 35,
+"chars": 2759,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.0076955,
+"errors": 0
+}

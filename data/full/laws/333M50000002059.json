@@ -1,0 +1,49 @@
+{
+"law": "333M50000002059",
+"units": 2,
+"chars": 100,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "333M50000002059",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "この府令は、公布の日から施行する。",
+"fix": "この防災庁令は、公布の日から施行する。",
+"explanation": "法令の題名及びU0では「防災庁令」とされているのに、附則では「府令」とされている。",
+"related": "U0",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9efeebb3c3",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "題名変更後に残った旧称",
+"reason": "題名は「防災庁令」だが、附則第1項は「この府令」となっている。これは、もとの総理府令・内閣府令の附則が、題名や所管の変更後も改められずに残ったものと考えられる。公布日施行の附則はすでに役目を終えており、改正時にも書き換えないのが通例である。現行規定を直すべき誤りとは言えず、役目を終えた附則に残った旧称の不整合と判断する。",
+"v_fix": "",
+"v_cost": 0.008638,
+"r_verdict": "refuted",
+"r_reason": "制定時の施行期日を規定する附則は既に役割を終えており、後年の組織改編等で法令の題名が変わっても、附則中の法令種別（「府令」等）の字句は遡って改正せずそのまま残すのが法制執務の慣行である。したがって、現行の条文として誤りではない。",
+"r_decisive": "2",
+"r_cost": 0.014238,
+"confirmed": false,
+"unit_id": "333M50000002059|suppl|-|1||",
+"unit_label": "附則第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.03046525,
+"errors": 0
+}

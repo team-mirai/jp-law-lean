@@ -1,0 +1,49 @@
+{
+"law": "321M30000010070",
+"units": 21,
+"chars": 1454,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "321M30000010070",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "持株会社整理委員会又は公益事業委員会は、遅滞なくその旨の登記を",
+"fix": "登記の嘱託を行う現行の権限主体を定めるか、不要であれば規定を廃止する。",
+"explanation": "持株会社整理委員会及び公益事業委員会はいずれも廃止されており、現存する機関として登記の嘱託を義務付けることができない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F069374cd98",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "abolished_body_dead_letter",
+"reason": "持株会社整理委員会や公益事業委員会、過度経済力集中排除法は、いずれも廃止または失効している。このため第5の2条は、制定当時の前提を失った死文化規定である。ただし、これは本条だけの誤記ではなく、手続全体が歴史的な経緯を引きずった結果である。現行条文として個別に直すべき誤りではない。",
+"v_fix": "本条だけを修正せず、手続全体を廃止するか、役目を終えた規定として整理する。",
+"v_cost": 0.006544,
+"r_verdict": "refuted",
+"r_reason": "本省令は戦後の処理を目的としたものであり、関係法令や対象機関が廃止等により実体的な前提を失っていても、省令自体が正式に廃止・改正されない限り当時の条文がそのまま存置されます。これは実効性を喪失した規定が残存するという一般的な事象であり、現行条文上の誤記や不整合ではないため、指摘は当たりません。",
+"r_decisive": "4",
+"r_cost": 0.02117,
+"confirmed": false,
+"unit_id": "321M30000010070|main|5_2|1||",
+"unit_label": "第5の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04306325,
+"errors": 0
+}

@@ -1,0 +1,49 @@
+{
+"law": "508M60000100137",
+"units": 48,
+"chars": 4819,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 37,
+"law": "508M60000100137",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "健康保険法施行規則第百三十五条及び百三十五条の二の申出",
+"fix": "健康保険法施行規則第百三十五条及び第百三十五条の二の申出",
+"explanation": "二つ目の条番号の前に「第」が欠けている。",
+"related": "U13",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fae7c971942",
+"check": "reading",
+"unit": 37,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "「健康保険法施行規則第百三十五条及び百三十五条の二」では、二つ目の条番号に「第」がない。法令の表記では「第百三十五条及び第百三十五条の二」と書くのが通例で、同項の他の箇所(第二十三条の二、第二十四条など)も「第」を付けている。意味は通じるが、単純な脱字である。",
+"v_fix": "「健康保険法施行規則第百三十五条及び第百三十五条の二の申出」に改める。",
+"v_cost": 0.015844,
+"r_verdict": "upheld",
+"r_reason": "原文には「第百三十五条及び百三十五条の二」とあり、指摘の通り「第」が欠けています。法制執務において、複数の条を並列する際に後続の条番号の「第」を省略する慣行はありません。同項内の「第二十三条の二」などの枝番号の条には「第」が付いており、明確な不整合です。意味は通じるものの、単純な脱字であるという校閲者の判断は妥当であり、これを覆す事情は見当たりません。",
+"r_decisive": "",
+"r_cost": 0.022566,
+"confirmed": true,
+"unit_id": "508M60000100137|main|10|1||",
+"unit_label": "第10条第1項",
+"scope": "main"
+}
+],
+"cost": 0.062873,
+"errors": 0
+}

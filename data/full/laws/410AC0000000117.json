@@ -1,0 +1,45 @@
+{
+"law": "410AC0000000117",
+"units": 575,
+"chars": 50766,
+"requests": 11,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 543,
+"law": "410AC0000000117",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第六十六条第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第六十六条第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "国外犯に適用するのは「罪」ではなく、その罪を定める規定である。",
+"related": "U539",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F78e9cb12ee",
+"check": "reading",
+"unit": 543,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行",
+"reason": "「第○条の罪は、日本国外において同条の罪を犯した者にも適用する」は、国外犯規定で広く使われる定型表現である。「罪を適用する」は、その罪の処罰規定を適用するという意味で通用しており、誤りではない。参照先の第66条第1項も収賄罪の規定で、整合している。",
+"v_fix": "",
+"v_cost": 0.005828,
+"confirmed": false,
+"unit_id": "410AC0000000117|main|68|1||",
+"unit_label": "第68条第1項",
+"scope": "main"
+}
+],
+"cost": 0.24175725,
+"errors": 0
+}

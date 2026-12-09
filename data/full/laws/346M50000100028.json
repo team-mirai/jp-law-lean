@@ -1,0 +1,45 @@
+{
+"law": "346M50000100028",
+"units": 68,
+"chars": 4054,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 62,
+"law": "346M50000100028",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "旧青年学校令（昭和十年勅令第四十一号）（昭和十四年勅令第二百五十四号）による青年学校本科",
+"fix": "旧青年学校令（昭和十年勅令第四十一号又は昭和十四年勅令第二百五十四号）による青年学校本科",
+"explanation": "二つの法令番号が接続語なく続いており、いずれの青年学校令を指すのか不明確である。",
+"related": "",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F0230c31b64",
+"check": "reading",
+"unit": 62,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "改正勅令の付記",
+"reason": "昭和十年勅令第四十一号は青年学校令そのもの、昭和十四年勅令第二百五十四号は同令の改正勅令（本科の修業年限等を改めたもの）とみられる。そのため二つは別の令を並べたものではなく、同じ令の制定と改正を続けて付記した書き方と読める。「修業年限二年のものを除く」とも整合し、指す対象は特定できる。接続語がなく読みにくい面はあるが、当時の原文の書き方であり、意味を誤らせる誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.017276,
+"confirmed": false,
+"unit_id": "346M50000100028|suppl|-|5|7|",
+"unit_label": "附則第5項第7号",
+"scope": "suppl"
+}
+],
+"cost": 0.039359,
+"errors": 0
+}

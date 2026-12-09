@@ -1,0 +1,49 @@
+{
+"law": "404M50002000018",
+"units": 148,
+"chars": 5989,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 118,
+"law": "404M50002000018",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該収入決算書に次に掲げる事項を示さなければならない",
+"fix": "当該収支決算書に次に掲げる事項を示さなければならない",
+"explanation": "作成する書類は収支決算書であり、掲げられた事項には収入だけでなく支出も含まれる。",
+"related": "U119、U123",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc02c3f7f8c",
+"check": "reading",
+"unit": 118,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第21条第1項は「収支決算書は…かつ、当該収入決算書に次に掲げる事項を示さなければならない」とある。作成対象は収支決算書で、第1号が収入、第2号が支出なので、「収入決算書」は「収支決算書」の誤りと読める。「収入決算書」という書類は他に出てこず、「当該」が受ける先も収支決算書しかない。ただし、意味は文脈から通じるため重大ではない。",
+"v_fix": "「当該収入決算書に」を「当該収支決算書に」に改める。",
+"v_cost": 0.00427,
+"r_verdict": "upheld",
+"r_reason": "提示された第21条第1項の本文において、作成対象である「収支決算書」を受けたはずの語が「当該収入決算書」となっており、明らかに「収支」と「収入」が食い違っています。続く各号で収入と支出の双方を規定していることからも、文脈上「収支決算書」の誤字であることは明白であり、どの観点からもこの不整合を正当化できないため。",
+"r_decisive": "",
+"r_cost": 0.035244,
+"confirmed": true,
+"unit_id": "404M50002000018|main|21|1||",
+"unit_label": "第21条第1項",
+"scope": "main"
+}
+],
+"cost": 0.07166875,
+"errors": 0
+}

@@ -1,0 +1,45 @@
+{
+"law": "425CO0000000280",
+"units": 84,
+"chars": 11059,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 58,
+"law": "425CO0000000280",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "当初年度から最終年度までの年度の数で除して得た率",
+"fix": "最終年度が当初年度より前となる場合の率の定め",
+"explanation": "支給開始年齢到達日から無罪判決確定日までが五年未満の場合など、最終年度が当初年度より前になり得る。その場合、当初年度から最終年度までの年度の数を定められず、率を計算できない。",
+"related": "U57,U64",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F2a5fc9c602",
+"check": "reading",
+"unit": 58,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "想定外の場合への未規定(条文の誤りとは言えない)",
+"reason": "指摘のとおり、支給開始年齢到達日から無罪判決確定日までが五年未満だと、最終年度が当初年度より前になり、年度の数や率が定まらないことは理論上あり得る。ただし本規定は、死刑確定後に再審無罪となった長期拘束の者を対象とする特別給付金の算定式で、通常は五年を大きく超える場合を想定している。書き誤りや参照の誤りではなく、想定外の場合を置いていないにとどまる。現行条文として直すべき誤りとまでは認めにくい。",
+"v_fix": "",
+"v_cost": 0.021,
+"confirmed": false,
+"unit_id": "425CO0000000280|main|14|1|1|2/2",
+"unit_label": "第14条第1項第1号(2/2)",
+"scope": "main"
+}
+],
+"cost": 0.08403025,
+"errors": 0
+}
