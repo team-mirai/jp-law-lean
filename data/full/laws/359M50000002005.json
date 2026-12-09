@@ -1,0 +1,46 @@
+{
+"law": "359M50000002005",
+"units": 104,
+"chars": 6821,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 39,
+"law": "359M50000002005",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第三条第三号に規定する高度試験に合格した者",
+"fix": "第三条第二項第三号に規定する高度試験に合格した者",
+"explanation": "高度試験は、情報処理の促進に関する法律施行規則第三条の第二項第三号で定義されている。",
+"related": "情報処理の促進に関する法律施行規則第三条第二項第三号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb5073be3f2",
+"check": "reading",
+"unit": 39,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "抽出の誤り(参照先の読み違い)",
+"reason": "技術士法施行規則第6条第2項第2号は「情報処理の促進に関する法律施行規則第三条第三号」と書いている。同規則第三条は条文内に各号列記があり、第三号に「高度試験」の定義(…以下「高度試験」という。)がある。指摘は「第三条第二項第三号」と読み替えているが、提示された本文も第三号を示しており、参照先は存在し、定義とも合致する。参照の欠落ではなく、指摘は項番号の読み違いか抽出の不備による誤検出である。",
+"v_fix": "",
+"v_cost": 0.006524,
+"confirmed": false,
+"unit_id": "359M50000002005|main|6|2|2|",
+"unit_label": "第6条第2項第2号",
+"scope": "main"
+}
+],
+"cost": 0.03567625,
+"errors": 0,
+"error_messages": []
+}

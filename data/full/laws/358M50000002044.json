@@ -1,0 +1,50 @@
+{
+"law": "358M50000002044",
+"units": 98,
+"chars": 4980,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 42,
+"law": "358M50000002044",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "文部科学省令で定める事項は、次のとおりする。",
+"fix": "文部科学省令で定める事項は、次のとおりとする。",
+"explanation": "「次のとおりする」は「次のとおりとする」の脱字です。同じ形式の第20条第1項でも「次のとおりとする」とされています。",
+"related": "U81",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F962e143426",
+"check": "reading",
+"unit": 42,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第9条第1項の「次のとおりする」は日本語として不完全で、「次のとおりとする」とあるべき箇所です。同じ形式の第20条第1項は「次のとおりとする」となっており、これと不整合です。「と」の脱字であり、意味は通じるため軽微な誤りです。",
+"v_fix": "「次のとおりとする。」に改める。",
+"v_cost": 0.006882,
+"r_verdict": "upheld",
+"r_reason": "第9条第1項の原文が「次のとおりする。」となっていることは、提示された条文から確認できる。法制執務上、各号列挙の導入は「次のとおりとする」と記述するのが通例であり、「と」の欠落は明らかな脱字である。同じ規則内の第20条第1項では「次のとおりとする」と正しく記述されており、これを意図的な表現とする合理的な理由はない。どの観点からも指摘を覆すことはできず、現行条文の明白な誤りと言い切れる。",
+"r_decisive": "1",
+"r_cost": 0.010726,
+"confirmed": true,
+"unit_id": "358M50000002044|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.036170999999999995,
+"errors": 0,
+"error_messages": []
+}

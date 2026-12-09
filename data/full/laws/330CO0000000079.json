@@ -1,0 +1,46 @@
+{
+"law": "330CO0000000079",
+"units": 23,
+"chars": 3894,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "330CO0000000079",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "その者の俸給月額が昭和三十年四月一日以前一年六月以内において定期の昇給",
+"fix": "その者の俸給月額が昭和三十年四月一日以前一年六月以内において増額されたことにつき定期の昇給",
+"explanation": "「その者の俸給月額が」に対応する述語がなく、通常の理由の有無を判断する対象が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd98c1cf04b",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「その者の俸給月額が昭和三十年四月一日以前一年六月以内において定期の昇給、昇格その他俸給月額が増額されるべき通常の理由がないと認められる場合」は、「俸給月額が増額されるべき通常の理由がない」という一つの述語に係っている。「その者の俸給月額が」は「増額されるべき」に対応する主語であり、述語は欠けていない。誤りではない。",
+"v_fix": "",
+"v_cost": 0.004912,
+"confirmed": false,
+"unit_id": "330CO0000000079|main|5|2|1|",
+"unit_label": "第5条第2項第1号",
+"scope": "main"
+}
+],
+"cost": 0.01784,
+"errors": 0,
+"error_messages": []
+}

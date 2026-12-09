@@ -1,0 +1,46 @@
+{
+"law": "409M50001000074",
+"units": 93,
+"chars": 3669,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 29,
+"law": "409M50001000074",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "指定の申請に関する意志の決定を証する書類",
+"fix": "指定の申請に関する意思の決定を証する書類",
+"explanation": "申請するかどうかについての考えの決定を指すので、「意志」ではなく「意思」が適切である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbebdc3eb52",
+"check": "reading",
+"unit": 29,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "慣用表記・法令用語の慣行",
+"reason": "「意思」が一般的ではあるが、「意志の決定を証する書類」という表記は、無線関係の省令など総務省の規則で長く用いられてきた表現で、文面の意味は通じる。日本語の標準的な法令用語としては「意思」が望ましいが、これは条文の誤りとして直すべきものとまでは言えず、原文どおりの表記と認められる。意味や適用を誤らせるものではない。",
+"v_fix": "",
+"v_cost": 0.004748,
+"confirmed": false,
+"unit_id": "409M50001000074|main|8|2|4|",
+"unit_label": "第8条第2項第4号",
+"scope": "main"
+}
+],
+"cost": 0.0226935,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,45 @@
+{
+"law": "326R00000004002",
+"units": 303,
+"chars": 14793,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 117,
+"law": "326R00000004002",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "法第二十九条若しくは第十四条の二第四項の規定により指定された期間内に",
+"fix": "法第二十九条の規定により指定された期日までに、又は第十四条の二第四項の規定により指定された期間内に",
+"explanation": "法第二十九条は答弁書等の提出について期日を指定すると定めており、期間を指定するとは定めていない。",
+"related": "法第二十九条",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F92f5cebaf3",
+"check": "reading",
+"unit": 117,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(実質的に問題なし)",
+"reason": "法第二十九条は答弁書等を「裁定委員会の指定する期日までに」提出するよう定める。その期日までに直送する旨が「指定された期間内に」の趣旨で、始期(準備書面の提出時等)から指定期日までの期間と捉えられる。第十四条の二第四項の指定も期間であり、並列表現として意味は通じる。条文の誤りとまではいえない。",
+"v_fix": "",
+"v_cost": 0.005104,
+"confirmed": false,
+"unit_id": "326R00000004002|main|14_5|1||",
+"unit_label": "第14の5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.077356,
+"errors": 0
+}

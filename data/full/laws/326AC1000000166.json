@@ -1,0 +1,46 @@
+{
+"law": "326AC1000000166",
+"units": 463,
+"chars": 46738,
+"requests": 10,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 365,
+"law": "326AC1000000166",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "同条の命令があつた時における当該家畜の評価額",
+"fix": "第十七条第二項により命令なく殺された場合の評価時点を定める。",
+"explanation": "第十七条第二項は、所有者又はその所在が知れず命令できない場合にも殺処分を認めている。その場合、命令があつた時を評価時点とすることはできない。",
+"related": "第17条第2項、U363",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fee4eeea8e4",
+"check": "reading",
+"unit": 365,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "立法上の想定範囲の読み過ぎ",
+"reason": "第58条第1項柱書も「第十七条の規定により殺すべき旨を命ぜられた家畜」について命令時の所有者を基準にしており、第2号の「同条の命令があつた時」も命令が出た第17条第1項の場合を前提にしている。第17条第2項の所有者不明・所在不明の場合は、そもそも命令の時点も所有者も特定できず、同じ前提で書かれた規定である。規定の想定外の場面があるというだけで、条文の誤記や参照の誤りではない。仮に不備があるとしても、改正で扱う立法政策の問題である。",
+"v_fix": "",
+"v_cost": 0.01377,
+"confirmed": false,
+"unit_id": "326AC1000000166|main|58|1|2|",
+"unit_label": "第58条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.2291225,
+"errors": 0,
+"error_messages": []
+}

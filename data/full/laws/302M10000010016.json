@@ -1,0 +1,46 @@
+{
+"law": "302M10000010016",
+"units": 43,
+"chars": 2020,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 28,
+"law": "302M10000010016",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第十二条ニ依リ抽籤ヲ除キタル者アルトキハ其ノ氏名及事由",
+"fix": "第十二条ニ依リ抽籤ヨリ除キタル者アルトキハ其ノ氏名及事由",
+"explanation": "第十二条は、該当する者を抽籤から除くと規定している。「抽籤ヲ除キタル者」ではなく「抽籤ヨリ除キタル者」とすべきである。",
+"related": "U21",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F01914e051e",
+"check": "reading",
+"unit": 28,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "助詞の用法の差(慣用的に許容される表現)",
+"reason": "第12条は「抽籤ヨリ除クヘシ」、第14条第2項第4号は「抽籤ヲ除キタル者」で、助詞が違うのは事実である。しかし「抽籤ヲ除キタル者」は「抽籤を除かれた者」の意で読め、意味は明確で適用を誤る余地はない。戦前の法令文では「ヲ」を離脱・除外の対象に用いる表現もあり、条文の誤りとして直すほどのものではない。",
+"v_fix": "",
+"v_cost": 0.004544,
+"confirmed": false,
+"unit_id": "302M10000010016|main|14|2|4|",
+"unit_label": "第14条第2項第4号",
+"scope": "main"
+}
+],
+"cost": 0.014327,
+"errors": 0,
+"error_messages": []
+}

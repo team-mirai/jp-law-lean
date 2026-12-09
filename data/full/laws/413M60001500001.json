@@ -1,0 +1,50 @@
+{
+"law": "413M60001500001",
+"units": 20,
+"chars": 2938,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "413M60001500001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "ものの総重量の当該使用済密閉形電池の総重量に対する割合",
+"fix": "ものの総重量の当該使用済密閉形蓄電池の総重量に対する割合",
+"explanation": "定義された用語は「使用済密閉形蓄電池」であり、「蓄」が脱落している。",
+"related": "U0",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F041bfd97ba",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "脱字(定義語の不一致)",
+"reason": "第2条第1項の「当該使用済密閉形電池の総重量」は、第1条第1項で定義された「使用済密閉形蓄電池」の「蓄」が脱落した形である。同項の他の箇所は「使用済密閉形蓄電池」と表記されており、「使用済密閉形電池」という定義語は存在しない。文脈から意味は通じるため影響は小さいが、条文の誤記と判断できる。",
+"v_fix": "「当該使用済密閉形電池の総重量」を「当該使用済密閉形蓄電池の総重量」に改める。",
+"v_cost": 0.00632,
+"r_verdict": "upheld",
+"r_reason": "第2条第1項の原文には確かに「当該使用済密閉形電池」とあり、指摘の通り「蓄」が脱落している。第1条第1項で定義された用語は「使用済密閉形蓄電池」であり、同項内の他の箇所でも正しく表記されている。「当該」が指し示すのは直前にある「引取りに係る使用済密閉形蓄電池」であるため、法制執務上も意図的な表記分けとは考えられず、明白な脱字（誤記）と言い切れる。",
+"r_decisive": "1",
+"r_cost": 0.015396,
+"confirmed": true,
+"unit_id": "413M60001500001|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0309165,
+"errors": 0,
+"error_messages": []
+}

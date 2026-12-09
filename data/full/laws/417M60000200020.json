@@ -1,0 +1,46 @@
+{
+"law": "417M60000200020",
+"units": 96,
+"chars": 6436,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 74,
+"law": "417M60000200020",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "前項第四号の写しを保存すること。",
+"fix": "前項第四号の規定により交付された写しを保存すること。",
+"explanation": "前項第四号自体の写しではなく、同号により安全管理責任者に交付される報告の写しを保存する趣旨と考えられる。",
+"related": "U67",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Febfaba2266",
+"check": "reading",
+"unit": 74,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "legal_drafting_convention",
+"reason": "「前項第四号の写しを保存すること」の「写し」は、前項第四号に規定する「その写し」(安全管理実施責任者の報告書の写し)を指す。法令では、号の規定に出てくる物を「〜号の写し」と略して指すことが普通にある。前項第四号の写しを安全管理責任者が受け取り、保存するという趣旨は文脈から明らかで、解釈に疑義は生じない。したがって条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005862,
+"confirmed": false,
+"unit_id": "417M60000200020|main|9|2|5|",
+"unit_label": "第9条第2項第5号",
+"scope": "main"
+}
+],
+"cost": 0.03887425,
+"errors": 0,
+"error_messages": []
+}

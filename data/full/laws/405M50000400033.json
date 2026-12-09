@@ -1,0 +1,46 @@
+{
+"law": "405M50000400033",
+"units": 9,
+"chars": 1315,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 8,
+"law": "405M50000400033",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "密閉形アルカリ蓄電池（密閉形ニッケル・水素蓄電池に限る。以下この項及び次項において同じ。）",
+"fix": "ニッケル・カドミウム蓄電池及びニッケル・水素蓄電池以外の密閉形アルカリ蓄電池に対応する区分及び様式が欠けている。",
+"explanation": "第1条は密閉形アルカリ蓄電池を種類により限定していないが、別表にはこの2種類以外に対応する様式がなく、第2条第1号に基づく表示ができない。",
+"related": "U0、U2",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7ed6638e50",
+"check": "reading",
+"unit": 8,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "別表の括弧書きは同項・次項内の定義であり、指摘は読み違い",
+"reason": "第1条は密閉形アルカリ蓄電池を種類で限定していない。ただし別表の括弧書き「密閉形ニッケル・カドミウム蓄電池に限る」「密閉形ニッケル・水素蓄電池に限る」は、それぞれ「この項及び次項」だけで用語を限定する定義である。別表は両種類に様式三〜六を割り当てており、現在流通する密閉形アルカリ蓄電池はこの二種類で尽くされる。それ以外の種類は想定されておらず、表示ができなくなる不備ではない。立法上の意図的な整理であり、誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.007116,
+"confirmed": false,
+"unit_id": "405M50000400033|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.015210250000000002,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "355RJNJ10008000",
+"units": 25,
+"chars": 1630,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "355RJNJ10008000",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "船内で伝染病又はその疑いのある疫病が発生した場合",
+"fix": "船内で伝染病又はその疑いのある疾病が発生した場合",
+"explanation": "「疫病」は流行性の病気を指し、伝染病の疑いがある疾病一般を表すには「疾病」とするのが適切です。",
+"related": "U7",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F8bca0d5987",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "",
+"reason": "「疫病」は「流行病・伝染病」を意味する語で、「伝染病又はその疑いのある疫病」は船員法施行規則など旧来の法令用語に沿った表現である。指摘は「疫病」を流行性に限ると捉えて「疾病」への変更を求めるが、条文は「伝染病の疑いのある疫病」で意味が通じ、適用を誤らせることもない。語の選択に誤りはなく、直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.004054,
+"confirmed": false,
+"unit_id": "355RJNJ10008000|main|6|1|2|",
+"unit_label": "第6条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.01312325,
+"errors": 0,
+"error_messages": []
+}

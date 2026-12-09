@@ -1,0 +1,50 @@
+{
+"law": "420M60000080032",
+"units": 30,
+"chars": 2234,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "420M60000080032",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該投資有限責任組合の組合契約書",
+"fix": "当該投資事業有限責任組合の組合契約書",
+"explanation": "直前で「投資事業有限責任組合」と記載しており、これを受ける箇所で「事業」が脱落している。",
+"related": "U8",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7348e43562",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第2条第2項第1号の括弧内は「当該投資有限責任組合の組合契約書」とあるが、直前(および第1項第1号)では「投資事業有限責任組合」と表記している。「投資有限責任組合」という名称の法令上の組合は存在せず、「事業」の脱落と認められる。意味は文脈から通じるため影響は小さい。",
+"v_fix": "「当該投資事業有限責任組合の組合契約書」に改める。",
+"v_cost": 0.004384,
+"r_verdict": "upheld",
+"r_reason": "提供された第2条第2項第1号の条文を確認すると、括弧内で「出資先が投資事業有限責任組合である場合にあっては、当該投資有限責任組合の…」と記載されています。第1項第1号では「当該投資事業有限責任組合」と正確に表記されており、略称の定義等も存在しません。法令上の名称としても不正確であり、「事業」の文字が脱落した現行条文の明白な誤植と認められます。したがって、指摘を崩すことはできません。",
+"r_decisive": "1",
+"r_cost": 0.013284,
+"confirmed": true,
+"unit_id": "420M60000080032|main|2|2|1|",
+"unit_label": "第2条第2項第1号",
+"scope": "main"
+}
+],
+"cost": 0.026017250000000002,
+"errors": 0,
+"error_messages": []
+}

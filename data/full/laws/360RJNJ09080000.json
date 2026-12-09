@@ -1,0 +1,45 @@
+{
+"law": "360RJNJ09080000",
+"units": 34,
+"chars": 2274,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "360RJNJ09080000",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "扶養手当又は民間事業所その他のこれに相当する手当の支給",
+"fix": "扶養手当又は民間事業所等におけるこれに相当する手当の支給",
+"explanation": "「その他の」で並列される「民間事業所」と「手当」は同種のものではなく、文意が通らない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa96db072f4",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「民間事業所その他のこれに相当する手当」は「民間事業所の（支給する）扶養手当その他のこれに相当する手当」という趣旨ではなく、「扶養手当又は民間事業所その他のこれに相当する手当」で、「民間事業所その他（の機関）が支給するこれに相当する手当」と読める。「その他の」は「民間事業所」と「手当」を並列するのではなく、「民間事業所その他のこれに相当する手当」という慣用的な表現で、「扶養手当に相当する手当（民間事業所のものを含む）」の意に解せる。文意は通じ、法令上の慣行の範囲内であり、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.004712,
+"confirmed": false,
+"unit_id": "360RJNJ09080000|main|2|1|1|",
+"unit_label": "第2条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.01660125,
+"errors": 0
+}

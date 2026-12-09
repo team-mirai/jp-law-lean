@@ -1,0 +1,50 @@
+{
+"law": "327M50000840002",
+"units": 24,
+"chars": 3043,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "327M50000840002",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "返還政令第七条第四項各項に掲げる財産の区分に応じ当該各号に掲げる時",
+"fix": "返還政令第七条第四項各号に掲げる財産の区分に応じ当該各号に掲げる時",
+"explanation": "返還政令第七条第四項には財産の区分を掲げる各号があり、後続の「当該各号」とも対応する。",
+"related": "U10、返還政令第7条第4項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffa86146e5f",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "返還政令第7条第4項には第1号から第4号までの各号があり、項を並べた規定ではない。同じ文中の「当該各号」や第5条第1項の「第七条第四項各号」、本条第2項の「各号」とも食い違うため、「各項」は「各号」の誤記と認められる。意味は通じるので影響は小さい。",
+"v_fix": "「返還政令第七条第四項各項に掲げる財産の区分に応じ」を「返還政令第七条第四項各号に掲げる財産の区分に応じ」に改める。",
+"v_cost": 0.008916,
+"r_verdict": "upheld",
+"r_reason": "原文の第7条第1項には「第七条第四項各項」とありますが、参照先の返還政令第7条第4項には第1号から第4号までの各号が置かれています。また、直後に「当該各号」と受けており、同命令第5条第1項でも「第七条第四項各号」と正しく表記されていることから、「各項」は「各号」の明白な誤記と認められ、指摘は覆りません。",
+"r_decisive": "1",
+"r_cost": 0.015608,
+"confirmed": true,
+"unit_id": "327M50000840002|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.040487,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "427RJNJ01064000",
+"units": 53,
+"chars": 3738,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "427RJNJ01064000",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "組織委員会は、令和三年オリンピック・パラリンピック特措法第十六条第一項の規定に基づき職員の派遣を要請しようとするときは",
+"fix": "組織委員会の解散に伴う規定の廃止等の措置",
+"explanation": "組織委員会は令和四年に解散し、清算を終了しているため、新たに職員の派遣を要請することはできない。",
+"related": "U0",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F19ba2f1b37",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "組織委員会解散の事実を理由とした誤検出",
+"reason": "指摘は組織委員会が解散・清算したため派遣要請ができないという事実面の問題を述べているが、これは条文の記載そのものの誤りではない。規則は組織委員会の存在を前提に派遣手続を定めており、条文内の参照や文言に不整合はない。組織委員会の解散で適用の余地がなくなったとしても、それは規則の失効・廃止の問題であって、第5条第1項の誤りではない。",
+"v_fix": "",
+"v_cost": 0.0044,
+"confirmed": false,
+"unit_id": "427RJNJ01064000|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.023063,
+"errors": 0,
+"error_messages": []
+}

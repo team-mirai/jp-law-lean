@@ -1,0 +1,46 @@
+{
+"law": "361AC0000000066",
+"units": 379,
+"chars": 32897,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 197,
+"law": "361AC0000000066",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第二項の規定により当該外国法事務弁護士の登録に付記された事項を抹消しなければならない",
+"fix": "第二項の規定により当該外国法事務弁護士の登録に付記された事項のうち、当該届出に係るものを抹消しなければならない",
+"explanation": "弁護士の雇用と外国法共同事業の両方を行っている場合、一方をやめた旨の届出により、他方に係る付記事項も抹消することになる。",
+"related": "U190,U193,U196",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fab8a261275",
+"check": "reading",
+"unit": 197,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第6項は、第5項の届出(雇用または外国法共同事業の一方をやめた旨)があったとき、第2項で付記された事項を抹消すると定める。「抹消」の対象は第5項の届出に係る事項と文脈上読め、他方に係る付記まで抹消するとは解されない。第3項・第4項の「訂正」と同様の書き方で、条文の欠落や誤りではない。解釈上の懸念は運用や会則で扱う問題で、条文の文言の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005632,
+"confirmed": false,
+"unit_id": "361AC0000000066|main|52|6||",
+"unit_label": "第52条第6項",
+"scope": "main"
+}
+],
+"cost": 0.16152425,
+"errors": 0,
+"error_messages": []
+}

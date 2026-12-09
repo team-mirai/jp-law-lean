@@ -1,0 +1,45 @@
+{
+"law": "414AC0000000136",
+"units": 221,
+"chars": 16169,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 148,
+"law": "414AC0000000136",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第一項の規定により委任された権限及び前項の規定による権限を金融庁長官に委任する。",
+"fix": "第一項の規定により委任された権限を金融庁長官に委任する。",
+"explanation": "前項は立入検査の結果を主務大臣に報告することを定めており、委任すべき権限を規定していない。",
+"related": "U147",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F05210adc3c",
+"check": "reading",
+"unit": 148,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "「前項の規定による権限」は、第2項に基づく内閣総理大臣の権限(立入検査結果の報告に関するもの)を指すと読める。第1項で委任された検査権限と合わせて金融庁長官に委任する定型的な書き方で、参照先は誤っていない。",
+"v_fix": "",
+"v_cost": 0.007464,
+"confirmed": false,
+"unit_id": "414AC0000000136|main|39|3||",
+"unit_label": "第39条第3項",
+"scope": "main"
+}
+],
+"cost": 0.07231225,
+"errors": 0
+}

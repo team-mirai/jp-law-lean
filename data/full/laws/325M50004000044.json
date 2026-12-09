@@ -1,0 +1,46 @@
+{
+"law": "325M50004000044",
+"units": 102,
+"chars": 3656,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 93,
+"law": "325M50004000044",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該報告を受けた月毎月分について建築物災害統計調査票を作成し",
+"fix": "当該報告を受けた月分について建築物災害統計調査票を作成し",
+"explanation": "「月毎月分」は「月」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1a27fdee8f",
+"check": "reading",
+"unit": 93,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「月毎月分」は「当該報告を受けた月」+「毎月分」と区切れば読めます。一方、「月毎」+「月分」と読むと「月」が重複し、不自然な表現になります。ただ、与えられた本文だけでは、これが誤記なのか、原文どおりの特殊な言い回しなのかを断定できません。災害補正報告を月ごとに調査票へまとめる趣旨は読み取れ、意味が変わるほどの問題とは言えません。他の条文や原文との照合が必要です。",
+"v_fix": "",
+"v_cost": 0.012462,
+"confirmed": false,
+"unit_id": "325M50004000044|main|22|1||",
+"unit_label": "第22条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02947125,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "419AC0000000037",
+"units": 250,
+"chars": 26689,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 110,
+"law": "419AC0000000037",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "その執行を終わらず、又は執行を受けないこととなっていないとき。",
+"fix": "その執行を終わらず、かつ、執行を受けないこととなっていないとき。",
+"explanation": "「又は」では、刑の執行を終えた場合でも、執行を受けないこととなっていなければ該当し、引渡しの命令を延期できることになる。",
+"related": "U108",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F898d6f0c9b",
+"check": "reading",
+"unit": 110,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "否定形に続く「又は」の読み違い",
+"reason": "「終わらず、又は受けないこととなっていない」は否定形の並列で、「執行を終わっておらず、かつ執行を受けないこととなってもいない」の意味になる。刑の執行を終えた場合は「終わらず」に当たらず該当しない。指摘は「又は」を選択的に読んだ誤解であり、条文に誤りはない。",
+"v_fix": "",
+"v_cost": 0.008264,
+"confirmed": false,
+"unit_id": "419AC0000000037|main|26|1|2|",
+"unit_label": "第26条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.13324575000000002,
+"errors": 0,
+"error_messages": []
+}

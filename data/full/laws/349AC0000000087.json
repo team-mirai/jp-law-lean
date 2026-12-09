@@ -1,0 +1,46 @@
+{
+"law": "349AC0000000087",
+"units": 12,
+"chars": 777,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "349AC0000000087",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "その業務に従事する者が前項の罪を犯したときは",
+"fix": "対象となる業務を特定する語が必要",
+"explanation": "前項には業務への言及がなく、「その業務」が何を指すか明示されていない。加重処罰の対象となる業務を特定する必要がある。",
+"related": "U8",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8eebf7d8bb",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指示語の解釈上の問題で、条文の誤りではない",
+"reason": "第2項の「その業務」は、第1項の罪にあたる行為(航空の危険を生じさせ、または航行中の航空機を墜落・破壊させる行為)に関わる業務、すなわち航空機の運航などに携わる業務を指すと読める。第1項に「業務」の語がなくても、「その」は第1項の罪の行為と結び付く業務を受ける言い方として通じる。これは加重処罰を定める立法上の書き方であり、参照先の誤りや語の誤用ではない。なお、私の記憶する原文もこの文言である。",
+"v_fix": "",
+"v_cost": 0.01163,
+"confirmed": false,
+"unit_id": "349AC0000000087|main|6|2||",
+"unit_label": "第6条第2項",
+"scope": "main"
+}
+],
+"cost": 0.02315175,
+"errors": 0,
+"error_messages": []
+}

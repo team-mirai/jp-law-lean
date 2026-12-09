@@ -1,0 +1,46 @@
+{
+"law": "334M50000002058",
+"units": 77,
+"chars": 4463,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 73,
+"law": "334M50000002058",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "閉合差｜１．５ｃｍ√Ｓ",
+"fix": "閉合差｜１．５ｃｍ√Ｓ（Ｓは水準路線の延長をキロメートル単位で表した数値）",
+"explanation": "閉合差の制限値に用いるＳが定義されておらず、計算に用いる値が明示されていない。",
+"related": "U13",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6361ded61b",
+"check": "reading",
+"unit": 73,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "測量系の別表における記号Sの慣行的用法",
+"reason": "別表第一は水準測量の観測値の制限を示すもので、「１．５ｃｍ√Ｓ」のＳは路線長(km)を表す。公共測量作業規程準則など測量系の規程で同様の表記が通例であり、直前の行にも「１ｋｍにつき」とあって単位が読み取れる。Ｓの定義が別表内にないのは書き方の慣行であり、条文の誤りとはいえない。なお本文の抽出が断片的で、定義は本則の該当条に置かれている可能性もある。",
+"v_fix": "",
+"v_cost": 0.003828,
+"confirmed": false,
+"unit_id": "334M50000002058|appdx:0||||",
+"unit_label": "別表第一",
+"scope": "appdx:0"
+}
+],
+"cost": 0.020858500000000002,
+"errors": 0,
+"error_messages": []
+}

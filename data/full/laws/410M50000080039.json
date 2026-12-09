@@ -1,0 +1,46 @@
+{
+"law": "410M50000080039",
+"units": 111,
+"chars": 9976,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 43,
+"law": "410M50000080039",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "政令で定める率（以下、単に「政令で定める率」という。）を乗じて得た金額",
+"fix": "政令で定める率（以下、単に「政令で定める率」という。）をスポーツ振興投票券の売上金額に乗じて得た金額",
+"explanation": "率を乗じる対象が本文に記されていない。法第十三条第一項では、スポーツ振興投票券の売上金額に率を乗じることとされている。",
+"related": "法第13条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe4fc38ab0a",
+"check": "reading",
+"unit": 43,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "not_error",
+"reason": "「法第十三条第一項に規定する政令で定める率」と引用しており、乗じる対象(売上金額)は法第13条第1項で特定される。各号の払戻対象基礎額・配分金額も法の定義語であり、規則が法の定義に委ねて対象を省略するのは通常の書き方で、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.01136,
+"confirmed": false,
+"unit_id": "410M50000080039|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0578615,
+"errors": 0,
+"error_messages": []
+}

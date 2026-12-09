@@ -1,0 +1,45 @@
+{
+"law": "404AC0000000051",
+"units": 705,
+"chars": 58765,
+"requests": 13,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 363,
+"law": "404AC0000000051",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第百二十一条の二及び前条第一項の規定は、前項の認定の更新に準用する。",
+"fix": "第百二十一条の二の規定は、前項の認定の更新に準用する。",
+"explanation": "前条第一項は、認定特定計量証明事業者による計量証明書の交付に関する規定であり、認定の更新に準用する内容ではない。",
+"related": "U359",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Faa89fd0f62",
+"check": "reading",
+"unit": 363,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "準用規定の読み違いの可能性が高い",
+"reason": "前条(第121条の3)第1項は「前条の認定を受けた者」が証明書を交付できる旨の規定で、第121条の2の認定を前提にしている。更新を受けた認定にも同じ効果を及ぼす趣旨で準用していると読める。準用先として不自然とまでは言えず、参照の誤りと断定できる根拠は本文からは見当たらない。",
+"v_fix": "",
+"v_cost": 0.017502,
+"confirmed": false,
+"unit_id": "404AC0000000051|main|121_4|2||",
+"unit_label": "第121の4条第2項",
+"scope": "main"
+}
+],
+"cost": 0.27873225,
+"errors": 0
+}

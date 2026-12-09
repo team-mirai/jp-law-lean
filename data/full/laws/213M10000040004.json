@@ -1,0 +1,46 @@
+{
+"law": "213M10000040004",
+"units": 19,
+"chars": 845,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "213M10000040004",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "四分半利付英貨公債ハ額面百磅ニ付左ノ価格ヲ以テ前条ノ払込金ニ代用スルコトヲ得",
+"fix": "代用に用いる価格の記載を補う。",
+"explanation": "「左ノ価格」とあるが、第8条には代用価格が記載されていない。",
+"related": "第8条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F21ef72b7e0",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出の欠落(表・号の未取得)",
+"reason": "「左ノ価格」は、本文の後に続く価格表や各号を指す旧法令の通常の書き方である。この規程は明治期の勅令などで、第8条の後段に代用価格(例:払込期日別の額面百磅あたりの価格)が列記されていたと考えられる。与えられた本文にそれが含まれないのは、表や別記部分の抽出漏れの可能性が高く、条文そのものの誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.003714,
+"confirmed": false,
+"unit_id": "213M10000040004|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0121745,
+"errors": 0,
+"error_messages": []
+}

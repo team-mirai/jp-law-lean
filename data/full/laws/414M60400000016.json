@@ -1,0 +1,46 @@
+{
+"law": "414M60400000016",
+"units": 75,
+"chars": 5628,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 49,
+"law": "414M60400000016",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "かつ、状況が急迫し命令を受けることができないとき",
+"fix": "かつ、状況が急迫し指示を受けることができないとき",
+"explanation": "設定の変更について、第12条第1項は現場指揮官が「指示」をすると定めているが、ただし書では「命令」を受けることができない場合としている。",
+"related": "U47",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F90a05731ba",
+"check": "reading",
+"unit": 49,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指示と命令の用語差(警察組織内の上司の指示は職務命令に含まれる)",
+"reason": "第1項の「指示」は現場指揮官が指定警察官に出す上司の職務上の指示であり、警察の職務執行では職務命令の性質を持つ。ただし書の「命令を受けることができない」は、その指示を含む上官の命令一般を指す表現で、意味は通じ適用を誤らせない。規範は他の条でも指示・命令を併用しており、用語の不統一はあっても条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.005042,
+"confirmed": false,
+"unit_id": "414M60400000016|main|12|3||",
+"unit_label": "第12条第3項",
+"scope": "main"
+}
+],
+"cost": 0.03489925,
+"errors": 0,
+"error_messages": []
+}

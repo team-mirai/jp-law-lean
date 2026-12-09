@@ -1,0 +1,46 @@
+{
+"law": "412M50000010002",
+"units": 129,
+"chars": 7526,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 113,
+"law": "412M50000010002",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "法第十一条第二項本文及び令第十二条第四項",
+"fix": "法第十一条第二項及び令第十二条第四項",
+"explanation": "法第十一条第二項にはただし書がなく、「本文」と区別すべき部分がない。",
+"related": "後見登記等に関する法律第11条第2項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcd7b47913b",
+"check": "reading",
+"unit": 113,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "提示された参照先本文の欠落による誤検出",
+"reason": "省令33条2項は、一定の場合に現金による手数料納付を認めている。これは、法11条2項に「ただし、法務省令で定める場合には、現金をもってすることができる」という趣旨のただし書があり、省令に委任されていることを示す。提示された法11条2項の本文はただし書が抜けた抽出と見られる。したがって「本文」の表記は適切で、令12条4項には「本文」を付けていない点とも整合する。",
+"v_fix": "",
+"v_cost": 0.009528,
+"confirmed": false,
+"unit_id": "412M50000010002|main|33|1||",
+"unit_label": "第33条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04439775,
+"errors": 0,
+"error_messages": []
+}

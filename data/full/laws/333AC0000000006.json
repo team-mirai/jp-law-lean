@@ -1,0 +1,46 @@
+{
+"law": "333AC0000000006",
+"units": 625,
+"chars": 62417,
+"requests": 15,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 491,
+"law": "333AC0000000006",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "警察職員に立ち入り、検査させ、又は関係者に質問させる",
+"fix": "警察職員に立ち入らせ、検査させ、又は関係者に質問させる",
+"explanation": "警察職員に立入りをさせる規定なので、「立ち入り」は使役形の「立ち入らせ」とする必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff3c146279d",
+"check": "reading",
+"unit": 491,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "not_error",
+"reason": "「警察職員に立ち入り、検査させ、又は関係者に質問させる」は、「警察職員に(立ち入り、検査)させ、又は関係者に質問させる」という構文である。「立ち入り」は連用形で「検査」と並び、「させ」が両方にかかる。立入りと検査を行う主体はどちらも警察職員で、「立ち入らせ」とする必要はない。同種の立入検査規定でも「職員に立ち入り、検査させ」と書くのが通例で、誤りではない。",
+"v_fix": "",
+"v_cost": 0.008092,
+"confirmed": false,
+"unit_id": "333AC0000000006|main|27_2|2||",
+"unit_label": "第27の2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.33564324999999995,
+"errors": 0,
+"error_messages": []
+}

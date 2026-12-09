@@ -1,0 +1,49 @@
+{
+"law": "427M60002000015",
+"units": 186,
+"chars": 5224,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 181,
+"law": "427M60002000015",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "岐阜試験場は、各務ヶ原市に置く。",
+"fix": "岐阜試験場は、各務原市に置く。",
+"explanation": "市の正式名称は「各務原市」であり、「各務ヶ原市」ではない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F05d76c09dd",
+"check": "reading",
+"unit": 181,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "地名の表記誤り(市名の「ヶ」の混入)",
+"reason": "岐阜県の市の正式名称は「各務原市」(かかみがはらし)で、「ヶ」は入らない。「各務ヶ原市」という市は存在しない。所在地は読めば分かるので意味は通じるが、位置を定める規定の地名表記としては誤記であり、直すべきである。",
+"v_fix": "「岐阜試験場は、各務原市に置く。」に改める。",
+"v_cost": 0.007026,
+"r_verdict": "upheld",
+"r_reason": "提供された条文本文には「各務ヶ原市」と記載されているため、指摘の前提は成り立つ。岐阜県に存在する市の正式名称は「各務原市」であり、「ヶ」は含まれない。市の名称として明らかな誤記であるため、指摘のとおり条文の誤りと言い切れ、判断は崩せない。",
+"r_decisive": "",
+"r_cost": 0.025952,
+"confirmed": true,
+"unit_id": "427M60002000015|main|50|1||",
+"unit_label": "第50条第1項",
+"scope": "main"
+}
+],
+"cost": 0.05372275,
+"errors": 0
+}

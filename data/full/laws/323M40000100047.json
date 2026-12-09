@@ -1,0 +1,46 @@
+{
+"law": "323M40000100047",
+"units": 139,
+"chars": 7144,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "323M40000100047",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "精神の機能の障害又は麻薬、大麻若しくはあへんの中毒者であるかないか",
+"fix": "精神の機能の障害を有する者又は麻薬、大麻若しくはあへんの中毒者であるかないか",
+"explanation": "「障害」であるかないかではなく、障害を有する者であるかないかを診断する趣旨と読める。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc697ce7978",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「視覚、聴覚、音声機能若しくは言語機能若しくは精神の機能の障害…であるかないか」は、医師法第4条第1号の「心身の障害により医師の業務を適正に行うことができない者」を受けた欠格事由の確認の書式的表現で、「障害の有無」を診断する趣旨は十分に読み取れる。法令でよく見られる簡略な言い回しであり、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004648,
+"confirmed": false,
+"unit_id": "323M40000100047|main|1_3|2|3|",
+"unit_label": "第1の3条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.038920249999999997,
+"errors": 0,
+"error_messages": []
+}

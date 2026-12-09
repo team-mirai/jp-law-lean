@@ -1,0 +1,50 @@
+{
+"law": "407M50000008033",
+"units": 12,
+"chars": 2265,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "407M50000008033",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "同条第五項に規定する性風俗特殊営業の用に供するもの以外のもの",
+"fix": "同条第五項に規定する性風俗関連特殊営業の用に供するもの以外のもの",
+"explanation": "参照先の第五項が定義する用語は「性風俗関連特殊営業」であり、「関連」が欠けている。",
+"related": "風俗営業等の規制及び業務の適正化等に関する法律第2条第5項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F504dfe2e9b",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "風営法第2条第5項が定義するのは「性風俗関連特殊営業」である。省令の「性風俗特殊営業」は、風営法の改正前の用語がそのまま残ったものとみられ、参照先に存在しない語になっている。意味は通じるので影響は小さいが、現行の条文として用語の不一致は直すべきである。",
+"v_fix": "「同条第五項に規定する性風俗関連特殊営業」に改める。",
+"v_cost": 0.01616,
+"r_verdict": "upheld",
+"r_reason": "省令第2条第2項は風営法第2条第5項に規定する用語として「性風俗特殊営業」を引用していますが、現在の風営法第2条第5項で定義されている用語は「性風俗関連特殊営業」です。法改正に伴う省令側の改正漏れとみられ、指摘の通り参照先と用語の明らかな不一致が生じているため、現行条文の誤りであるという判断は覆りません。",
+"r_decisive": "1",
+"r_cost": 0.02784,
+"confirmed": true,
+"unit_id": "407M50000008033|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0556855,
+"errors": 0,
+"error_messages": []
+}

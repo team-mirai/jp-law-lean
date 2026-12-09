@@ -1,0 +1,50 @@
+{
+"law": "403M50000400053",
+"units": 23,
+"chars": 861,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "403M50000400053",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "国内で製造される紙の古紙利用率が令和七年度までに六十五パーセントに向上することを目標とするものとする。",
+"fix": "新たな目標年度が必要",
+"explanation": "基準日には令和七年度が終了しており、同年度までに向上させる目標を今から達成することはできない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0565e27717",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "expired_target_year",
+"reason": "「令和七年度まで」に古紙利用率六十五パーセントとする目標は、制定・改正当時は将来の目標として正しく書かれていた。基準日の2026年12月8日には令和七年度が終了しており、期限としての意味は失われている。ただし条文の書き誤りではなく、目標年度の経過による時間の経過の問題である。第1項前段の向上義務自体は引き続き有効で、適用を誤らせるほどの影響は小さい。",
+"v_fix": "新しい目標年度と目標値を定めて改正する。例えば「令和◯年度までに◯◯パーセント」とする。改正しない場合は、目標部分を削るか、期限を置かない書き方にする。",
+"v_cost": 0.008668,
+"r_verdict": "refuted",
+"r_reason": "基準日において目標年度が経過していても、それは法改正が行われていないという政策・立法の問題に過ぎず、現行法令の条文自体の誤りや法的な不整合には当たりません。法制執務上、目標年次が経過した規定が未改正のまま残存することは一般的であり、過去の目標値であっても条文として意味は通るため、条文の誤りとする指摘は妥当ではありません。",
+"r_decisive": "2",
+"r_cost": 0.01786,
+"confirmed": false,
+"unit_id": "403M50000400053|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.031871,
+"errors": 0,
+"error_messages": []
+}

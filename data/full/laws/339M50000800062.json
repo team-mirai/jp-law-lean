@@ -1,0 +1,46 @@
+{
+"law": "339M50000800062",
+"units": 288,
+"chars": 21169,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 238,
+"law": "339M50000800062",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該固体化学物質の化学的性質を記載した資料",
+"fix": "次の各号に掲げる事項を記載した資料",
+"explanation": "第28条第1項には第1号から第6号までがあるが、本文がこれらの号を受けていない。",
+"related": "U239〜U244",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe178805761",
+"check": "reading",
+"unit": 238,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "号を受ける文言の欠落との指摘(実際は、号が本文の資料の内容を例示する形)",
+"reason": "第28条第1項本文は「化学的性質を記載した資料」とだけ述べ、第1号から第6号は、その化学的性質の具体的内容を列挙する構造になっている。本文が「次の各号に掲げる事項」と明示して号を受けていない点は不自然だが、原文の書きぶりの問題と考えられる。抽出の際に号が欠落・誤って付されたか、元の条文の体裁による可能性もある。本文だけでは条文の誤りと断定できず、意味も通じるため、誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.006904,
+"confirmed": false,
+"unit_id": "339M50000800062|main|28|1||",
+"unit_label": "第28条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0970365,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "416M60001000012",
+"units": 76,
+"chars": 3372,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 42,
+"law": "416M60001000012",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "前項の規定により当該事業計画の認可を申請するときに添付した",
+"fix": "第一項の規定により当該事業計画の認可を申請するときに添付した",
+"explanation": "資金計画書及び収支計画書の添付を定めているのは第一項であり、前項である第二項ではない。",
+"related": "U40、U41",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdfbc52aedc",
+"check": "reading",
+"unit": 42,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第10条第3項後段の「前項の規定により当該事業計画の認可を申請するときに添付した資金計画書又は収支計画書」は、添付を定める第1項の規定を指すはずである。第2項は事業計画の内容要件を定めるだけで、認可申請や書類添付の規定ではない。したがって「前項」は不適切で、第3項から見て二つ前の第1項を指すべきである。ただし趣旨は文脈から理解でき、適用を誤らせる程度は小さい。",
+"v_fix": "「前項の規定により」を「第一項の規定により」に改める。",
+"v_cost": 0.00452,
+"r_verdict": "upheld",
+"r_reason": "第3項にある「前項の規定により当該事業計画の認可を申請するときに添付した」という記述について、直前の第2項には認可申請や書類の添付についての規定はなく、それらを定めているのは第1項です。したがって、「前項」の参照先が不適切であるという校閲者の指摘は正しく、現行条文の明確な誤りと言えるため、どの観点からも崩すことはできません。",
+"r_decisive": "1",
+"r_cost": 0.015884,
+"confirmed": true,
+"unit_id": "416M60001000012|main|10|3||",
+"unit_label": "第10条第3項",
+"scope": "main"
+}
+],
+"cost": 0.03376825,
+"errors": 0,
+"error_messages": []
+}

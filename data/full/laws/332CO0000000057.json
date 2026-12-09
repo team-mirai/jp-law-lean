@@ -1,0 +1,46 @@
+{
+"law": "332CO0000000057",
+"units": 250,
+"chars": 11970,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 233,
+"law": "332CO0000000057",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "移入の年月日並びに移入先の者の住所及び氏名又は名称",
+"fix": "移入の年月日並びに引渡人の住所及び氏名又は名称",
+"explanation": "移入先は記帳義務者側であり、移入した揮発油の相手方を記載するには引渡人を指す必要がある。第二項第一号も移入時の引渡人を記載事項としている。",
+"related": "U235",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff39ee6c50f",
+"check": "reading",
+"unit": 233,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "用語の不統一にとどまり誤りではない",
+"reason": "「移入先の者」は文脈上、移入に係る取引の相手方を指すと読め、記帳義務者自身を指すとは解されない。第4項第3号の「返品先の者」と同様に相手方を表す語で、引渡人と表現が異なるだけで意味は通じる。適用を誤らせる誤りではない。",
+"v_fix": "",
+"v_cost": 0.011212,
+"confirmed": false,
+"unit_id": "332CO0000000057|main|17|1|6|",
+"unit_label": "第17条第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.07286725,
+"errors": 0,
+"error_messages": []
+}

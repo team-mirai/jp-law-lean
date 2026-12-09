@@ -1,0 +1,46 @@
+{
+"law": "325AC0000000114",
+"units": 58,
+"chars": 6000,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 57,
+"law": "325AC0000000114",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前項の規定により支出して旅費の精算に因つて生ずる",
+"fix": "前項の規定により支出した旅費の精算に因つて生ずる",
+"explanation": "前項の規定により支出した旅費の精算について定める文脈であり、「支出して」は「支出した」の誤り。",
+"related": "U56",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4d2716114a",
+"check": "reading",
+"unit": 57,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "原文どおりの表記",
+"reason": "「前項の規定により支出して旅費の精算に因つて生ずる返納金」は、「支出した旅費の精算」とすべき所が「支出して旅費の精算」となっており一見不自然。ただしこれは昭和期の原文表記が現行法でもそのまま残っているもので、「概算で支出して(おいた)旅費の精算」と読め、意味も通じる。条文の誤りとして直すべきものではない。「支出した」への修正は改正でしか行えず、現行条文の不整合とも言えない。",
+"v_fix": "",
+"v_cost": 0.004188,
+"confirmed": false,
+"unit_id": "325AC0000000114|suppl|-|4||",
+"unit_label": "附則第4項",
+"scope": "suppl"
+}
+],
+"cost": 0.027714,
+"errors": 0,
+"error_messages": []
+}

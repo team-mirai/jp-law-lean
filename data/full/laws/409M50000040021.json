@@ -1,0 +1,46 @@
+{
+"law": "409M50000040021",
+"units": 161,
+"chars": 15611,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 51,
+"law": "409M50000040021",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "前項の申請書には、次に掲げる書類を添付しなければならない。",
+"fix": "平成九年経過措置政令第二十二条の規定による認可の申請書には、次に掲げる書類を添付しなければならない。",
+"explanation": "前項は認可の申請に当たり明らかにすべき事項を定めているが、申請書は規定していない。",
+"related": "U46",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb8a5ff5fe5",
+"check": "reading",
+"unit": 51,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(申請書の規定は引用先の政令にある)",
+"reason": "第1項は、平成九年経過措置政令第22条第3号が申請書の記載事項として定める「財務省令で定める事項」を規定している。同号は申請書の記載事項を前提にしており、第1項の事項は申請書に記載する事項そのものである。第2項の「前項の申請書」は、第1項が定める事項を記載する申請書を指す。この書き方は法令でよく用いられ、参照先に誤りはない。",
+"v_fix": "",
+"v_cost": 0.00447,
+"confirmed": false,
+"unit_id": "409M50000040021|main|10|2||",
+"unit_label": "第10条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0814745,
+"errors": 0,
+"error_messages": []
+}

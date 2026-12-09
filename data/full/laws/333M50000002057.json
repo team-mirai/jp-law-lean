@@ -1,0 +1,46 @@
+{
+"law": "333M50000002057",
+"units": 57,
+"chars": 2530,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 35,
+"law": "333M50000002057",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "当該職員の属する地方公共団体の長",
+"fix": "特定地方独立行政法人の職員について、調査票の提出先を定める。",
+"explanation": "第3条は特定地方独立行政法人の職員を調査対象に含めているが、その職員は当該法人に属するため、「属する地方公共団体の長」を提出先とすることができない。",
+"related": "U2",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbc9b685145",
+"check": "reading",
+"unit": 35,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(特定地方独立行政法人職員の提出先の解釈)",
+"reason": "第3条第1項は、都道府県・市町村の職員と並べて特定地方独立行政法人の職員も調査対象としている。この規則は法人を地方公共団体に準ずるものとして扱っており、第3条第2項にも法人の規程の読替えがある。第8条第1項の「地方公共団体の長」を法人の長と読むことは、規則全体の運用上自然である。法人の職員の提出先が別途定められていないことは、条文の誤りとまでは言えない。書き方が簡略なだけで、意味の通らない規定でも適用を誤らせる規定でもない。",
+"v_fix": "",
+"v_cost": 0.008862,
+"confirmed": false,
+"unit_id": "333M50000002057|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.028306249999999998,
+"errors": 0,
+"error_messages": []
+}

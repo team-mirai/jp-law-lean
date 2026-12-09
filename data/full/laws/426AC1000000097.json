@@ -1,0 +1,50 @@
+{
+"law": "426AC1000000097",
+"units": 3,
+"chars": 342,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "426AC1000000097",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "平成二十七年四月一日までに、介護・障害福祉従事者の賃金水準その他の事情を勘案し",
+"fix": "検討・措置の実施状況を踏まえ、期限又は規定の要否を見直す。",
+"explanation": "政府が検討を加える期限として定められた平成二十七年四月一日は、基準日時点で既に過ぎている。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F228f85a9bd",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "expired_deadline_in_completed_review_clause",
+"reason": "「平成二十七年四月一日までに」は政府の検討期限を定めた規定で、基準日(2026年12月8日)では期限が過ぎている。ただし、期限を過ぎた検討規定は法令にそのまま残るのが通例で、書かれた当時は正しかった。期限後は実質的な役目を終えているが、条文の誤りとして直すべきものではない。",
+"v_fix": "",
+"v_cost": 0.0039,
+"r_verdict": "refuted",
+"r_reason": "指摘は期限経過を理由に規定の修正を求めているが、法制執務の慣行上、検討期限が過ぎた規定であっても、明示的な改正や廃止が行われない限り法令上にそのまま残されるのが通例である。したがって、現行条文に過去の日付が記述されているからといって、条文の誤りや不整合に当たるわけではない。",
+"r_decisive": "2",
+"r_cost": 0.011246,
+"confirmed": false,
+"unit_id": "426AC1000000097|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.0225015,
+"errors": 0,
+"error_messages": []
+}

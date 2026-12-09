@@ -1,0 +1,46 @@
+{
+"law": "410M50000040003",
+"units": 45,
+"chars": 3714,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "410M50000040003",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "券面の五分の二以上が残存するものについては額面価格の半額をもって",
+"fix": "券面の五分の二以上三分の二未満が残存するものについては額面価格の半額をもって",
+"explanation": "券面の三分の二以上が残存する場合は五分の二以上にも該当するため、同じ券について全額と半額の双方で引き換えることになる。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F83ac0d384f",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "段階的基準の読み違い",
+"reason": "「三分の二以上は全額、五分の二以上は半額」という書き方は、段階的な基準を示す通常の形式である。上位の基準に該当する券は全額、それより下位の基準にのみ該当する券は半額と読むのが自然で、同じ券を二重に引き換える意味にはならない。「五分の二以上」は「三分の二未満」を含意する文脈であり、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004224,
+"confirmed": false,
+"unit_id": "410M50000040003|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.022807,
+"errors": 0,
+"error_messages": []
+}

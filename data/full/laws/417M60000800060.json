@@ -1,0 +1,46 @@
+{
+"law": "417M60000800060",
+"units": 85,
+"chars": 3620,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "417M60000800060",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "法第四十一条の十九の二第三号及び法第四十一条の二十において準用する法第四十条各号のいずれにも該当しない",
+"fix": "法第四十一条の十九の二第三号に適合し、かつ、法第四十一条の二十において準用する法第四十条各号のいずれにも該当しない",
+"explanation": "法第四十一条の十九の二第三号は、利害関係者に支配されているものとして所定の場合に該当するものでないことを登録要件としている。これに該当しないことを求めると、要件と逆になる。",
+"related": "法第四十一条の十九の二第三号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F26897972b8",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "法第四十一条の十九の二第三号は「利害関係者に支配されているものとして次のいずれかに該当するものでないこと」と定める。省令の「第三号…のいずれにも該当しない者」は、第三号の支配に係る各類型(イ〜ハ)にも第四十条各号にも該当しないことを意味し、要件と整合する。「第三号に該当しない」は第三号の要件を満たすという意味で、論理は逆転していない。",
+"v_fix": "",
+"v_cost": 0.007268,
+"confirmed": false,
+"unit_id": "417M60000800060|main|3|2|5|",
+"unit_label": "第3条第2項第5号",
+"scope": "main"
+}
+],
+"cost": 0.0271085,
+"errors": 0,
+"error_messages": []
+}

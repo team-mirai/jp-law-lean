@@ -1,0 +1,46 @@
+{
+"law": "339M50000010046",
+"units": 29,
+"chars": 5140,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "339M50000010046",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該各種法人等が各種外国法人等である場合にあつては",
+"fix": "当該各種法人等が各種外国法人である場合にあつては",
+"explanation": "「各種法人等」は各種法人と各種外国法人を指すが、「各種外国法人等」という区分は定義されていない。",
+"related": "U0,U1",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbd7609516d",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "読み替え規定中の文言",
+"reason": "「各種外国法人等」は条文内で独立して定義された区分ではなく、読み替え後の「各種法人等(各種外国法人を含む。以下この条において同じ。)」のうち外国法人であるものを指す表現である。元の「外国会社である場合」に対応して「各種法人等が各種外国法人等である場合」と書いても意味は明確で、適用を誤らせない。同規則の他の条文にも同様の用法があり、指摘された定義の欠落は誤りと言えない。",
+"v_fix": "",
+"v_cost": 0.02148,
+"confirmed": false,
+"unit_id": "339M50000010046|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.048046,
+"errors": 0,
+"error_messages": []
+}

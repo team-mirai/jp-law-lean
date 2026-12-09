@@ -1,0 +1,50 @@
+{
+"law": "406M50000008046",
+"units": 18,
+"chars": 1822,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "406M50000008046",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "平成十五年総務省令第四十八条",
+"fix": "平成十五年総務省令第四十八号",
+"explanation": "総務省令の番号を示す箇所であり、「条」ではなく「号」とすべきである。",
+"related": "総務省関係法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則第13条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F37f3e47b76",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "省令番号の「条」の誤記",
+"reason": "「平成十五年総務省令第四十八条」は省令の番号を示す箇所で、正しくは「第四十八号」である。省令番号に「条」を用いることはなく、「号」の誤りである。参照先の施行規則(平成15年総務省令第48号)は特定でき、意味は通じるため影響は小さい。",
+"v_fix": "「平成十五年総務省令第四十八号」に改める。",
+"v_cost": 0.004796,
+"r_verdict": "upheld",
+"r_reason": "第4条第3項の括弧書きにおいて「平成十五年総務省令第四十八条」と表記されていますが、法令の公布番号は「号」を用いて「第四十八号」とするのが法制執務上の絶対的なルールです。省令番号の単位に「条」を用いる例外的な慣行や事情は存在せず、明白な誤記と断定できます。提示されたどの観点からもこの表記を正当化することはできず、指摘を覆すことはできません。",
+"r_decisive": "",
+"r_cost": 0.013404,
+"confirmed": true,
+"unit_id": "406M50000008046|main|4|3||",
+"unit_label": "第4条第3項",
+"scope": "main"
+}
+],
+"cost": 0.03110425,
+"errors": 0,
+"error_messages": []
+}

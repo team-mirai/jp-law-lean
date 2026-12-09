@@ -1,0 +1,46 @@
+{
+"law": "342AC0000000110",
+"units": 107,
+"chars": 8312,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 76,
+"law": "342AC0000000110",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "その残余の額を出資者の出資に対しそれぞれの出資額に応じて納付",
+"fix": "その残余の額を出資者に対しそれぞれの出資額に応じて納付",
+"explanation": "納付先は出資者であり、「出資者の出資に対し」では納付先を適切に示していない。",
+"related": "U56",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F82ea67032b",
+"check": "reading",
+"unit": 76,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(定型表現)",
+"reason": "「出資者の出資に対しそれぞれの出資額に応じて納付」は、独立行政法人の積立金処分に関する通則法の規定にならった定型表現である。残余額を出資額に応じて出資者へ納付する趣旨は明確で、納付先も出資者と読める。「出資に対し」は納付の基準を示す言い回しで、余計な語ではなく、意味を誤らせる要素もない。",
+"v_fix": "",
+"v_cost": 0.004164,
+"confirmed": false,
+"unit_id": "342AC0000000110|main|29|2||",
+"unit_label": "第29条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0369125,
+"errors": 0,
+"error_messages": []
+}

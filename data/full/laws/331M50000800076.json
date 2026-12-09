@@ -1,0 +1,46 @@
+{
+"law": "331M50000800076",
+"units": 103,
+"chars": 6279,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 99,
+"law": "331M50000800076",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "告示で定める仮想状態（次条において「仮想状態」という。）において",
+"fix": "告示で定める仮想状態において",
+"explanation": "第26条の次に条はなく、「次条において」とする略称の参照先が存在しない。",
+"related": "第26条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F643960a231",
+"check": "reading",
+"unit": 99,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "次条参照の検出誤り",
+"reason": "「次条において『仮想状態』という」は、第27条以降で仮想状態を用いるための通常の略称定義である。提示されたのは第26条の本文だけで、次条が与えられていないにすぎない。船舶復原性規則は第26条の後にも条が続く構成で、「次条に条がない」とする指摘の根拠は確認できない。",
+"v_fix": "",
+"v_cost": 0.01089,
+"confirmed": false,
+"unit_id": "331M50000800076|main|26|1||",
+"unit_label": "第26条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03971475000000001,
+"errors": 0,
+"error_messages": []
+}

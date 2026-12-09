@@ -1,0 +1,50 @@
+{
+"law": "414M60400000011",
+"units": 157,
+"chars": 13739,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 78,
+"law": "414M60400000011",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "大麻草の裁培の規制に関する法律",
+"fix": "大麻草の栽培の規制に関する法律",
+"explanation": "同じ法律名はU10、U43及びU57では「栽培」と表記されている。",
+"related": "U10、U43、U57",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F502cedf819",
+"check": "reading",
+"unit": 78,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "法律名の誤字(栽培→裁培)",
+"reason": "法律の正式名称は「大麻草の栽培の規制に関する法律」で、本文提示範囲の第10号、第41号(1/1)、第41号(5/2)も「栽培」と表記されている。第47号(5/8)は提示された本文が第42号で途切れており直接確認できない。ただ、指摘が引用する「裁培」が実在するなら法律名の誤字であり、意味は通じるが直すべき表記である。",
+"v_fix": "第1条第1項第47号(5/8)の「大麻草の裁培の規制に関する法律」を「大麻草の栽培の規制に関する法律」に改める。",
+"v_cost": 0.024876,
+"r_verdict": "unsure",
+"r_reason": "提示された条文のテキストは第43号の途中で途切れており、指摘対象である第47号が含まれていません。そのため、当該箇所に「裁培」という誤記が実際に存在するかどうかを、与えられた本文のみから確認・検証することはできないため。",
+"r_decisive": "1",
+"r_cost": 0.048636,
+"confirmed": false,
+"unit_id": "414M60400000011|main|1|1|47|5/8",
+"unit_label": "第1条第1項第47号(5/8)",
+"scope": "main"
+}
+],
+"cost": 0.12009425,
+"errors": 0,
+"error_messages": []
+}

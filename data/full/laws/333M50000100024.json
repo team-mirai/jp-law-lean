@@ -1,0 +1,50 @@
+{
+"law": "333M50000100024",
+"units": 198,
+"chars": 27231,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 181,
+"law": "333M50000100024",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第十七条の二第四項及び第五項に規定する届出の期限が",
+"fix": "第十七条の二第四項に規定する届出の期限が",
+"explanation": "第十七条の二は第四項までであり、第五項は存在しない。",
+"related": "U174",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff128de9634",
+"check": "reading",
+"unit": 181,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "存在しない項への参照",
+"reason": "第17条の2は第1項から第4項までで、第5項は存在しない。期限を定めるのは第4項(十日以内・三十日以内の届書)だけなので、「及び第五項」は削除された項への参照が残ったとみられる。第4項への適用は読み取れるため、意味は通じる書き誤りにとどまる。",
+"v_fix": "「第十七条の二第四項及び第五項に規定する届出の期限が」を「第十七条の二第四項に規定する届出の期限が」に改める。",
+"v_cost": 0.008544,
+"r_verdict": "upheld",
+"r_reason": "提供された条文の通り、第17条の2は第4項までしか存在せず、第5項はありません。しかし、第21条第1項では「第十七条の二第四項及び第五項に規定する届出の期限」と存在しない第5項を参照しています。過去の改正による項の削除等の際に、第21条の参照を修正し忘れたものと考えられます。いずれの観点からもこの不整合を正当化することはできず、現行条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.017166,
+"confirmed": true,
+"unit_id": "333M50000100024|main|21|1||",
+"unit_label": "第21条第1項",
+"scope": "main"
+}
+],
+"cost": 0.10204125,
+"errors": 0,
+"error_messages": []
+}

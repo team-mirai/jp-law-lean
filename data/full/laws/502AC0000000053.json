@@ -1,0 +1,46 @@
+{
+"law": "502AC0000000053",
+"units": 110,
+"chars": 9521,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "502AC0000000053",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "同法第五十条の二第一項又は第五十条の十二の指定を受けた者",
+"fix": "同法第五十条の二第一項の認定を受けた者",
+"explanation": "第五十条の二第一項は電気通信番号使用計画の認定を定め、第五十条の十二は電気通信番号の職権による指定を定めている。いずれも事業者の指定を定めた規定ではない。",
+"related": "電気通信事業法第五十条の二第一項、第五十条の十二",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F874e5c588e",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "not_error",
+"reason": "電気通信事業法第五十条の二第一項は電気通信番号使用計画の「認定」、第五十条の十二は電気通信番号の「指定」を定める。ただし本条の「指定を受けた者」は、事業者の指定ではなく、電気通信番号の指定(第五十条の二第一項の認定に含まれる利用者設備識別番号の指定を含む)を受けた事業者を指す趣旨と読める。電話番号の指定を受けて電話役務を提供する事業者を示す定義として整合しており、参照先も適切で誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.006574,
+"confirmed": false,
+"unit_id": "502AC0000000053|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04499675,
+"errors": 0,
+"error_messages": []
+}

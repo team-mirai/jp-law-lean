@@ -1,0 +1,50 @@
+{
+"law": "410M50400000003",
+"units": 65,
+"chars": 4521,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "410M50400000003",
+"category": "reference",
+"type": "stale_numbering",
+"family": "reference",
+"kind": "repealed_or_moved",
+"quote": "前条第一項各号に掲げる事項を公示しなければならない。",
+"fix": "第一条第一項各号に掲げる事項を公示しなければならない。",
+"explanation": "前条は指定の基準を定める第一条の二であり、名称等を定める第一条ではない。",
+"related": "U1、U2、U9、U10、U11、U12",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F456b22b0da",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "stale_numbering",
+"reason": "第2条第1項の「前条」は、直前にある第1条の2を指す。第1条の2第1項各号は指定の基準(計画・経理的基礎・事業の公正)であり、指定したときに公示する事項として不自然。公示の対象は、第1条第1項各号の名称、住所、代表者の氏名、事務所の名称及び所在地とみるのが自然である。第1条の2が挿入されたため、「前条」が第1条を指さなくなったと考えられる。",
+"v_fix": "「前条第一項各号」を「第一条第一項各号」に改める。",
+"v_cost": 0.009868,
+"r_verdict": "upheld",
+"r_reason": "第2条第1項の「前条」は直前の第1条の2を指します。しかし、第1条の2第1項各号は指定の基準（計画、経理的基礎等）であり、指定時に公示する事項として不適切です。本来公示すべきは第1条第1項各号（名称、住所、代表者氏名等）であり、過去の改正で第1条の2が追加された際に「前条」を「第一条」に改めるのを忘れた典型的な改正漏れ（条ずれ）であるため、指摘の通り現行条文の誤りと言い切れます。",
+"r_decisive": "3",
+"r_cost": 0.017072,
+"confirmed": true,
+"unit_id": "410M50400000003|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04388675,
+"errors": 0,
+"error_messages": []
+}

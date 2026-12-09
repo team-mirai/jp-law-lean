@@ -1,0 +1,15 @@
+{
+"law": "504M60000200039",
+"units": 342,
+"chars": 19445,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.09723375,
+"errors": 0,
+"error_messages": []
+}

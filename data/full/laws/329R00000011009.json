@@ -1,0 +1,46 @@
+{
+"law": "329R00000011009",
+"units": 28,
+"chars": 1016,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "329R00000011009",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "史跡（特別史跡を含む。以下同じ。）名勝（特別名勝を含む。以下同じ。）",
+"fix": "史跡（特別史跡を含む。以下同じ。）、名勝（特別名勝を含む。以下同じ。）",
+"explanation": "「史跡」と「名勝」を列挙している箇所に読点が欠けている。",
+"related": "U3",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb2acc215e2",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書の定義直後の並列で読点がないのは書き方として自然",
+"reason": "「史跡（特別史跡を含む。以下同じ。）名勝（特別名勝を含む。以下同じ。）又は天然記念物…」は、史跡と名勝の間に括弧書が入るため、読点を打たない書き方も通例としてあり得る。括弧の閉じが区切りの役割を果たしており、意味も明確で誤読のおそれはない。原文どおりで、直すべき誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00491,
+"confirmed": false,
+"unit_id": "329R00000011009|main|1|1|1|",
+"unit_label": "第1条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.014558000000000001,
+"errors": 0,
+"error_messages": []
+}

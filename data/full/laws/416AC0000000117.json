@@ -1,0 +1,50 @@
+{
+"law": "416AC0000000117",
+"units": 532,
+"chars": 40885,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 298,
+"law": "416AC0000000117",
+"category": "outdated",
+"type": "obsolete_system",
+"family": "outdated",
+"kind": "defunct_system",
+"quote": "破産の宣告を受けたとき。",
+"fix": "破産手続開始の決定を受けたとき。",
+"explanation": "現行破産法では、旧破産法の「破産の宣告」は「破産手続開始の決定」に改められている。",
+"related": "第98条第1項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff529f80f1f",
+"check": "reading",
+"unit": 298,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "旧破産法の用語の残存",
+"reason": "平成16年の破産法全部改正(平成17年1月施行)で「破産の宣告」は「破産手続開始の決定」に改められ、現行法に「破産の宣告」という制度はない。第98条第1項第1号(委員の罷免事由)にこの旧用語が残っている。意味は読み取れるが、現行破産法に対応しない用語なので、直すべき不整合である。",
+"v_fix": "「破産手続開始の決定を受けたとき。」に改める。他法令の例に合わせて「破産手続開始の決定を受けて復権を得ないとき。」とする案もある。",
+"v_cost": 0.01334,
+"r_verdict": "upheld",
+"r_reason": "下の本文には「破産の宣告を受けたとき。」とあり、指摘の前提は成り立ちます。また、平成16年破産法改正により「破産の宣告」は「破産手続開始の決定」に改められており、現行法制に存在しない旧用語であるため、指摘のとおり直すべき不整合（誤り）と言えます。他の観点でもこの判断は崩れません。",
+"r_decisive": "",
+"r_cost": 0.095292,
+"confirmed": true,
+"unit_id": "416AC0000000117|main|98|1|1|",
+"unit_label": "第98条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.313469,
+"errors": 0,
+"error_messages": []
+}

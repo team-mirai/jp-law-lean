@@ -1,0 +1,46 @@
+{
+"law": "327AC1000000180",
+"units": 922,
+"chars": 88441,
+"requests": 19,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 84,
+"law": "327AC1000000180",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "（指定区間内の国道にあつては国土交通大臣、指定区間外の国道にあつては都道府県。以下「道路管理者」という。）",
+"fix": "（以下「道路管理者」という。）",
+"explanation": "指定区間外の国道の管理は常に都道府県が行うわけではなく、第十七条第一項等により市が行う場合もある。括弧内の説明はこれと矛盾する。",
+"related": "U72、U73",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcea649c361",
+"check": "reading",
+"unit": 84,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(定義括弧の簡略表記)",
+"reason": "第18条第1項の括弧書は、第12条・第13条・第15条〜第17条第1項から第3項までにより道路を管理する者の呼称を定めるもので、国道については原則の管理者(指定区間内は国土交通大臣、指定区間外は都道府県)を示している。指定市や市が第17条で管理する場合は、冒頭の「前条第一項から第三項までの規定によつて道路を管理する者」に含まれ、「道路管理者」に当たる。括弧書は国道の原則を述べた例示にすぎず、第17条と矛盾しない。",
+"v_fix": "",
+"v_cost": 0.011126,
+"confirmed": false,
+"unit_id": "327AC1000000180|main|18|1||",
+"unit_label": "第18条第1項",
+"scope": "main"
+}
+],
+"cost": 0.44810300000000003,
+"errors": 0,
+"error_messages": []
+}

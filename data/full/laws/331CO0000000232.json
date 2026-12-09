@@ -1,0 +1,46 @@
+{
+"law": "331CO0000000232",
+"units": 85,
+"chars": 8295,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 38,
+"law": "331CO0000000232",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "イからハまでのいずれかに該当する者があること。",
+"fix": "イからハまでのいずれかに該当する者があるもの。",
+"explanation": "この細分は、申請をした者が該当する対象を列挙するものであり、「こと」ではなく「もの」とする必要がある。",
+"related": "U34",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdc23bffbc5",
+"check": "reading",
+"unit": 38,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "(4)は「法人又は団体であつて、その役員のうちにイからハまでのいずれかに該当する者があること」と、不指定とする事由を述べる細目である。本体の「該当するとき」に続く事由として「こと」で結ぶのは法令の通常の書き方で、「もの」とする必要はない。",
+"v_fix": "",
+"v_cost": 0.010102,
+"confirmed": false,
+"unit_id": "331CO0000000232|main|7|1|2|4",
+"unit_label": "第7条第1項第2号(4)",
+"scope": "main"
+}
+],
+"cost": 0.0422755,
+"errors": 0,
+"error_messages": []
+}

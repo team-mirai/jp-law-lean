@@ -1,0 +1,46 @@
+{
+"law": "360M50400000003",
+"units": 51,
+"chars": 3070,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 36,
+"law": "360M50400000003",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "前項の全国協会との合意に関する書面",
+"fix": "前項の都道府県協会又は全国協会との合意に関する書面",
+"explanation": "第一項は都道府県協会との合意に基づく団体も対象とするが、本号は全国協会との合意に関する書面しか定めていない。",
+"related": "U29",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9689a6e573",
+"check": "reading",
+"unit": 36,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第9条第2項第3号の「前項の全国協会との合意」は、第1項の「都道府県協会又は全国協会との合意」のうち全国協会との合意を指すと読め、文言として成立している。二以上の都道府県にわたる事業の届出を国家公安委員会に出す仕組みなので、書面を全国協会との合意に限る立法上の趣旨も考えられる。都道府県協会との合意の書面が抜けているとまでは断定できず、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.009536,
+"confirmed": false,
+"unit_id": "360M50400000003|main|9|2|3|",
+"unit_label": "第9条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.02640025,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "328AC0000000236",
+"units": 21,
+"chars": 2190,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "328AC0000000236",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "乗船地行旅費及び帰国費の貸付を受けた帰国者は、帰国後すみやかに、その貸付を受けた乗船地行旅費及び帰国費",
+"fix": "乗船地行旅費又は帰国費の貸付を受けた帰国者は、帰国後すみやかに、その貸付を受けた乗船地行旅費又は帰国費",
+"explanation": "両方の貸付けを受けた帰国者に限定され、いずれか一方だけの貸付けを受けた帰国者の償還義務が定められていない。",
+"related": "U2、U5",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff64ab038f6",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「乗船地行旅費及び帰国費の貸付を受けた帰国者は、…その貸付を受けた乗船地行旅費及び帰国費を償還しなければならない」は、法令の通例で「及び」が貸付けを受けた費目を包括的に指す書き方であり、片方のみの貸付けを受けた者については「貸付を受けた」費目の限りで償還義務が生じると読める。第4項も「乗船地行旅費、帰国費…」と個別に扱っており、片方のみの場合の義務が欠落しているとは言えない。",
+"v_fix": "",
+"v_cost": 0.005728,
+"confirmed": false,
+"unit_id": "328AC0000000236|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02017725,
+"errors": 0,
+"error_messages": []
+}

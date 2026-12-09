@@ -1,0 +1,46 @@
+{
+"law": "324CO0000000408",
+"units": 38,
+"chars": 8901,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 31,
+"law": "324CO0000000408",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該審査に係る事務所の所在地に出張するとした場合",
+"fix": "当該審査に係る試験所の所在地に出張するとした場合",
+"explanation": "登録の対象及び基準適合性の審査対象は試験所であり、事務所とは限らない。",
+"related": "産業標準化法第57条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F271ffb1d3f",
+"check": "reading",
+"unit": 31,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "審査対象の場所を示す「事務所」の用語の読み違い",
+"reason": "第6条第1項の「審査に係る事務所」は、審査のため職員が出張する先の事業場を一般的に指す表現である。審査対象の試験所が置かれた事務所と読め、試験所と区別して使っても意味は通じ、適用を誤らせることはない。第1条第5項や第4条第1項後段の旅費規定とも同じ用語でそろえており、「試験所」に直さなければならない誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.011456,
+"confirmed": false,
+"unit_id": "324CO0000000408|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04934575,
+"errors": 0,
+"error_messages": []
+}

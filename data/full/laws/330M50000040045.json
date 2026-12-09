@@ -1,0 +1,46 @@
+{
+"law": "330M50000040045",
+"units": 67,
+"chars": 3905,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "330M50000040045",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該各号に掲げる書類を添付して、金融庁長官に提出",
+"fix": "届出書に当該各号に掲げる書類を添付して、金融庁長官に提出",
+"explanation": "添付して提出する対象である届出書が記載されていません。同条第二項及び第三項では、届出書に書類を添付して提出する旨が明記されています。",
+"related": "U48、U49",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F104fa83b62",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "届出書の記載省略は規定の書き方の問題で誤りではない",
+"reason": "第1項は「法第百五十六条の二十八第二項の規定による届出を行う証券金融会社は、理由を記載した書面のほか…書類を添付して、金融庁長官に提出」と定めている。「届出」を行う旨が冒頭にあるため、提出の対象が届出書であることは文脈上明らかである。第2項・第3項のように「届出書に」と明記する書き方との違いはあるが、意味は一義的に通じ、脱字とまでは言えない。",
+"v_fix": "",
+"v_cost": 0.004812,
+"confirmed": false,
+"unit_id": "330M50000040045|main|3_3|1||",
+"unit_label": "第3の3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03012125,
+"errors": 0,
+"error_messages": []
+}

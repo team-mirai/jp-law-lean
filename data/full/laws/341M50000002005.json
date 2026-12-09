@@ -1,0 +1,46 @@
+{
+"law": "341M50000002005",
+"units": 16,
+"chars": 875,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "341M50000002005",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "特別の利害関係がなく、又はその発生のおそれがなく",
+"fix": "特別の利害関係がなく、かつ、その発生のおそれがなく",
+"explanation": "「又は」では、特別の利害関係が既にある場合でも、その発生のおそれがなければ許可できることになる。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F916a91ca4f",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "否定表現における「又は」の用法",
+"reason": "否定を伴う文脈での「又は」は、法令上「AもBもない」という両方の否定として読むのが通例である。この条文は「利害関係がなく、又はその発生のおそれがなく」で、現在の利害関係も将来の発生のおそれもないことを求めると解せる。「その発生」は、すでに利害関係がある状態を前提としていない。指摘は「又は」を選択的に読んでおり、読み違いである。「及び」への変更は必須でない。",
+"v_fix": "",
+"v_cost": 0.016972,
+"confirmed": false,
+"unit_id": "341M50000002005|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.026853750000000003,
+"errors": 0,
+"error_messages": []
+}

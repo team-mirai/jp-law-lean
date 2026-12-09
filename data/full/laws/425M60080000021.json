@@ -1,0 +1,46 @@
+{
+"law": "425M60080000021",
+"units": 318,
+"chars": 23406,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 43,
+"law": "425M60080000021",
+"category": "logic",
+"type": "circular_definition",
+"family": "logic",
+"kind": "circular_definition",
+"quote": "「試験用燃料体」とは、燃料体の研究及び開発を行うことを目的とする燃料体をいう。",
+"fix": "「試験用燃料体」とは、燃料体の研究及び開発を行うことを目的とする試験炉規則第一条の二第二項第三号に規定する燃料体をいう。",
+"explanation": "U26は「燃料体」から試験用燃料体を除く一方、本号は試験用燃料体を燃料体として定義している。定義が循環し、試験用燃料体に該当するものがなくなる。",
+"related": "U26",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F247caadb7c",
+"check": "reading",
+"unit": 43,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "circular_definition_false_positive",
+"reason": "第20号は試験炉規則第一条の二第二項第三号の「燃料体」(広義)から試験用燃料体を除いたものを「燃料体」と定義している。第37号の「試験用燃料体」は、その広義の燃料体のうち研究開発目的のものを指す。つまり、第37号の「燃料体」は試験炉規則上の広義の燃料体を指すと読め、循環していない。用語の使い分けとして整合しており、試験用燃料体に該当するものがなくなることもない。",
+"v_fix": "",
+"v_cost": 0.012046,
+"confirmed": false,
+"unit_id": "425M60080000021|main|2|2|37|",
+"unit_label": "第2条第2項第37号",
+"scope": "main"
+}
+],
+"cost": 0.09191225,
+"errors": 0,
+"error_messages": []
+}

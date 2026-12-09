@@ -1,0 +1,46 @@
+{
+"law": "414AC0000000094",
+"units": 141,
+"chars": 15106,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 62,
+"law": "414AC0000000094",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "第十一条第一項第一号に掲げる業務（石油等、水素及び地熱に係るもの",
+"fix": "石炭の探鉱に係る出資業務を、いずれかの勘定に区分する定めを追加する。",
+"explanation": "第十一条第一項第一号には石炭の探鉱に必要な資金を供給するための出資も含まれるが、第十二条各号のいずれにも区分されていない。",
+"related": "第11条第1項第1号、U63〜U69",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F80fb91ed04",
+"check": "reading",
+"unit": 62,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "weak",
+"v_category": "logic",
+"v_type": "uncovered_case",
+"reason": "第11条第1項第1号の出資対象には「石炭の探鉱」が文言上含まれる。一方、第12条第1項第1号の括弧書きは石油等・水素・地熱・二酸化炭素の貯蔵に限り、第2号と第3号にも石炭の探鉱出資を受ける区分は見当たらない。文言上は勘定の欠落に見える。ただし、これが意図的な整理（石炭の探鉱出資を実際には行わない）か、改正時の削除漏れかは、本文だけでは判断できない。立法経緯や旧規定との比較が必要。",
+"v_fix": "",
+"v_cost": 0.040634,
+"confirmed": false,
+"unit_id": "414AC0000000094|main|12|1|1|",
+"unit_label": "第12条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.11620975,
+"errors": 0,
+"error_messages": []
+}

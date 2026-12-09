@@ -1,0 +1,46 @@
+{
+"law": "419M60000400020",
+"units": 9,
+"chars": 1194,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 8,
+"law": "419M60000400020",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "この省令の施行の際現に法第四十七条第一項の規定により認可された特定工事の計画",
+"fix": "「法」が指す法令名を明示する。",
+"explanation": "「法」という略称が定義されておらず、どの法令を指すか明確でない。",
+"related": "U1、U2",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F86defc6e3d",
+"check": "reading",
+"unit": 8,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の略称の定義は本則側にあり、附則の「法」は慣行どおり",
+"reason": "この省令は電気事業法の委任省令で、本則(第1条など)で「法」を電気事業法と定義していると考えられる。附則は本則の定義を引き継ぐのが通例で、附則で「法」を再定義しないのは慣行どおり。法第四十七条第一項は電気事業法の工事計画認可の規定と整合する。なお本則の条文が提示されていないため定義の確認はできないが、誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.003728,
+"confirmed": false,
+"unit_id": "419M60000400020|suppl|2|1||",
+"unit_label": "附則第2条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.013951,
+"errors": 0,
+"error_messages": []
+}

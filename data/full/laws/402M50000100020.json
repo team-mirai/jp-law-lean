@@ -1,0 +1,50 @@
+{
+"law": "402M50000100020",
+"units": 77,
+"chars": 4556,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 69,
+"law": "402M50000100020",
+"category": "wording",
+"type": "numeric_mismatch",
+"family": "wording",
+"kind": "figure",
+"quote": "旧師範教育令（明治二十年勅令第三百四十六号）",
+"fix": "旧師範教育令（明治三十年勅令第三百四十六号）",
+"explanation": "師範教育令の勅令番号は明治三十年勅令第三百四十六号であり、制定年が誤っている。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F0246c2f8e8",
+"check": "reading",
+"unit": 69,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "勅令の制定年の誤記",
+"reason": "師範教育令は明治三十年勅令第三百四十六号である。明治二十年は勅令の番号が三百台に達する時期ではなく、「明治二十年勅令第三百四十六号」という勅令も見当たらない。本科第一部を置いた制度も明治三十年の師範教育令のもので、年号だけが誤っている。どの制度を指すかは読み取れるため、意味は通じる書き誤りである。",
+"v_fix": "「明治二十年勅令第三百四十六号」を「明治三十年勅令第三百四十六号」に改める。",
+"v_cost": 0.014618,
+"r_verdict": "upheld",
+"r_reason": "師範教育令は明治30年勅令第346号であり、明治20年の勅令は第68号までしか存在しない。他の医療系資格の施行規則（あはき法施行規則等）の同種の規定では「明治三十年」と正しく記載されており、本条文は起草時に年号を誤記した明白な立法ミス（条文の誤り）である。したがって、指摘は崩せない。",
+"r_decisive": "",
+"r_cost": 0.025594,
+"confirmed": true,
+"unit_id": "402M50000100020|suppl|-|4|5|",
+"unit_label": "附則第4項第5号",
+"scope": "suppl"
+}
+],
+"cost": 0.063245,
+"errors": 0,
+"error_messages": []
+}

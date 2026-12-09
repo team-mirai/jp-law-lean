@@ -1,0 +1,50 @@
+{
+"law": "431M60000080004",
+"units": 127,
+"chars": 4749,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 109,
+"law": "431M60000080004",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "人クローン胚、動物性集合胚又はヒト胚核移植の譲渡、滅失又は廃棄後五年間",
+"fix": "人クローン胚、動物性集合胚又はヒト胚核移植胚の譲渡、滅失又は廃棄後五年間",
+"explanation": "並列される対象は胚の種類であり、「ヒト胚核移植」の末尾に「胚」が欠けている。",
+"related": "U104",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F379eb494d8",
+"check": "reading",
+"unit": 109,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第9条第6項は「人クローン胚、動物性集合胚又はヒト胚核移植」と並べているが、並列されるのは胚の種類で、第5項は「ヒト胚核移植胚」と書いている。「ヒト胚核移植」だけでは胚そのものを指さず、末尾の「胚」が脱落している。ただし文脈から意味は通じるため、影響は小さい。",
+"v_fix": "「ヒト胚核移植胚の譲渡、滅失又は廃棄後五年間」と改める。",
+"v_cost": 0.006098,
+"r_verdict": "upheld",
+"r_reason": "第9条第6項において「人クローン胚、動物性集合胚又はヒト胚核移植」と並列されていますが、前項までの記載や「譲渡、滅失又は廃棄」の対象となる性質を踏まえると、正しくは「ヒト胚核移植胚」です。末尾の「胚」が脱落した明らかな立案時のミス（脱字）であり、条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.013104,
+"confirmed": true,
+"unit_id": "431M60000080004|main|9|6||",
+"unit_label": "第9条第6項",
+"scope": "main"
+}
+],
+"cost": 0.03644375,
+"errors": 0,
+"error_messages": []
+}

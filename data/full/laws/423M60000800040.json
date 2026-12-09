@@ -1,0 +1,50 @@
+{
+"law": "423M60000800040",
+"units": 17,
+"chars": 1028,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "423M60000800040",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "事業費用にあっては、次の各号に掲げる割合",
+"fix": "事業費用にあっては、次に掲げる割合",
+"explanation": "配賦割合はこの号の細分に掲げられており、後続の各号に掲げられているものではない。",
+"related": "U10、U11",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F975e3cdabc",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "号の細分を指す語の誤り(各号→各号/次に)",
+"reason": "第2号の(1)(2)は同号の細分(イ・ロ相当)であり、後続の各号(第3号等)ではない。したがって「次の各号に掲げる割合」は不正確で、第3号の「次に掲げる割合」と同様「次に掲げる割合」とすべき。また(2)の「次号において同じ」も、第3号(2)が「事業費用」を用いる点を指すと読めるので意味は通じ、実害は小さい。改正の経緯による整合不良の可能性もあるが、現行条文の書き誤りとして指摘は妥当。",
+"v_fix": "「次の各号に掲げる割合」を「次に掲げる割合」に改める。",
+"v_cost": 0.005128,
+"r_verdict": "upheld",
+"r_reason": "第2号の柱書きにおける「次の各号」という表現は、直後に続く同号の細分である(1)及び(2)を指していると解されます。しかし法制執務上、号の細分を指す場合は第3号のように「次に掲げる」とするのが原則であり、条文上の明白な誤りと言い切れます。",
+"r_decisive": "2",
+"r_cost": 0.020068,
+"confirmed": true,
+"unit_id": "423M60000800040|main|6|1|2|",
+"unit_label": "第6条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.03213275,
+"errors": 0,
+"error_messages": []
+}

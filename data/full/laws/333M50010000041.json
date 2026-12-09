@@ -1,0 +1,46 @@
+{
+"law": "333M50010000041",
+"units": 96,
+"chars": 5325,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "333M50010000041",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "同条に規定する廃止前農林共済組合法施行令",
+"fix": "同条に規定する廃止前農林共済法施行令",
+"explanation": "参照先の政令第二条で定められた略称は「廃止前農林共済法施行令」である。",
+"related": "政令第二条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F90e9329c10",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "略称の読み違い",
+"reason": "「廃止前農林共済組合法施行令」は括弧内で「廃止前農林共済法施行令」と略称を定義する前の、同条に規定する施行令を指す説明的な呼称であり、略称の誤用ではない。参照先政令第二条の略称は括弧内の定義語と一致しており、意味や適用に誤りは生じない。",
+"v_fix": "",
+"v_cost": 0.010566,
+"confirmed": false,
+"unit_id": "333M50010000041|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03205075,
+"errors": 0,
+"error_messages": []
+}

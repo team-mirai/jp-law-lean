@@ -1,0 +1,50 @@
+{
+"law": "424M60001F4A003",
+"units": 33,
+"chars": 2809,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "424M60001F4A003",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第十一条各項に規定する課税の特例の適用を受けようとする場合",
+"fix": "課税の特例を定める条項への参照が必要。",
+"explanation": "示された法第十一条は指導及び助言の規定であり、課税の特例を定めていない。また、同条に項の区分はない。",
+"related": "法第11条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb338f97575",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "命令第6条第1項は「法第十一条各項に規定する課税の特例」と書く。しかし参照先の法第11条は認定事業者への指導及び助言を定めるだけで、課税の特例を含まず、項も分かれていない。そのため、実施期間を五年とする要件がどの特例を指すのか確定できない。法の改正で条番号がずれたか、課税の特例が別の法令にあるのに参照が残ったと考えられる。",
+"v_fix": "課税の特例を定める実際の条項(法の該当条または租税特別措置法の該当条項)に引用を改める。",
+"v_cost": 0.010792,
+"r_verdict": "upheld",
+"r_reason": "命令第6条第1項は「法第十一条各項に規定する課税の特例」と規定しているが、提示された法第11条は「指導及び助言」を定めるのみで、課税の特例を含まず、項の区分もない。法改正による条番号の繰り上げ等が生じた際、命令側の参照を修正し忘れた改正漏れとみられ、条文上の明らかな不整合である。したがって、本文の照合結果から校閲者の指摘は覆らない。",
+"r_decisive": "1",
+"r_cost": 0.028478,
+"confirmed": true,
+"unit_id": "424M60001F4A003|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0514105,
+"errors": 0,
+"error_messages": []
+}

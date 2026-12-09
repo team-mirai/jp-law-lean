@@ -1,0 +1,49 @@
+{
+"law": "504M60001E00001",
+"units": 73,
+"chars": 6815,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "504M60001E00001",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "前二号に掲げるものの附属設備",
+"fix": "イ及びロに掲げるものの附属設備",
+"explanation": "「前二号」では第一項第二号及び第三号を指し、同じ第四号のイ及びロに掲げる熱供給施設を指さない。",
+"related": "U2,U3,U5,U6",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe6cd817736",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第4号ハ(抽出上の(3))の「前二号」は、文理上は第1項第2号・第3号を指す。しかし附属設備の対象として意図されるのは同じ第4号のイ及びロの熱供給施設であり、細分は「号」ではなく「イ及びロ」と書くべきである。第3号は発電施設であり、熱供給施設の附属設備とは整合しない。",
+"v_fix": "「前二号」を「イ及びロ」に改め、「イ及びロに掲げるものの附属設備(…)」とする。",
+"v_cost": 0.01202,
+"r_verdict": "upheld",
+"r_reason": "法制執務の慣行として、号の細分である「イ」や「ロ」を「号」とは呼びません。文理どおり「前二号」を第2号及び第3号と解釈すると、第2号は施設ではない「再生可能エネルギー熱」、第3号は「発電施設」であり、いずれも第4号「熱供給施設」の定義として整合しません。制度の趣旨上も同じ第4号のイ及びロ（抽出上の(1)及び(2)）の施設を指していることは明らかであり、明らかな誤記と言えるため、指摘は崩せません。",
+"r_decisive": "2",
+"r_cost": 0.02599,
+"confirmed": true,
+"unit_id": "504M60001E00001|main|1|1|4|3",
+"unit_label": "第1条第1項第4号(3)",
+"scope": "main"
+}
+],
+"cost": 0.063961,
+"errors": 0
+}

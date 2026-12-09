@@ -1,0 +1,45 @@
+{
+"law": "337CO0000000288",
+"units": 246,
+"chars": 22698,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 227,
+"law": "337CO0000000288",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "特定災害対策本部長の指示又は非常災害対策本部長の指示に係る応急措置の内容",
+"fix": "特定災害対策本部長の指示、非常災害対策本部長の指示又は緊急災害対策本部長の指示に係る応急措置の内容",
+"explanation": "補助の根拠となる法第九十五条は、緊急災害対策本部長の指示に基づく応急措置も対象としているが、この条の勘案事項にはその指示に係る応急措置が明記されていない。",
+"related": "U224、災害対策基本法第95条",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb8af934f5b",
+"check": "reading",
+"unit": 227,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(誤検出)",
+"reason": "令第42条第1項は、特定災害対策本部長・非常災害対策本部長の指示に係る応急措置を勘案事項として挙げているだけです。「その他の事情」という包括表現もあります。法第95条の本文は与えられておらず、緊急災害対策本部長の指示が補助対象だという前提は確認できません。緊急災害対策本部の扱いは別の規定で定められている可能性が高く、脱字や誤記とは言えません。",
+"v_fix": "",
+"v_cost": 0.011624,
+"confirmed": false,
+"unit_id": "337CO0000000288|main|42|1||",
+"unit_label": "第42条第1項",
+"scope": "main"
+}
+],
+"cost": 0.1220015,
+"errors": 0
+}

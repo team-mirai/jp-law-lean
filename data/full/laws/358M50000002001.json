@@ -1,0 +1,45 @@
+{
+"law": "358M50000002001",
+"units": 282,
+"chars": 18245,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 147,
+"law": "358M50000002001",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該これらの警備業務の区分ごとに",
+"fix": "これらの警備業務の区分ごとに",
+"explanation": "「当該」と「これら」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0ee2a5b447",
+"check": "reading",
+"unit": 147,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の慣行表現",
+"reason": "「当該これらの警備業務の区分ごとに」は、直前の「これらの警備業務の区分」を「当該」で受け直した表現で、冗長ではあるが意味は明確である。法令上も「当該」と「これら」が並ぶ例があり、条文の誤りとはいえない。旧規定からの現行表記で、適用を誤らせる恐れもない。",
+"v_fix": "",
+"v_cost": 0.00381,
+"confirmed": false,
+"unit_id": "358M50000002001|main|39|2||",
+"unit_label": "第39条第2項",
+"scope": "main"
+}
+],
+"cost": 0.09010575,
+"errors": 0
+}

@@ -1,0 +1,50 @@
+{
+"law": "403AC0000000066",
+"units": 163,
+"chars": 13722,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 61,
+"law": "403AC0000000066",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第二十五条に規定する事項を表示しなければならない",
+"fix": "広告に表示すべき事項を定める参照先が必要",
+"explanation": "第二十五条は金銭又は有価証券の預託の受入れ等の禁止を定めており、広告に表示すべき事項を定めていない。",
+"related": "U87",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1f2caca99e",
+"check": "reading",
+"unit": 61,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "参照先の誤り(条ずれの疑い)",
+"reason": "第15条第1項は、広告に主務省令の定めに従って表示すべき事項を「第二十五条に規定する事項」としている。しかし第25条は、顧客の金銭・有価証券の預託の受入れ等を禁じる規定で、表示事項は定めていない。参照先が広告表示事項を定める規定になっておらず、条の移動や改正で参照がずれた可能性が高い。",
+"v_fix": "広告で表示すべき事項を実際に定めている条項(登録や契約締結前の説明事項などを定める規定)を確認し、その条項に参照を改める。",
+"v_cost": 0.013882,
+"r_verdict": "upheld",
+"r_reason": "第15条第1項は広告の表示事項として「第二十五条に規定する事項」を引用しているが、第25条は顧客からの金銭・有価証券の預託の禁止を定めた規定であり、表示すべき事項を定めていないため、指摘のとおり参照先の誤りと認められる。",
+"r_decisive": "1",
+"r_cost": 0.02094,
+"confirmed": true,
+"unit_id": "403AC0000000066|main|15|1||",
+"unit_label": "第15条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0950835,
+"errors": 0,
+"error_messages": []
+}

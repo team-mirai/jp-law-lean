@@ -1,0 +1,49 @@
+{
+"law": "404AC1000000109",
+"units": 49,
+"chars": 2611,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "404AC1000000109",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "土地取得の容易性等の条件を配慮するものとする。",
+"fix": "土地取得の容易性等の条件に配慮するものとする。",
+"explanation": "「配慮する」の対象を示す助詞は「を」ではなく「に」とする。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb466576f07",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "助詞の誤り(配慮の対象)",
+"reason": "「配慮する」は「〜に配慮する」と対象を「に」で受けるのが通常の用法である。「条件を配慮する」は「条件を考慮する」との混同とみられ、不自然な表現である。ただし意味は十分に通じるため、適用を誤らせるものではなく、書き誤りとしては軽微である。",
+"v_fix": "「土地取得の容易性等の条件に配慮するものとする。」(または「条件を考慮するものとする。」)",
+"v_cost": 0.008524,
+"r_verdict": "refuted",
+"r_reason": "与えられた本文に「条件を配慮するものとする。」と明記されています。法令の条文として制定されている以上、一般的な日本語の用法として「に」が自然であっても、現行条文の文言を誤りとして修正することはできません。校閲者も認める通り、その文言のままで意味は十分に通り、意図どおりに機能するため、指摘は当たりません。",
+"r_decisive": "3",
+"r_cost": 0.023522,
+"confirmed": false,
+"unit_id": "404AC1000000109|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04515525,
+"errors": 0
+}

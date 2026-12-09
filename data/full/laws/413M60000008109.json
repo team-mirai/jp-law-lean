@@ -1,0 +1,46 @@
+{
+"law": "413M60000008109",
+"units": 38,
+"chars": 7008,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "413M60000008109",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "算定した控除前財源不足額（以下この項において「都控除前財源不足額」という。）が零を下回り",
+"fix": "都及び特別区の各額について、零未満を零とする処理を行わない額を用いる旨が必要。",
+"explanation": "第1条第1号の控除前財源不足額の定義は第3条にも適用され、零未満の場合は零とされるため、本号の条件は満たされない。同様に、零未満の場合を定める第3号及び第4号も適用されない。",
+"related": "第1条第1号、U28、U31",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5c686996ef",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義の下限処理と場合分けの読み合わせ",
+"reason": "第1条の定義は零未満を零とするが、第3条第3項は都全体・特別区全体を一団として合算調整するための場合分けで、下限処理前の算定額で判断する趣旨と読める。合算調整の規定として実益があり、直すべき誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.018368,
+"confirmed": false,
+"unit_id": "413M60000008109|main|3|3|1|",
+"unit_label": "第3条第3項第1号",
+"scope": "main"
+}
+],
+"cost": 0.0552865,
+"errors": 0,
+"error_messages": []
+}

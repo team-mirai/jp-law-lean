@@ -1,0 +1,46 @@
+{
+"law": "418M60000048001",
+"units": 6,
+"chars": 755,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "418M60000048001",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "市（指定都市を除く。）町村　四千万円",
+"fix": "市（指定都市を除く。）、町村　四千万円",
+"explanation": "「市」と「町村」を区切る読点が欠けている。",
+"related": "U1",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1b557ef081",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "区分名の表記は原文どおり",
+"reason": "「市(指定都市を除く。)町村」は、括弧書きを挟んで「市」と「町村」を一つの区分として並べる法令の通常の書き方である。括弧書きの後に読点を置かない例も多く、意味は明確で誤りとは言えない。なお、原文の官報等でも同様の表記である可能性が高い。",
+"v_fix": "",
+"v_cost": 0.004454,
+"confirmed": false,
+"unit_id": "418M60000048001|main|-|1|2|",
+"unit_label": "第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.014352,
+"errors": 0,
+"error_messages": []
+}

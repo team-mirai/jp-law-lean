@@ -1,0 +1,46 @@
+{
+"law": "342AC0000000081",
+"units": 448,
+"chars": 124288,
+"requests": 16,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 229,
+"law": "342AC0000000081",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該同表の上欄に掲げる国の機関又は法人が",
+"fix": "同表の上欄に掲げる国の機関又は法人が",
+"explanation": "「当該同表」は、同じ表を指す「当該」と「同」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F98c6e9ddeb",
+"check": "reading",
+"unit": 229,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive",
+"reason": "「当該同表」は、直前の「別表第一」を「同表」と受け、さらに「当該」で上欄の国の機関又は法人を特定する形である。法令では「当該同表」のように「当該」と「同」を重ねる用例が珍しくなく、意味も明確で誤りではない。重複という指摘は慣行の読み違いである。",
+"v_fix": "",
+"v_cost": 0.004036,
+"confirmed": false,
+"unit_id": "342AC0000000081|main|30_9|1||",
+"unit_label": "第30の9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.34657150000000003,
+"errors": 0,
+"error_messages": []
+}

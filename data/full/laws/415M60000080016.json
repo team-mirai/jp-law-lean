@@ -1,0 +1,46 @@
+{
+"law": "415M60000080016",
+"units": 171,
+"chars": 20203,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 104,
+"law": "415M60000080016",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "次に掲げる区分に応じ、それぞれ当該各号に定める単位数を修得すること。",
+"fix": "次に掲げる区分に応じ、それぞれ当該区分に定める単位数を修得すること。",
+"explanation": "単位数は直後の細分に定められている。第二十条の三第一項の各号には単位数の定めはない。",
+"related": "U105〜U109、第二十条の三第一項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdddd2820a5",
+"check": "reading",
+"unit": 104,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(科目区分の参照)",
+"reason": "第二十条の三第一項各号は科目区分(法律基本科目、法律実務基礎科目、基礎法学・隣接科目、展開・先端科目)を定めるだけで、単位数は第二十三条第一項第二号の細分が定める。「各号に規定する科目について、次に掲げる区分に応じ、それぞれ当該各号に定める単位数」の「当該各号」は同号の細分を指し、第二十条の三を指すのではない。参照先は正しく、単位数の定めがないことは誤りにならない。",
+"v_fix": "",
+"v_cost": 0.007666,
+"confirmed": false,
+"unit_id": "415M60000080016|main|23|1|2|",
+"unit_label": "第23条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.09820725,
+"errors": 0,
+"error_messages": []
+}

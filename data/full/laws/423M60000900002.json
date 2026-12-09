@@ -1,0 +1,45 @@
+{
+"law": "423M60000900002",
+"units": 195,
+"chars": 12847,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 45,
+"law": "423M60000900002",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "各居住部分が床面積二十五平方メートル",
+"fix": "各居住部分の床面積二十五平方メートル",
+"explanation": "定める規模は各居住部分の床面積であり、「各居住部分が床面積」とはつながらない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F70616a3b13",
+"check": "reading",
+"unit": 45,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の通常の書き方",
+"reason": "「各居住部分が床面積二十五平方メートル(…)とする」は、「以上」を用いない省令の規模規定として通常の書き方。法第7条第1項第1号が「規模以上であること」と定めており、「以上」は法律側で表現される。「が」で主語を立てて床面積を示す形も文法的に自然で、意味も明確。誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.003824,
+"confirmed": false,
+"unit_id": "423M60000900002|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0725355,
+"errors": 0
+}

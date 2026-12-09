@@ -1,0 +1,46 @@
+{
+"law": "507M60001500001",
+"units": 54,
+"chars": 3173,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "507M60001500001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "次の各号に掲げる事項を早期に発見するために必要な措置",
+"fix": "次の各号に掲げる事項に係る異常を早期に発見するために必要な措置",
+"explanation": "各号に掲げる事項は、漏出や損傷などがないことであり、早期に発見すべき異常そのものではない。",
+"related": "U33〜U36",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc9a217dd62",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い（法令の通常の書き方）",
+"reason": "第1項本文は各号の事項（漏出がないこと等）を点検の対象とし、ただし書は「各号に掲げる事項を早期に発見するために必要な措置」とする。これは各号の事項に反する状態、つまり漏出や損傷があることを早期に発見する趣旨と読めば自然に通じる。各号が「〜がないこと」という適正状態の形で書かれているため、やや簡略だが、法令上よくある省略的表現であり、意味を誤らせる欠陥ではない。",
+"v_fix": "",
+"v_cost": 0.004716,
+"confirmed": false,
+"unit_id": "507M60001500001|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01663025,
+"errors": 0,
+"error_messages": []
+}

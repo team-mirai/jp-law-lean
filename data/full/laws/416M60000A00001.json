@@ -1,0 +1,50 @@
+{
+"law": "416M60000A00001",
+"units": 44,
+"chars": 2835,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 21,
+"law": "416M60000A00001",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該操作施設の開閉を行うことができるものとするものとする。",
+"fix": "当該操作施設の開閉を行うことができるものとする。",
+"explanation": "文末の「ものとする」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F59625a2fb7",
+"check": "reading",
+"unit": 21,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「開閉を行うことができるものとするものとする。」は「ものとする」が二重になっており、文末表現として不自然である。他の項の「構造とするものとする」は「構造とする」に「ものとする」が続く形で重複ではない。本項は「できるものとする」で文が完結するので、後の「ものとする」は余分である。意味は通じるため軽微な誤記と判断する。",
+"v_fix": "「当該操作施設の開閉を行うことができるものとする。」に改める(または「開閉を行うことができる構造とするものとする。」)。",
+"v_cost": 0.008634,
+"r_verdict": "upheld",
+"r_reason": "第3条第8項の末尾は「開閉を行うことができるものとするものとする。」となっており、指摘のとおり「ものとする」が重複しています。法制執務上、規定の末尾で「ものとする」を二重に重ねる慣行はなく、明らかな誤記（「ことができる構造とするものとする」等の脱字、または単なる重複）と認められます。どの観点からもこの重複を正当化することはできず、現行条文における誤りと言い切れるため、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.021626,
+"confirmed": true,
+"unit_id": "416M60000A00001|main|3|8||",
+"unit_label": "第3条第8項",
+"scope": "main"
+}
+],
+"cost": 0.041018,
+"errors": 0,
+"error_messages": []
+}

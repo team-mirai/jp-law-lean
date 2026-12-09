@@ -1,0 +1,50 @@
+{
+"law": "352AC0000000040",
+"units": 53,
+"chars": 5939,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "352AC0000000040",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "昭和五十二年度からおおむね五年の間に位置境界不明地域内の各筆の土地の位置境界が明らかとなることを目途とした内容",
+"fix": "位置境界不明地域内の各筆の土地の位置境界が速やかに明らかとなることを目途とした内容",
+"explanation": "計画の目途とする昭和五十二年度からおおむね五年の期間は既に経過しているが、現行の計画についてその期間内の明確化を目途とすることを求めている。",
+"related": "U4",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F16a60867f6",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "expired_deadline",
+"reason": "第3条第2項の「昭和五十二年度からおおむね五年」は制定当時の計画目標期間で、既に経過している。制定時点では正しく、時の経過で実効性を失った規定であり、現行条文の誤記ではない。適用を誤らせる程度でもなく、法令に通常残る経過済みの目標規定として扱える。",
+"v_fix": "",
+"v_cost": 0.007162,
+"r_verdict": "refuted",
+"r_reason": "法令において、制定時に設定された目標期間や計画期間が経過した後も、法改正が行われない限り条文にそのまま残ることは法制執務上一般的です。時の経過により実効性を喪失した規定であっても、現行条文の「誤り」ではないため、指摘は当たりません。",
+"r_decisive": "2",
+"r_cost": 0.011486,
+"confirmed": false,
+"unit_id": "352AC0000000040|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.040002750000000004,
+"errors": 0,
+"error_messages": []
+}

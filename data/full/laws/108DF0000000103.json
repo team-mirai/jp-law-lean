@@ -1,0 +1,14 @@
+{
+"law": "108DF0000000103",
+"units": 3,
+"chars": 127,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.002173,
+"errors": 0
+}

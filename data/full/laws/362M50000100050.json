@@ -1,0 +1,46 @@
+{
+"law": "362M50000100050",
+"units": 192,
+"chars": 14389,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 160,
+"law": "362M50000100050",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "次に掲げる事項を第一項の申請書又は第二項の書面に記載しなければならない。",
+"fix": "第一号、第二号及び第四号に掲げる事項を第一項の申請書又は第二項の書面に記載し、第三号に掲げる承諾書を当該申請書又は書面に添えなければならない。",
+"explanation": "第三号に掲げるのは記載事項ではなく承諾書であり、「記載」ではなく書面の添付を求める必要がある。同条第三項も承諾書について添付を求めている。",
+"related": "U159, U163",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb138f33ee0",
+"check": "reading",
+"unit": 160,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行・指摘の読み違い",
+"reason": "第4項は「次に掲げる事項を…記載しなければならない」とし、第三号は承諾書を掲げる。各号は事項の名目で列挙された記載対象で、承諾書の存在や内容に関する事項を記載する趣旨とも読める。第三項は添付を明示するが、第四項は別の書き方でも意味は通じる。また、前後の規定との不一致が直ちに誤りとはいえない。「記載」を「添付」に改めなければ適用を誤るほどの瑕疵ではなく、条文の誤りとまでは断定できない。",
+"v_fix": "",
+"v_cost": 0.007838,
+"confirmed": false,
+"unit_id": "362M50000100050|main|8|4||",
+"unit_label": "第8条第4項",
+"scope": "main"
+}
+],
+"cost": 0.07747,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "329M50400000014",
+"units": 44,
+"chars": 4189,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 42,
+"law": "329M50400000014",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "４、５又は６の規定により定められた額を含む。",
+"fix": "５又は６の規定により定められた額を含む。",
+"explanation": "備考４は障害者賞じゅつ金の額に関する規定であり、備考７が対象とする殉職者賞じゅつ金の額には適用されない。",
+"related": "U42",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8fc1a68045",
+"check": "reading",
+"unit": 42,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "過剰だが無害な参照",
+"reason": "備考４は障害者賞じゅつ金(第２号(１)１)の加算に関する規定で、第１号の殉職者賞じゅつ金の額を直接定めるものではない。指摘のとおり「４」は備考７では空振りになる。ただ、「含む」は該当するものがあれば含むという包括的な書き方である。備考５の括弧書きも「４の規定により定められた額を含む」としており、同じ書き方に揃えたと読める。適用を誤らせる余地はなく、直すべき誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.012872,
+"confirmed": false,
+"unit_id": "329M50400000014|appdx:0||||",
+"unit_label": "別表第１",
+"scope": "appdx:0"
+}
+],
+"cost": 0.0276,
+"errors": 0,
+"error_messages": []
+}

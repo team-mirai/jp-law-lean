@@ -1,0 +1,46 @@
+{
+"law": "349M50000040023",
+"units": 75,
+"chars": 10933,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "349M50000040023",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "取扱金融商品取引業者等（管理運用規則第四十九条第一項に規定する",
+"fix": "取扱金融商品取引業者等（財政融資資金の管理及び運用の手続に関する規則（昭和四十九年大蔵省令第四十二号。以下「管理運用規則」という。）第四十九条第一項に規定する",
+"explanation": "「管理運用規則」はこの省令で定義されていない。U2が参照する出納規則内での略称は、この省令に当然には引き継がれない。",
+"related": "U2",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F030f237126",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "定義規定の有無が本文からは不明",
+"reason": "「管理運用規則」や「出納規則」の略称は、この省令の第1条など冒頭の定義規定で置かれている可能性が高い。ただ、与えられたのは第3条だけで、定義規定を確認できない。第3条内に定義がないことだけでは誤りと断定できない。",
+"v_fix": "",
+"v_cost": 0.010536,
+"confirmed": false,
+"unit_id": "349M50000040023|main|3|2|3|",
+"unit_label": "第3条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.06968,
+"errors": 0,
+"error_messages": []
+}

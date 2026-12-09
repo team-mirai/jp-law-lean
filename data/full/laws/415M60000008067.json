@@ -1,0 +1,50 @@
+{
+"law": "415M60000008067",
+"units": 4,
+"chars": 402,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "415M60000008067",
+"category": "reference",
+"type": "wrong_law",
+"family": "reference",
+"kind": "mismatch",
+"quote": "地方税法等の一部を改正する法律（平成十五年法律第十号）",
+"fix": "地方税法等の一部を改正する法律（平成十五年法律第九号）",
+"explanation": "地方税法等の一部を改正する法律の法令番号は平成十五年法律第九号である。第十号は、同号中の地方交付税法等の一部を改正する法律の番号と重複している。",
+"related": "U1",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0d4114f1a1",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "法令番号の誤記",
+"reason": "地方税法等の一部を改正する法律は平成十五年法律第九号で、第十号は同号前段の地方交付税法等の一部を改正する法律である。そのため同一条文内で二つの別法律に同じ番号が付されている。名称から対象は分かるので意味は通じるが、法令番号が誤っている。",
+"v_fix": "「地方税法等の一部を改正する法律（平成十五年法律第九号）」に改める。",
+"v_cost": 0.009054,
+"r_verdict": "upheld",
+"r_reason": "提供された条文において、「地方税法等の一部を改正する法律」の法令番号が「平成十五年法律第十号」と記載されています。しかし、同号前段の「地方交付税法等の一部を改正する法律」と同じ番号となっており、実際の法令番号（平成十五年法律第九号）と異なります。明らかな法令番号の誤記であり、どの観点からもこの不整合を正当化することはできず、現行条文の誤りと言い切れます。",
+"r_decisive": "",
+"r_cost": 0.020822,
+"confirmed": true,
+"unit_id": "415M60000008067|main|-|1|1|",
+"unit_label": "第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.03683775,
+"errors": 0,
+"error_messages": []
+}

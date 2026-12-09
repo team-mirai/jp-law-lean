@@ -1,0 +1,46 @@
+{
+"law": "213M10000040003",
+"units": 19,
+"chars": 927,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "213M10000040003",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "額面二百磅ニ付左ノ価格ヲ以テ前条ノ払込金ニ代用スルコトヲ得",
+"fix": "「左ノ価格」に対応する価格を定める文言又は表を補う。",
+"explanation": "「左ノ価格」として示されるべき価格が、この条の後に示されていないため、払込金に代用する際の価格を特定できない。",
+"related": "U10",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F93eddc77d1",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "抽出の欠落(後続の価格表示の脱落)",
+"reason": "「左ノ価格」は、後続の号・表・別段に価格を列記する旧法令の通常の書き方です。ここで与えられたのは第1項の本文だけで、その後に続く価格の記載が抽出の段階で欠けたと考えるのが自然です。条文自体に誤りがあるとは言えません。ただし、実際の条文に価格が載っているかは本文だけでは確認できません。",
+"v_fix": "",
+"v_cost": 0.009622,
+"confirmed": false,
+"unit_id": "213M10000040003|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.018146250000000003,
+"errors": 0,
+"error_messages": []
+}

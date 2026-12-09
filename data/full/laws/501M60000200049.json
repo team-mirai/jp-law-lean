@@ -1,0 +1,46 @@
+{
+"law": "501M60000200049",
+"units": 407,
+"chars": 32493,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 170,
+"law": "501M60000200049",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "抹消の原因、当該樹木採取権が抹消されたこと及び当該抹消された樹木採取権に係る",
+"fix": "抹消の原因及び当該樹木採取権が抹消されたことを記録し、当該抹消された樹木採取権に係る",
+"explanation": "現行の文言では、抹消の原因や抹消されたことについても、抹消する記号を記録することになっている。これらは新たに記録すべき事項である。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6dbf208205",
+"check": "reading",
+"unit": 170,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「抹消の原因」「当該樹木採取権が抹消されたこと」は記録事項、「樹木採取区の所在地及び面積を抹消する記号」も記録事項として並列されており、抹消の原因等に抹消記号を付すという意味ではない。不動産登記規則の共同担保目録の記録方法と同様の定型表現で、文言の脱落や誤りはない。",
+"v_fix": "",
+"v_cost": 0.006536,
+"confirmed": false,
+"unit_id": "501M60000200049|main|48|1||",
+"unit_label": "第48条第1項",
+"scope": "main"
+}
+],
+"cost": 0.14119699999999996,
+"errors": 0,
+"error_messages": []
+}

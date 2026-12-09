@@ -1,0 +1,46 @@
+{
+"law": "418M60000020017",
+"units": 20,
+"chars": 2764,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "418M60000020017",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "請求者が法第七条第二項に規定する者に該当すると認めるとき",
+"fix": "請求者に係るドミニカ移住者が法第七条第二項に規定する者に該当すると認めるとき",
+"explanation": "法第七条第二項の加算は、特別の労苦があったドミニカ移住者に係る一時金に適用される。請求者本人に該当を限定すると、遺族や相続人が請求する場合に加算できない。",
+"related": "U3、U4、法第七条第二項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd2bf365e9f",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "法第七条第二項は、特別の労苦があったと外務大臣が認める「ドミニカ移住者に係る特別一時金の額」を定める。施行規則第4条第2項は、請求者が同項に規定する者に該当するかを問題にしている。ただ、これは請求者本人に限定する趣旨とは限らず、遺族等が請求する場合の読み方は別条(前各条の請求の規定)や法第三条の権利承継の定めで処理される。第4条第2項だけで遺族の加算ができなくなるとは言えず、条文の誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.005938,
+"confirmed": false,
+"unit_id": "418M60000020017|main|4|2||",
+"unit_label": "第4条第2項",
+"scope": "main"
+}
+],
+"cost": 0.01997975,
+"errors": 0,
+"error_messages": []
+}

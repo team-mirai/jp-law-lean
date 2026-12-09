@@ -1,0 +1,50 @@
+{
+"law": "308AC0000000057",
+"units": 183,
+"chars": 9552,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 163,
+"law": "308AC0000000057",
+"category": "outdated",
+"type": "obsolete_system",
+"family": "outdated",
+"kind": "defunct_system",
+"quote": "本法ニ於テ休日トハ祭日、祝日、日曜日其ノ他ノ一般ノ休日",
+"fix": "本法ニ於テ休日トハ祝日、日曜日其ノ他ノ一般ノ休日",
+"explanation": "国の祭日を休日とする制度は廃止されており、現行の休日の定義に旧制度の「祭日」が残っている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1af72b9395",
+"check": "reading",
+"unit": 163,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "廃止済みの「祭日」の語が残存",
+"reason": "「祭日」は戦後の皇室祭祀令廃止(昭和22年)で法制度上の休日ではなくなった。ただし同項は「祝日」「日曜日其ノ他ノ一般ノ休日」「政令ヲ以テ定ムル日」も併記しており、休日の範囲は現行制度でも特定できる。「祭日」は制定当時の用語の名残で、適用を誤らせるものではない。直ちに直すべき条文の誤りとまでは言えない。",
+"v_fix": "改正する場合は「祭日、」を削り、「祝日」を「国民の祝日に関する法律に規定する休日」等に改める。ただし必須ではない。",
+"v_cost": 0.016336,
+"r_verdict": "refuted",
+"r_reason": "同項には「祭日」だけでなく「祝日」「日曜日」等も併記されており、現行制度において「祭日」に該当する日が存在しないとしても、休日の範囲は他の列挙事由によって明確に特定できます。旧制度の用語が未改正のまま残存しているものの、条文全体として意味は通り、実務上の適用を誤らせるものではないため、直ちに修正すべき誤りとは言えません。",
+"r_decisive": "3",
+"r_cost": 0.086086,
+"confirmed": false,
+"unit_id": "308AC0000000057|suppl|75|1||",
+"unit_label": "附則第75条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.13178174999999998,
+"errors": 0,
+"error_messages": []
+}

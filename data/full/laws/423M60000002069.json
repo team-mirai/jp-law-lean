@@ -1,0 +1,50 @@
+{
+"law": "423M60000002069",
+"units": 152,
+"chars": 9769,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "423M60000002069",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "（平成十三年四月法律第三十一号）",
+"fix": "（平成十三年法律第三十一号）",
+"explanation": "法令番号には制定年を記載し、月は記載しない。「四月」は不要。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F57faba1183",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "法令番号は「平成十三年法律第三十一号」の形で制定年と号数のみを記し、月は入れない。同条の他の引用(平成十二年法律第八十二号など)も月を含まず、書式が揃わない。「四月」は余分である。意味は通じるため影響は小さい。",
+"v_fix": "「（平成十三年法律第三十一号）」に改める。",
+"v_cost": 0.021558,
+"r_verdict": "upheld",
+"r_reason": "本規則第1条第2項第4号には確かに「（平成十三年四月法律第三十一号）」と記載されています。しかし法制執務の慣行上、平成以降の法律の法令番号を引用する際は、元号、年、法令の種類及び号数のみを記載し、月日を含めることはありません。同項の他の法律の引用（平成十二年法律第八十二号など）も年と号数のみであり、ここだけ「四月」が含まれているのは明らかな起草上の誤り（誤字）です。例外とする正当な理由もないため、指摘を覆せません。",
+"r_decisive": "2",
+"r_cost": 0.023354,
+"confirmed": true,
+"unit_id": "423M60000002069|main|1|2|4|",
+"unit_label": "第1条第2項第4号",
+"scope": "main"
+}
+],
+"cost": 0.09567099999999999,
+"errors": 0,
+"error_messages": []
+}

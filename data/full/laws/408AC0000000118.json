@@ -1,0 +1,46 @@
+{
+"law": "408AC0000000118",
+"units": 351,
+"chars": 35126,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "408AC0000000118",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "農林中央金庫における前項の承認の決議（以下「合併決議」という。）については",
+"fix": "前項の承認の決議（以下「合併決議」という。）のうち、農林中央金庫におけるものについては",
+"explanation": "「合併決議」を農林中央金庫における決議に限定して定義しているため、U46及びU51の信用農水産業協同組合連合会における合併決議を指す用法と整合しない。",
+"related": "U46、U51",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fad1b0aeb09",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義の範囲の読み違い",
+"reason": "第9条第2項の定義は農林中央金庫の決議に限った表現だが、第4項は「信用農業協同組合連合会における合併決議」と、すでに定義された用語を前提に準用規定を置いている。これは農林中央金庫以外の連合会の決議を、同じ「合併決議」の語で受ける通常の立法技術であり、定義の限定と矛盾して条文の意味が崩れることはない。指摘は定義の範囲の読み違いである。",
+"v_fix": "",
+"v_cost": 0.004308,
+"confirmed": false,
+"unit_id": "408AC0000000118|main|9|2||",
+"unit_label": "第9条第2項",
+"scope": "main"
+}
+],
+"cost": 0.1471345,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "426M60000100093",
+"units": 217,
+"chars": 13525,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 202,
+"law": "426M60000100093",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該措置の記録を作成し、これを保管すること。",
+"fix": "当該措置の記録を作成し、これを保管しなければならない。",
+"explanation": "項の本文が「製造業者等は」で始まっているのに、号の末尾に用いる「こと。」で終わっており、義務を表す述語がありません。同様の規定である第14条第2項等は「しなければならない。」としています。",
+"related": "U173, U179",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbcb4b3dace",
+"check": "reading",
+"unit": 202,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第20条第2項は号ではなく独立した項で、「製造業者等は」を主語とするのに「保管すること。」で終わり、義務の述語がない。同趣旨の第14条第2項は「保管しなければならない。」で結ぶ。第1項各号の「こと。」は柱書を受けるので問題ないが、第2項は文として不完全。意味は読み取れるため軽微。",
+"v_fix": "「当該措置の記録を作成し、これを保管しなければならない。」とする。",
+"v_cost": 0.00799,
+"r_verdict": "upheld",
+"r_reason": "第20条第2項は独立した項の本文であり、「製造業者等は」で始まる以上、結びは「保管しなければならない。」等とするのが法制執務の原則です。同趣旨の第14条第2項が適正に記述されていることからも、本項の文末が「保管すること。」となっているのは明らかな誤り及び不整合と言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.014502,
+"confirmed": true,
+"unit_id": "426M60000100093|main|20|2||",
+"unit_label": "第20条第2項",
+"scope": "main"
+}
+],
+"cost": 0.07061524999999999,
+"errors": 0,
+"error_messages": []
+}

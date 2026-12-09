@@ -1,0 +1,46 @@
+{
+"law": "349M50004000001",
+"units": 172,
+"chars": 9658,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 102,
+"law": "349M50004000001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "水平投影面積の合計が三百平方メートルとする。",
+"fix": "水平投影面積の合計が三百平方メートルとなる規模とする。",
+"explanation": "定める規模について、面積の合計が三百平方メートルとなる旨を示す語が欠けており、「合計が」から「とする」へ接続できない。",
+"related": "都市緑地法第61条第1項第2号",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5888c18963",
+"check": "reading",
+"unit": 102,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出の誤り・読み違い",
+"reason": "指摘は「合計が三百平方メートルとする」で語が欠けるとするが、「規模は、〜の面積及び〜の水平投影面積の合計が三百平方メートルとする」は、規模を数値で定める省令の通常の書き方である。主語は「規模は」で、「合計が三百平方メートル」と言えば意味は通じる。法第61条第1項第2号が「以上であること」と定めているため、基準は三百平方メートル以上となり整合する。語の脱落はない。",
+"v_fix": "",
+"v_cost": 0.004128,
+"confirmed": false,
+"unit_id": "349M50004000001|main|20|1||",
+"unit_label": "第20条第1項",
+"scope": "main"
+}
+],
+"cost": 0.05767275,
+"errors": 0,
+"error_messages": []
+}

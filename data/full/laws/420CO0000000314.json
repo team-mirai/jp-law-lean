@@ -1,0 +1,49 @@
+{
+"law": "420CO0000000314",
+"units": 82,
+"chars": 11173,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 81,
+"law": "420CO0000000314",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "国立研究開発法人農業・食品産業技技術総合研究機構",
+"fix": "国立研究開発法人農業・食品産業技術総合研究機構",
+"explanation": "「技」が重複している。直後の法律名では「農業・食品産業技術総合研究機構」となっている。",
+"related": "U81",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2774d5c7c7",
+"check": "reading",
+"unit": 81,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "別表第二十六号の法人名が「農業・食品産業技技術総合研究機構」となり「技」が重複している。同じ行の法律名は「農業・食品産業技術総合研究機構法」で、正式名称は「農業・食品産業技術総合研究機構」である。誤記であり、意味は通じるが直すべき。",
+"v_fix": "「国立研究開発法人農業・食品産業技術総合研究機構」に改める。",
+"v_cost": 0.008956,
+"r_verdict": "upheld",
+"r_reason": "条文の別表第二の十六号には「国立研究開発法人農業・食品産業技技術総合研究機構」と記載されており、指摘の通り「技」が重複しています。同号に記載の法律名や本来の法人名に照らして明らかな誤記であり、いずれの観点からも指摘の判断を覆す根拠はないため。",
+"r_decisive": "1",
+"r_cost": 0.017988,
+"confirmed": true,
+"unit_id": "420CO0000000314|appdx:1||||",
+"unit_label": "別表第二",
+"scope": "appdx:1"
+}
+],
+"cost": 0.067393,
+"errors": 0
+}

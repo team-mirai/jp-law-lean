@@ -1,0 +1,45 @@
+{
+"law": "346CO0000000345",
+"units": 41,
+"chars": 4575,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "346CO0000000345",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該金銭の額及び積立金の額）をこえる場合における差額",
+"fix": "当該金銭の額及び積立金の額の合計額）をこえる場合における差額",
+"explanation": "括弧内では二つの額を列挙しているが、合計額とすることが明記されていないため、代金との差額が定まらない。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F9c0c0d2be7",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "括弧内は「当該金銭の額及び積立金の額」をこえる場合の差額と読める。「及び」で結ばれた二つの額は併合して一つの額(合計額)として扱うのが通常の読み方で、「合計額」と明記しなくても意味は定まる。法令の書き方としても自然で、誤りではない。",
+"v_fix": "",
+"v_cost": 0.006722,
+"confirmed": false,
+"unit_id": "346CO0000000345|main|5|2|4|1",
+"unit_label": "第5条第2項第4号(1)",
+"scope": "main"
+}
+],
+"cost": 0.03132125,
+"errors": 0
+}

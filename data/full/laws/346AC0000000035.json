@@ -1,0 +1,50 @@
+{
+"law": "346AC0000000035",
+"units": 157,
+"chars": 10416,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 150,
+"law": "346AC0000000035",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第七十二条第一項の規定により国がその費用について補助することができる",
+"fix": "補助に関する現行の参照先が必要",
+"explanation": "本則は第十九条までで、第七十二条が存在しない。同項後段及び附則第十一条第五項にも同じ参照がある。",
+"related": "U154",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe4f3af64d2",
+"check": "reading",
+"unit": 150,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "削除された補助規定を指す附則の参照",
+"reason": "現行法の本則は第十九条までで、第七十二条は存在せず、条文欄も空である。附則第十一条は、国の補助を定めた旧法の規定を前提にした無利子貸付けの経過規定とみられる。平成30年の全部改正で補助規定が消えた後も附則だけが残り、参照先を失ったと考えられる。書かれた当時は正しく、現在は適用の実益がない規定である。ただし提示された本文だけでは沿革を確認できず、この判断は推測を含む。",
+"v_fix": "現行の制度で補助の根拠となる規定がなければ、附則第十一条を削除して整理する。補助を続けるなら、参照先を現行の根拠規定に改める。",
+"v_cost": 0.014182,
+"r_verdict": "upheld",
+"r_reason": "平成30年の法改正で本則が全19条に整理された際、旧法第72条の補助規定が削除されたにもかかわらず、同条を引用する附則第11条（無利子貸付の特例）の規定を削除する等の整備が漏れた結果、参照先が存在しない明らかな不整合となっているため。",
+"r_decisive": "4",
+"r_cost": 0.021876,
+"confirmed": true,
+"unit_id": "346AC0000000035|suppl|11|1||",
+"unit_label": "附則第11条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.07605825,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,45 @@
+{
+"law": "504RJNJ09148000",
+"units": 99,
+"chars": 16815,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "504RJNJ09148000",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "第一項第一号から第五号までのいずれかに該当する職員であって、第七号に掲げる職員に該当する職員",
+"fix": "第一号から第五号までの複数の号と第七号に該当する場合の適用号及び基礎俸給月額の決定方法が必要。",
+"explanation": "第一号と第五号など複数の号及び第七号に該当する職員にも本項が適用され、U33の重複該当者の除外及びU45の措置から外れるが、どの号の額を基に算出するか定まらない。",
+"related": "U33、U34、U38、U42、U45",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff5d73c4ffc",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い・解釈上の問題",
+"reason": "第三項は、第七号該当者について第一号〜第五号の額を異動日の俸給表の額で算出すると定める。第一項本文のかっこ書は第三項適用者を二以上の号該当者の除外から外しており、第四項も第三項適用者を除く。各号ごとに算出して第一項を適用する仕組みと読め、明白な誤記や参照誤りはない。複数号該当時の細部が不明確でも条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.02114,
+"confirmed": false,
+"unit_id": "504RJNJ09148000|main|6|3||",
+"unit_label": "第6条第3項",
+"scope": "main"
+}
+],
+"cost": 0.09144074999999999,
+"errors": 0
+}

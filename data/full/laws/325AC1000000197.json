@@ -1,0 +1,46 @@
+{
+"law": "325AC1000000197",
+"units": 328,
+"chars": 21842,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 160,
+"law": "325AC1000000197",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "第二十八条第二項各号のいずれかに該当することとなつたこと。",
+"fix": "第二十八条第二項各号のいずれかに該当することとなつたこと",
+"explanation": "列挙された各号は体言で終わっており、他の号には句点がない。この号の末尾の句点は不要。",
+"related": "U156,U157,U158,U159,U161",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1f4cb853d0",
+"check": "reading",
+"unit": 160,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(号末尾の句点)",
+"reason": "法令の号は、名詞(体言)で終わる場合は句点を付けず、文の形(用言)で終わる場合は句点を付けるのが慣行である。第4号は「該当することとなつたこと。」と「こと」で終わるが、これは文の形の号であり、句点を付けるのが通例。他号は体言止めなので句点がなく、不整合ではない。条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.003962,
+"confirmed": false,
+"unit_id": "325AC1000000197|main|43|1|4|",
+"unit_label": "第43条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.10605824999999999,
+"errors": 0,
+"error_messages": []
+}

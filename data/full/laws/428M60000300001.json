@@ -1,0 +1,50 @@
+{
+"law": "428M60000300001",
+"units": 64,
+"chars": 4215,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 62,
+"law": "428M60000300001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "添付して農林水産大臣に提出しなければらない。",
+"fix": "添付して農林水産大臣に提出しなければならない。",
+"explanation": "「なければらない」は「なければならない」の脱字です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2895f20be6",
+"check": "reading",
+"unit": 62,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "脱字",
+"reason": "第6条第1項末尾の「提出しなければらない。」は「なければならない」の「な」が抜けた誤記である。意味は通じるが、条文として正しい表記ではない。参照先の内容とは関係なく、文言自体の脱字と判断できる。",
+"v_fix": "「提出しなければならない。」に改める。",
+"v_cost": 0.004484,
+"r_verdict": "upheld",
+"r_reason": "第6条第1項の末尾が「提出しなければらない。」となっており、指摘のとおり「な」が脱落した明白な誤記です。法制執務や日本語の文法上「しなければらない」という表現が正当化される余地はなく、どの観点からもこの脱字を正当なものとして覆すことはできないため、誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.011522,
+"confirmed": true,
+"unit_id": "428M60000300001|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.038299,
+"errors": 0,
+"error_messages": []
+}

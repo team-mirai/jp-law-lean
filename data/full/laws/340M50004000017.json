@@ -1,0 +1,46 @@
+{
+"law": "340M50004000017",
+"units": 10,
+"chars": 1192,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "340M50004000017",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "以下同じ。）に係る土地の占用にあつては",
+"fix": "以下同じ。）に係る土地占用料にあつては",
+"explanation": "耕作のためにする土地の占用に係る料金の徴収期限を定める箇所であり、「土地の占用」では占用が重複している。ただし書でも「土地占用料」としている。",
+"related": "第2条第2項ただし書",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F63a6cd6ef2",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(定義の括弧書きに続く「に係る土地の占用」は通常の構文)",
+"reason": "「耕作のためにする土地の占用(…。以下同じ。)」は、括弧内で略称の範囲を定義した後、「に係る土地の占用にあつては」と受ける通常の立法技術である。「耕作のためにする土地の占用に係る土地の占用」と読むと重複感はあるが、「に係る」は「耕作のための土地の占用(養畜を含む)に係る流水占用料等の徴収対象である土地の占用」を指しており、意味は一義に通じる。ただし書の「土地占用料」とは、対象が占用そのものか料金かの違いがあるだけで、矛盾はない。",
+"v_fix": "",
+"v_cost": 0.006616,
+"confirmed": false,
+"unit_id": "340M50004000017|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.014297750000000001,
+"errors": 0,
+"error_messages": []
+}

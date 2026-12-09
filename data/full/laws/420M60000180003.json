@@ -1,0 +1,49 @@
+{
+"law": "420M60000180003",
+"units": 111,
+"chars": 4994,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 93,
+"law": "420M60000180003",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "次に掲げる事項を申請書に記載しなければならない",
+"fix": "次に掲げる事項を申請書に記載し、又は次に掲げる書類を申請書に添えなければならない",
+"explanation": "第二号に掲げる承諾書は、申請書に記載する事項ではなく、添付する書類である。",
+"related": "U95",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7062061ed6",
+"check": "reading",
+"unit": 93,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第5条第4項は「次に掲げる事項を申請書に記載しなければならない」とするが、第2号は「承諾書」で、記載事項ではなく添付書類である。第3項は承諾書を「添えなければならない」と書き分けており、第4項第2号と整合しない。ただし趣旨は通じるため意味への影響は小さい。",
+"v_fix": "「次に掲げる事項を申請書に記載し、及び第二号に掲げる承諾書を申請書に添えなければならない」などに改める。",
+"v_cost": 0.005014,
+"r_verdict": "upheld",
+"r_reason": "第5条第4項の柱書は「次に掲げる事項を申請書に記載しなければならない」と規定していますが、第2号は「承諾書」であり、書類は記載事項ではなく添付書類です。同条第2項（記載事項）と第3項（添付書類）では明確に書き分けていることからも、第4項の表現は明らかな不整合であり、指摘は崩れません。",
+"r_decisive": "1",
+"r_cost": 0.013638,
+"confirmed": true,
+"unit_id": "420M60000180003|main|5|4||",
+"unit_label": "第5条第4項",
+"scope": "main"
+}
+],
+"cost": 0.047886250000000005,
+"errors": 0
+}

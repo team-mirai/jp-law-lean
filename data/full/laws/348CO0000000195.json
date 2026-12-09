@@ -1,0 +1,46 @@
+{
+"law": "348CO0000000195",
+"units": 13,
+"chars": 2152,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "348CO0000000195",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "労働保険料に係る報奨金及び第一項一般拠出金に係る報奨金",
+"fix": "労働保険料に係る報奨金及び一般拠出金に係る報奨金",
+"explanation": "「第一項一般拠出金」は文法上つながらず、「第一項」は不要です。",
+"related": "U4",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4e3c726ab8",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "定義語の誤認",
+"reason": "「第一項一般拠出金」は誤記ではなく、石綿健康被害救済法第三十七条第一項の「一般拠出金」(第一条第二項で定義、第二項では「一般拠出金に係る報奨金」と定義)に関連する語として使われており、第一条第二項の定義語は「一般拠出金に係る報奨金」である。ただし「第一項一般拠出金」という定義語は本文中に確認できない。ここで「第一項一般拠出金」は、石綿健康被害救済法の第三十七条第一項の一般拠出金(第一項一般拠出金)を指す用語として、同法の改正により「第一項一般拠出金」と区別される一般拠出金(第二項一般拠出金等)が設けられた経緯があるため、現行の用語として正しく、「第一項」は不要とはいえない。",
+"v_fix": "",
+"v_cost": 0.00903,
+"confirmed": false,
+"unit_id": "348CO0000000195|suppl|-|2||",
+"unit_label": "附則第2項",
+"scope": "suppl"
+}
+],
+"cost": 0.021818,
+"errors": 0,
+"error_messages": []
+}

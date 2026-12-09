@@ -1,0 +1,50 @@
+{
+"law": "413M60001000004",
+"units": 26,
+"chars": 1457,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "413M60001000004",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第六条の八に規定する使用人がある場合には",
+"fix": "第六条の十に規定する使用人がある場合には",
+"explanation": "政令第六条の八は使用人を規定していない。使用人を規定するのは、同条の十である。",
+"related": "U24",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9c0bb3cc4d",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "政令条番号のずれ(改正漏れ)",
+"reason": "現行の令第六条の八は適正処理推進センターの委託を受けた者の基準で、使用人は規定していない。使用人を定めるのは令第六条の十であり、同じ省令の第2項第14号も第六条の十を引いている。第1項第9号は、令の条番号が改正でずれた際に更新されなかった旧条番号とみられる。ただし本省令は平成12年改正政令の経過措置に基づく届出の様式を定めたもので、届出はすでに役目を終えている。",
+"v_fix": "「第六条の八」を「第六条の十」に改める。ただし経過措置の届出は終了しているため、実務上は改正の必要性が低い。",
+"v_cost": 0.011968,
+"r_verdict": "upheld",
+"r_reason": "本省令第1項第9号は「政令第六条の八に規定する使用人」とするが、参照先の現行政令第6条の8に使用人の規定はない。同省令第2項第14号では「政令第六条の十に規定する使用人」と参照しており、政令改正に伴う本省令第1項第9号の条番号更新漏れによる明らかな誤り・不整合であるため。",
+"r_decisive": "1",
+"r_cost": 0.016294,
+"confirmed": true,
+"unit_id": "413M60001000004|main|-|1|9|",
+"unit_label": "第1項第9号",
+"scope": "main"
+}
+],
+"cost": 0.03711375,
+"errors": 0,
+"error_messages": []
+}

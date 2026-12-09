@@ -1,0 +1,46 @@
+{
+"law": "412M50000100026",
+"units": 66,
+"chars": 4788,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 48,
+"law": "412M50000100026",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "特別調整交付金の額は、次に掲げる額の合算額とする。",
+"fix": "各号に掲げる場合について、それぞれ交付額を算定するための文言が必要。",
+"explanation": "各号には金額ではなく場合が掲げられており、その合算によって交付額を算定することができない。",
+"related": "U49、U50、U51",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0ddeff2566",
+"check": "reading",
+"unit": 48,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "柱書と各号の文言の不整合(実害なし)",
+"reason": "柱書は「額の合算額」とし各号は「場合」で終わるため形式上は噛み合わない。ただ、各号は特別調整交付金の交付対象となる場合を示し、額は別途算定される仕組みと読める。適用を誤らせる意味の変化はなく、条文として直すべき誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.007888,
+"confirmed": false,
+"unit_id": "412M50000100026|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.034533499999999995,
+"errors": 0,
+"error_messages": []
+}

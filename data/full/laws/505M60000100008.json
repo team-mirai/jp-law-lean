@@ -1,0 +1,50 @@
+{
+"law": "505M60000100008",
+"units": 52,
+"chars": 3482,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "505M60000100008",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "その他これらに類するもの（以下この号において「許認可等」という。）",
+"fix": "その他これらに類するもの（以下この項において「許認可等」という。）",
+"explanation": "この規定は第2条第4項であり、号に属していないため、「この号」の参照先が存在しない。",
+"related": "第2条第4項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6f92a2d35b",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "「この号」の参照先不在",
+"reason": "第2条第4項は項であり、号を構成しない。「以下この号において」とあるが、定義語「許認可等」の適用範囲を示すべき「号」は同項内に存在しない。実際には法第九条第三項第九号を受ける規定なので、「この号」は元の法令の書き方を引きずった表現と考えられる。ただし、意味は通じ、適用を誤らせるほどではない。",
+"v_fix": "「以下この項において「許認可等」という。」に改める。",
+"v_cost": 0.007302,
+"r_verdict": "upheld",
+"r_reason": "原文の第2条第4項に「以下この号において」と記載されていますが、本規定は「項」であり「号」には属していません。定義語の適用範囲を示す場合、自身が属する単位に合わせて「この項」とするのが法制執務の原則です。委任元である法の「第9号」に関する規定であることを引きずった明白な誤記と認められ、指摘の通り条文の不整合と言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.019752,
+"confirmed": true,
+"unit_id": "505M60000100008|main|2|4||",
+"unit_label": "第2条第4項",
+"scope": "main"
+}
+],
+"cost": 0.04201825,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "420CO0000000037",
+"units": 15,
+"chars": 1356,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "420CO0000000037",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "（同法の短期給付に関する規定の適用を受ける者にあっては、同法の長期給付に関する規定に限る。以下この項において同じ。）",
+"fix": "（同法の長期給付に関する規定を除く。以下この項において同じ。）",
+"explanation": "法第四十五条は長期給付に関する規定を適用除外の対象から除いているため、同条により長期給付に関する規定の適用を受けない者は生じない。",
+"related": "法第四十五条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F89d7d6b65b",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "weak",
+"v_category": "logic",
+"v_type": "dead_provision の疑い(括弧書きの意図が本文だけでは確定しない)",
+"reason": "法第45条は長期給付に関する規定を適用除外から除いているため、同条により長期給付規定の適用を受けない者は生じず、括弧書きは空振りに見える。ただし、この括弧書きが想定する「短期給付規定の適用を受ける者」の範囲や、改正経緯、第3項との関係が提示された条文だけでは確定できない。そのため誤りと断定できない。",
+"v_fix": "",
+"v_cost": 0.019434,
+"confirmed": false,
+"unit_id": "420CO0000000037|main|2|4||",
+"unit_label": "第2条第4項",
+"scope": "main"
+}
+],
+"cost": 0.034777,
+"errors": 0,
+"error_messages": []
+}

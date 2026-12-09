@@ -1,0 +1,46 @@
+{
+"law": "420AC0000000038",
+"units": 96,
+"chars": 11764,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 41,
+"law": "420AC0000000038",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "前二項の規定による変更の認定があったときは、その変更後のもの",
+"fix": "前二項の規定による変更の認定又は届出があったときは、その変更後のもの",
+"explanation": "第2項の軽微な変更は認定ではなく届出の対象であり、その変更後の計画が「認定農商工等連携事業計画」に含まれない。",
+"related": "U39、U40",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3b04c8612d",
+"check": "reading",
+"unit": 41,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "法令の書き方の慣行どおり(括弧書きの参照は認定による変更を指す)",
+"reason": "括弧書きは「前二項の規定による変更の認定があったとき」と述べる。認定の対象となるのは第1項の変更だけで、第2項は軽微な変更の届出である。軽微な変更は認定を要さず、もともとの認定計画が引き続き認定計画であり、届出だけで計画の同一性は保たれる。したがって届出後の計画が定義に含まれないとする指摘は、読み違いであり、認定取消しの対象を誤らせる問題もない。表現がやや広いだけで、意味は通じる。",
+"v_fix": "",
+"v_cost": 0.00514,
+"confirmed": false,
+"unit_id": "420AC0000000038|main|5|3||",
+"unit_label": "第5条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0602565,
+"errors": 0,
+"error_messages": []
+}

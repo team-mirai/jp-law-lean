@@ -1,0 +1,46 @@
+{
+"law": "409AC1000000104",
+"units": 77,
+"chars": 6513,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "409AC1000000104",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "移植術に使用されるための臓器を提供した遺族その他の",
+"fix": "移植術に使用されるための臓器を提供した者の遺族その他の",
+"explanation": "「者の」が欠けているため、臓器を提供した者の遺族ではなく、臓器を提供した遺族を指す文言になっている。",
+"related": "U8",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcd8c901b46",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(遺族が提供の主体となる表現)",
+"reason": "本法では、脳死した者の臓器摘出は遺族の書面による承諾を前提とする(第6条)。そのため、承諾して臓器提供に至った遺族を「臓器を提供した遺族」と表すのは、意味が通り不自然ではない。後続の「その他の厚生労働省令で定める者」とも整合し、閲覧請求者の範囲は省令で定まる。「者の」が欠落しているとは断定できない。",
+"v_fix": "",
+"v_cost": 0.01303,
+"confirmed": false,
+"unit_id": "409AC1000000104|main|10|3||",
+"unit_label": "第10条第3項",
+"scope": "main"
+}
+],
+"cost": 0.034611,
+"errors": 0,
+"error_messages": []
+}

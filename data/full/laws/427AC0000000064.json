@@ -1,0 +1,46 @@
+{
+"law": "427AC0000000064",
+"units": 135,
+"chars": 11625,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 99,
+"law": "427AC0000000064",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該地方公共団体の区域において女性の職業生活における活躍の推進",
+"fix": "「当該地方公共団体」の指示先を特定する文言が欠けている。",
+"explanation": "この項には「当該地方公共団体」の指示先が示されていない。第2項及び第5項でも同じ表現が用いられている。",
+"related": "U100、U106",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F35c881a02e",
+"check": "reading",
+"unit": 99,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive_antecedent",
+"reason": "第27条第1項の冒頭の「当該地方公共団体の区域において」は、協議会を組織する地方公共団体の区域を指す。本条は国の機関と地方公共団体の機関が地域ごとに協議会を組織する枠組みで、「当該地方公共団体」は、その区域で事務を行う関係機関が属する地方公共団体という文脈で足りる。類似の協議会規定(困難女性支援法や子ども・若者育成支援推進法など)にも同様の書き方があり、法令の慣行どおりである。第2項・第5項は第1項を受けているので同様に問題はない。",
+"v_fix": "",
+"v_cost": 0.005578,
+"confirmed": false,
+"unit_id": "427AC0000000064|main|27|1||",
+"unit_label": "第27条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06153325,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "346M50010000052",
+"units": 185,
+"chars": 11357,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 179,
+"law": "346M50010000052",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該報告書を書面等（情報通信技術活用法第三条第五号に規定する書面等をいう。）により行うとき",
+"fix": "当該報告書の提出を書面等（情報通信技術活用法第三条第五号に規定する書面等をいう。）により行うとき",
+"explanation": "「報告書を書面等により行う」では述語に対応する語が欠けている。書面等により行うのは報告書の提出である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff9bde94cdd",
+"check": "reading",
+"unit": 179,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "情報通信技術活用法の定型表現",
+"reason": "「書面等により行うとき」は、オンライン化に係る省令の定型的な書きぶりである。ここでの「行う」は、書面等により報告書を提出する場合の手続全般を指し、「報告書を」という目的語は直前の「当該報告書を」から読み取れる。「提出」の語を補わなくても意味は通じ、述語が欠けているとはいえない。同種の他省令でも同じ表現が使われている。",
+"v_fix": "",
+"v_cost": 0.003964,
+"confirmed": false,
+"unit_id": "346M50010000052|main|34|1||",
+"unit_label": "第34条第1項",
+"scope": "main"
+}
+],
+"cost": 0.055706750000000006,
+"errors": 0,
+"error_messages": []
+}

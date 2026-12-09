@@ -1,0 +1,46 @@
+{
+"law": "421M60000002048",
+"units": 214,
+"chars": 11795,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 108,
+"law": "421M60000002048",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "申出書に不備があり、又はこれらに記載すべき事項の記載が不十分",
+"fix": "申出書に不備があり、又はこれに記載すべき事項の記載が不十分",
+"explanation": "「これら」は直前の申出書を指すが、複数の対象は挙げられていないため、「これ」が適切。",
+"related": "U100",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F19c69bc809",
+"check": "reading",
+"unit": 108,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指示語の用法",
+"reason": "「これら」は申出書そのものだけでなく、第1項各号に掲げる複数の事項を含む申出書の内容を受けると読める。法令では単数の書面を「これら」で受ける例もあり、意味は明確で適用を誤らせない。誤りと断定する根拠は乏しい。",
+"v_fix": "",
+"v_cost": 0.009102,
+"confirmed": false,
+"unit_id": "421M60000002048|main|8_9|2||",
+"unit_label": "第8の9条第2項",
+"scope": "main"
+}
+],
+"cost": 0.06629975,
+"errors": 0,
+"error_messages": []
+}

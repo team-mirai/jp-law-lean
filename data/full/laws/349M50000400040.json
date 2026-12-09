@@ -1,0 +1,46 @@
+{
+"law": "349M50000400040",
+"units": 103,
+"chars": 8627,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 101,
+"law": "349M50000400040",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該届出に規定すべきこととされている事項",
+"fix": "当該届出に記載すべきこととされている事項",
+"explanation": "届出について必要な事項は「規定」するものではなく、「記載」するものです。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd15e5b8e6b",
+"check": "reading",
+"unit": 101,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(法令上の慣用表現)",
+"reason": "「当該届出に規定すべきこととされている事項」は、届出について法令が「規定すべきこと」と定めた事項を指す、他の省令にも見られる慣用的な書き方です。第9条の2等で届出事項は「経済産業省令で定める事項」と規定され、様式で記載事項が定まっています。「規定」を「記載」に改める必要はなく、意味も通じます。したがって条文の誤りではありません。",
+"v_fix": "",
+"v_cost": 0.007928,
+"confirmed": false,
+"unit_id": "349M50000400040|main|20|1||",
+"unit_label": "第20条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04748525,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "363M50000400080",
+"units": 73,
+"chars": 4916,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 23,
+"law": "363M50000400080",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "許可製造数量の増加の許可を申請をしようとする者",
+"fix": "許可製造数量の増加の許可を申請しようとする者",
+"explanation": "「許可を申請をしよう」と助詞「を」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8aef2a6ce6",
+"check": "reading",
+"unit": 23,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "助詞「を」の重複",
+"reason": "「増加の許可を申請をしようとする者」は「を」が二度続いており、文として不自然である。法第8条第1項は「許可を申請することができる」であり、「申請をしようとする」とする必然性はない。意味は通じるので影響は小さいが、条文の書き誤りといえる。",
+"v_fix": "「許可製造数量の増加の許可を申請しようとする者」とする。",
+"v_cost": 0.004216,
+"r_verdict": "upheld",
+"r_reason": "提示された第8条第1項の条文には「許可を申請をしようとする者」とあり、助詞「を」が不自然に重複しています。法制執務の慣行や文法からしても「を」を二重にする必然性はなく、明白な書き誤り・不整合と言い切れるため、指摘は妥当です。",
+"r_decisive": "",
+"r_cost": 0.02012,
+"confirmed": true,
+"unit_id": "363M50000400080|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0426265,
+"errors": 0,
+"error_messages": []
+}

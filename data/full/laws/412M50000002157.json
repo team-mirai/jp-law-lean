@@ -1,0 +1,45 @@
+{
+"law": "412M50000002157",
+"units": 60,
+"chars": 3633,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 58,
+"law": "412M50000002157",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "令第九条の規定により読み替えて準用する法第三十五条第三項の規定により",
+"fix": "法第三十六条第二項において準用する法第三十五条第三項の規定により",
+"explanation": "令第九条が読み替えて準用するのは令第八条であり、法第三十五条第三項ではない。同条は、法第三十六条第二項において準用される。",
+"related": "令第九条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc951221c39",
+"check": "reading",
+"unit": 58,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "準用規定の引用の省略表現",
+"reason": "令第九条は「法第三十六条第二項において準用する法第三十五条第三項の規定により都道府県知事が通知をする場合」に令第八条を準用する規定である。規則第14条第2項の「令第九条の規定により読み替えて準用する法第三十五条第三項の規定により」は、令第九条を介して読み替え準用される通知の根拠を簡略に示した表現で、令第九条が法第三十五条第三項を準用するという文言上の趣旨ではない。指摘は読み違いで、条文上の誤りではない。",
+"v_fix": "",
+"v_cost": 0.009038,
+"confirmed": false,
+"unit_id": "412M50000002157|main|14|2||",
+"unit_label": "第14条第2項",
+"scope": "main"
+}
+],
+"cost": 0.033331,
+"errors": 0
+}

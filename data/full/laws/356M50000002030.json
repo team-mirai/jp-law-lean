@@ -1,0 +1,50 @@
+{
+"law": "356M50000002030",
+"units": 33,
+"chars": 2569,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "356M50000002030",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "次項の規定により交付された指示書の携帯",
+"fix": "第三項の規定により交付された指示書の携帯",
+"explanation": "指示書の交付を定めているのは次項ではなく、第三項である。",
+"related": "U20, U21",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F87a6640070",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第1項第9号の「次項」は第2項を指すが、第2項は特定放射性同位元素の防護に必要な事項を定める規定で、指示書の交付は定めていない。指示書の交付を定めるのは第3項である。第2項の挿入で項が繰り下がった際の参照の直し漏れと考えられ、現行条文の参照誤りである。",
+"v_fix": "「次項の規定により交付された指示書」を「第三項の規定により交付された指示書」に改める。",
+"v_cost": 0.009728,
+"r_verdict": "upheld",
+"r_reason": "第3条第1項第9号は「次項の規定により交付された指示書」としているが、次項（第2項）は特定放射性同位元素の防護事項を定めるのみで交付規定はない。指示書の交付を規定しているのは第3項であり、項の繰り下げに伴う参照の修正漏れによる明らかな条文の誤りである。",
+"r_decisive": "1",
+"r_cost": 0.013538,
+"confirmed": true,
+"unit_id": "356M50000002030|main|3|1|9|",
+"unit_label": "第3条第1項第9号",
+"scope": "main"
+}
+],
+"cost": 0.038009,
+"errors": 0,
+"error_messages": []
+}

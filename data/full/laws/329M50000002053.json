@@ -1,0 +1,46 @@
+{
+"law": "329M50000002053",
+"units": 2,
+"chars": 836,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "329M50000002053",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "同規則の規定中「合衆国軍隊」、「合衆国軍隊」",
+"fix": "同規則の規定中「合衆国軍隊」",
+"explanation": "読み替え前の同じ語が二度列挙されている。対応を保つため、読み替え後の「国際連合の軍隊」も一つ削る必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F94c0556f3b",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "読み替え前の「合衆国軍隊」の重複は、準用元規則の別々の箇所に現れる語を個別に列挙したものと解される。読み替え後も「国際連合の軍隊」が二つあって「それぞれ」で一対一に対応し、7 項目ずつで数も一致している。したがって削除は不要で、誤りではない。",
+"v_fix": "",
+"v_cost": 0.009566,
+"confirmed": false,
+"unit_id": "329M50000002053|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.01739525,
+"errors": 0,
+"error_messages": []
+}

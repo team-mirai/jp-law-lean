@@ -1,0 +1,46 @@
+{
+"law": "413AC0000000140",
+"units": 96,
+"chars": 11243,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 61,
+"law": "413AC0000000140",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "方法と同一の方法で開示することとされている場合",
+"fix": "方法と同一の方法で開示されることとされている場合",
+"explanation": "開示される対象である「法人文書が」を受けるため、「開示する」ではなく「開示される」とする必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fed18447088",
+"check": "reading",
+"unit": 61,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(原文の構文の誤読)",
+"reason": "「他の法令の規定により、何人にも開示請求に係る法人文書が…同一の方法で開示することとされている場合」の「開示することとされている」は、「開示する」を「こととされている」で受けた通常の法令表現。主語は「他の法令の規定」で、「法人文書が」は目的語的に「何人にも…開示」と係る。行政機関情報公開法第15条と同一の文型であり、改める必要はない。なお「法人文書を」ではなく「が」とする点は「開示請求に係る法人文書が」と読む慣用的な書き方で、「開示される」としなくても意味は通じる。",
+"v_fix": "",
+"v_cost": 0.004882,
+"confirmed": false,
+"unit_id": "413AC0000000140|main|16|1||",
+"unit_label": "第16条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04465225,
+"errors": 0,
+"error_messages": []
+}

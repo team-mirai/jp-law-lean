@@ -1,0 +1,50 @@
+{
+"law": "419M60000010028",
+"units": 735,
+"chars": 40756,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 653,
+"law": "419M60000010028",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "第一条第一項又は第二条第一項の規定の規定により",
+"fix": "第一条第一項又は第二条第一項の規定により",
+"explanation": "「の規定」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F68adc22127",
+"check": "reading",
+"unit": 653,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「第一条第一項又は第二条第一項の規定の規定により」は「規定の」が重複しており、「規定により」とすべき。施行令第1条第1項・第2条第1項は、いずれも「法務省令で定めるところにより」電磁的方法の種類及び内容を示すと定めており、「規定の規定」と解釈する余地はない。明白な衍字で、意味は通じるため影響は小さい。",
+"v_fix": "「第一条第一項又は第二条第一項の規定により示すべき電磁的方法の種類及び内容は」に改める。",
+"v_cost": 0.005302,
+"r_verdict": "upheld",
+"r_reason": "提示された本文において「第一条第一項又は第二条第一項の規定の規定により」と「規定の」が重複している。法制執務の慣行や制度の趣旨等によってこの重複を正当化できる理由はなく、明白な衍字（誤記）であるため、条文の誤りと言い切れる。",
+"r_decisive": "",
+"r_cost": 0.036414,
+"confirmed": true,
+"unit_id": "419M60000010028|main|97|1||",
+"unit_label": "第97条第1項",
+"scope": "main"
+}
+],
+"cost": 0.25086925,
+"errors": 0,
+"error_messages": []
+}

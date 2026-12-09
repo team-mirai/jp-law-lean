@@ -1,0 +1,46 @@
+{
+"law": "504M60000800085",
+"units": 43,
+"chars": 4742,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 36,
+"law": "504M60000800085",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "使用に係る電子計算機その他の機器に表示及び書面を作成できる措置",
+"fix": "使用に係る電子計算機その他の機器に表示し、及び書面を作成できる措置",
+"explanation": "「表示及び書面を作成」では、機器への表示をするという動詞が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1d2e735b16",
+"check": "reading",
+"unit": 36,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "慣行どおりの定型表現",
+"reason": "「機器に表示及び書面を作成できる措置」は、電子文書法関連の各省令に共通する定型表現である。「表示」は名詞的に用いられ、「機器に表示」と「書面を作成」を並べた形で意味は通じる。動詞が欠けた誤記ではなく、慣行どおりの書き方である。",
+"v_fix": "",
+"v_cost": 0.007816,
+"confirmed": false,
+"unit_id": "504M60000800085|main|12|5||",
+"unit_label": "第12条第5項",
+"scope": "main"
+}
+],
+"cost": 0.02764775,
+"errors": 0,
+"error_messages": []
+}

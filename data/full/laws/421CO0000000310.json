@@ -1,0 +1,46 @@
+{
+"law": "421CO0000000310",
+"units": 14,
+"chars": 3551,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "421CO0000000310",
+"category": "reference",
+"type": "stale_numbering",
+"family": "reference",
+"kind": "repealed_or_moved",
+"quote": "健康保険法第百八条第二項又は第三項の規定の適用については",
+"fix": "第二項を障害手当金に係る支給調整の条項に改める",
+"explanation": "第百八条第二項は出産手当金と報酬の調整に関する規定であり、障害共済年金又は障害一時金を障害厚生年金又は障害手当金とみなしても、同項の適用には影響しない。",
+"related": "健康保険法第108条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd63a4f47b4",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "not_error",
+"reason": "第62条第1項は「第百八条第二項又は第三項」と並べて書いており、実質的に障害年金との調整を定める第三項が適用対象の中心である。第二項は出産手当金と報酬の調整規定で、みなし規定が効かない点は指摘のとおりである。ただし、これは「第二項又は第三項」と包括的に書いた結果であり、条文の誤りとは言えない。旧健康保険法の条番号や項の構成を引き継いだ書き方の可能性もある。みなし規定が第二項に影響しなくても、規定として害はなく、適用を誤らせるものでもない。",
+"v_fix": "",
+"v_cost": 0.006334,
+"confirmed": false,
+"unit_id": "421CO0000000310|main|62|1||",
+"unit_label": "第62条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0210495,
+"errors": 0,
+"error_messages": []
+}

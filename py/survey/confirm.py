@@ -20,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pilot"))
 from openrouter import chat, load_key  # noqa: E402
 import family as F  # noqa: E402
+F.FILL_TITLES = False  # 期間 1 の依頼文を変えない (py/pilot/family.py)
 from read import refs_by_unit, target_text, parse_json  # noqa: E402
 from verify import verify_candidate, article_text, whole_article, related_arts, claim_of  # noqa: E402
 
@@ -63,8 +64,12 @@ def context(c, units, rbu, by_law):
     art = article_text(units, n)
     refs = "\n".join(f"{F.titles().get(tl, tl)} {k}: {target_text(units, by_law, tl, k)}"
                      for tl, k in dict.fromkeys(rbu.get(n, [])))[:8000]
-    rel = [f"{F.titles()[c['law']]} 第{ra}条:\n" + whole_article(units, c["law"], ra)
-           for ra in related_arts(c.get("related", "") + " " + c.get("explanation", ""))]
+    rel = []
+    if c["check"] == "broken_ref":
+        rel.append(f"{F.titles().get(c['target_law'], c['target_law'])} 第{c['key'].split('/')[0]}条:\n"
+                   + whole_article(units, c["target_law"], c["key"].split("/")[0]))
+    rel += [f"{F.titles()[c['law']]} 第{ra}条:\n" + whole_article(units, c["law"], ra)
+            for ra in related_arts(c.get("related", "") + " " + c.get("explanation", ""))]
     return art, refs or "(なし)", "\n\n".join(rel)[:12000] or "(なし)"
 
 

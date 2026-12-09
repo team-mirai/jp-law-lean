@@ -1,0 +1,50 @@
+{
+"law": "337CO0000000324",
+"units": 31,
+"chars": 14403,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 30,
+"law": "337CO0000000324",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "ジューサー、ジュースミキサー及びフッドミキサー",
+"fix": "ジューサー、ジュースミキサー及びフードミキサー",
+"explanation": "「フッドミキサー」は「フードミキサー」の誤記です。",
+"related": "別表第二第八号（一七）",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbd8c7cc7f2",
+"check": "reading",
+"unit": 30,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤記（外来語表記）",
+"reason": "食品を混ぜ・砕く家庭用調理機器は「フードミキサー」（food mixer）であり、「フッドミキサー」という語や機器は通常存在しない。同号の他の機器名とも整合せず、指す機器は文脈から分かるので適用を誤らせる程度ではない。ただし、現行条文の表記としては誤記と見られる。",
+"v_fix": "「ジューサー、ジュースミキサー及びフードミキサー」に改める。",
+"v_cost": 0.024662,
+"r_verdict": "refuted",
+"r_reason": "本政令は昭和期に制定されたものであり、条文の「フッドミキサー」は当時の外来語表記の慣例に基づく正式な法令上の名称です。現代の一般的な表記（フードミキサー）とは異なりますが、単純な誤記ではありません。対象となる機器も明確に特定でき、実務上もこの名称で問題なく運用されているため、現行条文の表記として誤りとする指摘は当たりません。",
+"r_decisive": "2",
+"r_cost": 0.026762,
+"confirmed": false,
+"unit_id": "337CO0000000324|appdx:1||||",
+"unit_label": "別表第二",
+"scope": "appdx:1"
+}
+],
+"cost": 0.08447925,
+"errors": 0,
+"error_messages": []
+}

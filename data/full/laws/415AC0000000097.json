@@ -1,0 +1,50 @@
+{
+"law": "415AC0000000097",
+"units": 194,
+"chars": 16852,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 192,
+"law": "415AC0000000097",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第二条から前条に定めるもののほか",
+"fix": "第二条から前条までに定めるもののほか",
+"explanation": "「第二条から前条」までの範囲を示す「まで」が欠けています。",
+"related": "附則第2条から第5条まで",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb2fc84b180",
+"check": "reading",
+"unit": 192,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "範囲を示す「まで」の脱落",
+"reason": "附則第2条から第5条までの範囲を受ける「第二条から前条」の後には、「第二条から前条までに定めるもののほか」と「まで」を置くのが法令の通常の書き方である。与えられた本文は「まで」を欠いており、範囲の終点が不明確で不自然な表現になっている。ただし趣旨は通じるため、意味が変わるほどの誤りではない。",
+"v_fix": "「第二条から前条までに定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。」",
+"v_cost": 0.011004,
+"r_verdict": "refuted",
+"r_reason": "附則第6条第1項の原文は「第二条から前条に定めるもののほか」であり、指摘のとおり「まで」は含まれていません。しかし、法令の条文としてそのように公布・施行されている以上、現在の原文の表記が正となります。法制執務の一般原則を理由に「まで」を補う修正を行うことは、法令の原文を改変することになるため不適切です。したがって、条文の誤りとして修正を求める指摘は成り立ちません。",
+"r_decisive": "1",
+"r_cost": 0.018168,
+"confirmed": false,
+"unit_id": "415AC0000000097|suppl|6|1||",
+"unit_label": "附則第6条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.09577275,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "402CO0000000205",
+"units": 76,
+"chars": 12369,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 70,
+"law": "402CO0000000205",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "日本国有鉄道清算事業団が負担する。",
+"fix": "日本国有鉄道清算事業団の負担を承継した主体を明記する。",
+"explanation": "日本国有鉄道清算事業団は平成十年に解散しているが、負担主体としてその名称が残っている。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fac8066faf1",
+"check": "reading",
+"unit": 70,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "abolished_body_in_historical_decree",
+"reason": "本政令は平成2年度の年金改定という特定時点の措置を定めたもので、当時存在した日本国有鉄道清算事業団を負担主体としている。同事業団は平成10年に解散し、その権利義務は日本鉄道建設公団(現・鉄道・運輸機構)や国に承継されたが、これは承継法令側で処理されており、過去の改定に係る本規定の文言は書かれた当時は正しい。現行条文の誤りとして直すべきものではなく、役目を終えた規定に残る不整合にとどまる。",
+"v_fix": "",
+"v_cost": 0.005838,
+"r_verdict": "refuted",
+"r_reason": "本政令は平成2年度の年金改定という過去の措置を定めたものであり、負担主体である同事業団が後に解散しても、その権利義務は承継法令によって適切に引き継がれる。過去の特定の時点を対象とする規定について、事後的に法人の名称を個別に改正しないのが法制執務の慣行であり、現行条文のままで法的に問題なく、誤りや不整合には当たらないため。",
+"r_decisive": "4",
+"r_cost": 0.029018,
+"confirmed": false,
+"unit_id": "402CO0000000205|main|7|2||",
+"unit_label": "第7条第2項",
+"scope": "main"
+}
+],
+"cost": 0.09938174999999999,
+"errors": 0,
+"error_messages": []
+}

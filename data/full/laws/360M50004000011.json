@@ -1,0 +1,50 @@
+{
+"law": "360M50004000011",
+"units": 21,
+"chars": 1444,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "360M50004000011",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "登録商標（商標法（昭和三十四年法律第百二十七号）第二条第二項の登録商標をいう。）",
+"fix": "登録商標（商標法（昭和三十四年法律第百二十七号）に基づき登録された商標をいう。）",
+"explanation": "商標法第二条第二項は役務に含まれる便益の提供について定めており、登録商標の定義ではない。",
+"related": "商標法第2条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F52a393f53f",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "商標法の項ずれによる参照先の誤り",
+"reason": "商標法第2条第2項は、役務に小売・卸売での便益の提供が含まれるとする規定で、登録商標の定義ではない。登録商標の定義は、平成3年の役務商標導入に伴う改正で項が繰り下げられ、現行では第5項にある。省令の規定は旧第2項を指したまま改められていない。「登録商標」の語から意味は通じるが、参照先は現行法と合っていない。",
+"v_fix": "「第二条第二項」を「第二条第五項」に改める。",
+"v_cost": 0.010146,
+"r_verdict": "upheld",
+"r_reason": "省令第3条第2項は「商標法第二条第二項の登録商標」と規定しているが、引用されている商標法第2条第2項は役務に関する規定であり、「登録商標」の定義は含まれていない。商標法の改正による項ずれが省令に反映されず放置された参照誤りであり、指摘の通り条文の不整合であると言い切れるため。",
+"r_decisive": "1",
+"r_cost": 0.012808,
+"confirmed": true,
+"unit_id": "360M50004000011|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.03626075,
+"errors": 0,
+"error_messages": []
+}

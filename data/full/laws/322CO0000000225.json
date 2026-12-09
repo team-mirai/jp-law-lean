@@ -1,0 +1,46 @@
+{
+"law": "322CO0000000225",
+"units": 96,
+"chars": 5687,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 73,
+"law": "322CO0000000225",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "父母の養父母を先にし、実父母を後にする。",
+"fix": "父母の養父母を先にし、父母の実父母を後にする。",
+"explanation": "祖父母の順位を定める部分であり、後にする者も父母の父母を指す必要がある。",
+"related": "U70、U72",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8de9adebf9",
+"check": "reading",
+"unit": 73,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "省略表現であり脱字ではない",
+"reason": "この部分は祖父母の順位の規定で、「養父母の父母を先に、実父母の父母を後に」に続けて「父母の養父母を先に、実父母を後に」と並べている。後半の「実父母」は直前の「父母の養父母」と対になるので「父母の実父母」と読める。「父母の」の反復を省いた法文上の省略で、意味は一義的に定まる。指摘は祖父母の部分を父母の順位と読み違えており、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.008398,
+"confirmed": false,
+"unit_id": "322CO0000000225|main|13|2||",
+"unit_label": "第13条第2項",
+"scope": "main"
+}
+],
+"cost": 0.03580275,
+"errors": 0,
+"error_messages": []
+}

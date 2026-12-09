@@ -1,0 +1,50 @@
+{
+"law": "417M60000020003",
+"units": 10,
+"chars": 985,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "417M60000020003",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "又は電磁的記録媒体等をもって調製するファイル",
+"fix": "又は磁気ディスク等をもって調製するファイル",
+"explanation": "同じ保存方法を定める前号では、ファイルの調製に用いる物を「磁気ディスク等」と定義している。",
+"related": "U4",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9909f27381",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "定義語の不使用",
+"reason": "第1号で「電磁的記録媒体により…確実に記録しておくことができる物(以下「磁気ディスク等」という。)」と定義しているのに、第2号は同じ箇所を「電磁的記録媒体等」と書いており、定義語が使われていない。意味は通じるが、第1号と対応する定義語「磁気ディスク等」に揃えるべき誤記である。",
+"v_fix": "「又は電磁的記録媒体等をもって調製するファイル」を「又は磁気ディスク等をもって調製するファイル」に改める。",
+"v_cost": 0.0079,
+"r_verdict": "upheld",
+"r_reason": "第1号で「電磁的記録媒体により一定の事項を確実に記録しておくことができる物」を「磁気ディスク等」と定義しているにもかかわらず、第2号の同等の箇所でその定義語を用いず「電磁的記録媒体等」と記述しているのは明らかな不整合であり、指摘の通り条文の誤記であると認められるため。",
+"r_decisive": "1",
+"r_cost": 0.01441,
+"confirmed": true,
+"unit_id": "417M60000020003|main|4|1|2|",
+"unit_label": "第4条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.034268,
+"errors": 0,
+"error_messages": []
+}

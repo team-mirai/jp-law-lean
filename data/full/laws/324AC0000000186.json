@@ -1,0 +1,50 @@
+{
+"law": "324AC0000000186",
+"units": 80,
+"chars": 5095,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 79,
+"law": "324AC0000000186",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "第六項、第七項若しくは、第十八項又は旧法第一条",
+"fix": "第六項、第七項若しくは第十八項又は旧法第一条",
+"explanation": "並列される項の間の「若しくは」の直後に、不要な読点がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9a3f15344c",
+"check": "reading",
+"unit": 79,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "不要な読点",
+"reason": "「第六項、第七項若しくは、第十八項又は旧法第一条」は、小さな並列を「、」と「若しくは」でつなぎ、大きな並列を「又は」でつなぐ構造で、これ自体は正しい。ただ、法令の表記では「若しくは」の直後に読点を打たないのが通例である。「若しくは、」の読点は不要で、意味は通じるものの表記の誤りといえる。",
+"v_fix": "「第六項、第七項若しくは第十八項又は旧法第一条の規定により」と、「若しくは」の後の読点を削る。",
+"v_cost": 0.010056,
+"r_verdict": "upheld",
+"r_reason": "法制執務の慣行として、語句を並列する接続詞「若しくは」の直後には原則として読点を打たない。本項の「第六項、第七項若しくは、第十八項又は旧法第一条」における「若しくは」の直後の読点は不要であり、直後に挿入句がある等の例外的な事情も見当たらない。したがって、法令の表記の通例に反する誤りであるとの指摘は妥当であり、現行条文の不整合として反証できない。",
+"r_decisive": "2",
+"r_cost": 0.02775,
+"confirmed": true,
+"unit_id": "324AC0000000186|suppl|-|17||",
+"unit_label": "附則第17項",
+"scope": "suppl"
+}
+],
+"cost": 0.058734499999999995,
+"errors": 0,
+"error_messages": []
+}

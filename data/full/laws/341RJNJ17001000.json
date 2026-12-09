@@ -1,0 +1,15 @@
+{
+"law": "341RJNJ17001000",
+"units": 25,
+"chars": 1944,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.00807175,
+"errors": 0,
+"error_messages": []
+}

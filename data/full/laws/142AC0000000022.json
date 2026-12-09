@@ -1,0 +1,50 @@
+{
+"law": "142AC0000000022",
+"units": 50,
+"chars": 2766,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 42,
+"law": "142AC0000000022",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "立木ノ区分ノ登記ヲ為シタルトキ亦同ジ",
+"fix": "立木ノ分割ノ登記ヲ為シタルトキ亦同ジ",
+"explanation": "第20条第1項では立木の「分割」の登記を定めている。土地の登記記録への表示についても、立木の分割の登記を指すべきと考えられる。",
+"related": "U44",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F73c3be8075",
+"check": "reading",
+"unit": 42,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "用語不統一(分割/区分)",
+"reason": "第20条第1項は立木の変動を「分割・合併・滅失」と規定し、第19条第2項も「滅失ノ登記」と対応させている。これに対し第19条第1項だけが「区分ノ登記」とする。立木法の登記類型に「区分」はなく、文脈上は分割の登記を指すと読める。意味は通じるので影響は小さいが、用語の不統一である。ただし旧規定の用語が残っているだけの可能性もあり、確度は中程度。",
+"v_fix": "「立木ノ区分ノ登記ヲ為シタルトキ亦同ジ」を「立木ノ分割ノ登記ヲ為シタルトキ亦同ジ」に改める。",
+"v_cost": 0.01422,
+"r_verdict": "upheld",
+"r_reason": "提供された本文の第19条第1項には「立木ノ区分ノ登記」とあるが、第20条第1項で立木の変動として定められているのは「分割」「合併」「滅失」であり、「区分」の登記は存在しない。立木法において「分割」を指すことは文脈上明らかであり、明確な用語の誤りと言い切れるため、指摘は妥当である。",
+"r_decisive": "",
+"r_cost": 0.05633,
+"confirmed": true,
+"unit_id": "142AC0000000022|main|19|1||",
+"unit_label": "第19条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0863405,
+"errors": 0,
+"error_messages": []
+}

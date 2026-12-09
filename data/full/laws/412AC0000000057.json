@@ -1,0 +1,45 @@
+{
+"law": "412AC0000000057",
+"units": 127,
+"chars": 12586,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 106,
+"law": "412AC0000000057",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "緊急調査のためにやむを得ない必要があるときは、これらの必要な限度において",
+"fix": "緊急調査のためにやむを得ない必要があるときは、その必要な限度において",
+"explanation": "「これら」は直前の必要性を指す語として不適切です。同様の立入り等を定める第五条第一項でも「その必要な限度」とされています。",
+"related": "第5条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F861438cb0a",
+"check": "reading",
+"unit": 106,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「これら」は主体の複数を受ける)",
+"reason": "第30条第1項の主体は「都道府県知事若しくは国土交通大臣又はこれらの命じた者若しくは委任した者」と複数あり、「これらの必要な限度」は、その各主体にとっての必要な限度という意味で整合する。第5条第1項は主体が都道府県知事側のみで単数的なので「その」となる。「これら」が直前の必要性を指すという前提が読み違いである。",
+"v_fix": "",
+"v_cost": 0.005632,
+"confirmed": false,
+"unit_id": "412AC0000000057|main|30|1||",
+"unit_label": "第30条第1項",
+"scope": "main"
+}
+],
+"cost": 0.060931,
+"errors": 0
+}

@@ -1,0 +1,46 @@
+{
+"law": "361M50000800001",
+"units": 59,
+"chars": 4485,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 57,
+"law": "361M50000800001",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "所轄地方運輸局長が行うものとする。",
+"fix": "当該事業主の事業所の所在地を管轄する地方運輸局長が行うものとする。",
+"explanation": "第十条の「所轄地方運輸局長」は、調停に係る船員の労務管理の事務所を基準に定義されている。法第三十五条第一項の権限は調停のない事案にも及ぶため、その場合の管轄を特定できない。",
+"related": "U43",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8142201570",
+"check": "reading",
+"unit": 57,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case",
+"reason": "第10条第1項の「所轄地方運輸局長」は、調停に係る船員の労務管理事務所の所在地を管轄する地方運輸局長と定義されており、調停のない報告徴収や助言・指導の場面にそのままは当てはまらない。指摘の懸念には一理ある。ただ、第17条は「第1項」と特定されており第2項以降があり得る。そこで管轄の定めや読み替えがあれば解消するが、提示された本文だけでは確認できない。",
+"v_fix": "",
+"v_cost": 0.014302,
+"confirmed": false,
+"unit_id": "361M50000800001|main|17|1||",
+"unit_label": "第17条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04417375,
+"errors": 0,
+"error_messages": []
+}

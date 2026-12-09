@@ -1,0 +1,49 @@
+{
+"law": "329CO0000000103",
+"units": 43,
+"chars": 3526,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 31,
+"law": "329CO0000000103",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "財団法人社会経済生産性本部（昭和三十年三月一日に",
+"fix": "公益財団法人日本生産性本部（昭和三十年三月一日に",
+"explanation": "財団法人社会経済生産性本部は、名称変更及び公益財団法人への移行を経て、現在は公益財団法人日本生産性本部となっている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F29843c2fec",
+"check": "reading",
+"unit": 31,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "outdated_body_name",
+"reason": "括弧書で昭和30年設立の日本生産性本部と同一の法人だと特定しているので、誰を指すかは読み取れ、適用を誤るおそれは小さい。しかし同法人は公益法人制度改革で公益財団法人日本生産性本部となり、「財団法人社会経済生産性本部」という名称は現行の名称と合わない。名称の改正漏れとみられる。",
+"v_fix": "「公益財団法人日本生産性本部（昭和三十年三月一日に財団法人日本生産性本部という名称で設立された法人をいう。）」に改める。",
+"v_cost": 0.011522,
+"r_verdict": "upheld",
+"r_reason": "対象法人は平成21年に「財団法人日本生産性本部」へ名称変更、平成22年に「公益財団法人日本生産性本部」へ移行しています。括弧書で設立時の名称と時期が指定されているため法人としての同一性は特定でき実害は生じにくいものの、条文上の名称が現在と一致しないのは政令の改正漏れであり、不整合であるとする指摘は妥当です。",
+"r_decisive": "",
+"r_cost": 0.026946,
+"confirmed": true,
+"unit_id": "329CO0000000103|main|7_2|1||",
+"unit_label": "第7の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.059830999999999995,
+"errors": 0
+}

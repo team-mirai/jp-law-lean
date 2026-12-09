@@ -1,0 +1,46 @@
+{
+"law": "325M50004800001",
+"units": 138,
+"chars": 6831,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 88,
+"law": "325M50004800001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "主要光線は、下向きとし、前方二十五メートルで地上一・二メートルをこえず",
+"fix": "主要光線は、下向きとし、後方二十五メートルで地上一・二メートルをこえず",
+"explanation": "後退灯の主要光線についての規定であり、照射方向に当たる後方の距離で高さを定めるべきところ、「前方」となっている。",
+"related": "U85",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fac9f16d6a7",
+"check": "reading",
+"unit": 88,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "照射方向を基準とした「前方」の用法",
+"reason": "本号は前照灯の基準と同じ型の規定で、「前方」は車両の前後ではなく、灯の主要光線が向かう方向(灯から見た前方)を指すと読める。後退灯なら実際には車両の後方を照らすが、条文はその方向を基準に距離と高さを定めており、読み方は成り立つ。「後方」に改めないと意味が通らないとまでは言えず、明白な誤記とは断定できない。",
+"v_fix": "",
+"v_cost": 0.009796,
+"confirmed": false,
+"unit_id": "325M50004800001|main|41_2|1|3|",
+"unit_label": "第41の2条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.03562575,
+"errors": 0,
+"error_messages": []
+}

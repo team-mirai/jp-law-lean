@@ -1,0 +1,14 @@
+{
+"law": "413RJNJ22003000",
+"units": 6,
+"chars": 287,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.0026755,
+"errors": 0
+}

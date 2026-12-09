@@ -1,0 +1,46 @@
+{
+"law": "323AC1000000006",
+"units": 5,
+"chars": 481,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "323AC1000000006",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "その必要と認められた金額を委員会の費用として充当されるものとする",
+"fix": "その必要と認められた金額が委員会の費用として充当されるものとする",
+"explanation": "「充当される」と受身形で述べているため、充当される金額を示す助詞は「を」ではなく「が」が適切です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F52e959ea14",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "受身文の格助詞に関する指摘の誤検出",
+"reason": "「経費については…その必要と認められた金額を…充当されるものとする」は、経費を主題として金額の充当を述べる昭和期の法令文で、意味は明確に通じる。「を」を「が」にすると文法上は滑らかになるが、現行条文として直すべき明白な誤りとは言えない。参照先の誤りや意味の取り違えも生じないので、文体上のゆらぎにとどまる。",
+"v_fix": "",
+"v_cost": 0.009378,
+"confirmed": false,
+"unit_id": "323AC1000000006|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0148135,
+"errors": 0,
+"error_messages": []
+}

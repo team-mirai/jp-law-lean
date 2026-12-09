@@ -1,0 +1,46 @@
+{
+"law": "352M50002000030",
+"units": 22,
+"chars": 2269,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 21,
+"law": "352M50002000030",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "令別表第一号に掲げる業種に係る漁業",
+"fix": "「令」の正式名称と定義を補う。",
+"explanation": "本文及び別表に「令」の定義がなく、どの政令の別表を指すかが明示されていない。",
+"related": "第1条",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F45cd17834c",
+"check": "reading",
+"unit": 21,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり（令の定義は別条で足りる）",
+"reason": "別表中の「令」は、国際協定の締結等に伴う漁業離職者に関する臨時措置法施行令を指す。省令では「令」の定義を第1条ではなく別の規定（法第四条第一項に係る定義規定など）で置くのが通例で、別表単体に定義がなくても誤りではない。第1条第1項は法のみ定義しており、令の定義がその条文にないだけで、全体としては特定可能。抽出が別表と第1条だけを見たことによる誤検出と考えられる。",
+"v_fix": "",
+"v_cost": 0.0053,
+"confirmed": false,
+"unit_id": "352M50002000030|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.02408925,
+"errors": 0,
+"error_messages": []
+}

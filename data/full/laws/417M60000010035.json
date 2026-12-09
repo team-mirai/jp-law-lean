@@ -1,0 +1,46 @@
+{
+"law": "417M60000010035",
+"units": 57,
+"chars": 4013,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 40,
+"law": "417M60000010035",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "請求に係る登記記録に記録された事項の全部である旨の認証文",
+"fix": "請求に係る登記記録に記録された事項の全部又は一部である旨の認証文",
+"explanation": "現在事項証明書には、登記記録中の現に効力を有する事項のみを記載するため、常に記録事項の全部であるとは認証できない。",
+"related": "U38",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4354c59970",
+"check": "reading",
+"unit": 40,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第3項の認証文は、請求に係る登記記録に記録された事項について、証明書が請求どおりの範囲の全部を写したものであることを認証するものと読める。現在事項証明書では請求の範囲が「現に効力を有する事項」であり、その全部を記載していれば認証文と矛盾しない。第1項第2号が現在事項証明書の記載事項を限定しているため、第3項との間に論理上の齟齬はない。",
+"v_fix": "",
+"v_cost": 0.00921,
+"confirmed": false,
+"unit_id": "417M60000010035|main|12|3||",
+"unit_label": "第12条第3項",
+"scope": "main"
+}
+],
+"cost": 0.03209175,
+"errors": 0,
+"error_messages": []
+}

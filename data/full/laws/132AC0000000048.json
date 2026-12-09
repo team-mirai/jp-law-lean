@@ -1,0 +1,46 @@
+{
+"law": "132AC0000000048",
+"units": 548,
+"chars": 35665,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "132AC0000000048",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該商人が当該営業を行うものと誤認して",
+"fix": "当該商人が当該営業又は事業を行うものと誤認して",
+"explanation": "前段は商号の使用を許諾して行う対象を「営業又は事業」としているが、後段の誤認の対象には「営業」しか掲げていない。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F0646092065",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "意図的な用語の書き分け",
+"reason": "前段の「営業又は事業」は、許諾を受ける他人が商人に限らず、非営利の事業を行う者も含むことを示す。後段の誤認の対象は許諾した「商人」自身が行う営業であり、商人の行為は営業と呼ぶため「当該営業」で足りる。脱字ではなく、現行条文として正しい。",
+"v_fix": "",
+"v_cost": 0.005802,
+"confirmed": false,
+"unit_id": "132AC0000000048|main|14|1||",
+"unit_label": "第14条第1項",
+"scope": "main"
+}
+],
+"cost": 0.16221725,
+"errors": 0,
+"error_messages": []
+}

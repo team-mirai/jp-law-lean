@@ -1,0 +1,46 @@
+{
+"law": "414M60000100001",
+"units": 22,
+"chars": 1867,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "414M60000100001",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "共済契約者となったもの（次条第一項において「共済契約者」という。）が",
+"fix": "共済契約者となるもの（次条第一項において「共済契約者」という。）が",
+"explanation": "申出をする者を既に共済契約者となった者に限っているが、第5条第2項は、その申出と退職金共済契約の申込みを同時に行うとしている。",
+"related": "U3、U18、U19",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F398ffeeba0",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(既存の規定の整合的な読み)",
+"reason": "第2条第1項の「共済契約者となったもの」は、適格退職年金契約を締結していた中小企業者のうち、退職金共済契約の申込み等により共済契約者となる者を指す定義的な書き方である。第3条第1項も「共済契約者となる者」の氏名を記載させており、申出と申込みの同時提出を前提としている。申込みと同時の申出で、申出が効力を持つ時点で共済契約者となる関係と読めるため、第5条第2項と矛盾せず、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005554,
+"confirmed": false,
+"unit_id": "414M60000100001|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.023222,
+"errors": 0,
+"error_messages": []
+}

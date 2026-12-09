@@ -1,0 +1,50 @@
+{
+"law": "132M10001000019",
+"units": 6,
+"chars": 336,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "132M10001000019",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "船籍港ヲ管轄スル海運局ノ認可ヲ受クヘシ",
+"fix": "船籍港ヲ管轄スル地方運輸局等ノ認可ヲ受クヘシ",
+"explanation": "地方機関としての海運局は現在存在せず、地方運輸局等の現行機関に改める必要がある。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffd9c6844ce",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "abolished_body",
+"reason": "「海運局」は明治期の逓信省の機関で、現在は存在しない。当時の条文としては正しかった。この省令が根拠とする商法709条の属具目録の規定も、現行の海商編では残っていないとみられる。そのため、機関名だけを現行機関に改めるべき誤記とは言えず、省令全体が役目を終えた規定に当たる。",
+"v_fix": "個別の字句修正ではなく、省令自体の廃止などで整理するのが適当。仮に存続させるなら「地方運輸局」等に読み替える。",
+"v_cost": 0.007724,
+"r_verdict": "refuted",
+"r_reason": "行政機関の統廃合や名称変更があった場合、設置法等の附則に包括的な読替規定が置かれ、既存の命令中の旧機関名が新機関名へ法的に読み替えられるのが通例である。本規定もその読替措置により機能するため、個別に改正されておらずとも条文上の誤りとは言えない。",
+"r_decisive": "4",
+"r_cost": 0.021066,
+"confirmed": false,
+"unit_id": "132M10001000019|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.039958,
+"errors": 0,
+"error_messages": []
+}

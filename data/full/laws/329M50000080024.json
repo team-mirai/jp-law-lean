@@ -1,0 +1,46 @@
+{
+"law": "329M50000080024",
+"units": 22,
+"chars": 1127,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 18,
+"law": "329M50000080024",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "同条第一項各号「当該建築」とあるのは",
+"fix": "同条第一項各号中「当該建築」とあるのは",
+"explanation": "読み替える字句の所在を示す「中」が欠けている。",
+"related": "学校給食法施行令第4条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa541e202c6",
+"check": "reading",
+"unit": 18,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "読み替え規定の通常の書き方",
+"reason": "「同条第一項各号「当該建築」とあるのは」は、読み替え規定で「各号中『…』とあるのは」と書くのが通例で、「中」がない点は確かに特異に見える。しかし、令第4条第1項の各号の「当該建築」を指すことは文脈から明らかで、意味は通じる。他の箇所の「第二条の二中」は「中」を使っているので、ここだけの書きぶりの差とも言える。条文の運用を誤らせるものではないため、条文の誤りとは断定しにくい。ただし、正確さを重視すれば「中」を補うのが望ましい。",
+"v_fix": "",
+"v_cost": 0.005926,
+"confirmed": false,
+"unit_id": "329M50000080024|main|2_4|1||",
+"unit_label": "第2の4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.018221499999999998,
+"errors": 0,
+"error_messages": []
+}

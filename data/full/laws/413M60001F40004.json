@@ -1,0 +1,46 @@
+{
+"law": "413M60001F40004",
+"units": 70,
+"chars": 5606,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "413M60001F40004",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "主務大臣が定める期間ごとに、当該年度における食品廃棄物等の発生原単位",
+"fix": "主務大臣が定める期間と当該年度との対応を特定する文言が必要。",
+"explanation": "「当該年度」の指す年度が示されていない。主務大臣が定める期間は必ずしも一年度とは限らず、期間が複数年度にまたがる場合に対象年度を特定できない。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd2711796aa",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「主務大臣が定める期間ごとに、当該年度における…」は、定められた各期間のそれぞれについて、その期間の各年度の発生原単位が基準発生原単位以下となるよう努める趣旨と読める。「当該年度」は「期間ごと」に対応する各年度を指し、法令の書き方として通常の範囲内である。期間と年度の関係は告示で具体化され、条文自体に脱字はない。",
+"v_fix": "",
+"v_cost": 0.00541,
+"confirmed": false,
+"unit_id": "413M60001F40004|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.029047250000000004,
+"errors": 0,
+"error_messages": []
+}

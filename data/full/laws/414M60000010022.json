@@ -1,0 +1,46 @@
+{
+"law": "414M60000010022",
+"units": 72,
+"chars": 4799,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "414M60000010022",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "当該各号に定める価格を付すべき場合には、当該各号に定める価格を付さなければならない。",
+"fix": "当該各号に定める価格を付さなければならない。",
+"explanation": "各号所定の価格を付すべき場合に限って同じ価格を付す義務を定めており、各号の資産について価格を付す義務を独立に生じさせない。",
+"related": "U15、U16",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F754915c015",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "会社計算規則と同型の規定の読み違い",
+"reason": "第3項は、各号の資産について「当該各号に定める価格を付すべき場合」に、その価格を付すことを義務づける形をとる。「付すべき場合」に当たるかは、第1号の著しい下落や第2号の減損といった各号の要件と、公正な会計慣行によって決まる。そのため同語反復に見えるが、要件の判断を別の基準に委ねる通常の書き方であり、会社計算規則第5条第3項と同じ構造である。死文ではなく、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.007476,
+"confirmed": false,
+"unit_id": "414M60000010022|main|5|3||",
+"unit_label": "第5条第3項",
+"scope": "main"
+}
+],
+"cost": 0.030669,
+"errors": 0,
+"error_messages": []
+}

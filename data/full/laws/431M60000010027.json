@@ -1,0 +1,46 @@
+{
+"law": "431M60000010027",
+"units": 142,
+"chars": 8452,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 98,
+"law": "431M60000010027",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "支局内の所掌事務の連絡調整に関すること（第十六条第三項及び第十七条第三項に規定する事務を除く。）",
+"fix": "支局内の所掌事務の連絡調整に関すること（第十六条第三項及び第十七条第三項に規定する事務を除く。）。",
+"explanation": "号の末尾の句点が欠けている。",
+"related": "U5",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F80902a7072",
+"check": "reading",
+"unit": 98,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書きで終わる号の句点",
+"reason": "号が「（…を除く。）」の括弧書きで終わる場合、括弧内の「。」が文末の句点を兼ねる。括弧の外にさらに句点を付けないのが法令の通例の書き方であり、句点の欠落という指摘は当たらない。",
+"v_fix": "",
+"v_cost": 0.00619,
+"confirmed": false,
+"unit_id": "431M60000010027|main|14|1|3|",
+"unit_label": "第14条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.04424225,
+"errors": 0,
+"error_messages": []
+}

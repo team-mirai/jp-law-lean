@@ -1,0 +1,46 @@
+{
+"law": "342M50000040052",
+"units": 19,
+"chars": 2296,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "342M50000040052",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第四条第一項又は第二項の規定により総務大臣の権限に属する事務を行うこととされた者",
+"fix": "第三条第一項又は第二項の規定により総務大臣の権限に属する事務を行うこととされた者",
+"explanation": "施行令第四条第一項は請求書の提出について定めている。同項は認定を行うこととされた都道府県知事について、前条第一項又は第二項を参照している。",
+"related": "施行令第三条第一項・第二項、第四条第一項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Febe15372bc",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "施行令第4条第1項は請求書の提出を定めるが、第2項の本文は未提示であり、総務大臣の権限事務を行う者（委任等）を定めている可能性がある。第3条を指すべきとする根拠が不十分で、参照誤りと断定できない。",
+"v_fix": "",
+"v_cost": 0.010474,
+"confirmed": false,
+"unit_id": "342M50000040052|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0212445,
+"errors": 0,
+"error_messages": []
+}

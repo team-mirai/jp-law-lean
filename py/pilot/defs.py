@@ -220,6 +220,8 @@ def parse_part(part, n, law):
     if part == "この号":
         return law.article(u["art"], u["para"], u["item"], scope=sc)
     if part in ("前項", "次項"):
+        if not str(u["para"] or "").isdigit():  # 別表の区分には項の番号が無い (範囲を読めない句として扱う)
+            return None
         p = int(u["para"]) + (-1 if part == "前項" else 1)
         return law.article(u["art"], p, scope=sc) or None
     m = re.fullmatch(r"(附則)?第(" + K + r"条(?:の" + K + r")*)から第(" + K + r"条(?:の" + K + r")*)まで", part)

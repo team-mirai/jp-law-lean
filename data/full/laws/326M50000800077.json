@@ -1,0 +1,46 @@
+{
+"law": "326M50000800077",
+"units": 88,
+"chars": 4398,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 65,
+"law": "326M50000800077",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "当該選手の登録を消除し、当該選手にその旨を通知しなければならない。",
+"fix": "当該選手の登録を消除し、当該選手が死亡した場合を除き、当該選手にその旨を通知しなければならない。",
+"explanation": "第三号の死亡を理由に登録を消除する場合にも、死亡した当該選手本人への通知を義務付けている。",
+"related": "U68",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc279938cdd",
+"check": "reading",
+"unit": 65,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "法令の書き方の慣行(各号の事由に共通する柱書)",
+"reason": "柱書は各号に共通する一般的な義務規定で、死亡の場合に本人へ通知することまで想定していない。死亡者への通知は事理上不能であり、各号を事由ごとに読み分けるのが通常の解釈。実務上は遺族等への通知などで処理でき、条文の誤りとして直すべき不整合ではない。",
+"v_fix": "",
+"v_cost": 0.00381,
+"confirmed": false,
+"unit_id": "326M50000800077|main|19|1||",
+"unit_label": "第19条第1項",
+"scope": "main"
+}
+],
+"cost": 0.023911750000000002,
+"errors": 0,
+"error_messages": []
+}

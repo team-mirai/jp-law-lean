@@ -1,0 +1,46 @@
+{
+"law": "339CO0000000182",
+"units": 64,
+"chars": 2622,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "339CO0000000182",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "認証は、条約の他の締約国にある対応する団体を通じて発給された一時輸入書類につき受けるものとし",
+"fix": "保証団体が直接発給した一時輸入書類についても、認証の手続を定める。",
+"explanation": "法第二条第三号は保証団体が直接発給した書類も一時輸入書類に含め、法第三条はその認証を要求しているが、本項は他の締約国の団体を通じて発給された書類の認証しか定めていない。",
+"related": "U10、U11、法第二条第三号、法第三条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F744b64bdbc",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(定義の過剰な読み込み)",
+"reason": "法第三条の認証は、外国から本邦へ車両等を一時輸入する際の一時輸入書類が対象である。そのような書類は、他の締約国の団体を通じて発給されるのが条約の仕組みである。本邦の保証団体が直接発給する書類は、本邦の車両を外国で使う場面のもので、本邦での輸入免除の認証を受ける対象にならない。施行令第三条第一項と第二項が前者に限って定めるのは自然で、規定の欠落とは言えない。なお、法第二条第三号の本文は与えられておらず、この点は一般的な条約の枠組みからの推論である。",
+"v_fix": "",
+"v_cost": 0.011384,
+"confirmed": false,
+"unit_id": "339CO0000000182|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.033427,
+"errors": 0,
+"error_messages": []
+}

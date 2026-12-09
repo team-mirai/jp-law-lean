@@ -1,0 +1,46 @@
+{
+"law": "502M60000040055",
+"units": 2,
+"chars": 116,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "502M60000040055",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "同規則第八条第一項の適用については、「令和二年九月三十日」とする。",
+"fix": "同規則第八条第一項の適用については、調査票の提出期限を令和二年九月三十日とする。",
+"explanation": "「令和二年九月三十日」とする対象が示されていない。提出期限を変更する旨の文言が欠けている。",
+"related": "法人企業統計調査規則第8条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F850fb5b397",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出の欠落の疑い",
+"reason": "提示された本文は「…適用については、「令和二年九月三十日」とする。」となっており、読み替えの形(「…とあるのは、…とする」)の前半が欠けている。官報掲載の省令の本文自体にこの欠陥があるとは考えにくい。第八条第一項の表の期限欄の文言が抽出の際に落ちたとみるのが自然である。現行条文の誤りとは認められない。ただし、提示された本文だけでは欠落の原因は確認できない。",
+"v_fix": "",
+"v_cost": 0.013472,
+"confirmed": false,
+"unit_id": "502M60000040055|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02003625,
+"errors": 0,
+"error_messages": []
+}

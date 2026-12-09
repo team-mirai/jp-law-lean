@@ -1,0 +1,46 @@
+{
+"law": "334AC0000000121",
+"units": 1143,
+"chars": 104100,
+"requests": 23,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1132,
+"law": "334AC0000000121",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "国外で罪を犯した者に適用するのは「罪」ではなく、その罪を定めた第一項の規定である。",
+"related": "U1130",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F324bac983a",
+"check": "reading",
+"unit": 1132,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の慣行どおりの表現",
+"reason": "「第一項の罪は、日本国外において同項の罪を犯した者にも適用する」は、特許法第196条の2、第200条の2第6項、第201条第3項など、国外犯規定で広く使われる定型表現です。「罪」を主語に置き、国外で罪を犯した者にも適用すると書くのが通例です。指摘のように「規定」とする必要はなく、意味も明確で誤りではありません。",
+"v_fix": "",
+"v_cost": 0.003606,
+"confirmed": false,
+"unit_id": "334AC0000000121|main|200_3|3||",
+"unit_label": "第200の3条第3項",
+"scope": "main"
+}
+],
+"cost": 0.5324949999999999,
+"errors": 0,
+"error_messages": []
+}

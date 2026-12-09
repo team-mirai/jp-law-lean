@@ -1,0 +1,46 @@
+{
+"law": "415M60001000013",
+"units": 2,
+"chars": 468,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "415M60001000013",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "ノヤギのみを捕獲等をするために必要な措置",
+"fix": "ノヤギのみを捕獲等するために必要な措置",
+"explanation": "「ノヤギのみを」と「捕獲等を」の二つが「する」に係っており、「捕獲等を」の「を」が余分です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9ad75f37cf",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive",
+"reason": "「ノヤギのみを捕獲等をするために」は、「ノヤギのみを」が「捕獲等を」の「を」と並んで「する」に係るのではなく、「捕獲等」(名詞)を「する」の目的語とし、「ノヤギのみを」は「捕獲等をする」全体の対象となる構文である。「捕獲等をする」の「を」は「捕獲等」を受ける通常の用法で、「を」が二重になるのは日本語として自然であり余分ではない。同種の表現は他の法令にも見られ、誤りではない。",
+"v_fix": "",
+"v_cost": 0.006182,
+"confirmed": false,
+"unit_id": "415M60001000013|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.012366249999999999,
+"errors": 0,
+"error_messages": []
+}

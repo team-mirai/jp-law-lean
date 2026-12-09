@@ -1,0 +1,50 @@
+{
+"law": "414M60000008066",
+"units": 96,
+"chars": 6445,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 60,
+"law": "414M60000008066",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "に置く専任の管理者の氏名",
+"fix": "に置く専任の管理者の氏名を記載した書類",
+"explanation": "第十一条第二項は添付する書類を列挙しているが、この号は氏名のみを掲げ、書類であることを示す文言が欠けている。",
+"related": "U52",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7a80730b85",
+"check": "reading",
+"unit": 60,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第11条第2項柱書は「次に掲げる書類を添付しなければならない」とある。第4号は「氏名及び略歴を記載した書類」、第7号は「説明した書類」と書類の形で結んでいる。これに対し第5号だけは「専任の管理者の氏名」で終わり、書類を示す語がない。氏名を記載した書類を添付する趣旨は読み取れるので意味は通じるが、文言は不整合である。",
+"v_fix": "「専任の管理者の氏名」を「専任の管理者の氏名を記載した書類」に改める。",
+"v_cost": 0.011926,
+"r_verdict": "upheld",
+"r_reason": "第11条第2項柱書は「次に掲げる書類を添付しなければならない」と規定していますが、第5号は「管理者の氏名」で結ばれており、「書類」を意味する語（「記載した書類」など）が脱落しています。同項第4号が「氏名及び略歴を記載した書類」とし、第7号も「説明した書類」としていることと比較しても、法制執務上の明らかな不整合であり、現行条文の脱字であると言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.019726,
+"confirmed": true,
+"unit_id": "414M60000008066|main|11|2|5|",
+"unit_label": "第11条第2項第5号",
+"scope": "main"
+}
+],
+"cost": 0.062418,
+"errors": 0,
+"error_messages": []
+}

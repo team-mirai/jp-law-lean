@@ -1,0 +1,50 @@
+{
+"law": "324CO0000000047",
+"units": 6,
+"chars": 312,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "324CO0000000047",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第五条、第六条及び前二条の規定にかかわらず、この政令施行後でも、なお従前の例による。",
+"fix": "この政令施行後でも、なお従前の例による。",
+"explanation": "第五条、第六条及び前二条に当たる第八条、第九条は、現行の条文に存在しない。",
+"related": "第5条、第6条、第8条、第9条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff71d97ba49",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "削除された条への参照が残った経過規定",
+"reason": "第10条第1項が参照する第5条・第6条・第8条・第9条は、現行では本文が空(削除済み)で、参照先が実質的に存在しない。この政令は水産業協同組合法施行当時(昭和23年)の経過措置で、改正により各条が削除された結果、参照だけが残った。当時は正しかった規定で、今は意味を失っている。現行条文として直すべき誤りではなく、役目を終えた規定の不整合にすぎない。",
+"v_fix": "",
+"v_cost": 0.00387,
+"r_verdict": "refuted",
+"r_reason": "第10条第1項の文言は現行法令の原文どおりである。後の改正で参照先の第5条、第6条、第8条及び第9条が削除され実質的に空になっていたとしても、第10条第1項自体が改正されていない以上、テキストの記述としての誤りではない。勝手に文言を削る直し方の案は法改正に当たり不適切である。",
+"r_decisive": "1",
+"r_cost": 0.01573,
+"confirmed": false,
+"unit_id": "324CO0000000047|main|10|1||",
+"unit_label": "第10条第1項",
+"scope": "main"
+}
+],
+"cost": 0.029483000000000002,
+"errors": 0,
+"error_messages": []
+}

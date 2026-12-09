@@ -1,0 +1,46 @@
+{
+"law": "405CO0000000019",
+"units": 21,
+"chars": 1851,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "405CO0000000019",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "明らかになった場合（天災その他経済産業省令で定めるやむを得ない事由による場合を除く。）において",
+"fix": "明らかになった場合において",
+"explanation": "法第四条は、施設が開設されず拠出金の返還義務が生じる場合の保証について、天災等による場合を除外していない。",
+"related": "法第4条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F092f9564c5",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "法と政令の関係に関する指摘の読み違い",
+"reason": "令第3条第1項は、法第4条の保証委託契約が満たすべき要件を政令に委ねられた範囲で定めた規定である。法が天災等を明文で除外していなくても、政令が保証金支払の対象事由に除外を設けることは、条文内部の矛盾や誤記にはあたらない。委任の範囲を超えるかという議論は別問題で、条文の校閲上の誤りではない。",
+"v_fix": "",
+"v_cost": 0.009002,
+"confirmed": false,
+"unit_id": "405CO0000000019|main|3|1|1|",
+"unit_label": "第3条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.0285825,
+"errors": 0,
+"error_messages": []
+}

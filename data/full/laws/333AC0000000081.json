@@ -1,0 +1,46 @@
+{
+"law": "333AC0000000081",
+"units": 51,
+"chars": 6843,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 41,
+"law": "333AC0000000081",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "都道府県が設置する養護特別支援学校のうち政令で定めるもの",
+"fix": "都道府県が設置する特別支援学校のうち政令で定めるもの",
+"explanation": "「養護特別支援学校」は、旧称の「養護学校」と現行の「特別支援学校」が混在した表現とみられる。",
+"related": "U28",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F7e50a0d9be",
+"check": "reading",
+"unit": 41,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extraction_misread",
+"reason": "「養護特別支援学校」は、学校教育法の改正後も使われている正式な用語で、特別支援学校のうち養護学校に相当するものを指す表現である。この法律の本則や附則でも、旧称と新称を混在させたものではない。旧称は「養護学校」、現行の枠組みは「特別支援学校」であり、「養護特別支援学校」は平成19年の改正で整えられた語である。したがって条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005946,
+"confirmed": false,
+"unit_id": "333AC0000000081|suppl|-|3||",
+"unit_label": "附則第3項",
+"scope": "suppl"
+}
+],
+"cost": 0.03375325,
+"errors": 0,
+"error_messages": []
+}

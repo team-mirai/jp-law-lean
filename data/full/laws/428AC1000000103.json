@@ -1,0 +1,46 @@
+{
+"law": "428AC1000000103",
+"units": 56,
+"chars": 6052,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 46,
+"law": "428AC1000000103",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "をいう。）の発行の番号、記号その他の符号に関連付けられた官民データ",
+"fix": "をいう。）の番号、記号その他の符号に関連付けられた官民データ",
+"explanation": "「発行の」が入ることで、電子証明書に係る番号等を指す文言が不自然になっている。",
+"related": "",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F4721ecbc9b",
+"check": "reading",
+"unit": 46,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extra_word誤検出",
+"reason": "「電子証明書の発行の番号、記号その他の符号」は、電子証明書を発行する際に付される識別番号・記号等(シリアル番号など)を指す自然な表現である。「発行の」は「番号、記号その他の符号」を修飾し、電子証明書に関連付けられた官民データを特定するために必要な語であり、削ると「発行」という限定が失われる。余計な語ではなく、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.00441,
+"confirmed": false,
+"unit_id": "428AC1000000103|main|13|2||",
+"unit_label": "第13条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0314835,
+"errors": 0,
+"error_messages": []
+}

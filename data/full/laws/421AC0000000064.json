@@ -1,0 +1,50 @@
+{
+"law": "421AC0000000064",
+"units": 220,
+"chars": 19335,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 158,
+"law": "421AC0000000064",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "基準に適合するかどうかを審査しなげればならない",
+"fix": "基準に適合するかどうかを審査しなければならない",
+"explanation": "「しなげれば」は「しなければ」の誤記。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe60e6618b1",
+"check": "reading",
+"unit": 158,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(濁点の混入)",
+"reason": "「審査しなげればならない」は「しなければ」の誤記であり、「げ」は不要な濁点が付いた誤字である。意味は通じるが、現行条文の表記としては誤り。法令の慣行や別の読み方で説明できるものではなく、本文のとおりなら修正すべき。ただし、官報や e-Gov 上の原文に同じ誤記があるかは本文だけでは確認できない。",
+"v_fix": "「審査しなければならない」に改める。",
+"v_cost": 0.005048,
+"r_verdict": "upheld",
+"r_reason": "「しなげればならない」は「しなければならない」の明白な誤記（濁点の誤付加によるタイポ）です。日本語の文法や法制執務の慣行に照らしてもこの表記が正当化される理由はなく、制度の趣旨や他の法令等によって正しい表記となる余地もありません。提供された本文でも該当の誤記が確認できるため、指摘は妥当であり反証は不可能です。",
+"r_decisive": "",
+"r_cost": 0.012192,
+"confirmed": true,
+"unit_id": "421AC0000000064|main|15_2|1||",
+"unit_label": "第15の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.08687874999999999,
+"errors": 0,
+"error_messages": []
+}

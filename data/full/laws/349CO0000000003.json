@@ -1,0 +1,45 @@
+{
+"law": "349CO0000000003",
+"units": 138,
+"chars": 8259,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 125,
+"law": "349CO0000000003",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "水平投影面積の合計が三百平方メートルとする。",
+"fix": "水平投影面積の合計が三百平方メートルとなる規模とする。",
+"explanation": "「合計が三百平方メートルとする」では文がつながらず、規模を表す文言が欠けている。",
+"related": "都市緑地法第55条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Faa570c00a0",
+"check": "reading",
+"unit": 125,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(政令で定める規模の通常の書き方)",
+"reason": "「規模は、…面積及び…水平投影面積の合計が三百平方メートルとする」は、「規模は~とする」という構文として文がつながっている。法第55条第1項が「政令で定める規模以上」と定めているため、政令側は基準となる数値だけを示せばよく、規模を表す語を補う必要はない。脱字ではなく、法令の通常の書き方である。",
+"v_fix": "",
+"v_cost": 0.007036,
+"confirmed": false,
+"unit_id": "349CO0000000003|main|14|1||",
+"unit_label": "第14条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04942075,
+"errors": 0
+}

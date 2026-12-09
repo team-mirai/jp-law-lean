@@ -1,0 +1,46 @@
+{
+"law": "324M50004000016",
+"units": 194,
+"chars": 13963,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 40,
+"law": "324M50004000016",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "測量士又は測量士補となる資格を証する書類は、次の各号のいずれかとする。",
+"fix": "試験の合格による資格を証する書類を選択肢に加える。",
+"explanation": "測量法第五十条第五号及び第五十一条第四号は試験合格による資格を定めるが、各号に試験合格による資格を証する書類がない。試験合格以外の資格を持たない申請者は、定められた書類を提出できない。",
+"related": "U41-U45、測量法第50条第5号・第51条第4号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffcb3ee7ced",
+"check": "reading",
+"unit": 40,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "extraction_misread",
+"reason": "測量法第50条・第51条の号構成では、第五号は試験合格ではなく別の資格(第50条第5号は試験合格ではなく、第6号が国土交通大臣認定の知識技能)に当たる可能性が高い。規則第8条第1項第5号は第50条第6号・第51条第5号を引用しており、これは認定による資格である。試験合格者は法第49条の登録時に、試験の合格証等で資格を示すのが通常で、規則では別条(第9条以下等)で扱われている。指摘は法の号番号の読み違いか、規則の別規定を見落とした誤検出である。",
+"v_fix": "",
+"v_cost": 0.00557,
+"confirmed": false,
+"unit_id": "324M50004000016|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06896525,
+"errors": 0,
+"error_messages": []
+}

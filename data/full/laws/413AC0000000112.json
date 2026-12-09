@@ -1,0 +1,46 @@
+{
+"law": "413AC0000000112",
+"units": 49,
+"chars": 3932,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 41,
+"law": "413AC0000000112",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "都道府県労働委員会が行う場合には、中央労働委員会は",
+"fix": "都道府県労働委員会が行う施策の内容を明示する",
+"explanation": "「行う」の対象が示されていない。第一項には情報提供、相談、あっせん等の複数の施策が挙げられており、どの施策を指すのか特定できない。",
+"related": "U39",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9524a33c15",
+"check": "reading",
+"unit": 41,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(主語・目的語の省略は通常の表現)",
+"reason": "「第一項の施策として、…都道府県労働委員会が行う場合」は、「第一項の施策を…行う場合」という趣旨で、冒頭の「第一項の施策として」が「行う」の対象を示している。第一項の情報提供・相談・あっせん等の施策全般が対象であり、施策ごとに特定する必要はない。語句の欠落はなく、意味も一義的に定まる。",
+"v_fix": "",
+"v_cost": 0.004772,
+"confirmed": false,
+"unit_id": "413AC0000000112|main|20|3||",
+"unit_label": "第20条第3項",
+"scope": "main"
+}
+],
+"cost": 0.023274999999999997,
+"errors": 0,
+"error_messages": []
+}

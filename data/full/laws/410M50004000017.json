@@ -1,0 +1,50 @@
+{
+"law": "410M50004000017",
+"units": 339,
+"chars": 36146,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 151,
+"law": "410M50004000017",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "対象流通業務用地造成事業に係る方法書",
+"fix": "対象流通業務団地造成事業に係る方法書",
+"explanation": "第一項で定義された「対象流通業務団地造成事業」を指す文脈であり、「用地」は「団地」の誤り。",
+"related": "U145",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F246c8a3011",
+"check": "reading",
+"unit": 151,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第17条第1項で「対象流通業務団地造成事業」と定義されており、同条の他の項はすべてこの語を用いている。第3項の「対象流通業務用地造成事業」は定義語と一致せず、「団地」を「用地」と書き誤ったものである。ただし文脈上、意味は通じる。",
+"v_fix": "「対象流通業務用地造成事業に係る方法書」を「対象流通業務団地造成事業に係る方法書」に改める。",
+"v_cost": 0.006082,
+"r_verdict": "upheld",
+"r_reason": "第17条第1項で「対象流通業務団地造成事業」と定義され、同条の他項でもこの定義語が用いられています。第3項のみ「対象流通業務用地造成事業」となっているのは明らかな不整合であり、「団地」の誤記です。法令名からも意図的な使い分けとは考えられず、指摘の通り条文の誤りと言い切れます。",
+"r_decisive": "",
+"r_cost": 0.019928,
+"confirmed": true,
+"unit_id": "410M50004000017|main|17|3||",
+"unit_label": "第17条第3項",
+"scope": "main"
+}
+],
+"cost": 0.16351275,
+"errors": 0,
+"error_messages": []
+}

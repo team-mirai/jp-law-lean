@@ -1,0 +1,46 @@
+{
+"law": "324M50000040049",
+"units": 16,
+"chars": 3032,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 8,
+"law": "324M50000040049",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第一号及び第四号に掲げる法人についての外国との租税に関する協定",
+"fix": "第一号に掲げる法人及び第四号に掲げる調査又は検査の対象となる法人についての外国との租税に関する協定",
+"explanation": "第四号は調査及び検査を掲げており、法人を掲げていない。",
+"related": "U6",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F38c6cd3797",
+"check": "reading",
+"unit": 8,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行・指摘の読み違い",
+"reason": "第4号は「国税庁長官又は国税局長が…調査させる必要があると認める課税標準の調査及び検査」であり、その対象となる法人が当然に含まれる。第6号の「第一号及び第四号に掲げる法人」は、第一号の法人と第四号の調査・検査の対象となる法人を略した表現と読め、意味は通じる。第2項第1号も「前項第一号及び第四号に規定する法人税…の課税標準の調査」と同様の構成で、条文全体で一貫している。文言の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00912,
+"confirmed": false,
+"unit_id": "324M50000040049|main|-|1|6|",
+"unit_label": "第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.021082999999999998,
+"errors": 0,
+"error_messages": []
+}

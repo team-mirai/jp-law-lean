@@ -1,0 +1,46 @@
+{
+"law": "335M50000400097",
+"units": 251,
+"chars": 15744,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 116,
+"law": "335M50000400097",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法人が第九条の十一第一号のいずれかに該当するときは",
+"fix": "法人が第九条の十一第一項第一号イ又はロに該当するときは",
+"explanation": "第九条の十一第一項第一号は、事由に該当しないことを指定の基準としており、該当する事由そのものは同号のイ及びロに掲げられている。",
+"related": "U101、U102、U103",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc21c98943f",
+"check": "reading",
+"unit": 116,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(条文の書き方の慣行)",
+"reason": "第九条の十一第一項第一号は「次に掲げる事由に該当しないこと」と定め、イ・ロで該当事由を列挙している。第九条の十四第一項ただし書の「第九条の十一第一号のいずれかに該当するとき」は、同号の列挙事由(取消しから二年未経過、役員の刑罰)のいずれかに該当する場合を指す。つまり同号の欠格事由に当たる場合に承継を認めない趣旨で、参照先は正しく、意味も通る。「第一項」の省略は、条に項が一つだった時代の書き方の名残で、意味に影響しない。",
+"v_fix": "",
+"v_cost": 0.007366,
+"confirmed": false,
+"unit_id": "335M50000400097|main|9_14|1||",
+"unit_label": "第9の14条第1項",
+"scope": "main"
+}
+],
+"cost": 0.07427925,
+"errors": 0,
+"error_messages": []
+}

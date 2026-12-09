@@ -1,0 +1,46 @@
+{
+"law": "326AC0000000032",
+"units": 79,
+"chars": 4121,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 73,
+"law": "326AC0000000032",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前項の罰は、告訴がなければ公訴を提起することができない。",
+"fix": "前項の罪は、告訴がなければ公訴を提起することができない。",
+"explanation": "告訴が公訴提起の要件となる対象は、前項の「罰」ではなく「罪」である。",
+"related": "U72",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa2facedbaf",
+"check": "reading",
+"unit": 73,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "旧来の用語慣行(親告罪規定の「前項の罰」)",
+"reason": "「前項の罰は、告訴がなければ公訴を提起することができない」は旧来の法令に見られる表現で、第1項の罰則(第19条違反の罪)を受けて親告罪とする趣旨は明確に通じる。現代の標準的な書き方は「罪」だが、「罰」でも意味は変わらず、条文の誤りとして直すべきものではない。",
+"v_fix": "",
+"v_cost": 0.007496,
+"confirmed": false,
+"unit_id": "326AC0000000032|main|29|2||",
+"unit_label": "第29条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0221015,
+"errors": 0,
+"error_messages": []
+}

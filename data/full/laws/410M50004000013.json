@@ -1,0 +1,46 @@
+{
+"law": "410M50004000013",
+"units": 339,
+"chars": 35770,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 332,
+"law": "410M50004000013",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前号の措置により判明した環境の状況に応じて講ずる",
+"fix": "前号の事後調査により判明した環境の状況に応じて講ずる",
+"explanation": "前号に掲げられているのは事後調査の項目、手法及び結果であり、「措置」ではない。",
+"related": "U331",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0437db074c",
+"check": "reading",
+"unit": 332,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "事後調査を「措置」と呼ぶ表現",
+"reason": "第3号は事後調査の項目、手法及び結果で、第4号の「前号の措置」はその事後調査を指す。環境影響評価法の枠組みでは事後調査は「環境の状況の把握に関する措置」とも位置づけられるため、この言い方は不自然ではない。第2号の「第四号に掲げるものを除く」とも整合し、意味は一義に定まる。指摘は厳密な語義にこだわった読み違いで、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.013106,
+"confirmed": false,
+"unit_id": "410M50004000013|main|38|1|4|",
+"unit_label": "第38条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.148705,
+"errors": 0,
+"error_messages": []
+}

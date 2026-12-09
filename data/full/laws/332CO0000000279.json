@@ -1,0 +1,46 @@
+{
+"law": "332CO0000000279",
+"units": 31,
+"chars": 2845,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "332CO0000000279",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第五十八条第二項に規定する都道府県生活衛生適正化審議会",
+"fix": "法第五十九条に規定する都道府県生活衛生適正化審議会",
+"explanation": "法第五十八条第二項が規定する諮問先は厚生科学審議会であり、都道府県生活衛生適正化審議会ではない。法第五十九条は同審議会に言及している。",
+"related": "法第58条第2項、法第59条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F881aa7fdb7",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "抽出または項番号の読み違い",
+"reason": "法第五十九条は「前条第二項の都道府県生活衛生適正化審議会」の組織・運営の基準を政令に委ねる規定で、本条はその基準を定めたものである。法第五十八条の第1項が厚生労働大臣の厚生科学審議会への諮問、第2項が都道府県知事の都道府県生活衛生適正化審議会への諮問、という構成と考えられる。提示された「58/2」の本文は厚生科学審議会の諮問規定で、項番号の付与がずれた抽出ミスと見られる。令第7条の参照は法の構成と整合し、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.01235,
+"confirmed": false,
+"unit_id": "332CO0000000279|main|7|1|1|",
+"unit_label": "第7条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.035243,
+"errors": 0,
+"error_messages": []
+}

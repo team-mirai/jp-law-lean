@@ -1,0 +1,45 @@
+{
+"law": "416M60000002098",
+"units": 71,
+"chars": 3509,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "416M60000002098",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "法第四十一条第一項の規定に基づき処分をする場合は、次の各号に掲げる区分に応じ",
+"fix": "法第四十一条第一項の規定に基づき処分をする場合において、次の各号のいずれかに該当するときは、当該各号に掲げる区分に応じ",
+"explanation": "法第四十一条第一項の処分には物件の留置や立入検査も含まれるが、次の各号にはそれらの場合に送達する文書が定められていない。",
+"related": "U6-U9、U15、U16",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcdd7ce5b23",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(規則の対象範囲の誤解)",
+"reason": "第2条第1項は、法第41条第1項の処分のうち、相手方に命令して行わせる処分(出頭命令・報告徴取・鑑定・物件提出命令)について文書送達を定めたものと読める。第1〜4号は法第41条第1項第1〜3号前段に対応している。留置や立入検査は相手方への命令ではなく審判所が行う事実行為なので、命令書の送達の対象とならない。第2項の記載事項(出頭又は提出の日時場所、命令不服従の制裁)も命令型の処分を前提としている。したがって条文に欠落はなく、指摘は当たらない。",
+"v_fix": "",
+"v_cost": 0.005586,
+"confirmed": false,
+"unit_id": "416M60000002098|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02550275,
+"errors": 0
+}

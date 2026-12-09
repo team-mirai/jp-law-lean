@@ -1,0 +1,20 @@
+{
+ "batches": 51,
+ "laws": 8999,
+ "defs": 235202,
+ "conflicts": 1199,
+ "nested": 8323,
+ "cycles": 86,
+ "leak_groups": 11368,
+ "judged": {
+  "cycle:not_error": 86,
+  "scope_leak:not_error": 11221,
+  "scope_leak:spent_provision": 21,
+  "scope_leak:unsure": 26,
+  "scope_leak:real_error": 100
+ },
+ "confirmed": {
+  "scope_leak": 64
+ },
+ "cost_usd": 123.31
+}

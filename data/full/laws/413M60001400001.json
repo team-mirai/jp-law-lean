@@ -1,0 +1,50 @@
+{
+"law": "413M60001400001",
+"units": 22,
+"chars": 2268,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "413M60001400001",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "事業者は、前項の目標を平成十五年度までに達成するものとする。",
+"fix": "事業者は、前項の目標を達成するものとする。",
+"explanation": "目標達成の期限である平成十五年度は既に終了しており、その後に事業を開始した者は期限までに達成することができない。",
+"related": "U6",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F44f835b0db",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "達成期限の経過",
+"reason": "第2条第2項の「平成十五年度までに達成」は、当時の事業者に目標達成を求める期限として書かれた規定で、当時は正しかった。期限が過ぎた今は実質的な意味を失っている。ただし、条文の誤記や論理矛盾ではなく、期限を定める規定としては通常の書き方である。「期限後に事業を開始した者は達成できない」という指摘は、期限規定が時の経過で役目を終えたことを言い換えたにすぎない。現行条文として直すべき誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.00464,
+"r_verdict": "refuted",
+"r_reason": "指摘は目標年度が過去であることをもって条文の誤りとしている。しかし、法令において達すべき目標年度が過去の年次のまま改正されず現行条文に残ることは法制執務上珍しくなく、条文の誤記や不整合とはいえない。制定当時の目標設定規定として合法的に存在しており、直ちに変更を要する誤りではないため、本指摘は成り立たない。",
+"r_decisive": "2",
+"r_cost": 0.01822,
+"confirmed": false,
+"unit_id": "413M60001400001|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0344505,
+"errors": 0,
+"error_messages": []
+}

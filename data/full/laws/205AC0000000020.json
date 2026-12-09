@@ -1,0 +1,46 @@
+{
+"law": "205AC0000000020",
+"units": 9,
+"chars": 461,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "205AC0000000020",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "電信官署又ハ帝国領事館ニ届出ツヘシ",
+"fix": "［現行の届出先］又ハ帝国領事館ニ届出ツヘシ",
+"explanation": "国の電信官署は存在せず、届出先として機能しない。同項後段の「電信官署」も同様である。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F05a1d0abab",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "not_error",
+"reason": "「電信官署」は旧来の用語で、現行の通信行政組織とは対応しない。ただし条文は当時の用語のまま現行法として効力を保っており、改正されていない。法令の用語が古いことは誤りとは言えない。本文だけでは、現行法上の「電信官署」の位置づけが誤りと断定する根拠がない。指摘は「国の電信官署は存在しない」という現状認識に基づく推測にとどまり、条文自体の誤記や矛盾を示していない。条文を直すべき誤りではなく、改正の問題である。",
+"v_fix": "",
+"v_cost": 0.004198,
+"confirmed": false,
+"unit_id": "205AC0000000020|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.011487250000000001,
+"errors": 0,
+"error_messages": []
+}

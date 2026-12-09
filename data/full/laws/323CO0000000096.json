@@ -1,0 +1,50 @@
+{
+"law": "323CO0000000096",
+"units": 13,
+"chars": 526,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "323CO0000000096",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第四条第三項の規定による海上保安庁の船舶の番号及び標識並びに海上保安庁の旗",
+"fix": "法の船舶の番号及び標識並びに海上保安庁の旗に関する規定への参照が必要",
+"explanation": "法第四条第三項は航空機の番号及び標識についての規定であり、船舶や旗についての規定ではない。",
+"related": "海上保安庁法第四条第三項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff0633ae219",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "施行令第2条第1項は船舶の番号・標識と海上保安庁の旗を定める根拠として法第四条第三項を引く。しかし提示された法第四条第三項は航空機の番号・標識だけを定めており、船舶や旗は扱っていない。参照先の項が合っていない。ただ、長官が定める対象は文脈から分かるので、意味は通じる。",
+"v_fix": "法第四条の現行の項構成を確認し、船舶の番号・標識と旗を定める項(例えば第一項・第二項)に直す。航空機も長官の定めとするなら、第三項も併記する。",
+"v_cost": 0.016186,
+"r_verdict": "upheld",
+"r_reason": "提示された施行令の条文では船舶や旗の根拠として「法第四条第三項」を引用しているが、同法第4条第3項は航空機の番号や標識に関する規定であるため、指摘の通り参照先と内容が合致していない。実際の海上保安庁法施行令第2条第1項は船舶等に関する「法第四条第一項」を引用しており、提示された条文の誤りであるため、指摘は覆らない。",
+"r_decisive": "1",
+"r_cost": 0.022966,
+"confirmed": true,
+"unit_id": "323CO0000000096|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04713125,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "410M50004000018",
+"units": 339,
+"chars": 35000,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 44,
+"law": "410M50004000018",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "事業特性及び地域特性の関する情報を踏まえ",
+"fix": "事業特性及び地域特性に関する情報を踏まえ",
+"explanation": "「関する」を受ける助詞は「の」ではなく「に」である。",
+"related": "第10条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F79d1e25e3c",
+"check": "reading",
+"unit": 44,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "「事業特性及び地域特性の関する情報」は「の関する」が文法的に不自然で、「〜に関する」が正しい。第10条第1項は同趣旨の文言を「事業特性及び地域特性に関する情報」としており、これと食い違う。意味は通じるため影響は軽微な誤記である。",
+"v_fix": "「事業特性及び地域特性に関する情報を踏まえ」に改める。",
+"v_cost": 0.009776,
+"r_verdict": "upheld",
+"r_reason": "第5条第4項の「事業特性及び地域特性の関する情報を踏まえ」という記述は、文法的に明白な誤記であり、「に関する」とするのが正しいです。第10条第1項にある同趣旨の規定では「事業特性及び地域特性に関する情報」となっており、これとも整合しないため、本指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.011564,
+"confirmed": true,
+"unit_id": "410M50004000018|main|5|4||",
+"unit_label": "第5条第4項",
+"scope": "main"
+}
+],
+"cost": 0.1559935,
+"errors": 0,
+"error_messages": []
+}

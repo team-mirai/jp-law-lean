@@ -1,0 +1,46 @@
+{
+"law": "328M50000100043",
+"units": 32,
+"chars": 2491,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "328M50000100043",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "従たる事務所を経由した場合にあつては、その従たる事務所（年金事務所を経由した場合にあつては、",
+"fix": "従たる事務所又は年金事務所を経由した場合にあつては、その従たる事務所（年金事務所を経由した場合にあつては、",
+"explanation": "年金事務所を経由した場合の定めが、従たる事務所を経由した場合の括弧内に置かれているため、年金事務所だけを経由した場合に適用できない。",
+"related": "U3",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff364593e1b",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "括弧構造の読み違い",
+"reason": "第1号と同趣旨で、経由先が年金事務所の場合はその年金事務所が業務の一部を分掌する従たる事務所を経由先とする趣旨と読める。括弧の入れ子はやや不器用だが、年金事務所のみを経由した場合にも適用でき、意味は通じる。適用不能という指摘は当たらず、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.01057,
+"confirmed": false,
+"unit_id": "328M50000100043|main|2|1|2|",
+"unit_label": "第2条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.032904249999999996,
+"errors": 0,
+"error_messages": []
+}

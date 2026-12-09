@@ -1,0 +1,49 @@
+{
+"law": "305M10001800000",
+"units": 21,
+"chars": 1893,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "305M10001800000",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "袴腰、鹿児島間｜西桜島村／鹿児島、桜島間｜同",
+"fix": "袴腰、鹿児島間｜鹿児島市／鹿児島、桜島間｜同",
+"explanation": "西桜島村は町制施行により桜島町となり、同町も鹿児島市に編入されている。",
+"related": "U1",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F79b84b6bb3",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "別表の運送業者名の沿革的陳腐化",
+"reason": "「西桜島村」は制定当時の事業者(村営の桜島航路)の名称である。その後、町制施行で桜島町となり、2004年に鹿児島市へ編入されたため、現在この名称の運送業者は存在しない。ただし別表全体が当時の業者名(関西汽船、国鉄・JR関連など)を並べた古い記載のままである。書かれた当時は正しかった記載が事情の変化で実態と合わなくなったもので、条文の書き誤りとは言えない。",
+"v_fix": "規則自体の整理・廃止の際に整理する。個別に直すなら「鹿児島市」などの現在の運営主体に改めるが、必須ではない。",
+"v_cost": 0.010368,
+"r_verdict": "refuted",
+"r_reason": "別表の「西桜島村」は制定当時の事業者名であり、条文の誤植ではありません。市町村合併により法人が消滅し名称が変わっても、通常は合併に伴う一般的な承継や読み替え規定が適用されるため、法的な意味は通じます。実態の変化に合わせて逐一改正されていないだけであり、条文自体の誤りとは言えないため。",
+"r_decisive": "4",
+"r_cost": 0.022234,
+"confirmed": false,
+"unit_id": "305M10001800000|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.050042500000000004,
+"errors": 0
+}

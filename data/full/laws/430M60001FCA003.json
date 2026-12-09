@@ -1,0 +1,15 @@
+{
+"law": "430M60001FCA003",
+"units": 32,
+"chars": 2229,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.0102105,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "430AC0000000080",
+"units": 1578,
+"chars": 126011,
+"requests": 30,
+"dropped": {
+"quote": 1,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1325,
+"law": "430AC0000000080",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第二百十七条第四項各号に掲げる場合のいずれかに該当することとなったとき。",
+"fix": "第二百十七条第四項各号に掲げる者のいずれかに該当することとなったとき。",
+"explanation": "参照先の各号は、場合ではなく委員長又は委員となることができない者を列挙している。",
+"related": "U1312〜U1318",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5ff5f6395d",
+"check": "reading",
+"unit": 1325,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(参照先の各号が欠格事由でも「場合」と受けて差し支えない)",
+"reason": "第217条第4項は「次に掲げる者は、委員長又は委員となることができない」と欠格者を列挙している。第219条第1項第1号の「同項各号に掲げる場合のいずれかに該当することとなったとき」は、各号の者に該当する場合という意味で読める。各号が「者」でも「場合」と受ける書き方は、国家行政組織法等の委員罷免規定にも見られる慣行であり、意味に誤解は生じない。よって条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004704,
+"confirmed": false,
+"unit_id": "430AC0000000080|main|219|1|1|",
+"unit_label": "第219条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.6984602499999999,
+"errors": 0,
+"error_messages": []
+}

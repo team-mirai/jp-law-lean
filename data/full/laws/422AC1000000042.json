@@ -1,0 +1,45 @@
+{
+"law": "422AC1000000042",
+"units": 85,
+"chars": 6509,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "422AC1000000042",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "被共済者、共済金額を受け取るべき者その他の関係者",
+"fix": "被共済者、共済金を受け取るべき者その他の関係者",
+"explanation": "受け取る対象は共済金であり、その額を表す「共済金額」ではない。",
+"related": "U3",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F538cd14736",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の慣用表現",
+"reason": "「共済金額を受け取るべき者」は、保険法・保険業法などの「保険金額を受け取るべき者」と同じ定型表現である。保険業法施行規則などにも同様の用例があり、法令上の慣用として定着している。「共済金額」は共済金として支払われる額の意味で使われており、受取人を指す語として意味は通じる。誤記とはいえない。",
+"v_fix": "",
+"v_cost": 0.004428,
+"confirmed": false,
+"unit_id": "422AC1000000042|main|7|1|4|1",
+"unit_label": "第7条第1項第4号(1)",
+"scope": "main"
+}
+],
+"cost": 0.03354775,
+"errors": 0
+}

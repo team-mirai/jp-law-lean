@@ -1,0 +1,46 @@
+{
+"law": "326M50000002049",
+"units": 46,
+"chars": 8469,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 28,
+"law": "326M50000002049",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "延滞金等について収納があつた旨の送付",
+"fix": "延滞金等について収納があつた旨の書面の送付",
+"explanation": "参照先の規定では、収納に係る事項を明らかにした書面を送付することとされているが、送付の目的物が欠けている。",
+"related": "特別調達資金債権管理事務取扱規則第9条第2項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5cfc1bd19b",
+"check": "reading",
+"unit": 28,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extraction_or_reading_error",
+"reason": "第2号の「収納があつた旨の送付」は、参照先第9条第2項が定める「通知書に記載された事項を明らかにした書面」の送付を、第1項柱書の「書面…の送付等を受けたとき」を受けて「旨の送付」と簡略に表したもの。第1号にも同じ書き方があり、目的物は柱書の「書面」で足りる。柱書で書面と電磁的記録が既に特定されており、脱字ではない。",
+"v_fix": "",
+"v_cost": 0.006346,
+"confirmed": false,
+"unit_id": "326M50000002049|main|5_2|1|2|",
+"unit_label": "第5の2条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.0414745,
+"errors": 0,
+"error_messages": []
+}

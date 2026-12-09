@@ -1,0 +1,46 @@
+{
+"law": "412CO0000000296",
+"units": 17,
+"chars": 1918,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 8,
+"law": "412CO0000000296",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "建築物その他の構築物に共通する設計、施行方法及び安全条件",
+"fix": "建築物その他の構築物に共通する設計、施工方法及び安全条件",
+"explanation": "建築物その他の構築物の工事の方法を指す文脈では、「施行方法」ではなく「施工方法」が適切。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F887da9990a",
+"check": "reading",
+"unit": 8,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法律の文言を踏襲した表記",
+"reason": "産業標準化法第2条第1項第9号(旧工業標準化法も同様)が「建築物その他の構築物の設計、施行方法又は安全条件」と規定しており、本政令はその文言をそのまま引いている。「施工」が一般的な表記だとしても、法律本体に合わせた用語であり、政令の誤りとはいえない。ただし第2条第1項第9号の本文は与えられておらず、記憶に基づく確認である。",
+"v_fix": "",
+"v_cost": 0.008008,
+"confirmed": false,
+"unit_id": "412CO0000000296|main|3|1|2|",
+"unit_label": "第3条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.0195835,
+"errors": 0,
+"error_messages": []
+}

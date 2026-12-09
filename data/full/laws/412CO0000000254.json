@@ -1,0 +1,50 @@
+{
+"law": "412CO0000000254",
+"units": 913,
+"chars": 36730,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 182,
+"law": "412CO0000000254",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "企画及び立案に関する事務並びに関係事務に関する事務を総括整理する",
+"fix": "企画及び立案に関する事務並びに関係事務を総括整理する",
+"explanation": "「関係事務」にさらに「に関する事務」が続いており、事務についての表現が重複している。隣接する項でも「関係事務を総括整理する」と規定している。",
+"related": "U183、U184、U185、U186",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1b5d9e166e",
+"check": "reading",
+"unit": 182,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "第6項・第8項・第9項などは「企画及び立案に関する事務並びに関係事務を総括整理する」と規定している。第5項だけ「関係事務に関する事務を総括整理する」となっており、「事務」が重複して他項と不整合である。意味は通じるため軽微な文言の誤りである。",
+"v_fix": "「並びに関係事務に関する事務を総括整理する」を「並びに関係事務を総括整理する」に改める。",
+"v_cost": 0.009004,
+"r_verdict": "upheld",
+"r_reason": "条文の確認結果、指摘のとおり第12条第5項のみ「関係事務に関する事務を総括整理する」となっており、「事務」という語が重複して不自然です。同条第6・7・8・9項における「企画及び立案に関する事務並びに関係事務を総括整理する」等の規定と比較しても不整合であり、現行条文に残る明らかな文言の誤り（誤記）と言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.020538,
+"confirmed": true,
+"unit_id": "412CO0000000254|main|12|5||",
+"unit_label": "第12条第5項",
+"scope": "main"
+}
+],
+"cost": 0.1798935,
+"errors": 0,
+"error_messages": []
+}

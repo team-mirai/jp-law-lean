@@ -1,0 +1,46 @@
+{
+"law": "403AC0000000071",
+"units": 162,
+"chars": 15824,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 74,
+"law": "403AC0000000071",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第五条第二項の規定による申請を行う場合",
+"fix": "第五条第一項の規定による許可の申請を行う場合",
+"explanation": "第五条第二項は、同条第一項の許可の申請があった場合に許可する旨を定めている。申請の対象となる許可は第一項に規定されている。",
+"related": "第5条第1項・第2項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc6f0f396b6",
+"check": "reading",
+"unit": 74,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "第5条第1項は許可を受けて特別永住者となれる旨の実体規定で、同条第2項は第1項の許可の申請があったとき許可するものとする旨を定める。第2項は「同項の許可の申請」を前提とするため、「第五条第二項の規定による申請」は、許可の申請を受けて許可する第2項の手続を指す通常の略称的表現であり、参照先として不自然ではない。第5項括弧書が第5条第1項の許可に言及するのとも整合する。したがって誤りではない。",
+"v_fix": "",
+"v_cost": 0.010868,
+"confirmed": false,
+"unit_id": "403AC0000000071|main|16_2|3||",
+"unit_label": "第16の2条第3項",
+"scope": "main"
+}
+],
+"cost": 0.09147875000000001,
+"errors": 0,
+"error_messages": []
+}

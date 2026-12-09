@@ -1,0 +1,50 @@
+{
+"law": "416M60000100056",
+"units": 142,
+"chars": 8485,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 123,
+"law": "416M60000100056",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "覚醒剤取締法施行規則二十三条第二項の規定",
+"fix": "覚醒剤取締法施行規則第二十三条第二項の規定",
+"explanation": "条番号の前の「第」が欠けている。",
+"related": "U122",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0ca4d4568a",
+"check": "reading",
+"unit": 123,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第20条第2項の「覚醒剤取締法施行規則二十三条第二項」は条番号の前の「第」が脱落している。同条第1項第3号は「第二十三条」と表記しており、表記が揃っていない。意味は通じる軽微な脱字だが、条文として直すべき誤記である。",
+"v_fix": "「覚醒剤取締法施行規則第二十三条第二項の規定」に改める。",
+"v_cost": 0.006636,
+"r_verdict": "upheld",
+"r_reason": "提供された第20条第2項の原文において「覚醒剤取締法施行規則二十三条第二項」となっており、確かに「第」が脱落しています。法制執務上、条番号には「第」を付すのが原則であり、同条第1項第3号の「第二十三条」とも表記が整合しません。単なる脱字（誤記）であり、正当化する理由は見当たりません。",
+"r_decisive": "1",
+"r_cost": 0.013242,
+"confirmed": true,
+"unit_id": "416M60000100056|main|20|2||",
+"unit_label": "第20条第2項",
+"scope": "main"
+}
+],
+"cost": 0.05345775000000001,
+"errors": 0,
+"error_messages": []
+}

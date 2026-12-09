@@ -1,0 +1,49 @@
+{
+"law": "418M60000A00003",
+"units": 41,
+"chars": 3076,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "418M60000A00003",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "研究所の事務及び事業の性質、内容等に応じて区分して同欄に掲げる事項を記載するものとする。",
+"fix": "研究所の事務及び事業の性質、内容等に応じて区分して各号に掲げる事項を記載するものとする。",
+"explanation": "この項は事項を各号に列挙しており、「同欄」が指す欄は存在しない。",
+"related": "U23, U28",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffcfacd32d6",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第6条第1項は事項を第1号・第2号の号で列挙しており、「欄」は存在しない。「同欄に掲げる事項」は参照先を欠く表現で、表形式の規定の文言が残ったものとみられる。趣旨は推測できるため意味への影響は小さいが、現行条文として不適切な語である。",
+"v_fix": "「同欄に掲げる事項」を「前各号に掲げる事項」(または「当該事項」)に改める。",
+"v_cost": 0.009702,
+"r_verdict": "upheld",
+"r_reason": "第6条第1項本文には「次に掲げる事項」として第1号及び第2号が置かれていますが、表形式の「欄」は一切存在しません。前段にも「欄」への言及はなく、「同欄」という指示語は完全に参照先を欠いています。表形式を用いる他の規定を参考にした際の修正漏れ等による明らかな誤起草と推認され、号を「欄」と呼ぶ慣行もないため、現行条文の誤りと断定できます。",
+"r_decisive": "",
+"r_cost": 0.016738,
+"confirmed": true,
+"unit_id": "418M60000A00003|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0400305,
+"errors": 0
+}

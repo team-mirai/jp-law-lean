@@ -1,0 +1,46 @@
+{
+"law": "417AC0000000041",
+"units": 158,
+"chars": 13334,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 114,
+"law": "417AC0000000041",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "及び施行予定者である期間として都市計画に定めるべき事項",
+"fix": "及び施行予定期間として都市計画に定めるべき事項",
+"explanation": "施行予定者に続けて都市計画に定める期間は、事業の施行予定期間と考えられる。「施行予定者である期間」では、予定者の地位にある期間を指すことになる。",
+"related": "U104",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F5ff50933af",
+"check": "reading",
+"unit": 114,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive",
+"reason": "都市計画法第11条第3項に基づき、施行予定者とその者が施行予定者である期間(予定者の地位にある期間)を都市計画に定める仕組みがあり、本項はそれに沿った表現。事業の施行期間(第2項第4号の整備期間)とは別概念であり、指摘は読み違い。",
+"v_fix": "",
+"v_cost": 0.011076,
+"confirmed": false,
+"unit_id": "417AC0000000041|main|14|6||",
+"unit_label": "第14条第6項",
+"scope": "main"
+}
+],
+"cost": 0.0599325,
+"errors": 0,
+"error_messages": []
+}

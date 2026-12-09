@@ -1,0 +1,46 @@
+{
+"law": "412CO0000000256",
+"units": 354,
+"chars": 19691,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 263,
+"law": "412CO0000000256",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "海洋及び湖沼（これらの水底の底質を含む。）に係るもの",
+"fix": "海洋及び湖沼（これらの水底の底質を含む。）に係るもの。",
+"explanation": "号の末尾に句点が欠けている。",
+"related": "U255",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa5f3f63b87",
+"check": "reading",
+"unit": 263,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "号末尾の句点の欠落ではなく、法令の書き方の慣行どおり",
+"reason": "第34条第1項第8号は、最後の号として「…に係るもの」で終わっている。政令の「次に掲げる事務をつかさどる」という列記形式では、各号は体言止めで、号の末尾に句点を付けない。第6号の「（…除く。）。」の句点は括弧内の句点と文末の句点であり、書き方の例外ではない。第8号の末尾に句点がないのは慣行どおりで、誤りではない。",
+"v_fix": "",
+"v_cost": 0.005078,
+"confirmed": false,
+"unit_id": "412CO0000000256|main|34|1|8|",
+"unit_label": "第34条第1項第8号",
+"scope": "main"
+}
+],
+"cost": 0.088638,
+"errors": 0,
+"error_messages": []
+}

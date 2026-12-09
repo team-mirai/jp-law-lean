@@ -1,0 +1,45 @@
+{
+"law": "336CO0000000095",
+"units": 12,
+"chars": 1035,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "336CO0000000095",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "同条同項に規定する在職期間を修学資金の貸与を受けた期間",
+"fix": "免除額が返還の債務の額を超える場合の計算方法又は適用範囲を明確にする必要がある。",
+"explanation": "例えば貸与期間が6年、在職期間が5年の場合、算式による免除額は返還債務の額の1.25倍となる。これは、返還債務の一部を免除するという法第九条第二項に合わない。",
+"related": "矯正医官修学資金貸与法第9条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F47b2964861",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "算式の読み違い",
+"reason": "第6条第1項の算式は在職期間を「貸与期間の二分の三」で除した割合を債務額に乗じるものである。貸与6年・在職5年なら5÷9で約0.56倍となり、1.25倍にはならない。在職が貸与期間の1.5倍に達して初めて全額となるため、一部免除という法第9条第2項の趣旨にも合う。指摘は計算を誤っている。",
+"v_fix": "",
+"v_cost": 0.00816,
+"confirmed": false,
+"unit_id": "336CO0000000095|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.020428,
+"errors": 0
+}

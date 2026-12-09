@@ -1,0 +1,50 @@
+{
+"law": "361AC0000000093",
+"units": 337,
+"chars": 32032,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 300,
+"law": "361AC0000000093",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "（昭和四八年法律第七号）の規定の適用については",
+"fix": "（昭和四十八年法律第七号）の規定の適用については",
+"explanation": "法令番号の年を表す漢数字に「十」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb791d23143",
+"check": "reading",
+"unit": 300,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "法令番号の年の漢数字表記の脱落・不統一",
+"reason": "「昭和四八年法律第七号」は位取りの「十」を欠いており、同条第4項の「昭和二十七年法律第二百十号」など他の表記と不統一。意味は明確に通じ適用に支障はないが、通常の表記は「昭和四十八年」。",
+"v_fix": "「昭和四八年法律第七号」を「昭和四十八年法律第七号」に改める。",
+"v_cost": 0.008796,
+"r_verdict": "upheld",
+"r_reason": "条文には「昭和四八年法律第七号」とあり、指摘の前提は成り立つ。法制執務上、法令番号の年を漢数字で表記する際は「十」等の位取りの字を入れるのが原則であり（同条第4項「昭和二十七年」等）、位取りを欠く「昭和四八年」は明白な脱字である。いずれの観点からもこの表記を正当化することはできず、指摘は崩せない。",
+"r_decisive": "",
+"r_cost": 0.02385,
+"confirmed": true,
+"unit_id": "361AC0000000093|suppl|24|5||",
+"unit_label": "附則第24条第5項",
+"scope": "suppl"
+}
+],
+"cost": 0.17443375000000003,
+"errors": 0,
+"error_messages": []
+}

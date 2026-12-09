@@ -1,0 +1,45 @@
+{
+"law": "410CO0000000413",
+"units": 254,
+"chars": 25133,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 99,
+"law": "410CO0000000413",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該加入者の同法に規定する標準報酬月額の同年度の合計額の総額",
+"fix": "加入者の同法に規定する標準報酬月額の同年度の合計額の総額",
+"explanation": "「当該加入者」は直前の最高等級又は最低等級に属する加入者を指すため、中間の等級に属する加入者の額が補正対象から除かれる。補正率は全加入者の額を基に算定される。",
+"related": "U96、U100、U101",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa85ec97077",
+"check": "reading",
+"unit": 99,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(第2号と同じ構造の規定)",
+"reason": "「当該加入者」は括弧内の「最高等級又は最低等級に属する加入者がある場合」の加入者を指すのではなく、定義語「加入者」(私立学校教職員共済制度の第二号被保険者全体)を受けている。第2号の「当該共済組合の組合員の標準報酬の月額の同年度の合計額の総額」と同じ構造で、全員の額に補正率(イ/ロ)を乗じる趣旨である。中間等級の者が除かれるという読みは成り立たず、補正率も全加入者の額を基にするという指摘の前提と条文は矛盾しない。",
+"v_fix": "",
+"v_cost": 0.008594,
+"confirmed": false,
+"unit_id": "410CO0000000413|main|17_2|1|3|",
+"unit_label": "第17の2条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.1432975,
+"errors": 0
+}

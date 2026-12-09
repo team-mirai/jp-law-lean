@@ -7,7 +7,7 @@
   "laws": 60,
   "chars": 2780122
  },
- "lag_exposed": 42,
+ "lag_exposed": 18,
  "estimates": {
   "all": {
    "sample": 134,
@@ -28,10 +28,10 @@
    "hi": 5672
   },
   "no_lag": {
-   "sample": 92,
-   "est": 3526,
-   "lo": 2153,
-   "hi": 4953
+   "sample": 116,
+   "est": 5170,
+   "lo": 2670,
+   "hi": 8261
   },
   "family:logic": {
    "sample": 1,
@@ -193,9 +193,9 @@
    "hi": 5406
   },
   "no_lag": {
-   "est": 3361,
-   "lo": 2052,
-   "hi": 4721
+   "est": 4928,
+   "lo": 2545,
+   "hi": 7874
   }
  }
 }

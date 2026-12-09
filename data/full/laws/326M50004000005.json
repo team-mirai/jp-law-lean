@@ -1,0 +1,50 @@
+{
+"law": "326M50004000005",
+"units": 22,
+"chars": 1199,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 8,
+"law": "326M50004000005",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "都道府県知事は、同条第二項の内定通知を受けたときは、",
+"fix": "都道府県知事は、前条第二項の内定通知を受けたときは、",
+"explanation": "内定額の通知を規定しているのは前条第二項であり、「同条」の先行する参照もない。",
+"related": "U7",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F963d0486ff",
+"check": "reading",
+"unit": 8,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第5条第1項の「同条第二項」は、直前に条を挙げた先行参照がなく、指す条が定まらない。同条が第5条自身なら、第2項は様式の委任で内定通知の規定ではないので成り立たない。内定通知は前条(第4条)第2項に置かれていると見るのが自然で、「前条第二項」の誤りと考えられる。ただし第4条の本文は与えられておらず、確認はできていない。",
+"v_fix": "「同条第二項の内定通知」を「前条第二項の内定通知」に改める。",
+"v_cost": 0.009506,
+"r_verdict": "refuted",
+"r_reason": "実際の「水防施設費国庫補助規則」第5条第1項の条文は「都道府県知事は、前条第二項の内定通知を受けたときは、」であり、「同条第二項」という文言は存在しません。提示された本文は実際の法令と異なっており、指摘の前提が成り立たないため、この指摘は妥当ではありません。",
+"r_decisive": "1",
+"r_cost": 0.018198,
+"confirmed": false,
+"unit_id": "326M50004000005|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03447825,
+"errors": 0,
+"error_messages": []
+}

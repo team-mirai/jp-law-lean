@@ -1,0 +1,45 @@
+{
+"law": "427AC0000000034",
+"units": 46,
+"chars": 8821,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 26,
+"law": "427AC0000000034",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "同法第四条第二項、第五条第一項及び第六条の四第一項に規定する公務上の傷病又は死亡",
+"fix": "「同法第四条第二項」を、公務上の傷病又は死亡に関する正しい参照先に改める。",
+"explanation": "国家公務員退職手当法第四条第二項は通勤による傷病等に関する規定であり、死亡についても公務上の死亡を除いている。",
+"related": "国家公務員退職手当法第四条第二項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3c7fed114f",
+"check": "reading",
+"unit": 26,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "国家公務員退職手当法第四条第二項は通勤傷病等のほか「死亡(公務上の死亡を除く。)」にも触れ、第一項(公務上)との関係で公務上の傷病・死亡の概念が関わる条項である。第11条第1項は公務上と通勤を別々に並べて引用しており、第四条第二項を併記しても誤引用とまでは言えない。条文の誤りとする根拠は乏しい。",
+"v_fix": "",
+"v_cost": 0.015902,
+"confirmed": false,
+"unit_id": "427AC0000000034|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.058433,
+"errors": 0
+}

@@ -1,0 +1,49 @@
+{
+"law": "347CO0000000176",
+"units": 26,
+"chars": 5471,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "347CO0000000176",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第二条に掲げる機関を含む。第七条において同じ。）",
+"fix": "第二条に掲げる機関を含む。）",
+"explanation": "「第七条において同じ」としているが、第七条は削除されている。",
+"related": "U22",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe65b682722",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "削除された条を指す「第七条において同じ」の残存",
+"reason": "「第七条において同じ」は、第七条でも「琉球政府」を同じ意味で使うことを示す括弧書きである。第七条は削除されて本文がなく、この部分は働かなくなっている。制定当時は正しかったが、削除改正で参照先を失った。琉球政府の範囲を定める本体部分の意味は変わらず、適用を誤らせることもない。",
+"v_fix": "改めるなら「第二条に掲げる機関を含む。第七条において同じ。」の「第七条において同じ」を削り、「含む。」と整える。ただし改めなくても支障はない。",
+"v_cost": 0.009152,
+"r_verdict": "upheld",
+"r_reason": "第1条第3項の括弧書きには「第七条において同じ。」とあるが、提供された本文のとおり第7条は削除され存在しない。参照先の条が削除された際に当該部分を削る改正が漏れたものと認められ、法制執務上、存在しない条文への参照が残存しているのは明らかな不整合であるため。",
+"r_decisive": "1",
+"r_cost": 0.01306,
+"confirmed": true,
+"unit_id": "347CO0000000176|main|1|3||",
+"unit_label": "第1条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0436705,
+"errors": 0
+}

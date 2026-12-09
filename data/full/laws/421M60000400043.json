@@ -1,0 +1,46 @@
+{
+"law": "421M60000400043",
+"units": 38,
+"chars": 2359,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 35,
+"law": "421M60000400043",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "二以上の経済産業局の管轄区域にわたり行われることとなる商店街活性化事業計画に関するもの",
+"fix": "二以上の経済産業局の管轄区域にわたり行われることとなる商店街活性化事業に係る商店街活性化事業計画に関するもの",
+"explanation": "管轄区域にわたり行われるのは計画ではなく、計画に係る事業である。",
+"related": "U9",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9c19508240",
+"check": "reading",
+"unit": 35,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(法令の通常の書きぶり)",
+"reason": "「計画が管轄区域にわたり行われる」という表現は、計画に定められた事業が複数の管轄区域で行われることを、計画を主語にして簡略に述べたものと自然に読める。括弧内の趣旨は「事業が複数の経済産業局の管轄区域にわたる計画に関するもの」で明らかであり、意味の取り違えや適用の誤りは生じない。法令では計画を事業の内容の代称とする言い回しが慣行的に用いられており、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.00661,
+"confirmed": false,
+"unit_id": "421M60000400043|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.022881750000000003,
+"errors": 0,
+"error_messages": []
+}

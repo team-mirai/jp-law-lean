@@ -1,0 +1,46 @@
+{
+"law": "417AC0000000100",
+"units": 118,
+"chars": 7029,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 91,
+"law": "417AC0000000100",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第十九条第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第十九条第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "国外で罪を犯した者に適用する対象は「罪」ではなく、その罪を定める規定である。",
+"related": "U87",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc674f49124",
+"check": "reading",
+"unit": 91,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり",
+"reason": "「第○条の罪は、日本国外において同条の罪を犯した者にも適用する」は、国外犯規定でよく使われる定型表現である。「罪」を主語に置くのが通例で、対象を「規定」と書き改める必要はない。意味も明確で、適用を誤らせるおそれはない。",
+"v_fix": "",
+"v_cost": 0.007802,
+"confirmed": false,
+"unit_id": "417AC0000000100|main|21|1||",
+"unit_label": "第21条第1項",
+"scope": "main"
+}
+],
+"cost": 0.038644250000000005,
+"errors": 0,
+"error_messages": []
+}

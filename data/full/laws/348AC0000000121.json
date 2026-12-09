@@ -1,0 +1,46 @@
+{
+"law": "348AC0000000121",
+"units": 93,
+"chars": 8973,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 38,
+"law": "348AC0000000121",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "その所管する機関に所属する当該職員が国税又は地方税に関する調査の際に知つた",
+"fix": "その所管する機関に所属する職員が国税又は地方税に関する調査の際に知つた",
+"explanation": "「当該職員」と指すべき職員が先に特定されておらず、「当該」は不要である。",
+"related": "",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe0e4fdbeb5",
+"check": "reading",
+"unit": 38,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "「当該職員」は税務調査の職員を指す慣用的な用法",
+"reason": "「当該職員」は、法令で「当該行政事務を行う職員」「調査権限を有する職員」を指す定型表現である。本項では「国税又は地方税に関する調査の際に知つた」という調査の場面で限定されており、指す職員は文脈上特定できる。国税庁長官や地方公共団体の長の所管機関に所属する、調査を行う職員という意味で通じる。「当該」は余計な語ではなく、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004142,
+"confirmed": false,
+"unit_id": "348AC0000000121|main|13|2||",
+"unit_label": "第13条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0390555,
+"errors": 0,
+"error_messages": []
+}

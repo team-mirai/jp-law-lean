@@ -1,0 +1,46 @@
+{
+"law": "407AC0000000039",
+"units": 86,
+"chars": 9421,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 64,
+"law": "407AC0000000039",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "国の補助の対象となる都道府県道又は市町村道である場合",
+"fix": "国の補助の対象となる都道府県道又は市町村道の新設又は改築である場合",
+"explanation": "「である場合」の主語は道路そのものではなく、「当該道路の新設又は改築」となっている。",
+"related": "U62",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F769fe9ee65",
+"check": "reading",
+"unit": 64,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり",
+"reason": "第2号は「当該道路の新設又は改築(…に限る。)が…国の補助の対象となる都道府県道又は市町村道である場合」と書かれ、主語は新設・改築で述語が「道路である場合」と形式上ずれる。しかし「当該道路が国の補助対象となる都道府県道又は市町村道である場合」と読めば意味は明確で、括弧書で限定するため主語を新設・改築にした表現と解せる。誤読の余地は小さく、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.005864,
+"confirmed": false,
+"unit_id": "407AC0000000039|main|22|3|2|",
+"unit_label": "第22条第3項第2号",
+"scope": "main"
+}
+],
+"cost": 0.0414425,
+"errors": 0,
+"error_messages": []
+}

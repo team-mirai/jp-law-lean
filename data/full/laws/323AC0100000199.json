@@ -1,0 +1,50 @@
+{
+"law": "323AC0100000199",
+"units": 46,
+"chars": 2359,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "323AC0100000199",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "請願の趣旨",
+"fix": "請求の趣旨",
+"explanation": "第5条は人身保護の「請求」に際して明らかにすべき事項を定めており、「請願」ではなく「請求」である。",
+"related": "U5",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcaba4b1112",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "用語の不統一(請求を請願と表記)",
+"reason": "第5条柱書は「請求には…明らかにし」と定め、本法は救済の申立てを一貫して「請求」と呼んでいる(第2条、第4条など)。「請願」は請願法上の別概念で、本号だけが用語を異にする。意味は文脈から通じ適用上の支障はないが、「請求の趣旨」とすべき用語の書き誤りである。",
+"v_fix": "第5条第1項第2号の「請願の趣旨」を「請求の趣旨」に改める。",
+"v_cost": 0.010288,
+"r_verdict": "upheld",
+"r_reason": "提示された本文では「請願の趣旨」となっているが、第5条柱書が「請求には」としている通り、本法における救済の申立ては一貫して「請求」である。「請願」は請願法に基づく異なる法概念であり、ここで用いるのは不整合である。実際の現行法令でも同号は「請求の趣旨」と規定されており、提示テキストの明らかな書き誤りと言い切れるため、指摘は妥当である。",
+"r_decisive": "",
+"r_cost": 0.027608,
+"confirmed": true,
+"unit_id": "323AC0100000199|main|5|1|2|",
+"unit_label": "第5条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.04744525,
+"errors": 0,
+"error_messages": []
+}

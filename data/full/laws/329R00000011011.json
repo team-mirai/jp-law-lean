@@ -1,0 +1,46 @@
+{
+"law": "329R00000011011",
+"units": 83,
+"chars": 4127,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "329R00000011011",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "聴聞に係る措置の要旨及び理由を説明しなければならない",
+"fix": "意見の聴取に係る措置の要旨及び理由を説明しなければならない",
+"explanation": "この条は意見聴取会における説明を定めており、対象は聴聞に係る措置ではなく、意見の聴取に係る措置である。",
+"related": "U7",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbee245f603",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "「意見聴取会」の議長が「聴聞に係る措置」を説明するという書き方は、字面の上では不整合に見える。ただ、この規則の章立てや、聴聞の規定を意見の聴取に準用・読み替えしているかどうかが、提示された本文からは分からない。前後の条文や定義規定がないため、原文どおりの用語か誤記かを断定できない。",
+"v_fix": "",
+"v_cost": 0.013984,
+"confirmed": false,
+"unit_id": "329R00000011011|main|10|1||",
+"unit_label": "第10条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03324325,
+"errors": 0,
+"error_messages": []
+}

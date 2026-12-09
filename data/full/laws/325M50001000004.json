@@ -1,0 +1,46 @@
+{
+"law": "325M50001000004",
+"units": 22,
+"chars": 3523,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "325M50001000004",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "を無償で交付を受けることができる",
+"fix": "の交付を無償で受けることができる",
+"explanation": "「通常葉書を…交付を受ける」では、交付を受ける対象を示す助詞が不適切である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff09a093a6c",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "助詞の用法は適法・慣行的",
+"reason": "「通常葉書を…無償で交付を受ける」は、「交付を受ける」を「受領する」という他動的な意味でとらえ、対象を「を」で示す、法令でも日常語でも普通の言い方である。「の交付を受ける」とする形もあるが、「を交付を受ける」と二重にはなっていない。この「を」は「通常葉書を」を受けるもので、文として成立し、意味も一義的である。したがって条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.010904,
+"confirmed": false,
+"unit_id": "325M50001000004|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03270825,
+"errors": 0,
+"error_messages": []
+}

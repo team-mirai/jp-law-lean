@@ -1,0 +1,46 @@
+{
+"law": "423M60000040046",
+"units": 3,
+"chars": 366,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "423M60000040046",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "法人については、「平成二十三年九月三十日」とする。",
+"fix": "法人については、同項の表の下欄に掲げる期限を「平成二十三年九月三十日」とする。",
+"explanation": "日付だけが示され、何をその日付とするのかが欠けている。文脈上、調査票の提出期限を指す文言が必要である。",
+"related": "法人企業統計調査規則第8条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F187ae92653",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "改め文方式の特例規定の書き方",
+"reason": "本項は「同規則第八条第一項の適用は、…同項表の下欄に規定する期限までに調査票を提出できなかった法人については、『平成二十三年九月三十日』とする」という読替え型の特例である。適用対象が同項表の下欄の期限であることは前段で明示されており、「期限を」といった語を補わなくても意味は一義的に定まる。日付のみを括弧書きで示す読替え規定の通常の書き方であり、欠落とはいえない。",
+"v_fix": "",
+"v_cost": 0.005196,
+"confirmed": false,
+"unit_id": "423M60000040046|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01269025,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,45 @@
+{
+"law": "408M50000040034",
+"units": 57,
+"chars": 3060,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 31,
+"law": "408M50000040034",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第五条第五項の内閣府令・財務省令で定める事項",
+"fix": "出資の額の変更に係る事項を定める委任規定を参照する",
+"explanation": "法第五条第五項は出資の認可の審査基準を定めており、内閣府令・財務省令で定める事項を規定していない。",
+"related": "法第5条第5項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F876999bacc",
+"check": "reading",
+"unit": 31,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い(参照先の項番号の取り違え)",
+"reason": "施行規則第6条は第1項から第3項で法第5条第2項から第4項(申請事項、添付書類、電磁的記録)を受けており、第6項は出資額の変更の認可申請に係る事項(変更額・方法・財源、変更の理由)を定めています。この内容は法第5条第5項が変更の認可を定めていると考えると自然に対応します。審査基準の条文は、項番号の抽出がずれたものか、別の項(第6項)と思われます。条文の誤りとは認められません。",
+"v_fix": "",
+"v_cost": 0.01398,
+"confirmed": false,
+"unit_id": "408M50000040034|main|6|6||",
+"unit_label": "第6条第6項",
+"scope": "main"
+}
+],
+"cost": 0.03931175,
+"errors": 0
+}

@@ -1,0 +1,46 @@
+{
+"law": "331CO0000000221",
+"units": 71,
+"chars": 9465,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 31,
+"law": "331CO0000000221",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "第二百八十六条第一項の規定又は同項、第二百九十一条の三第一項",
+"fix": "第二百八十六条第一項、第二百九十一条の三第一項",
+"explanation": "「同項」は直前の第二百八十六条第一項を指すため、同じ規定が重複して列挙されています。",
+"related": "地方自治法第286条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff33778b0bf",
+"check": "reading",
+"unit": 31,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(「同項」の用法)",
+"reason": "「第二百八十六条第一項の規定又は同項、第二百九十一条の三第一項若しくは第二百九十一条の十第一項の規定により」は、前段で一部事務組合について第286条第1項を挙げ、後段で「同項」(同条同項)を、準用・読替えの対象となる別の組合(複合的地方公共団体の組合)の規定として並べたものである。地方自治法第291条の13などで広域連合に準用される構造に対応しており、同じ規定の重複列挙ではない。法令上よくある書き方で、誤りではない。",
+"v_fix": "",
+"v_cost": 0.00766,
+"confirmed": false,
+"unit_id": "331CO0000000221|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.051986500000000005,
+"errors": 0,
+"error_messages": []
+}

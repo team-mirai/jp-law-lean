@@ -1,0 +1,46 @@
+{
+"law": "418AC0100000103",
+"units": 35,
+"chars": 2340,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "418AC0100000103",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "この法律の施行の時における配偶者",
+"fix": "死亡の当時における配偶者",
+"explanation": "施行前の死亡により婚姻は終了しているため、施行時の配偶者という規定では遺族の配偶者を指せない。第5条第1項第1号及び第10号も死亡後に再婚した配偶者を想定している。",
+"related": "U7、U16",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F707f3b5395",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第4条の「施行の時における配偶者」は、施行前に死亡した移住者の配偶者であった者で施行時に存在する者を指すと読め、婚姻の終了とは矛盾しない。第5条第1項第1号が死亡後の再婚者を除き、第10号が最後順位で救済する構造で、第4条は広く範囲を定め第5条で調整する整合的な仕組みである。",
+"v_fix": "",
+"v_cost": 0.01023,
+"confirmed": false,
+"unit_id": "418AC0100000103|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02515925,
+"errors": 0,
+"error_messages": []
+}

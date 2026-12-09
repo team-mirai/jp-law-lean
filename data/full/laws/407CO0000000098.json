@@ -1,0 +1,50 @@
+{
+"law": "407CO0000000098",
+"units": 83,
+"chars": 5094,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 55,
+"law": "407CO0000000098",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "メスリン又はライ小麦を加工し、又は調整したものであって",
+"fix": "メスリン又はライ小麦を加工し、又は調製したものであって",
+"explanation": "柱書は加工し、又は「調製」したものを対象としており、対応する第1条第2項第6号でも「調製」としている。",
+"related": "U51、U7",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb21b1352b6",
+"check": "reading",
+"unit": 55,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(調製を調整と表記)",
+"reason": "第12条第2項第4号は「加工し、又は調整したもの」とあるが、同項柱書および第1条第2項第6号は「調製」である。同じ趣旨の文言なので「調製」が正しく、「調整」は誤記とみられる。意味は通じ適用への影響は小さいが、条文の誤りである。",
+"v_fix": "第12条第2項第4号の「調整したもの」を「調製したもの」に改める。",
+"v_cost": 0.004716,
+"r_verdict": "upheld",
+"r_reason": "第12条第2項の柱書が「加工し、又は調製したもの」を対象としているのに対し、同項第4号は「調整したもの」となっており、項内で表記の明らかな不整合が生じています。同種の規定である第1条第2項第6号では「調製」と表記されていることからも、第12条第2項第4号の「調整」は法令上の単純な誤字と認められ、指摘の通り条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.01488,
+"confirmed": true,
+"unit_id": "407CO0000000098|main|12|2|4|",
+"unit_label": "第12条第2項第4号",
+"scope": "main"
+}
+],
+"cost": 0.046760750000000004,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "338AC0000000056",
+"units": 28,
+"chars": 2358,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "338AC0000000056",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "の施行の日から平成十四年三月三十一日までにするものとする。",
+"fix": "合併及び事業経営計画の提出期限について、現状に即した定めが必要",
+"explanation": "規定された提出期間はいずれも終了しており、最も遅い期限も平成十四年三月三十一日に過ぎている。",
+"related": "U1",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5bf74c3760",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "期限経過済みの提出期間規定",
+"reason": "第3条第3項は合併及び事業経営計画の提出期間を、昭和四十二年末まで、昭和四十九年改正法の施行日から昭和五十八年三月末まで、昭和六十二年改正法の施行日から平成十四年三月末までと定める。全期間が経過し、現在は実効性がないが、当時は正しい規定で、改正の沿革を示すものとして残っている。現行条文を直すべき誤りではなく、役目を終えた規定である。",
+"v_fix": "",
+"v_cost": 0.004856,
+"r_verdict": "refuted",
+"r_reason": "第3条第3項の提出期間はすでに経過していますが、法令において期限が徒過し実効性を喪失した規定は、整理のための法改正が行われない限りそのまま残存するのが法制執務の慣行です。過去の提出の法的根拠や沿革を示す意義もあり、現行条文の誤りや不整合には当たりません。したがって、条文を修正すべきとする指摘は不適切です。",
+"r_decisive": "2",
+"r_cost": 0.014222,
+"confirmed": false,
+"unit_id": "338AC0000000056|main|3|3||",
+"unit_label": "第3条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0327685,
+"errors": 0,
+"error_messages": []
+}

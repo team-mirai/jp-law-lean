@@ -1,0 +1,50 @@
+{
+"law": "405CO0000000017",
+"units": 66,
+"chars": 70374,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 60,
+"law": "405CO0000000017",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "１０｜Piliocolobuskirkii（ザンビアアカコロブス）",
+"fix": "１０｜Piliocolobuskirkii（ザンジバルアカコロブス）",
+"explanation": "Piliocolobus kirkiiの和名はザンジバルアカコロブスであり、「ザンビア」は誤り。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9d5d5c559e",
+"check": "reading",
+"unit": 60,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "和名の誤記",
+"reason": "Piliocolobus kirkii はザンジバル島固有のアカコロブスで、和名はザンジバルアカコロブスである。ザンビアには分布しない。提示された本文は途中で切れていて当該項は確認できないが、指摘の引用が正しければ「ザンビア」は「ザンジバル」の誤りとみられる。学名で種は特定できるので適用上の混乱は小さい。",
+"v_fix": "「ザンビアアカコロブス」を「ザンジバルアカコロブス」に改める。",
+"v_cost": 0.02371,
+"r_verdict": "refuted",
+"r_reason": "提供された本文は鳥綱おうむ目の途中で途切れており、指摘された「Piliocolobuskirkii（ザンビアアカコロブス）」の記述自体が存在しません。したがって、下の本文に基づく限り指摘の前提は成り立ちません。",
+"r_decisive": "1",
+"r_cost": 0.02353,
+"confirmed": false,
+"unit_id": "405CO0000000017|appdx:1||||",
+"unit_label": "別表第二",
+"scope": "appdx:1"
+}
+],
+"cost": 0.14132625000000001,
+"errors": 0,
+"error_messages": []
+}

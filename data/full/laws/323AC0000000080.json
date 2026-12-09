@@ -1,0 +1,46 @@
+{
+"law": "323AC0000000080",
+"units": 33,
+"chars": 3285,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "323AC0000000080",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "前号に該当する社債権者であつて社債の登録をしようとしないもの",
+"fix": "前号に規定する減額社債等について社債の登録をしていない社債権者であつて社債の登録をしようとしないもの",
+"explanation": "前号に該当する社債権者は、社債の登録をしようとする者に限られるため、登録をしようとしない者は該当しない。",
+"related": "U6",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F776a53a1e2",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第2号は「社債の登録をしていない社債権者であつて社債の登録をしようとするもの」を対象とする。第3号の「前号に該当する社債権者であつて社債の登録をしようとしないもの」は、第2号の前半の要件(登録をしていない社債権者)に該当する者のうち、登録をしようとしないものを指す。「前号に該当する」は後半の「しようとするもの」まで含むわけではなく、登録未了の社債権者を受ける表現として通常の立法技術の範囲である。登録しない者に債券提出を求める趣旨も明確で、矛盾はない。",
+"v_fix": "",
+"v_cost": 0.006556,
+"confirmed": false,
+"unit_id": "323AC0000000080|main|2|1|3|",
+"unit_label": "第2条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.02199025,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "415RJNJ01038000",
+"units": 39,
+"chars": 4231,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 32,
+"law": "415RJNJ01038000",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "情報通信技術活用法第八条第一項の規定により電磁的に記録されている事項を同項の規定により縦覧等を行う場合",
+"fix": "情報通信技術活用法第八条第一項の規定により電磁的に記録されている事項の縦覧等を行う場合",
+"explanation": "「事項を縦覧等を行う」となっており、同項の規定による旨も重複している。",
+"related": "U32",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F02959411f3",
+"check": "reading",
+"unit": 32,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い（法令の通常の書き方）",
+"reason": "「縦覧等を行う」は「縦覧等」（名詞）に「を行う」が付いた通常の表現で、「事項を縦覧等を行う」と二重の「を」に見えても、「事項を」は「記録されている」にかかる。「同項の規定により」は前段の「電磁的に記録されている事項」と後段の「縦覧等を行う」を別々に修飾しており、重複というより規定の書き方の慣行どおりである。意味も通じる。",
+"v_fix": "",
+"v_cost": 0.004228,
+"confirmed": false,
+"unit_id": "415RJNJ01038000|main|12|1||",
+"unit_label": "第12条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0240785,
+"errors": 0,
+"error_messages": []
+}

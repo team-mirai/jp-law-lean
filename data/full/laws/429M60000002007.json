@@ -1,0 +1,50 @@
+{
+"law": "429M60000002007",
+"units": 400,
+"chars": 29712,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 398,
+"law": "429M60000002007",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "新資金決済法第六十三条の三の登録を受けるために必要な準備行為",
+"fix": "新資金決済法第六十三条の二の登録を受けるために必要な準備行為",
+"explanation": "同じ項の前段では、受けようとする登録を新資金決済法第六十三条の二の登録としている。",
+"related": "資金決済に関する法律第63条の2",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F885c1173a2",
+"check": "reading",
+"unit": 398,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "前段は「第六十三条の二の登録」とし、第四条も同様に登録は法第63条の2、申請書は第63条の3第1項と区別している。第63条の3は登録申請の手続規定で「登録」の条ではないため、後段の「第六十三条の三の登録」は同じ登録を指すなら誤記。意味は通じ、適用を誤らせる程度ではない。",
+"v_fix": "「新資金決済法第六十三条の二の登録を受けるために必要な準備行為」とする。",
+"v_cost": 0.010412,
+"r_verdict": "upheld",
+"r_reason": "資金決済法第63条の2は暗号資産交換業の登録の根拠規定であり、第63条の3は登録の申請手続を定める規定です。附則第2条第1項の前段や第4条で「第六十三条の二の登録」としている通り、登録そのものは第63条の2に基づくものです。したがって、同項後段の「第六十三条の三の登録」は「第六十三条の二の登録」の明白な誤記であり、どの観点からも指摘の正当性は崩せません。",
+"r_decisive": "1",
+"r_cost": 0.017384,
+"confirmed": true,
+"unit_id": "429M60000002007|suppl|2|1||",
+"unit_label": "附則第2条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.15611575000000003,
+"errors": 0,
+"error_messages": []
+}

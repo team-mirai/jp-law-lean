@@ -1,0 +1,14 @@
+{
+"law": "333R00000011001",
+"units": 23,
+"chars": 1527,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.006973,
+"errors": 0
+}

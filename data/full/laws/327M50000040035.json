@@ -1,0 +1,46 @@
+{
+"law": "327M50000040035",
+"units": 2,
+"chars": 158,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "327M50000040035",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "在外公館等借入金整理準備審査会法（昭和二十四年法律第百七十三号）第六条",
+"fix": "在外公館等借入金の確認に関する法律（昭和二十四年法律第百七十三号）第六条",
+"explanation": "参照先の法律の現行題名は「在外公館等借入金の確認に関する法律」である。",
+"related": "在外公館等借入金の確認に関する法律第六条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9792f69040",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "法律題名の改正前の名称の引用",
+"reason": "省令の本文は「在外公館等借入金整理準備審査会法（昭和二十四年法律第百七十三号）」と、制定当時の法律名を引用している。法律は後に「在外公館等借入金の確認に関する法律」へ改題されたが、法律番号で特定されており、第六条の借入金確認証書の発給という内容も合致するため、参照先は誤っていない。引用時点の題名のままで、法令上は誤りとは扱わない。改題に伴う読み替えや機械的修正は通常行われず、意味や適用に支障もない。",
+"v_fix": "",
+"v_cost": 0.004352,
+"confirmed": false,
+"unit_id": "327M50000040035|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.0131375,
+"errors": 0,
+"error_messages": []
+}

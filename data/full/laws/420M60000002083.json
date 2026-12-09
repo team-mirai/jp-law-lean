@@ -1,0 +1,50 @@
+{
+"law": "420M60000002083",
+"units": 56,
+"chars": 3357,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "420M60000002083",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "職務として行う場合における犯罪の捜査",
+"fix": "職務として犯罪の捜査",
+"explanation": "「行う場合における」が入り込み、職務として犯罪の捜査等をしている場合を表す文が不自然になっている。",
+"related": "",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb6f373edc5",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "第2号は「職務として行う場合における犯罪の捜査、…刑の執行をしている場合」となっており、「場合」が二重になっている。「職務として行う場合における」が余分で、文が不自然。「職務として犯罪の捜査…をしている場合」と読めば意味は通じるので、適用を誤らせるほどではなく、書き誤りにとどまる。",
+"v_fix": "「当該利害関係企業等に対し、職務として犯罪の捜査、公訴の提起若しくは維持又は刑の執行をしている場合」とする。",
+"v_cost": 0.008934,
+"r_verdict": "upheld",
+"r_reason": "与えられた本文の第2条第1項第2号には確かに「職務として行う場合における」が含まれており、指摘の前提は成り立つ。さらに、第1項柱書で「職務として携わる事務が次の各号に掲げる場合」と規定しているため、第2号で再度「職務として行う」と記述するのは意味が重複する。加えて、「場合における…している場合」と「場合」が繰り返されており、日本語としても冗長で不自然である。したがって、指摘は妥当である。",
+"r_decisive": "",
+"r_cost": 0.024954,
+"confirmed": true,
+"unit_id": "420M60000002083|main|2|1|2|",
+"unit_label": "第2条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.058144749999999995,
+"errors": 0,
+"error_messages": []
+}

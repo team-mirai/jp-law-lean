@@ -1,0 +1,50 @@
+{
+"law": "325M50000800008",
+"units": 23,
+"chars": 863,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "325M50000800008",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "法第四条の承認を受けようとする法人は、書面でしなければならない。",
+"fix": "法第四条の承認を受けようとする法人は、書面で申請しなければならない。",
+"explanation": "「法人」を主語として「書面でしなければならない」とあり、何を書面でするのかが述べられていない。",
+"related": "国際観光事業の助成に関する法律第4条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8b231451ba",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "「承認を受けようとする法人は、書面でしなければならない」では、書面でする行為(申請)が書かれておらず、文として整わない。法第4条は事前の承認を定めるので、趣旨は承認の申請を書面でせよということと読める。ただ、条文そのものには語句の脱落があり、書き誤りといえる。",
+"v_fix": "「法第四条の承認を受けようとする法人は、申請を書面でしなければならない。」または「法第四条の承認を受けようとするときは、申請書を提出しなければならない。」とする。",
+"v_cost": 0.007818,
+"r_verdict": "upheld",
+"r_reason": "「法人は、書面でしなければならない」という条文は、法人が書面で行うべき具体的な行為（申請など）が脱落しており、日本語の文として成立していません。法制執務の慣行でもこのような目的語や動詞の欠落を許容するルールはなく、制定時からの明白な脱字等の誤りといえるため、指摘は覆せません。",
+"r_decisive": "",
+"r_cost": 0.021778,
+"confirmed": true,
+"unit_id": "325M50000800008|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0413665,
+"errors": 0,
+"error_messages": []
+}

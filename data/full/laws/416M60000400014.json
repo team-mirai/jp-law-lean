@@ -1,0 +1,46 @@
+{
+"law": "416M60000400014",
+"units": 12,
+"chars": 650,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "416M60000400014",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "前期課程を修了した者を含む。）。",
+"fix": "前期課程を修了した者を含む。）",
+"explanation": "各号は「次の各号のいずれかに該当する者」の列挙であり、第一号末尾の括弧外の句点は不要。",
+"related": "U0、U2",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9ca8d1e86b",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書き後の句点を誤検出",
+"reason": "第一号末尾の「。」は括弧の外にあり、括弧書き（専門職大学の前期課程修了者を含む旨）を含む文全体を閉じる句点である。日本の法令では号が一文で完結する場合に句点を付すのが通例で、第二号に句点がなく不統一に見えるが、号の書き方として許容される。条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.003976,
+"confirmed": false,
+"unit_id": "416M60000400014|main|1|1|1|",
+"unit_label": "第1条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.01222025,
+"errors": 0,
+"error_messages": []
+}

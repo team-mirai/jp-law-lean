@@ -1,0 +1,45 @@
+{
+"law": "423M60000008085",
+"units": 12,
+"chars": 905,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "423M60000008085",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "ｅ＝（１＋Ｍ）ｃｏｓ（２πｆｃｔ＋θ）／／Ｍ＝Ｌ＋ＲＳ＝Ｌ－Ｒ",
+"fix": "θを差信号及びパイロット信号から定める式が欠けている。",
+"explanation": "θを定める式がなく、差信号及びパイロット信号が搬送波の変調にどう用いられるかを方程式から定められない。",
+"related": "U3",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4b325836c9",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出の欠落",
+"reason": "別表の方程式は複数行の数式で構成されるのが通常で、θの定義式やパイロット信号の項も別行に置かれていると考えられる。提示本文は「／／」で区切った断片で、数式表の抽出で欠落したとみるのが自然である。したがって条文自体の脱落とは言えず、指摘は抽出の不備による誤検出と判断する。",
+"v_fix": "",
+"v_cost": 0.006104,
+"confirmed": false,
+"unit_id": "423M60000008085|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.016094499999999998,
+"errors": 0
+}

@@ -1,0 +1,46 @@
+{
+"law": "505M60000008010",
+"units": 44,
+"chars": 4229,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 36,
+"law": "505M60000008010",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "使用に係る電子計算機その他の機器に表示及び書面を作成できる措置",
+"fix": "使用に係る電子計算機その他の機器に表示し、及び書面を作成できる措置",
+"explanation": "「表示」と「書面を作成」を並列するには、「表示」を動詞としてつなぐ必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5c16086ece",
+"check": "reading",
+"unit": 36,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり",
+"reason": "「表示及び書面を作成できる措置」は、同種の電子文書法関係省令に広く見られる定型表現である。「表示及び書面を作成できる」は「表示」を名詞的に扱い、「表示(することが)及び書面を作成できる」と読めば意味が通る。意味の取り違えや適用上の誤りは生じないため、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.00518,
+"confirmed": false,
+"unit_id": "505M60000008010|main|14|5||",
+"unit_label": "第14条第5項",
+"scope": "main"
+}
+],
+"cost": 0.02796175,
+"errors": 0,
+"error_messages": []
+}

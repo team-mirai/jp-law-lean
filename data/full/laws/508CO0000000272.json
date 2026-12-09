@@ -1,0 +1,46 @@
+{
+"law": "508CO0000000272",
+"units": 41,
+"chars": 5269,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "508CO0000000272",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "平成二十五年改正法附則第三条第十一号に規定する",
+"fix": "平成二十五年改正法の正式名称、法令番号及び略称の定義を補う。",
+"explanation": "「平成二十五年改正法」という略称が、この規定以前の条文で定義されていない。",
+"related": "U0-U5",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F2ee2c964f6",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "略称の定義位置が不明",
+"reason": "第4条第1項は「平成二十五年改正法」を定義なしで使っているが、第1条から第3条の本文が与えられていない。同政令の前の条や令和七年改正法の附則で定義されていれば誤りではない。第4条だけでは、前の条文で定義がないと断定できない。",
+"v_fix": "",
+"v_cost": 0.00879,
+"confirmed": false,
+"unit_id": "508CO0000000272|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.043401,
+"errors": 0,
+"error_messages": []
+}

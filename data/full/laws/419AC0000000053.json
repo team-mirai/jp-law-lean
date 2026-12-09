@@ -1,0 +1,46 @@
+{
+"law": "419AC0000000053",
+"units": 267,
+"chars": 19478,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 244,
+"law": "419AC0000000053",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "前条第三号の罪は、日本国外においてこれらの罪を犯した者にも適用する。",
+"fix": "前条第三号の規定は、日本国外においてこれらの罪を犯した者にも適用する。",
+"explanation": "日本国外で罪を犯した者に適用するのは「罪」ではなく、列挙された罰則の規定である。",
+"related": "U231、U232、U234、U235、U236、U243",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbeeafcde2f",
+"check": "reading",
+"unit": 244,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり",
+"reason": "「第○条の罪」は、その条に規定された犯罪を指す通常の表現で、刑法の国外犯規定(第2条〜第4条の2など)でも「…の罪を犯した者」と書く。第62条第1項は、列挙した罪を国外で犯した者にも適用する趣旨を明確に述べており、「これらの罪」も直前に列挙した罪を受けている。「罰則の規定」とする指摘は読み違いで、誤りではない。",
+"v_fix": "",
+"v_cost": 0.004832,
+"confirmed": false,
+"unit_id": "419AC0000000053|main|62|1||",
+"unit_label": "第62条第1項",
+"scope": "main"
+}
+],
+"cost": 0.07917325,
+"errors": 0,
+"error_messages": []
+}

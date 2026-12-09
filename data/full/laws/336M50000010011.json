@@ -1,0 +1,46 @@
+{
+"law": "336M50000010011",
+"units": 44,
+"chars": 2481,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 21,
+"law": "336M50000010011",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第二号又は第三号に掲げる事項を証するに足りる書面を添えて",
+"fix": "第二号、第三号又は第四号に掲げる事項を証するに足りる書面を添えて",
+"explanation": "災害、疾病その他やむを得ない理由による猶予の場合の記載事項は第四号に定められているが、証明書面の対象に含まれていない。",
+"related": "U25",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbaa61727a7",
+"check": "reading",
+"unit": 21,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "wrong_target ではない(証明書面の対象を意図的に限定した規定)",
+"reason": "第7条第1項が証明書面の添付を第二号(在職)と第三号(臨床研修)に限っているのは、客観的に証明すべき事項を限定した立法上の選択と読める。第四号は理由と期間を申請書に記載させるだけの規定で、証明書面を求めないことに明白な矛盾はない。第一号も国が把握している事項である。参照先の誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.00875,
+"confirmed": false,
+"unit_id": "336M50000010011|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02294925,
+"errors": 0,
+"error_messages": []
+}

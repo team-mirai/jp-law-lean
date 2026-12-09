@@ -1,0 +1,50 @@
+{
+"law": "345CO0000000335",
+"units": 493,
+"chars": 34121,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 482,
+"law": "345CO0000000335",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "措置が講じられているウェブぺージ",
+"fix": "措置が講じられているウェブページ",
+"explanation": "「ウェブぺージ」の「ぺ」が平仮名になっている。",
+"related": "U480",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa907f4d644",
+"check": "reading",
+"unit": 482,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "typo",
+"reason": "第78条第1項第2号の末尾「ウェブぺージ」の「ぺ」は平仮名である。同条第1項本文や第1号、同号の前半では片仮名の「ウェブページ」が使われており、定義語と表記が揃っていない。意味は通じるので適用に影響はないが、表記の誤りである。",
+"v_fix": "「ウェブぺージ」を「ウェブページ」(片仮名の「ペ」)に改める。",
+"v_cost": 0.006226,
+"r_verdict": "upheld",
+"r_reason": "提供された該当条文の第78条第1項第2号末尾を確認すると、指摘のとおり「ウェブページ」の「ぺ」が平仮名になっている。同条内の他の箇所では片仮名の「ペ」が用いられており、法制執務上も意図して平仮名にする理由はなく単なる誤植と認められるため、指摘は妥当である。",
+"r_decisive": "1",
+"r_cost": 0.01666,
+"confirmed": true,
+"unit_id": "345CO0000000335|main|78|1|2|",
+"unit_label": "第78条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.20018875,
+"errors": 0,
+"error_messages": []
+}

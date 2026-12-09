@@ -1,0 +1,46 @@
+{
+"law": "338AC0000000125",
+"units": 526,
+"chars": 34225,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 173,
+"law": "338AC0000000125",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "又はある取締役若しくは清算人の一致を要するときは",
+"fix": "又は取締役若しくは清算人の全員の一致を要するときは",
+"explanation": "「ある取締役若しくは清算人の一致」では、一致すべき者の範囲が明確にならない。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6d75cd25dd",
+"check": "reading",
+"unit": 173,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「ある」は連体詞として正しい用法)",
+"reason": "「ある取締役若しくは清算人の一致を要するとき」の「ある」は、特定の取締役や清算人など、登記事項ごとに一致が要求される場合を指す連体詞で、意図的な表現である。取締役全員か過半数かは登記事項により異なり、個別の会社法の規定に委ねられているため、範囲を固定しないのは適切。条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.004336,
+"confirmed": false,
+"unit_id": "338AC0000000125|main|46|1||",
+"unit_label": "第46条第1項",
+"scope": "main"
+}
+],
+"cost": 0.18964999999999999,
+"errors": 0,
+"error_messages": []
+}

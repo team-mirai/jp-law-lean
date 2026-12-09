@@ -1,0 +1,50 @@
+{
+"law": "415M60000002069",
+"units": 35,
+"chars": 3060,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "415M60000002069",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "行う際に規則第四条第一項に規定する方法により",
+"fix": "行う際に第四条第一項に規定する方法により",
+"explanation": "「規則」は定義されておらず、申請等の方法を定めているのはこの省令の第四条第一項である。",
+"related": "U9",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb3e5ba92b2",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "この省令内で自らの条を引くときは「第四条第一項」と書けば足りる。「規則」は定義された用語ではなく、他の規則を指すようにも読める余計な語である。参照先は第4条第1項(電子情報処理組織による申請等の入力方法)と特定でき、意味は通じるため、誤りは軽微である。",
+"v_fix": "「規則第四条第一項に規定する方法により」を「第四条第一項に規定する方法により」に改める。",
+"v_cost": 0.008722,
+"r_verdict": "upheld",
+"r_reason": "法制執務の慣行上、同一の省令内で自らの条項を引用する場合、単に「第四条第一項」と記載すべきであり、「規則」を付すのは不適切です。本省令の第4条第1項が電子情報処理組織による入力方法を定めていることから、参照先は自らの第4条第1項であることが明白であり、「規則」は余分な語です。したがって、他の観点からもこの表記を正当化することはできず、条文の誤りと言い切れます。",
+"r_decisive": "2",
+"r_cost": 0.017976,
+"confirmed": true,
+"unit_id": "415M60000002069|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04454725,
+"errors": 0,
+"error_messages": []
+}

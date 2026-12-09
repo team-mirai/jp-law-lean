@@ -1,0 +1,46 @@
+{
+"law": "416AC0000000149",
+"units": 29,
+"chars": 3146,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 11,
+"law": "416AC0000000149",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "署名、記名、自署、連署、押印その他氏名又は名称を書面に記載すること",
+"fix": "署名、記名、自署、連署その他氏名又は名称を書面に記載すること",
+"explanation": "押印は印章を押す行為であり、必ずしも氏名又は名称を書面に記載する行為ではない。「その他」で総括される範囲に入らず、第4条第3項の代替措置の対象も広がる。",
+"related": "U19",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1476ab27dc",
+"check": "reading",
+"unit": 11,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(定義規定の通常の書き方)",
+"reason": "「署名等」は、署名・記名・自署・連署・押印など、氏名・名称を表示する行為を一括して定義する規定である。押印は氏名・名称を表示した印章を押して示すものであり、「氏名又は名称を書面に記載すること」の一態様として整理できる。電子署名法など他の法令の定義とも同様の書き方で、「その他」を用いた例示は慣行どおりである。また、第4条第3項の代替措置の範囲が不当に広がるという指摘は、条文上の根拠がない。",
+"v_fix": "",
+"v_cost": 0.006586,
+"confirmed": false,
+"unit_id": "416AC0000000149|main|2|1|7|",
+"unit_label": "第2条第1項第7号",
+"scope": "main"
+}
+],
+"cost": 0.020839,
+"errors": 0,
+"error_messages": []
+}

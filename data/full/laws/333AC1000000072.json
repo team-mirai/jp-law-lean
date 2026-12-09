@@ -1,0 +1,50 @@
+{
+"law": "333AC1000000072",
+"units": 25,
+"chars": 1546,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "333AC1000000072",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "第二条第二項に規定する期間の経過前に、昭和三十八年度以降において",
+"fix": "決定期限及び決定の対象となる期間を現状に合わせて定める必要がある。",
+"explanation": "第二条第二項の期間は昭和三十三年度以降の五箇年間であり、その経過前という決定期限は既に過ぎている。",
+"related": "U9, U22",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe2ab0aca79",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "expired_deadline",
+"reason": "第2条第2項は昭和三十三年度以降の五箇年間(昭和三十七年度まで)の計画を定めており、第13条は、その期間経過前に昭和三十八年度以降の事業継続を決定する手続を定める。決定期限は昭和三十七年度中に既に過ぎている。ただし条文自体は書かれた当時は正しく、期間の経過で役目を終えた規定にすぎない。参照関係や文言に誤りはなく、現行条文として直すべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.005058,
+"r_verdict": "refuted",
+"r_reason": "日本の法制執務において、期限が経過し役割を終えた規定であっても、特段の整理が行われない限りそのまま存置されます。本条項は第13条第3項の読み替え規定を適用する前提となる過去の決定の法的根拠を構成しており、条文上の参照関係や文言に誤りはありません。現状に合わせて規定を書き換えるべきとの指摘は法制執務の慣行に照らして当たりません。",
+"r_decisive": "2",
+"r_cost": 0.02033,
+"confirmed": false,
+"unit_id": "333AC1000000072|main|13|1||",
+"unit_label": "第13条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03587475,
+"errors": 0,
+"error_messages": []
+}

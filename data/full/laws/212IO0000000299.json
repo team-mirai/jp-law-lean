@@ -1,0 +1,50 @@
+{
+"law": "212IO0000000299",
+"units": 7,
+"chars": 178,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "212IO0000000299",
+"category": "outdated",
+"type": "obsolete_system",
+"family": "outdated",
+"kind": "defunct_system",
+"quote": "但シ買入ニ付テハ米穀需給調節特別会計ニ属セシムル為特ニ必要アル場合ニ限ル",
+"fix": "現行の会計に対応した買入れの要件を定める。",
+"explanation": "米穀需給調節特別会計は現存せず、米穀を同会計に属させるための買入れという要件は満たせない。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe1313241c2",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "廃止された特別会計への言及",
+"reason": "米穀需給調節特別会計は、食糧管理特別会計への統合などの法制変更により現存しない。大正十二年勅令の但書はその当時の会計制度を前提としており、現在は参照先が失われ意味を失った規定である。ただし、条文自体は歴史的な旧勅令の文言として整合的で、書き誤りではない。",
+"v_fix": "改正せず現状のままとするか、実益がなければ勅令自体の廃止・整理で対応する。",
+"v_cost": 0.004288,
+"r_verdict": "refuted",
+"r_reason": "廃止・統合された特別会計の名称が旧法令に残っている場合、法制執務上、後継の特別会計法（現在の特別会計に関する法律など）の附則等に一括した読替規定が設けられるのが通例です。文言が旧名称のままでも、読替規定を介して現行の会計制度に対応づけられ有効に機能している可能性が高いため、参照先が失われ要件を満たせないとする指摘は成り立ちません。",
+"r_decisive": "4",
+"r_cost": 0.018992,
+"confirmed": false,
+"unit_id": "212IO0000000299|main|-|1|4|",
+"unit_label": "第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.033778,
+"errors": 0,
+"error_messages": []
+}

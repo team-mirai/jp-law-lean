@@ -1,0 +1,50 @@
+{
+"law": "412M50000002125",
+"units": 112,
+"chars": 9123,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 67,
+"law": "412M50000002125",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "見張人の詰所に第五号ロに規定する証明書等を所持する者",
+"fix": "見張人の詰所に第四号ロに規定する証明書等を所持する者",
+"explanation": "第五号には細分のロがなく、証明書等を所持する者については第四号ロに規定されている。",
+"related": "U38,U40",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2634a0d118",
+"check": "reading",
+"unit": 67,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "誤った号番号の参照",
+"reason": "第11号(5)は「第五号ロに規定する証明書等」とするが、第五号は車両の立入り禁止の規定で、イ・ロの細分も証明書等の定めもない。証明書等を所持する者(常時立入者以外の立入者)を定めるのは第四号ロ(第4号(2))で、同号ハ(3)の同行・監督の趣旨とも一致する。参照先が誤っている。",
+"v_fix": "「第五号ロに規定する証明書等」を「第四号ロに規定する証明書等」に改める。",
+"v_cost": 0.021164,
+"r_verdict": "upheld",
+"r_reason": "第3条第2項第5号は車両の立入り制限を定めており、細分「ロ」や証明書等に関する規定は存在しません。一時立入者への証明書等の発行を定めているのは同項第4号ロであり、同行・監督を求める同号ハの趣旨とも一致するため、本箇所の「第五号ロ」は「第四号ロ」の明白な参照誤りです。",
+"r_decisive": "1",
+"r_cost": 0.02521,
+"confirmed": true,
+"unit_id": "412M50000002125|main|3|2|11|5",
+"unit_label": "第3条第2項第11号(5)",
+"scope": "main"
+}
+],
+"cost": 0.07616925,
+"errors": 0,
+"error_messages": []
+}

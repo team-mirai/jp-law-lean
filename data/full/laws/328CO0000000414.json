@@ -1,0 +1,50 @@
+{
+"law": "328CO0000000414",
+"units": 7,
+"chars": 1143,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "328CO0000000414",
+"category": "reference",
+"type": "stale_numbering",
+"family": "reference",
+"kind": "repealed_or_moved",
+"quote": "道路運送法第八条第一項の規定により受けた運賃及び料金の認可",
+"fix": "運賃及び料金の認可に係る現行の条項への参照",
+"explanation": "道路運送法第八条第一項は、一般貸切旅客自動車運送事業の許可の更新に関する規定であり、運賃及び料金の認可を定めていない。",
+"related": "道路運送法第8条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9895d42a13",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "参照先の条番号が道路運送法の改正で変動",
+"reason": "本政令は昭和28年の奄美群島復帰時の暫定措置で、当時の道路運送法(昭和26年法律第183号)第8条第1項は運賃及び料金の認可を定めていた。現行の同法第8条第1項は一般貸切旅客自動車運送事業の許可の更新規定であり、指摘どおり現行法とは合わない。ただし制定時点では正しく、法改正で参照先がずれただけで、復帰時の経過措置としてすでに役目を終えている。",
+"v_fix": "改正は不要。必要なら、本条を失効済みの経過規定として整理する。",
+"v_cost": 0.00925,
+"r_verdict": "refuted",
+"r_reason": "本規定は復帰後90日以内の申請の法的効果を当時の道路運送法第8条第1項の認可として確定させた経過措置です。既に適用が終了し過去の事実関係を定めた経過措置について、その後の参照先法令の改正に合わせて条番号を修正することは法制執務の慣行上行われないため、現行法の条文として誤りではありません。",
+"r_decisive": "2",
+"r_cost": 0.022026,
+"confirmed": false,
+"unit_id": "328CO0000000414|main|12|3||",
+"unit_label": "第12条第3項",
+"scope": "main"
+}
+],
+"cost": 0.042541499999999996,
+"errors": 0,
+"error_messages": []
+}

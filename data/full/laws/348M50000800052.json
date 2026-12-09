@@ -1,0 +1,46 @@
+{
+"law": "348M50000800052",
+"units": 63,
+"chars": 3055,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "348M50000800052",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "貸借対照表勘定及び収益勘定を設けて経理するものとする。",
+"fix": "貸借対照表勘定及び損益勘定を設けて経理するものとする。",
+"explanation": "前項は収益及び費用を損益勘定で計算すると定めているが、本項では区分した経理ごとに収益勘定を設けるとしており、勘定の種類が整合しない。",
+"related": "U1",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F97f7545bcf",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第1項は機構全体の会計に貸借対照表勘定と損益勘定を設けると定める。第2項は経理区分ごとに貸借対照表勘定と収益勘定を設けるとしており、区分経理の単位で収益を整理する趣旨と読める。同種の省令には同様の書き方が見られ、「収益勘定」は損益勘定の収益側の意味で通じる。意味の不整合や適用を誤らせるおそれはなく、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.004394,
+"confirmed": false,
+"unit_id": "348M50000800052|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.020346999999999997,
+"errors": 0,
+"error_messages": []
+}

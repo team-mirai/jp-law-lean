@@ -1,0 +1,46 @@
+{
+"law": "506AC0000000041",
+"units": 272,
+"chars": 23490,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 146,
+"law": "506AC0000000041",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "一般廃棄物処理施設の設置者又は産業廃棄物処理施設の設置者とみなす。",
+"fix": "廃棄物処理法第八条第一項の許可を受けた一般廃棄物処理施設の設置者又は同法第十五条第一項の許可を受けた産業廃棄物処理施設の設置者とみなす。",
+"explanation": "適用対象とする廃棄物処理法第八条の三などには、施設の設置者ではなく、施設設置の許可を受けた者を対象とする規定がある。前項は許可を不要としており、設置者とみなすだけではこれらの規定の対象とならない。",
+"related": "U145",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F99356a77d9",
+"check": "reading",
+"unit": 146,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "みなし規定の読み違い(指摘は推測)",
+"reason": "第5項は認定事業者に許可なしで施設を設置させる規定で、第6項はその設置者に維持管理や記録備置きなどの義務を課すためのみなし規定である。廃棄物処理法第八条の三や第八条の四は文言上「許可を受けた者」を対象とするが、条文だけでは脱落や誤記とは断定できない。指摘は解釈上の疑義にとどまり、条文の誤りとする根拠が足りない。",
+"v_fix": "",
+"v_cost": 0.018982,
+"confirmed": false,
+"unit_id": "506AC0000000041|main|18|6||",
+"unit_label": "第18条第6項",
+"scope": "main"
+}
+],
+"cost": 0.14776875,
+"errors": 0,
+"error_messages": []
+}

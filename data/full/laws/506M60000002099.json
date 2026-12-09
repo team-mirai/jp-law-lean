@@ -1,0 +1,46 @@
+{
+"law": "506M60000002099",
+"units": 5,
+"chars": 3586,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "506M60000002099",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "名称（同号の規定により当該監査を受けない場合にあっては、その旨）",
+"fix": "名称（第二百三十九条の二第一項第八号の規定により当該監査を受けない場合にあっては、その旨）",
+"explanation": "読み替え後の「同号」は第二百三十八条第二号を指すが、同号には監査を受けない場合の規定がない。監査を受けないことを認める規定は、読み替え後の第二百三十九条の二第一項第八号にある。",
+"related": "第二百三十八条第二号ヘ、第二百三十九条の二第一項第八号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5a377607ed",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "読み替え規定中の「同号」の指示先の読み違い",
+"reason": "府令第二百三十八条第二号ヘの本文には「次号ヘ並びに第二百三十九条の二第一項第八号及び第九号において…」「次号ヘ及び同項第八号において同じ」と、直近に第二百三十九条の二第一項第八号への言及がある。置換後の「同号」は直前の「同項第八号」を受けると読め、監査を受けない場合を認める同号を指すので意図と合う。第三号ヘでは直近にこうした言及がないため号番号を明記しており、書き分けに矛盾はない。「同号」を第二号自体と読むのは指摘の誤読である。",
+"v_fix": "",
+"v_cost": 0.024826,
+"confirmed": false,
+"unit_id": "506M60000002099|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04616025,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,49 @@
+{
+"law": "407CO0000000048",
+"units": 6,
+"chars": 826,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "407CO0000000048",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "前項の地方公共団体は、自治大臣が告示する。",
+"fix": "前項の地方公共団体は、総務大臣が告示する。",
+"explanation": "自治大臣は中央省庁再編により廃止され、その所掌は総務大臣に引き継がれた。",
+"related": "U1",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F42956fbabb",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "abolished_body",
+"reason": "「自治大臣」は2001年の中央省庁再編で廃止され、所掌は総務大臣に移った。ただし政令の本文は改正されず旧名称が残っている。これは再編時の法律上の読替え(施行法)で処理された旧称の残存であり、阪神・淡路大震災の特例として当時の災害に限った規定でもある。現在は意味を失った規定に残る不整合であり、適用を誤らせる実質的な誤りではない。",
+"v_fix": "改正するなら「総務大臣」とする。ただし読替え規定があり、特例自体も役目を終えているため、改正の必要性は低い。",
+"v_cost": 0.009274,
+"r_verdict": "refuted",
+"r_reason": "本規定は阪神・淡路大震災発生当時の特例に関するもので、対象となる地方公共団体の告示は既に「自治大臣」によって行われ、規定の役割を終えている。将来に向けて新たに告示が行われることはないため、中央省庁再編の際に「総務大臣」に改正されず旧称のまま残された。過去の事実に関する記述としてそのままで意味が通り、現在の条文として直すべき誤りには当たらない。",
+"r_decisive": "3",
+"r_cost": 0.019652,
+"confirmed": false,
+"unit_id": "407CO0000000048|main|2|2||",
+"unit_label": "第2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.04504775,
+"errors": 0
+}

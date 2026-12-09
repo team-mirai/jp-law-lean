@@ -1,0 +1,50 @@
+{
+"law": "361CO0000000364",
+"units": 4,
+"chars": 498,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "361CO0000000364",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "第十一条第一項の規定の適用については、同項中「公共企業体等」とあるのは、",
+"fix": "適用対象条項及び読み替える字句の再特定が必要",
+"explanation": "参照先の第十一条第一項には「公共企業体等」の字句がなく、この読替えは機能しない。",
+"related": "国家公務員共済組合法施行令第11条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa098f18368",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "読替え対象字句の消滅",
+"reason": "第1条第2項は施行令第十一条第一項中の「公共企業体等」を読み替える規定である。しかし現行の同項には「公共企業体等」の字句がなく、読替えは働く対象を失っている。施行令側の改正で字句が削られ、読替規定だけが残った経過的な不整合とみられる。適用を誤らせる実害はなく、制定当時は正しかった規定である。",
+"v_fix": "施行令第十一条第一項の現行規定に読替えの必要がなければ、第1条第2項を削除する。",
+"v_cost": 0.008128,
+"r_verdict": "upheld",
+"r_reason": "提示された国家公務員共済組合法施行令第11条第1項の現行条文には「公共企業体等」の字句が存在しません。過去の法改正等により参照先から当該字句が削られたにもかかわらず、本政令の読替規定が整備されずに残った整理漏れと認められ、指摘のとおり読替えが機能しない不整合な状態であると言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.01804,
+"confirmed": true,
+"unit_id": "361CO0000000364|main|1|2||",
+"unit_label": "第1条第2項",
+"scope": "main"
+}
+],
+"cost": 0.03509225,
+"errors": 0,
+"error_messages": []
+}

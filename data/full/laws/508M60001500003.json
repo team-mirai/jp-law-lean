@@ -1,0 +1,45 @@
+{
+"law": "508M60001500003",
+"units": 119,
+"chars": 23676,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "508M60001500003",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "［ジメチル（オキソ）―ラムダ―アザニル］",
+"fix": "ラムダに続く価数「五」を補う。",
+"explanation": "ラムダ表記には原子の価数が必要だが、その数値が欠けている。ここでは窒素の価数は五となる。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fee834f9d8b",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "IUPAC名のラムダ表記の誤読",
+"reason": "「ラムダ―アザニル」はλ表記の読み下しで、λの右上に付く価数の数字（λ⁵）が本文に出ていないだけである。官報などの原文では上付き数字が失われやすく、条文テキスト化の際に落ちた可能性が高い。ジメチル（オキソ）―λ⁵―アザニルは、窒素が価数五のスルホキシイミン型の基として正しい。条文に語が抜けているとはいえず、法令の誤りではない。",
+"v_fix": "",
+"v_cost": 0.02114,
+"confirmed": false,
+"unit_id": "508M60001500003|main|-|1|12|",
+"unit_label": "第1項第12号",
+"scope": "main"
+}
+],
+"cost": 0.060221,
+"errors": 0
+}

@@ -1,0 +1,50 @@
+{
+"law": "322AC0000000072",
+"units": 11,
+"chars": 586,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "322AC0000000072",
+"category": "reference",
+"type": "stale_numbering",
+"family": "reference",
+"kind": "repealed_or_moved",
+"quote": "他の法律（前条の規定により法律と同一の効力を有する命令の規定を含む。）",
+"fix": "他の法律（第一条及び第一条の三の規定により法律と同一の効力を有する命令の規定を含む。）",
+"explanation": "直前の第一条の四は掲げる法令を法律に改める規定であり、命令の規定に法律と同一の効力を与える規定ではない。そのような規定は第一条及び第一条の三にある。",
+"related": "U0, U2, U3",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb2e3ae6a0b",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "stale_numbering",
+"reason": "第2条第1項の「前条」は文言上は第一条の四を指すが、同条は法令を法律に改める規定で、命令に法律と同一の効力を与える規定ではない。第一条の二から第一条の四が後から挿入されたのに「前条」が直されなかったとみられ、本来は第一条や第一条の三などを指す趣旨である。ただしそれらの効力は昭和二十二年末や二十三年に尽き、括弧書きは今は実質的な意味を失っている。",
+"v_fix": "改める実益は乏しい。直すなら「前条」を「第一条及び第一条の三」などに改める。",
+"v_cost": 0.01179,
+"r_verdict": "upheld",
+"r_reason": "第2条第1項の「前条」は文理上直前の第1条の4を指すが、提供された本文のとおり、第1条の4には「法律と同一の効力」を与える旨の定めはない。これは第1条の4などが後から追加された際に第2条の「前条」を正しく改める措置が漏れたために生じた明らかな条文上の不整合であり、指摘は妥当である。",
+"r_decisive": "1",
+"r_cost": 0.02491,
+"confirmed": true,
+"unit_id": "322AC0000000072|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.05197425,
+"errors": 0,
+"error_messages": []
+}

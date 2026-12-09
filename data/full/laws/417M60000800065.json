@@ -1,0 +1,50 @@
+{
+"law": "417M60000800065",
+"units": 57,
+"chars": 13202,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 54,
+"law": "417M60000800065",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "印紙税、登録免許税、固定資産税及び、地方税法",
+"fix": "印紙税、登録免許税、固定資産税及び地方税法",
+"explanation": "「及び」の直後に不要な読点がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff3d9d67691",
+"check": "reading",
+"unit": 54,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "不要な読点",
+"reason": "別表第一の一般管理費・租税公課の摘要に「印紙税、登録免許税、固定資産税及び、地方税法…」とあり、「及び」の直後に読点がある。法令の並列表記では接続詞「及び」の直後に読点を打たないのが通常で、他の箇所にも同様の例は見当たらない。意味は通じるので影響は小さいが、表記の誤りである。",
+"v_fix": "「印紙税、登録免許税、固定資産税及び地方税法（昭和２５年法律第２２６号）第７２条第１号に規定する付加価値割及び同条第２号に規定する資本割等の公租公課」とする。",
+"v_cost": 0.021558,
+"r_verdict": "refuted",
+"r_reason": "修正案「及び地方税法」に従うと、後段の「付加価値割及び…資本割」との間で「及び」が階層の異なる接続に重複して使われます。法制執務の慣行上、小さな並列に「及び」、大きな並列に「並びに」を使うため、正しくは「並びに地方税法」と直すべきであり、指摘の修正案は不適切です。",
+"r_decisive": "2",
+"r_cost": 0.040314,
+"confirmed": false,
+"unit_id": "417M60000800065|appdx:0||||",
+"unit_label": "別表第一",
+"scope": "appdx:0"
+}
+],
+"cost": 0.09565225,
+"errors": 0,
+"error_messages": []
+}

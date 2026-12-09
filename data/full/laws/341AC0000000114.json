@@ -1,0 +1,46 @@
+{
+"law": "341AC0000000114",
+"units": 38,
+"chars": 4066,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "341AC0000000114",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "政令で定める基準により、年一分の率を乗じて得た額を限度として",
+"fix": "年一分の率を乗じる対象となる額を補う。",
+"explanation": "利子補給の限度額を算定するため、年一分の率を乗じる対象となる額が必要だが、示されていない。",
+"related": "U4",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F80cf9b1f94",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(限度額の算定構造)",
+"reason": "「年一分の率を乗じて得た額を限度として」は、直前の「地方債…につき」を受け、当該地方債の額(元本)に年一分の率を乗じた額を限度とする意味に読める。つまり対象は第1項に基づき同意・許可を得た地方債の額で、示されている。この種の利子補給規定の書き方として自然で、脱字ではない。政令の基準も委任されており、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.006848,
+"confirmed": false,
+"unit_id": "341AC0000000114|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.025396,
+"errors": 0,
+"error_messages": []
+}

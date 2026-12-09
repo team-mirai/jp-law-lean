@@ -1,0 +1,46 @@
+{
+"law": "419M60000002009",
+"units": 36,
+"chars": 2517,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 23,
+"law": "419M60000002009",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "聴聞の期日に出頭した当事者、参加人、代理人及び補佐人（以下この項において「聴聞関係者」という。）",
+"fix": "当事者、参加人、代理人及び補佐人（以下この項において「聴聞関係者」という。）であって聴聞の期日に出頭したもの",
+"explanation": "「聴聞関係者」を出頭した者に限って定義すると、次号の「出頭しなかった聴聞関係者」に該当する者がいなくなる。",
+"related": "U24",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc29f266f83",
+"check": "reading",
+"unit": 23,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義語の読み違い",
+"reason": "「聴聞関係者」は第4号の括弧書で「当事者、参加人、代理人及び補佐人」の総称として定義されており、出頭した者に限るものではない。括弧書は「聴聞の期日に出頭した」を修飾する語の直後ではなく、列挙された者全体の総称を定めるものと読める。したがって第5号の「出頭しなかった聴聞関係者」も成立し、矛盾はない。行政手続法上の聴聞調書の規定とも整合し、従来からの書き方である。",
+"v_fix": "",
+"v_cost": 0.004846,
+"confirmed": false,
+"unit_id": "419M60000002009|main|11|1|4|",
+"unit_label": "第11条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.0159015,
+"errors": 0,
+"error_messages": []
+}

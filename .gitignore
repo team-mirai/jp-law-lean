@@ -10,3 +10,12 @@ __pycache__/
 /data/pilot/tmp/
 /data/survey/units.json
 /data/survey/audit/laws/
+# 全法令の段の LLM 応答の保存先 (数万ファイル・数百 MB になるので含めない。法令・束ごとの結果とログは含める)
+/data/full/read/
+/data/full/verify/
+/data/full/refute/
+/data/census/verify/
+/data/census/refute/
+/data/census/defs_verify/
+/data/census/defs_refute/
+/data/census/defs_probe/

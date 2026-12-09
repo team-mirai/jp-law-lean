@@ -1,0 +1,45 @@
+{
+"law": "423AC0100000113",
+"units": 203,
+"chars": 21411,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 186,
+"law": "423AC0100000113",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第六十六条第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第六十六条第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "人に適用する対象は「罪」ではなく、その罪を定める規定である。",
+"related": "U182",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F43b62131fc",
+"check": "reading",
+"unit": 186,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行",
+"reason": "「〜の罪は、日本国外において同項の罪を犯した者にも適用する」は、国外犯規定でよく使われる定型表現である。「罪」を主語に「適用する」と書くのは慣行どおりで、意味も明確であり、誤りではない。",
+"v_fix": "",
+"v_cost": 0.00631,
+"confirmed": false,
+"unit_id": "423AC0100000113|main|68|1||",
+"unit_label": "第68条第1項",
+"scope": "main"
+}
+],
+"cost": 0.106325,
+"errors": 0
+}

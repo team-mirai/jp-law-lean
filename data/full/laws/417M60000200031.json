@@ -1,0 +1,46 @@
+{
+"law": "417M60000200031",
+"units": 127,
+"chars": 6951,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 104,
+"law": "417M60000200031",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "予見することができなかった試験の信頼性に影響を及ぼす疑いのある事態及び試験計画書に従わなかったこと。",
+"fix": "予見することができなかった試験の信頼性に影響を及ぼす疑いのある事態及び試験計画書に従わなかったこと",
+"explanation": "同項の他の各号と異なり、号の末尾に不要な句点がある。",
+"related": "U97",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3441f8cbc9",
+"check": "reading",
+"unit": 104,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "号末尾の句点は法令の書き方として許容される",
+"reason": "第7号は「事態及び…従わなかったこと。」と文として終わる形で、末尾の句点は誤りではない。法令の号は名詞句なら句点を付けず、文の形で終わるなら句点を付けることがある。号ごとに表記が違っても、意味や適用には影響しない。原文の表記であり、直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.004458,
+"confirmed": false,
+"unit_id": "417M60000200031|main|17|1|7|",
+"unit_label": "第17条第1項第7号",
+"scope": "main"
+}
+],
+"cost": 0.029398999999999998,
+"errors": 0,
+"error_messages": []
+}

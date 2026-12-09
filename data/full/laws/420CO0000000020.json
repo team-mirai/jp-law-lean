@@ -1,0 +1,46 @@
+{
+"law": "420CO0000000020",
+"units": 297,
+"chars": 26778,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 212,
+"law": "420CO0000000020",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "法第八条第五項の規定による国家公安委員会への通知",
+"fix": "法第八条第五項の規定による主務大臣への通知",
+"explanation": "参照先の法第八条第五項は、届出に係る事項の通知先を主務大臣と定めている。",
+"related": "法第8条第5項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd395075f85",
+"check": "reading",
+"unit": 212,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "法第8条第5項は、行政庁(都道府県知事または都道府県公安委員会)が疑わしい取引の届出に係る事項を主務大臣に通知すると定める。施行令第19条第1項の「国家公安委員会への通知」は、道公安委員会の権限に属する事務を方面公安委員会が行う場面で、国家公安委員会が主務大臣である以上、その通知先として矛盾しない。通知先が「主務大臣」と書かれていることと「国家公安委員会」と書かれていることは両立するので、誤りではない。",
+"v_fix": "",
+"v_cost": 0.008254,
+"confirmed": false,
+"unit_id": "420CO0000000020|main|19|1||",
+"unit_label": "第19条第1項",
+"scope": "main"
+}
+],
+"cost": 0.14086325000000002,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "353M50000040007",
+"units": 8,
+"chars": 1093,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "353M50000040007",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "これに代えるものとする。財政融資資金預託利子受入〇〇〇財政融資資金預託利子受入〇〇〇国債整理基金より受入〇〇〇",
+"fix": "これに代えるものとする。",
+"explanation": "文末の後に、読み替え前後の文言が重複して列挙されている。引用部分に続く「一般会計へ繰入」以下も含め、文末の後の全てを削除する。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F22f299b92e",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "表の平文化による抽出の乱れ",
+"reason": "「これに代えるものとする。」の後に続く「財政融資資金預託利子受入〇〇〇…一般会計へ繰入〇〇〇国債整理基金へ繰入〇〇〇」は、本文で読み替える書式の項目を示した表や様式の部分が、平文化されて残ったものと考えられる。条文本文の重複や衍文ではない。これを削除すると書式の内容が失われるおそれがある。本文は「…を…と、…を…と」と読み替えを完結しており、文意に問題はない。",
+"v_fix": "",
+"v_cost": 0.00678,
+"confirmed": false,
+"unit_id": "353M50000040007|suppl|-|2||",
+"unit_label": "附則第2項",
+"scope": "suppl"
+}
+],
+"cost": 0.01828175,
+"errors": 0,
+"error_messages": []
+}

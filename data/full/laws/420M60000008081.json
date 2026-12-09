@@ -1,0 +1,50 @@
+{
+"law": "420M60000008081",
+"units": 10,
+"chars": 441,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "420M60000008081",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第七条に規定する総務省で定める者は、次に掲げる者とする。",
+"fix": "第七条に規定する総務省令で定める者は、次に掲げる者とする。",
+"explanation": "法第七条は「総務省令で定める者」と規定しており、「令」が欠けている。",
+"related": "法第7条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffde45221f2",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "法第七条は「総務省令で定める者」と規定している。本条第1項は法第七条を引いて「総務省で定める者」と書いており、「令」が脱落している。省令が自ら「総務省令」で定めるのが通常の書き方であり、「総務省で定める者」という表現は不自然である。意味は通じるが、条文の書き誤りである。",
+"v_fix": "「第七条に規定する総務省令で定める者は、次に掲げる者とする。」に改める。",
+"v_cost": 0.006734,
+"r_verdict": "upheld",
+"r_reason": "法第7条は「総務省令で定める」と規定しているにもかかわらず、本条第1項は「総務省で定める」としており、「令」の字が脱落しています。法律の委任を受ける規定では元の文言を正確に引用するのが法制執務上の原則であり、他の観点からもこれを正当化する理由は見当たらないため、明らかな条文の書き誤りと言えます。",
+"r_decisive": "1",
+"r_cost": 0.02419,
+"confirmed": true,
+"unit_id": "420M60000008081|main|1|1||",
+"unit_label": "第1条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03605325,
+"errors": 0,
+"error_messages": []
+}

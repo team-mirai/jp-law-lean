@@ -1,0 +1,46 @@
+{
+"law": "507M60002000001",
+"units": 19,
+"chars": 1243,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "507M60002000001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "電気事業法第四十八条第一項の規定による主務大臣への届出",
+"fix": "電気事業法第四十八条第一項の規定による主務大臣への届出をしたことを証する書面",
+"explanation": "U3では各号に掲げる「書面」を添付するとしているが、本号は手続である「届出」を掲げており、添付する書面が明示されていない。",
+"related": "U3",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fee466c400f",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり(抽出・読み違い)",
+"reason": "第1項柱書は「次に掲げる書面のいずれかを添付」とあり、第2号は「届出」と手続名で書かれている。しかし実務上は、第1号の通知と同様に、その届出に係る書面(届出書の写しなど)を指すものとして読める。第3号が「前二号と同等程度にその手続を経ているものと認められることを証する書面」と、前二号を手続として扱っている点とも整合する。表現はやや簡略だが意味は通じ、適用を誤らせるほどの誤りではない。",
+"v_fix": "",
+"v_cost": 0.005066,
+"confirmed": false,
+"unit_id": "507M60002000001|main|3|1|2|",
+"unit_label": "第3条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.0168365,
+"errors": 0,
+"error_messages": []
+}

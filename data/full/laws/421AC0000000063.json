@@ -1,0 +1,46 @@
+{
+"law": "421AC0000000063",
+"units": 298,
+"chars": 27987,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 279,
+"law": "421AC0000000063",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第六十八条第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第六十八条第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "国外で罪を犯した者に適用するのは、罪ではなく、その処罰を定めた規定である。",
+"related": "U275",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb5151ef76c",
+"check": "reading",
+"unit": 279,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の定型表現",
+"reason": "「〜の罪は、日本国外において同項の罪を犯した者にも適用する」は国外犯規定の定型的な書き方で、他法令にも多数ある。意味は明確で、適用を誤らせることもない。「罪」を「規定」に直すべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.006626,
+"confirmed": false,
+"unit_id": "421AC0000000063|main|70|1||",
+"unit_label": "第70条第1項",
+"scope": "main"
+}
+],
+"cost": 0.14296399999999998,
+"errors": 0,
+"error_messages": []
+}

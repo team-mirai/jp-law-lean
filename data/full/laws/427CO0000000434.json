@@ -1,0 +1,46 @@
+{
+"law": "427CO0000000434",
+"units": 36,
+"chars": 1505,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "427CO0000000434",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "重要事項に係るものに参画し、関係事務に関し必要な調整を行う。",
+"fix": "重要事項に係る企画及び立案に参画し、関係事務に関し必要な調整を行う。",
+"explanation": "「重要事項に係るもの」では、参画する対象が具体的に示されていない。U5と同様に「企画及び立案」とするのが適切と考えられる。",
+"related": "U5",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcc9fe56bf4",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(参画対象は文中に示されている)",
+"reason": "第3項は「公文書類の管理並びに…確保に関する重要事項に係るものに参画し」と、「…に関する重要事項に係るもの」という書き方で参画の対象を示している。「係るもの」は「重要事項に係る事務」の意で、他省庁の組織令の公文書監理官規定でも同様の定型表現である。政策立案参事官の「企画及び立案に参画」とは職務の性質が異なるため、同じ文言に揃える必要はない。",
+"v_fix": "",
+"v_cost": 0.004154,
+"confirmed": false,
+"unit_id": "427CO0000000434|main|3|3||",
+"unit_label": "第3条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0135595,
+"errors": 0,
+"error_messages": []
+}

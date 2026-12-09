@@ -1,0 +1,15 @@
+{
+"law": "308IO0000000317",
+"units": 4,
+"chars": 153,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.00423925,
+"errors": 0,
+"error_messages": []
+}

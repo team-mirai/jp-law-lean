@@ -1,0 +1,46 @@
+{
+"law": "402CO0000000304",
+"units": 167,
+"chars": 12499,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 59,
+"law": "402CO0000000304",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "前条第一項第三号に規定する信託の契約とする。",
+"fix": "参照すべき信託契約の規定を特定する必要がある。",
+"explanation": "前条第一項には第一号及び第二号しかなく、第三号が存在しない。",
+"related": "U41、U42、U50",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9ec9d8b0ca",
+"check": "reading",
+"unit": 59,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "missing_target_unverifiable",
+"reason": "第19条第1項は前条(第18条)第1項第3号を引いている。しかし第18条の本文が与えられておらず、同項が本当に第一号・第二号しかないのかを確認できない。第18条第1項が複数の契約類型を号で列挙しているなら、第三号が信託の契約であっても不自然ではなく、指摘は誤検出の可能性がある。逆に第三号が存在しなければ参照の誤りになる。本文だけでは断定できない。",
+"v_fix": "",
+"v_cost": 0.012066,
+"confirmed": false,
+"unit_id": "402CO0000000304|main|19|1||",
+"unit_label": "第19条第1項",
+"scope": "main"
+}
+],
+"cost": 0.07007750000000001,
+"errors": 0,
+"error_messages": []
+}

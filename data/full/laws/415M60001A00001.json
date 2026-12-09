@@ -1,0 +1,46 @@
+{
+"law": "415M60001A00001",
+"units": 7,
+"chars": 354,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "415M60001A00001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該自然再生事業の対象となる区域を明らかにした縮尺五万分の一以上の地形図",
+"fix": "当該自然再生事業の対象となる区域（縮尺五万分の一以上の地形図に示すものとする。）",
+"explanation": "第2条第1項は各号を「事項」として書類に記載する形だが、本号は事項ではなく地形図そのものを掲げている。",
+"related": "U1",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd781b1e925",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "柱書と号の対応のずれ(法令上は許容される慣行)",
+"reason": "柱書は「事項を記載した書類を添付」とあり、第3号は事項でなく地形図を掲げているため文言上は厳密に揃っていない。しかし、このような柱書と号の不整合は法令でよく見られる書き方で、第3号は区域を明らかにした地形図を書類の内容として添える趣旨と読め、意味は明確で適用を誤らせることもない。条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.004288,
+"confirmed": false,
+"unit_id": "415M60001A00001|main|2|1|3|",
+"unit_label": "第2条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.01367225,
+"errors": 0,
+"error_messages": []
+}

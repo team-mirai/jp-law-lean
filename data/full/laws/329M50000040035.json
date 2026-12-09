@@ -1,0 +1,50 @@
+{
+"law": "329M50000040035",
+"units": 25,
+"chars": 1730,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "329M50000040035",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "向けて振り出された送金為替ただし、国を債権者とするものを除く。",
+"fix": "向けて振り出された送金為替。ただし、国を債権者とするものを除く。",
+"explanation": "本文と「ただし」で始まる除外規定の間に句点が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F02b83ac7c1",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "句点の脱落",
+"reason": "第5号は「送金為替」で本文が終わり、「ただし、国を債権者とするものを除く。」が続く。同条第1号は「預金及びその利息。ただし、」と句点を置いており、第5号だけ句点がない。意味は通じるが、書き誤りである。",
+"v_fix": "「送金為替ただし、」を「送金為替。ただし、」に改める。",
+"v_cost": 0.007374,
+"r_verdict": "upheld",
+"r_reason": "第3条第1項第5号の「送金為替」と「ただし」の間に句点がない点は、法制執務の慣行（ただし書の前には句点を置く）に反する明らかな脱字です。同項第1号では「預金及びその利息。ただし、」と正しく句点が置かれていることからも不整合が認められます。文意は通じるものの、法令の表記としては誤りと言い切れるため、指摘の判断を崩すことはできません。",
+"r_decisive": "",
+"r_cost": 0.014888,
+"confirmed": true,
+"unit_id": "329M50000040035|main|3|1|5|",
+"unit_label": "第3条第1項第5号",
+"scope": "main"
+}
+],
+"cost": 0.029867499999999998,
+"errors": 0,
+"error_messages": []
+}

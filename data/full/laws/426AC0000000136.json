@@ -1,0 +1,50 @@
+{
+"law": "426AC0000000136",
+"units": 58,
+"chars": 4029,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 30,
+"law": "426AC0000000136",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "都道府県が構ずべき施策に関する基本的方向",
+"fix": "都道府県が講ずべき施策に関する基本的方向",
+"explanation": "施策については「講ずべき」が正しい。U31及び対応する市町村の規定U36でも「講ずべき」とされている。",
+"related": "U31、U36",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F44b96db6f0",
+"check": "reading",
+"unit": 30,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字（講→構）",
+"reason": "第9条第2項第2号の「構ずべき施策」は「講ずべき施策」の誤り。同条第3号に「講ずべき施策」とあり、施策について「構ずる」とは言わない。意味は通じるため影響は小さいが、現行条文として直すべき誤字である。",
+"v_fix": "「都道府県が構ずべき施策に関する基本的方向」を「都道府県が講ずべき施策に関する基本的方向」に改める。",
+"v_cost": 0.004122,
+"r_verdict": "upheld",
+"r_reason": "与えられた条文において、第9条第2項第2号は「構ずべき施策」となっているが、同項第3号では「講ずべき施策」と表記されている。日本語として「施策」は「講ずる」ものであり、「構ずる」という表現は誤りである。したがって、これは明白な誤字であり、指摘のとおり「講ずべき」に修正すべきであると判断できるため、指摘の判断は崩れない。",
+"r_decisive": "",
+"r_cost": 0.042016,
+"confirmed": true,
+"unit_id": "426AC0000000136|main|9|2|2|",
+"unit_label": "第9条第2項第2号",
+"scope": "main"
+}
+],
+"cost": 0.0565585,
+"errors": 0,
+"error_messages": []
+}

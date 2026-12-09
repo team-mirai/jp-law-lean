@@ -1,0 +1,46 @@
+{
+"law": "429M60000400020",
+"units": 63,
+"chars": 7746,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 43,
+"law": "429M60000400020",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "石油石炭税変動相当額を、次の各号に掲げる算定方法により算定し",
+"fix": "税率の変動以外の制度改正に起因する変動額の算定方法を設ける。",
+"explanation": "第1項は税率の変動以外の石油石炭税の制度改正に起因する変動額も対象とするが、両号の算定方法はいずれも税率の変動に伴う単価変動額を基礎としている。",
+"related": "U42、U44、U45",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2f35cebe4a",
+"check": "reading",
+"unit": 43,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "制度改正の範囲と算定方法の差異(原規定どおり)",
+"reason": "第1項は税率変動その他の制度改正に起因する変動額を対象とするが、第2項は具体的な算定方法として税率変動に伴う単価変動額を基礎とする。これは税率変動以外の改正が実務上ほとんど想定されないための簡略な規定と解され、条文の誤りとまでは言えない。同種のガス事業の料金算定規則にも同様の規定があり、書き方として許容される範囲である。",
+"v_fix": "",
+"v_cost": 0.005462,
+"confirmed": false,
+"unit_id": "429M60000400020|main|16|2||",
+"unit_label": "第16条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0339205,
+"errors": 0,
+"error_messages": []
+}

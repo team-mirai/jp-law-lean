@@ -1,0 +1,46 @@
+{
+"law": "422M60001000009",
+"units": 16,
+"chars": 855,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "422M60001000009",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "補償給付（法第二条第三項に規定する補償給付をいう。）の支給を受けた者",
+"fix": "補償給付（法第二条第三項に規定する補償給付をいう。）の支給に相当する支給を受けた者",
+"explanation": "法第十八条第一項第二号の業務は、補償給付そのものではなく、その支給に相当する支給を行うものとされている。",
+"related": "法第十八条第一項第二号",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F4015df64d0",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "法第18条第1項第2号の業務が補償給付の支給に「相当する支給」である点は法の記述どおり。しかし施行規則第6条第1項第2号は、帳簿に記載する事項として「補償給付の支給を受けた者」の氏名等を定めるにすぎない。指定支給法人が行う支給は実質的に補償給付相当のものであり、受給者を「補償給付の支給を受けた者」と呼んでも意味は通じ、適用を誤らせることもない。補償給付は法第2条第3項で定義済みで、参照も正しい。",
+"v_fix": "",
+"v_cost": 0.005618,
+"confirmed": false,
+"unit_id": "422M60001000009|main|6|1|2|",
+"unit_label": "第6条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.020243499999999998,
+"errors": 0,
+"error_messages": []
+}

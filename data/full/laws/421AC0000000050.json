@@ -1,0 +1,46 @@
+{
+"law": "421AC0000000050",
+"units": 315,
+"chars": 25342,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 89,
+"law": "421AC0000000050",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "消費生活上特に配慮を要する購入者に関する情報",
+"fix": "消費生活上特に配慮を要する消費者に関する情報",
+"explanation": "U95及びU96では、見守りや情報提供の対象を「消費生活上特に配慮を要する消費者」としている。「購入者」では、明示される情報の対象が狭くなる。",
+"related": "U95、U96",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F9aadf48803",
+"check": "reading",
+"unit": 89,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第11条の2第1項は、内閣総理大臣が地方公共団体の長に提供する情報の例として「消費生活上特に配慮を要する購入者に関する情報」を挙げている。これは消費者被害に遭った購入者や、被害に遭うおそれのある購入者の情報を指す文脈で、「購入者」は意図的な表現である。見守りや情報提供の対象を規定する第11条の3(U95・U96)とは趣旨が異なり、用語を揃える必要はない。また「その他の内閣府令で定める情報」があるため、対象が不当に狭くなることもない。",
+"v_fix": "",
+"v_cost": 0.004688,
+"confirmed": false,
+"unit_id": "421AC0000000050|main|11_2|1||",
+"unit_label": "第11の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.09862975,
+"errors": 0,
+"error_messages": []
+}

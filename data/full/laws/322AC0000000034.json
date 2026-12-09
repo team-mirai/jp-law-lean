@@ -1,0 +1,46 @@
+{
+"law": "322AC0000000034",
+"units": 142,
+"chars": 9319,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 93,
+"law": "322AC0000000034",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "予備費を以て支弁した総調書及び各省各庁の調書",
+"fix": "予備費を以て支弁した金額の総調書及び各省各庁の調書",
+"explanation": "前項で作製するのは「予備費を以て支弁した金額の総調書」であり、支弁した対象を示す「金額の」が欠けている。",
+"related": "U92",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fca250fdd7d",
+"check": "reading",
+"unit": 93,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "省略表現",
+"reason": "第3項の「予備費を以て支弁した総調書」は、第2項の「予備費を以て支弁した金額の総調書」を受けた簡略な書き方です。文脈上、第2項の総調書と第1項の各省各庁の調書を指すことは明らかで、意味や適用に支障はありません。厳密には「金額の」を補う方が文は整いますが、現行条文の誤りとして直すべきものではありません。",
+"v_fix": "",
+"v_cost": 0.006028,
+"confirmed": false,
+"unit_id": "322AC0000000034|main|36|3||",
+"unit_label": "第36条第3項",
+"scope": "main"
+}
+],
+"cost": 0.031684,
+"errors": 0,
+"error_messages": []
+}

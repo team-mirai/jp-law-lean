@@ -1,0 +1,46 @@
+{
+"law": "341AC0000000020",
+"units": 61,
+"chars": 7586,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 36,
+"law": "341AC0000000020",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "同条第二項若しくは第八項の規定による貸付金の利率については、特にこれらの貸付金に係る土地の買取りが促進されるよう",
+"fix": "同条第二項第三号に係る貸付金の利率について、配慮すべき事項を定める必要がある。",
+"explanation": "前条第二項第三号は公園施設の建設費に係る貸付けであり、土地の買取りに係る貸付けではない。その貸付金の利率について土地の買取りの促進に配慮する規定は働かない。",
+"related": "第1条第2項第3号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd8cf835c87",
+"check": "reading",
+"unit": 36,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "適用範囲の解釈",
+"reason": "第2条第1項後段は、第1条第2項の貸付金のうち土地の買取りに係るものに配慮義務を課す趣旨と読める。同項第3号は公園施設の建設費の貸付けで、買取り対象の土地がないため、配慮規定は実質的に働かないだけである。利率を定める根拠は前段にあり、第3号の貸付金にも及ぶので、条文の矛盾や誤りとまではいえない。指摘は適用範囲の読み方の問題で、直すべき誤記ではない。",
+"v_fix": "",
+"v_cost": 0.024322,
+"confirmed": false,
+"unit_id": "341AC0000000020|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06509424999999999,
+"errors": 0,
+"error_messages": []
+}

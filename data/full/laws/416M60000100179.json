@@ -1,0 +1,45 @@
+{
+"law": "416M60000100179",
+"units": 477,
+"chars": 30725,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 183,
+"law": "416M60000100179",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該措置の記録を作成し、これを保管すること。",
+"fix": "当該措置の記録を作成し、これを保管しなければならない。",
+"explanation": "独立した項の末尾であり、列挙された業務を示す号ではない。「製造業者等は」を受ける述語が必要である。",
+"related": "U149",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa70175b321",
+"check": "reading",
+"unit": 183,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出の誤り・読み違い",
+"reason": "第18条第2項は「製造業者等は、…所要の措置をとるとともに、当該措置の記録を作成し、これを保管すること。」という一文で、「…とるとともに、…保管すること」と並列した述語になっている。指摘は末尾の句だけを切り出して述語がないと見ているが、主語「製造業者等は」を受ける述語は文末の「保管すること」で成立している。省令の「〜すること」止めという書き方も、GMP省令では通常のもの。",
+"v_fix": "",
+"v_cost": 0.004326,
+"confirmed": false,
+"unit_id": "416M60000100179|main|18|2||",
+"unit_label": "第18条第2項",
+"scope": "main"
+}
+],
+"cost": 0.1402845,
+"errors": 0
+}

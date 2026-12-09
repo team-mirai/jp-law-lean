@@ -1,0 +1,46 @@
+{
+"law": "325AC0000000179",
+"units": 143,
+"chars": 13969,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 132,
+"law": "325AC0000000179",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "同条第九項並びに第十三条の二第一項及び第二項の規定",
+"fix": "同条第九項並びに第十三条の二第一項から第三項までの規定",
+"explanation": "第十三条の二第三項は国外派遣組織における不在者投票の経費を定めており、その対象には再選挙・補欠選挙も含まれるが、本項の算定対象から漏れている。",
+"related": "U123、U132、公職選挙法第49条第4項",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F6271ae6779",
+"check": "reading",
+"unit": 132,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "算入範囲の立法上の選択",
+"reason": "第17条第1項は、再選挙・補欠選挙等の経費に加算する第十三条の二の範囲を第一項及び第二項に限っている。第三項(国外派遣組織の不在者投票)や第四項(ファクシミリ送信の通信料)は、総務大臣が定める額や実費を対象とする規定である。これらを算入しないのは、再選挙等での扱いに関する立法上の取捨と読める。参照先が誤っているわけでも、文言が矛盾しているわけでもない。「漏れ」との指摘は推測にとどまり、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.021644,
+"confirmed": false,
+"unit_id": "325AC0000000179|main|17|1||",
+"unit_label": "第17条第1項",
+"scope": "main"
+}
+],
+"cost": 0.073693,
+"errors": 0,
+"error_messages": []
+}

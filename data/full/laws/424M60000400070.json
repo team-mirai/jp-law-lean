@@ -1,0 +1,46 @@
+{
+"law": "424M60000400070",
+"units": 74,
+"chars": 6610,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "424M60000400070",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "物件への損傷を与えるおそれがないよう",
+"fix": "物件に損傷を与えるおそれがないよう",
+"explanation": "「損傷を与える」の対象を示す箇所が「物件への損傷」となっている。",
+"related": "U4",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc72817edc4",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "not_error",
+"reason": "「人体に危害を及ぼし、又は物件への損傷を与えるおそれがない」は、「物件に損傷を与える」と「物件への損傷を与える」のどちらでも意味が通る。「損傷」は「与える」の目的語であり、「物件への」は損傷の向かう先を示すだけなので、文法上も意味上も問題ない。同旨の表現は電気設備技術基準など他の技術基準にも見られ、誤字・誤用ではない。",
+"v_fix": "",
+"v_cost": 0.00397,
+"confirmed": false,
+"unit_id": "424M60000400070|main|10|1||",
+"unit_label": "第10条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03781475,
+"errors": 0,
+"error_messages": []
+}

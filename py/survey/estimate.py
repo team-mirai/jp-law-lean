@@ -5,9 +5,10 @@
 層ごとに字数の比推定 (標本の確定件数 / 標本の字数 × 層の字数) をとって足し合わせる。
 区間は、層の中で法令を復元抽出で引き直すブートストラップ (10,000 回) の 2.5%・97.5% 点。
 精度の抜き取り検査 (data/survey/audit.json) があれば、確定のうち検査で誤りとされた割合を引いた値も出す。
-反映の遅れの疑い (lag): 参照の不整合のうち、その区分が引く他法令の現行版が、参照元の法令の現行版より新しいもの。
-参照先の法令だけが改正され、参照元の追従の改正が e-Gov にまだ載っていないだけ、という可能性を消せないので、
-それを除いた推定 (no_lag) も出す。
+反映の遅れの疑い (lag): py/survey/lag.py が、参照先の条項の本文を参照元の現行版の施行日の版と比べて決める
+(data/survey/lag.json)。参照先がその日より後に変わったもの、または参照元に未施行の改正が登録されているものが lag。
+参照元の追従の改正が e-Gov にまだ載っていないだけ、という可能性を消せないので、それを除いた推定 (no_lag) も出す。
+lag.json が無ければ、参照の不整合のうち区分が引く他法令の現行版が参照元より新しいものをすべて lag とする (粗い判定)。
 結果は data/survey/estimate.json。
 """
 import json
@@ -44,7 +45,10 @@ def boot(strata, per_law, key, rng):
 
 
 def lag_flags(items):
-    """参照の不整合ごとに、その区分が引く他法令に、参照元より新しい現行版があるか"""
+    """確定の不整合ごとに、反映の遅れの疑いがあるか"""
+    if (D / "lag.json").exists():
+        lag = json.loads((D / "lag.json").read_text())
+        return {x["id"]: lag[x["id"]]["lag"] for x in items if x["id"] in lag}
     from read import refs_by_unit
     units = json.loads((D / "units.json").read_text())
     rbu = refs_by_unit(units, "survey")

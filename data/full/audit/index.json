@@ -1,0 +1,1737 @@
+{
+ "seed": 11,
+ "population": {
+  "mechanical": 761,
+  "definition": 64,
+  "reading": 3414
+ },
+ "quota": {
+  "mechanical": 43,
+  "definition": 10,
+  "reading": 193
+ },
+ "items": [
+  {
+   "id": "Fe1ce206b24",
+   "packet": "A00",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F33e8c7c8be",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fcb5696cbb9",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Me1bee43dfa",
+   "packet": "A00",
+   "source": "mechanical",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Mfdd41b92bd",
+   "packet": "A00",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fcc628837ef",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F3d7feb3138",
+   "packet": "A00",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "M8a7bd4ffda",
+   "packet": "A00",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F87438572e3",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fe0ab64427f",
+   "packet": "A00",
+   "source": "reading",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "M1ccf11a0d8",
+   "packet": "A00",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F4e6bdf2d1a",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F943e9f0e10",
+   "packet": "A00",
+   "source": "reading",
+   "family": "wording",
+   "stale": true
+  },
+  {
+   "id": "F84b1cc33a2",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fee014e3eb5",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F9ceade025b",
+   "packet": "A00",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Ff50a5daf22",
+   "packet": "A00",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F8575bc5b51",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Ffbe99c10ab",
+   "packet": "A00",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Ffd9392f75c",
+   "packet": "A00",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F876bd735d9",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fe9173adb70",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fe75878c3ec",
+   "packet": "A01",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fb791d23143",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F64673dfc28",
+   "packet": "A01",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Ff409266e67",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fe7329573e0",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F6368f7e51f",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F81e844e91e",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F8a84683f8a",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Faf730c006f",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F88cac4556e",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fc574e79325",
+   "packet": "A01",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F633ad54acd",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Me9cc14d482",
+   "packet": "A01",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Maf8c1abef1",
+   "packet": "A01",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F8f8e6ef138",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F85665287a2",
+   "packet": "A01",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fcc330fb61a",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F854b1fb6a6",
+   "packet": "A01",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Ff40df40e5b",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F8d58e01cae",
+   "packet": "A02",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Ff3b7eea634",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F2b65119c93",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F45f4e2aa03",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F3da3e6eb6c",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fb2c9b03204",
+   "packet": "A02",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "D046_0217",
+   "packet": "A02",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "F367b368cef",
+   "packet": "A02",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "M226ecff6de",
+   "packet": "A02",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Ff0cd1d0314",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F30e87fde18",
+   "packet": "A02",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F1dcbaae2dd",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F04e7f31b52",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "M4d2eedc16f",
+   "packet": "A02",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "M0413ac9e58",
+   "packet": "A02",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F0d4e8ad989",
+   "packet": "A02",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F49e7da7595",
+   "packet": "A02",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F130ff18a9f",
+   "packet": "A02",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F6ec408f417",
+   "packet": "A02",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F656572989f",
+   "packet": "A03",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F55c11fe61f",
+   "packet": "A03",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F771c6bff88",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fedc1e7248f",
+   "packet": "A03",
+   "source": "reading",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Md8e10dec56",
+   "packet": "A03",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F716af62560",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Feb1bb3844f",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fe680ad29e4",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F7dc8ff566f",
+   "packet": "A03",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F82729dc731",
+   "packet": "A03",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F803d433c32",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "D046_0142",
+   "packet": "A03",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "F7811cb1a02",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "M52cd4cfdc0",
+   "packet": "A03",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fbb8d5774a0",
+   "packet": "A03",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fa259d6c022",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "M0ccb9e26d6",
+   "packet": "A03",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F94793a18e2",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Mac5a0c2618",
+   "packet": "A03",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Ffc0a6be23c",
+   "packet": "A03",
+   "source": "reading",
+   "family": "wording",
+   "stale": true
+  },
+  {
+   "id": "Fbb8f5e27f6",
+   "packet": "A04",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "M03ae72b043",
+   "packet": "A04",
+   "source": "mechanical",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fbe039b624a",
+   "packet": "A04",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "M80fc0b5fb0",
+   "packet": "A04",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F017faeaee9",
+   "packet": "A04",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "D028_0183",
+   "packet": "A04",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Febeb4c1378",
+   "packet": "A04",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Mdf73f6d979",
+   "packet": "A04",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Ff9b509fb3c",
+   "packet": "A04",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F0916172500",
+   "packet": "A04",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "M8b4d6ff1ae",
+   "packet": "A04",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F5154c20326",
+   "packet": "A04",
+   "source": "reading",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Fdb7258da0c",
+   "packet": "A04",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F9cb4eb2967",
+   "packet": "A04",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fa7bd95c6b3",
+   "packet": "A04",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fbd8691591e",
+   "packet": "A04",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F957c6fa5e7",
+   "packet": "A04",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F414795f1e6",
+   "packet": "A04",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "M47ec75b1c7",
+   "packet": "A04",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Md30fa93095",
+   "packet": "A04",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fa5eeae9395",
+   "packet": "A05",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fa49adeb960",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F574e284e44",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Ffc17c5ea3f",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F09e16da626",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F4e503866c8",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F9c18b90545",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F475231afd7",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fcea1a88925",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "D049_0162",
+   "packet": "A05",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Mbe02199350",
+   "packet": "A05",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fb50b03403e",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": true
+  },
+  {
+   "id": "Fca482c0c9a",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F2c838d3dfd",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F5d870b78bc",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F82f9305e89",
+   "packet": "A05",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Mea24e34cbc",
+   "packet": "A05",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F8f01b10f21",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": true
+  },
+  {
+   "id": "Fe7427d5a39",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fac7913904f",
+   "packet": "A05",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fa832a8ceb6",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Meac60fd0e3",
+   "packet": "A06",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Mea369c4ceb",
+   "packet": "A06",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Ff428652048",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Me2d9d13f3c",
+   "packet": "A06",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F4e01df5d26",
+   "packet": "A06",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fa3ecfcd8eb",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F327fdc0d2c",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fec34a99c19",
+   "packet": "A06",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F689bffe687",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F49bc1bf046",
+   "packet": "A06",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fe8a4d625db",
+   "packet": "A06",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Mec05c4ab55",
+   "packet": "A06",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "M9246786337",
+   "packet": "A06",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F739b5b457c",
+   "packet": "A06",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F928ff7dd42",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F4842890f44",
+   "packet": "A06",
+   "source": "reading",
+   "family": "outdated",
+   "stale": false
+  },
+  {
+   "id": "F3f352caddc",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fef61d32f37",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F62e491ba15",
+   "packet": "A06",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F12db09649b",
+   "packet": "A07",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Feadca8ec61",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fffa5a24a37",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F446f2b693b",
+   "packet": "A07",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F48dee2da5e",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "M4cfd220e80",
+   "packet": "A07",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Ff06160e6f9",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F1d154de6a5",
+   "packet": "A07",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fbe826d4f97",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Ff1cd2f62a5",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fb24b94da01",
+   "packet": "A07",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fa5ec6b7a92",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F42c82e4e41",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Me13588cc7c",
+   "packet": "A07",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F698491f303",
+   "packet": "A07",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "M456592b194",
+   "packet": "A07",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F692f08968a",
+   "packet": "A07",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "M5406c4760b",
+   "packet": "A07",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fd372bd05ab",
+   "packet": "A07",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fd7ef559652",
+   "packet": "A07",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "D034_0092",
+   "packet": "A08",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Fcd2f0f4ab2",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F54c5573c54",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Ff7b95d5d66",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fa89e362e8d",
+   "packet": "A08",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Mcf344469f4",
+   "packet": "A08",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F236f3b448d",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F5a842d94ea",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F22715c665b",
+   "packet": "A08",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Md63e368c0d",
+   "packet": "A08",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F1697cf7cc0",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F0b6baee2cd",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F5d3de13cd6",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Ff54e942d35",
+   "packet": "A08",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F5027c8f1a8",
+   "packet": "A08",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fd7d5a2fb75",
+   "packet": "A08",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F90438166f0",
+   "packet": "A08",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F00a4f69b03",
+   "packet": "A08",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F880dd0f591",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F1dc4cd6979",
+   "packet": "A08",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F1da2e59da1",
+   "packet": "A09",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F485a48a9d4",
+   "packet": "A09",
+   "source": "reading",
+   "family": "wording",
+   "stale": true
+  },
+  {
+   "id": "F4770ce59c5",
+   "packet": "A09",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fb90d32ca86",
+   "packet": "A09",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F1b5d9e166e",
+   "packet": "A09",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F786aef450c",
+   "packet": "A09",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Mf4aaf9728b",
+   "packet": "A09",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F1cf639fc58",
+   "packet": "A09",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Mfc74226669",
+   "packet": "A09",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Md7ed0a864c",
+   "packet": "A09",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fc13445c99b",
+   "packet": "A09",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F289d0f5d08",
+   "packet": "A09",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fbfd6252738",
+   "packet": "A09",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F246e466f4c",
+   "packet": "A09",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F98b59e0114",
+   "packet": "A09",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F1df6e7735f",
+   "packet": "A09",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fcdf6180897",
+   "packet": "A09",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F9bdec96230",
+   "packet": "A09",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "D046_0109",
+   "packet": "A09",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Fc0fe403cd7",
+   "packet": "A09",
+   "source": "reading",
+   "family": "outdated",
+   "stale": false
+  },
+  {
+   "id": "Fc669fbe4b0",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "D028_0171",
+   "packet": "A10",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Facddc6f212",
+   "packet": "A10",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fc502b349ee",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F008976d041",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fbd5a0524f6",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F03e8e073de",
+   "packet": "A10",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "M274c419e74",
+   "packet": "A10",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F1b8bd972b2",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Fa7c4c788ab",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F074a7634b1",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Mcdc7960100",
+   "packet": "A10",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F14618d81d3",
+   "packet": "A10",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fed8195f05e",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F5901464654",
+   "packet": "A10",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Mf85a03f998",
+   "packet": "A10",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F16ec93740c",
+   "packet": "A10",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Fb0a038d309",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F79b23248ec",
+   "packet": "A10",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F291a225eff",
+   "packet": "A10",
+   "source": "reading",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Fd65459f6fd",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "M357c3b7fee",
+   "packet": "A11",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "M88bc9684c4",
+   "packet": "A11",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "Fde1269aa93",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F628e02ef61",
+   "packet": "A11",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F89e54e1c6b",
+   "packet": "A11",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "Mb10cf37ccd",
+   "packet": "A11",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F126c353e3e",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "M80cb12fa11",
+   "packet": "A11",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F5f89a5fe5d",
+   "packet": "A11",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F9153a9f7bb",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "D041_0145",
+   "packet": "A11",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Ff71be7971b",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F8ddc3586d8",
+   "packet": "A11",
+   "source": "reading",
+   "family": "logic",
+   "stale": true
+  },
+  {
+   "id": "F3d96a94faf",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F2cde0f261b",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F5b769ce299",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F961a1e2e88",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "D049_0108",
+   "packet": "A11",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "Ffe9f4774b4",
+   "packet": "A11",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "D033_0175",
+   "packet": "A12",
+   "source": "definition",
+   "family": "logic",
+   "stale": false
+  },
+  {
+   "id": "F649b27c70a",
+   "packet": "A12",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "Mf3c98e715b",
+   "packet": "A12",
+   "source": "mechanical",
+   "family": "reference",
+   "stale": true
+  },
+  {
+   "id": "F4626546808",
+   "packet": "A12",
+   "source": "reading",
+   "family": "wording",
+   "stale": false
+  },
+  {
+   "id": "F3bb7f8ebeb",
+   "packet": "A12",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  },
+  {
+   "id": "F20fde02ace",
+   "packet": "A12",
+   "source": "reading",
+   "family": "reference",
+   "stale": false
+  }
+ ]
+}

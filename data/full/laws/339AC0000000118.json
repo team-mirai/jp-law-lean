@@ -1,0 +1,46 @@
+{
+"law": "339AC0000000118",
+"units": 236,
+"chars": 9968,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 224,
+"law": "339AC0000000118",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "その法人又は人に対しても、各本条の罰金刑を科する。",
+"fix": "その法人又は人に対しても、同条の罰金刑を科する。",
+"explanation": "対象となる違反行為は前条のものだけであり、「各本条」はこれを指す文言として誤っている。",
+"related": "U223",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa77efc35e8",
+"check": "reading",
+"unit": 224,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "両罰規定の定型表現",
+"reason": "「各本条の罰金刑」は両罰規定の標準的な定型句で、違反行為を定める前条の各罰則規定(各本条)を指す。前条が一つの条でも、その中の各罰則(各項・各号)を指して用いるのが通例であり、他の法令にも同様の例が多い。文言の誤りではない。",
+"v_fix": "",
+"v_cost": 0.006134,
+"confirmed": false,
+"unit_id": "339AC0000000118|main|61|1||",
+"unit_label": "第61条第1項",
+"scope": "main"
+}
+],
+"cost": 0.039115,
+"errors": 0,
+"error_messages": []
+}

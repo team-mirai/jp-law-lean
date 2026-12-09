@@ -1,0 +1,46 @@
+{
+"law": "331M50000100003",
+"units": 68,
+"chars": 2939,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 60,
+"law": "331M50000100003",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "旧師範教育令による改正前の同令（明治三十年勅令第三百四十六号）",
+"fix": "旧師範教育令による改正前の師範教育令（明治三十年勅令第三百四十六号）",
+"explanation": "「同令」が指す旧師範教育令はU58で昭和十八年勅令第百九号とされており、括弧内の明治三十年勅令第三百四十六号とは別の法令である。",
+"related": "U58",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F535d2f14f1",
+"check": "reading",
+"unit": 60,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "改正前後の同名勅令の書き分け",
+"reason": "「旧師範教育令による改正前の同令」は、第2号の昭和十八年勅令第百九号による改正を受ける前の師範教育令、すなわち明治三十年勅令第三百四十六号を指す表現である。別の法令を括弧書きで特定しているのは意図的で、指示先の不一致ではない。",
+"v_fix": "",
+"v_cost": 0.008918,
+"confirmed": false,
+"unit_id": "331M50000100003|suppl|-|2|4|",
+"unit_label": "附則第2項第4号",
+"scope": "suppl"
+}
+],
+"cost": 0.026286000000000004,
+"errors": 0,
+"error_messages": []
+}

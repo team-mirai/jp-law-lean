@@ -1,0 +1,46 @@
+{
+"law": "139M10000200027",
+"units": 89,
+"chars": 2622,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 86,
+"law": "139M10000200027",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "保安林簿規程明治三十五年農商務省訓令第十三号国有林野地籍台帳規程ハ",
+"fix": "保安林簿規程及明治三十五年農商務省訓令第十三号国有林野地籍台帳規程ハ",
+"explanation": "廃止する二つの規程名が接続語も区切りもなく続いている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F965e9612f6",
+"check": "reading",
+"unit": 86,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "古い法令の並列表記の慣行",
+"reason": "廃止対象の二規程は「明治○年農商務省訓令第○号」で始まる名称が並んでおり、区切りの位置は明確。古い片仮名文語体の法令では接続語なしで並べる例があり、誤読のおそれもない。接続語の脱落とは言えず、直すべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.006156,
+"confirmed": false,
+"unit_id": "139M10000200027|suppl|20|1||",
+"unit_label": "附則第20条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.02165525,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,15 @@
+{
+"law": "361R00000003001",
+"units": 14,
+"chars": 434,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.002973,
+"errors": 0,
+"error_messages": []
+}

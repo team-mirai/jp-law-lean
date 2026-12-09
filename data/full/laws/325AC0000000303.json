@@ -1,0 +1,45 @@
+{
+"law": "325AC0000000303",
+"units": 169,
+"chars": 12875,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 121,
+"law": "325AC0000000303",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "氏名又は住所（法人にあつては、その名称及び主たる事務所の所在地）",
+"fix": "氏名及び住所（法人にあつては、その名称及び主たる事務所の所在地）",
+"explanation": "自然人については氏名又は住所の一方を届け出れば足りる文言となっている一方、法人については名称及び所在地の双方を届け出ることとされている。",
+"related": "U120",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F881287e24d",
+"check": "reading",
+"unit": 121,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "他条と共通の定型表現",
+"reason": "「氏名又は住所（法人にあつては、その名称及び主たる事務所の所在地）」は、第10条第1項第1号など毒物及び劇物取締法の届出事項に共通する定型表現で、第22条第1項第1号もこれと同じ文言である。自然人が「又は」、法人が「及び」で不揃いに見えるのは確かだが、条文の転記や参照の誤りではない。立法上の書きぶりの問題にとどまり、校閲で直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.011374,
+"confirmed": false,
+"unit_id": "325AC0000000303|main|22|1|1|",
+"unit_label": "第22条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.06361549999999999,
+"errors": 0
+}

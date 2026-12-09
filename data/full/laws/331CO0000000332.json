@@ -1,0 +1,46 @@
+{
+"law": "331CO0000000332",
+"units": 147,
+"chars": 10798,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 110,
+"law": "331CO0000000332",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "海岸保全の機能を従前の状態までに復旧するもの",
+"fix": "海岸保全の機能を従前の状態まで復旧するもの",
+"explanation": "「までに」は期限を表すため、復旧の到達する状態を示す文脈では「に」が不要です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1a238b6a04",
+"check": "reading",
+"unit": 110,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「までに」は日本語として自然な用法)",
+"reason": "「従前の状態までに復旧する」は、復旧の到達点を示す「まで」に、結果・帰着を示す「に」が付いた形である。期限を表す用法ではなく、「までに」が余分とは言えない。法令でも「元の状態に復旧する」「従前の状態まで復旧する」と並んで見られる表現で、意味は明確であり、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.004976,
+"confirmed": false,
+"unit_id": "331CO0000000332|main|8|1|1|",
+"unit_label": "第8条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.0661325,
+"errors": 0,
+"error_messages": []
+}

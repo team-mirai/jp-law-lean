@@ -1,0 +1,46 @@
+{
+"law": "337M50010000039",
+"units": 90,
+"chars": 3942,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 75,
+"law": "337M50010000039",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "協会は、借入金をしようとするときは",
+"fix": "協会は、借入れをしようとするときは",
+"explanation": "「借入金をする」ではなく、行為を表す「借入れをする」とする必要がある。",
+"related": "U77",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F61aed468f6",
+"check": "reading",
+"unit": 75,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "慣行どおりの用語",
+"reason": "「借入金をする」という表現ではなく、「借入金をしようとするとき」は法令で広く使われる慣用表現である。たとえば競馬法関連や特殊法人の財務会計規定にも「借入金をしようとするとき」の例がある。第2項第1号の「借入れ」は借入行為を指す語で、第2項第2号以降の「借入金の額」とは使い分けられている。第1項の表現は意味が通じ、適用を誤らせる書き誤りでもないため、誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.00407,
+"confirmed": false,
+"unit_id": "337M50010000039|main|16|1||",
+"unit_label": "第16条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01934925,
+"errors": 0,
+"error_messages": []
+}

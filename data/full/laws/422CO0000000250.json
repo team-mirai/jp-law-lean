@@ -1,0 +1,46 @@
+{
+"law": "422CO0000000250",
+"units": 141,
+"chars": 14055,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 34,
+"law": "422CO0000000250",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "国の有する諸活動を現在及び将来の国民に説明する責務",
+"fix": "国の諸活動を現在及び将来の国民に説明する責務",
+"explanation": "国が有するのは説明する責務であり、「有する」が「諸活動」に掛かるのは不自然である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fad3d78b9fc",
+"check": "reading",
+"unit": 34,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「国の有する諸活動を…説明する責務」の「有する」は「責務」ではなく「諸活動」に掛かる。つまり「国が有している諸活動」を国民に説明する責務という意味である。この文言は公文書管理法第1条の「国の諸活動や歴史的事実の記録である公文書」「国の有するその諸活動を現在及び将来の国民に説明する責務」と同じ型の表現で、不自然ではなく誤りでもない。指摘は文の係り受けを誤解している。",
+"v_fix": "",
+"v_cost": 0.007722,
+"confirmed": false,
+"unit_id": "422CO0000000250|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06344475,
+"errors": 0,
+"error_messages": []
+}

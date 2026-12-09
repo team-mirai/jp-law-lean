@@ -1,0 +1,50 @@
+{
+"law": "413M60000740001",
+"units": 13,
+"chars": 1651,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "413M60000740001",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "（平成十三年経済産業省令第五十二号。）第一号及び第二号",
+"fix": "（平成十三年経済産業省令第五十二号）第一号及び第二号",
+"explanation": "法令番号を示す括弧内に不要な句点がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1ddb0d628f",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "法令番号括弧内の不要な句点",
+"reason": "法令番号を示す括弧は「（平成十三年経済産業省令第五十二号）」と書くのが通常で、括弧内に句点は置かない。本号の「第五十二号。）」の句点は文の終わりでもなく不要な誤記である。ただし意味は通じるため、適用を誤らせるものではない。",
+"v_fix": "「（平成十三年経済産業省令第五十二号）第一号及び第二号」と、括弧内の句点を削る。",
+"v_cost": 0.00871,
+"r_verdict": "upheld",
+"r_reason": "提供された条文の第2条第1項第6号には「（平成十三年経済産業省令第五十二号。）」と法令番号を示す括弧内に句点が含まれています。法制執務の慣行上、法令番号を引用する括弧書には句点を付さないのが原則であり、本箇所において句点を置くべき例外的な事情（括弧内が独立した文である等）も見当たりません。したがって、この句点は不要な誤記であるとする指摘は妥当であり、反証できません。",
+"r_decisive": "2",
+"r_cost": 0.019772,
+"confirmed": true,
+"unit_id": "413M60000740001|main|2|1|6|",
+"unit_label": "第2条第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.035525,
+"errors": 0,
+"error_messages": []
+}

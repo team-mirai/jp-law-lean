@@ -1,0 +1,46 @@
+{
+"law": "419AC0000000022",
+"units": 259,
+"chars": 29060,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 118,
+"law": "419AC0000000022",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "国税庁、国税局若しくは税務署の当該職員",
+"fix": "国税庁、国税局若しくは税務署の職員",
+"explanation": "「当該職員」の指示先となる職員が先に示されておらず、「当該」は不要である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F65e2436d11",
+"check": "reading",
+"unit": 118,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「国税庁、国税局若しくは税務署の当該職員」の「当該」は、直前に列挙された国税庁・国税局・税務署を受けて、それぞれの機関に属する職員を指す用法である。法令で「〜の当該職員」と書くのは慣行的な表現で、意味は通じており、誤りとは言えない。他の法令にも同様の表現が多く見られる。",
+"v_fix": "",
+"v_cost": 0.009346,
+"confirmed": false,
+"unit_id": "419AC0000000022|main|13|1||",
+"unit_label": "第13条第1項",
+"scope": "main"
+}
+],
+"cost": 0.129542,
+"errors": 0,
+"error_messages": []
+}

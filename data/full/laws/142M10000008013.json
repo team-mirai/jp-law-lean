@@ -1,0 +1,50 @@
+{
+"law": "142M10000008013",
+"units": 2,
+"chars": 89,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "142M10000008013",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "前項警察署長若ハ警察分署長ノ職務ハ樺太ニ在テハ樺太庁支庁長若ハ支庁出張所長之ヲ行フ",
+"fix": "（削除）",
+"explanation": "樺太庁及びその支庁は既に廃止されており、規定された職務を行う機関が存在しない。",
+"related": "U0",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb3145a5484",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "abolished_body",
+"reason": "樺太庁・支庁・支庁出張所は樺太庁の廃止(昭和18年内地編入、戦後の統治終了)により現存せず、第2項の樺太特例は実質的に適用の余地がない。ただし制定当時は正しい規定で、旧法令に特有の歴史的な書き方であり、条文の書き誤りではない。現行の適用を誤らせるものではなく、役目を終えた規定に残った不整合にとどまる。",
+"v_fix": "改正するなら第2項を削除する。ただし機械的な誤りとして直す必要はない。",
+"v_cost": 0.00412,
+"r_verdict": "refuted",
+"r_reason": "法令は明示的な改正や廃止の手続がとられない限り、実効性を喪失していても条文のテキスト上はそのまま残ります（実効性喪失条項）。樺太庁廃止後も本省令の改正や廃止は行われておらず、現行版の条文として原文どおりに記載されているのが正しい状態です。したがって、これを条文の記述の誤りとして削除を求める指摘は成り立ちません。",
+"r_decisive": "2",
+"r_cost": 0.016504,
+"confirmed": false,
+"unit_id": "142M10000008013|main|-|2||",
+"unit_label": "第2項",
+"scope": "main"
+}
+],
+"cost": 0.02601575,
+"errors": 0,
+"error_messages": []
+}

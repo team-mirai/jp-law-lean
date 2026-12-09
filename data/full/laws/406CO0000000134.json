@@ -1,0 +1,50 @@
+{
+"law": "406CO0000000134",
+"units": 20,
+"chars": 1813,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "406CO0000000134",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "鹿児島県名瀬市及び大島郡の区域をいう",
+"fix": "鹿児島県奄美市及び大島郡の区域をいう",
+"explanation": "名瀬市は合併により廃止され、奄美市となっている。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc56718e17e",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "abolished_body",
+"reason": "名瀬市は2006年3月に笠利町・住用村と合併して奄美市となり廃止された。本条第1項の奄美群島の定義は現行の本則で適用される規定であり、「名瀬市」のままでは現在の行政区画と合わない。ただし旧名瀬市の区域は奄美市の区域に含まれるため、解釈上は意味が通じ、適用を誤らせるほどではない。",
+"v_fix": "「鹿児島県奄美市及び大島郡の区域をいう」に改める。",
+"v_cost": 0.009094,
+"r_verdict": "upheld",
+"r_reason": "名瀬市は2006年に大島郡笠利町・住用村と合併し、奄美市となっている。合併に伴って旧名瀬市と大島郡からなる奄美群島の地理的範囲は変わらないため、実務上の適用を誤らせるおそれは小さいものの、現存しない市の名称が条文に規定されたままになっているのは、法制執務上の明らかな改正漏れである。提示された本文に古い行政区画名がそのまま残っている以上、条文の不整合を指摘する校閲者の判断はどの観点からも覆せない。",
+"r_decisive": "",
+"r_cost": 0.025954,
+"confirmed": true,
+"unit_id": "406CO0000000134|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04777225,
+"errors": 0,
+"error_messages": []
+}

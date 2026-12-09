@@ -1,0 +1,50 @@
+{
+"law": "337M50000080032",
+"units": 58,
+"chars": 4374,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 15,
+"law": "337M50000080032",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "計画（第十四条第一項第二号において「通信教育実施計画」という。）",
+"fix": "計画（第十四条第一項第六号において「通信教育実施計画」という。）",
+"explanation": "第十四条第一項第二号は通信教育を行う区域に関する事項であり、通信教育実施計画を掲げているのは第六号である。",
+"related": "U47、U51",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffa2ac90936",
+"check": "reading",
+"unit": 15,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第4の3条第1項は「第十四条第一項第二号において「通信教育実施計画」という」と定義するが、第14条第1項第2号は「通信教育を行う区域に関すること」で、この語は使われていない。「通信教育実施計画に関すること」とあるのは第6号である。号の繰り下げ等の改正で参照が残ったとみられ、定義の適用先を誤らせる。",
+"v_fix": "「第十四条第一項第二号において」を「第十四条第一項第六号において」に改める。",
+"v_cost": 0.005362,
+"r_verdict": "upheld",
+"r_reason": "第4の3条第1項は「第十四条第一項第二号において『通信教育実施計画』という。」と定義するが、実際の第14条第1項第2号は「通信教育を行う区域に関すること」であり、同語は存在しない。同語が用いられているのは第14条第1項第6号であるため、指摘のとおり明らかな参照誤り（改正漏れ）である。",
+"r_decisive": "1",
+"r_cost": 0.012524,
+"confirmed": true,
+"unit_id": "337M50000080032|main|4_3|1||",
+"unit_label": "第4の3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03006275,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "323AC0000000168",
+"units": 282,
+"chars": 23252,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 260,
+"law": "323AC0000000168",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "措置がとられた特定少年については、未決勾留の日数は、その全部又は一部を",
+"fix": "措置がとられた特定少年については、勾留の日数又はその措置による収容の日数は、その全部又は一部を",
+"explanation": "少年鑑別所への送致の措置を受けた特定少年も対象としているのに、算入できる日数が未決勾留の日数に限られ、その措置による収容日数が含まれていない。",
+"related": "第17条第1項第2号",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd834be39f3",
+"check": "reading",
+"unit": 260,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(原文どおりの規定)",
+"reason": "第64条第4項は「勾留され又は第17条第1項第2号の措置がとられた特定少年については、未決勾留の日数は…算入することができる」という規定で、これが現行の正規の文言です。観護措置による少年鑑別所への収容も未決勾留に準じて扱い、算入の対象とする趣旨です。「未決勾留の日数」という語は、勾留による拘束に類する観護措置の収容日数を含む包括的な表現と読めます。そのため、収容日数が含まれないという指摘は読み違いで、脱字や誤記には当たりません。",
+"v_fix": "",
+"v_cost": 0.014168,
+"confirmed": false,
+"unit_id": "323AC0000000168|main|64|4||",
+"unit_label": "第64条第4項",
+"scope": "main"
+}
+],
+"cost": 0.12371550000000002,
+"errors": 0,
+"error_messages": []
+}

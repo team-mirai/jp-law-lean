@@ -1,0 +1,46 @@
+{
+"law": "341CO0000000005",
+"units": 213,
+"chars": 11232,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 191,
+"law": "341CO0000000005",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "石油ガスの充塡業を廃止し、又は休止した場合には、遅滞なく",
+"fix": "石油ガスの充塡業を廃止し、又は休止しようとする場合には",
+"explanation": "法は廃止又は休止しようとする場合の申告を求めているのに対し、この項は廃止又は休止した後の申告を定めている。",
+"related": "石油ガス税法第23条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F76646a2a2f",
+"check": "reading",
+"unit": 191,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "法との不一致の指摘は根拠不十分",
+"reason": "第20条第2項は、廃止・休止した場合に「遅滞なく」申告書を出す旨を定めている。「遅滞なく」は事後の届出に使う通常の書き方で、項の内部に矛盾はない。第1項は法第23条第1項前段の申告を開始時のものとして扱い、第2項は廃止・休止について別に定めている。指摘は法第23条第1項が「しようとする場合」と定めていることを前提にしているが、その法文は示されていない。法との食い違いは確認できず、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.014188,
+"confirmed": false,
+"unit_id": "341CO0000000005|main|20|2||",
+"unit_label": "第20条第2項",
+"scope": "main"
+}
+],
+"cost": 0.07054825,
+"errors": 0,
+"error_messages": []
+}

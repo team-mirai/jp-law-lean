@@ -1,0 +1,50 @@
+{
+"law": "423M60000002039",
+"units": 289,
+"chars": 19155,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 205,
+"law": "423M60000002039",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "以下この項から第七項までにおいて単に「指定」という。",
+"fix": "以下この項から第六項までにおいて単に「指定」という。",
+"explanation": "第25条は第6項までで、第7項は存在しない。",
+"related": "U220",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd12cff260e",
+"check": "reading",
+"unit": 205,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "存在しない項への参照(範囲の終端の誤り)",
+"reason": "第25条は第6項までしかなく、第7項は存在しない。「この項から第七項まで」は存在しない項を終点にしている。定義語「指定」は第6項まで使われているので、実際の適用範囲は第6項までと読め、意味は通じる。ただ、条文としては書き誤りで直すべきである。",
+"v_fix": "「以下この項から第六項までにおいて単に「指定」という。」、または「以下この条において単に「指定」という。」に改める。",
+"v_cost": 0.010186,
+"r_verdict": "upheld",
+"r_reason": "提供された条文の通り、第25条には第6項までしか存在しないにもかかわらず、第1項の括弧書で「以下この項から第七項までにおいて……」と規定しています。存在しない第7項を参照しているため、法改正時の修正漏れ等による明らかな条文の誤りであり、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.011986,
+"confirmed": true,
+"unit_id": "423M60000002039|main|25|1||",
+"unit_label": "第25条第1項",
+"scope": "main"
+}
+],
+"cost": 0.11797075,
+"errors": 0,
+"error_messages": []
+}

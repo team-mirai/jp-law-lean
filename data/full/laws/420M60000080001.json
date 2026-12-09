@@ -1,0 +1,46 @@
+{
+"law": "420M60000080001",
+"units": 98,
+"chars": 5251,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 89,
+"law": "420M60000080001",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "その使用する教職員等で同条第二項各号のいずれかに該当することにより",
+"fix": "その使用する教職員等で同条第一項各号のいずれかに該当することにより",
+"explanation": "前段では法第五十四条第一項各号への該当を届出対象とする一方、非該当となった場合は第二項各号を参照している。後続の「同項」も第二項を指すことになる。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F0ca8041722",
+"check": "reading",
+"unit": 89,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "意図的な参照の使い分け",
+"reason": "前段で法第五十四条第一項各号に該当する者となった場合を届出対象とし、後段で非該当となる場合に同条第二項各号を参照するのは、法の構造に応じた書き分けと読める。第二十四条は第一項各号で一貫する厚生年金の規定であり、第一項と全く並行するとは限らない。「同項各号」が第二項各号を指すのは直前の「同条第二項」を受けた自然な読みで、参照先が誤っているとまでは言えない。なお、法第五十四条の本文は与えられていないため確証はないが、誤りと断定する根拠はない。",
+"v_fix": "",
+"v_cost": 0.020194,
+"confirmed": false,
+"unit_id": "420M60000080001|main|8|2||",
+"unit_label": "第8条第2項",
+"scope": "main"
+}
+],
+"cost": 0.04508875,
+"errors": 0,
+"error_messages": []
+}

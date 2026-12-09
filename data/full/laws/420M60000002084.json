@@ -1,0 +1,45 @@
+{
+"law": "420M60000002084",
+"units": 34,
+"chars": 2567,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "420M60000002084",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "職務として携わる事務が当該利害関係企業等に対し不利益処分",
+"fix": "職務として携わる事務に関し当該利害関係企業等に対し不利益処分",
+"explanation": "「事務が」とすると、事務が不利益処分をしようとするという文になる。処分をしようとする主体は役員である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F989176b94b",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "主語の擬人的表現・立法慣行",
+"reason": "「事務が…不利益処分をしようとする場合」は、厳密には処分をする主体が役員であり、主語の対応がやや緩い。しかし「職務として携わる事務が、利害関係企業等に対する不利益処分をしようとするもの(=その事務)である場合」と読めば意味は明確で、政令第3条第1項第2号・第3号の「検査等をする事務」の用語とも整合する。解釈が分かれる余地はなく、適用を誤らせる誤記とは言えない。この種の書きぶりは公布当初から同様と考えられ、改めるべき誤りとは判断しない。",
+"v_fix": "",
+"v_cost": 0.016512,
+"confirmed": false,
+"unit_id": "420M60000002084|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.035070000000000004,
+"errors": 0
+}

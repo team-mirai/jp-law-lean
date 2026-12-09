@@ -1,0 +1,50 @@
+{
+"law": "337AC0000000145",
+"units": 59,
+"chars": 5441,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 55,
+"law": "337AC0000000145",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該自動車を運用の用に供しようとするもの",
+"fix": "当該自動車を運行の用に供しようとするもの",
+"explanation": "同号前段及び第五条などでは「運行の用に供する」とされており、「運用」は誤り。",
+"related": "第5条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fba650efbdb",
+"check": "reading",
+"unit": 55,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "自動車について「運用の用に供する」という言い方は法令上存在しない。同じ号の前段にある「運行の用に供されている」や第5条第1項の「運行の用に供しようとする」が正しい表現である。附則第6項第2号は第5条の届出を、適用日後の新保有者に及ぼす趣旨の規定なので、「運用」は「運行」の誤りとみられる。意味は通じるため、適用を誤らせるほどではない。",
+"v_fix": "「当該自動車を運用の用に供しようとするもの」を「当該自動車を運行の用に供しようとするもの」に改める。",
+"v_cost": 0.009422,
+"r_verdict": "upheld",
+"r_reason": "提示された本文の附則第6項第2号後段には確かに「運用の用に供しようとするもの」とありますが、同号前段の「運行」や第5条第1項の「運行」に照らし、同一号内で用語を使い分ける合理的な理由はありません。自動車法制の定型用語としても「運行」が正しく、単純な誤植（現行法令データの誤り）であるという指摘は妥当であり、どの観点からも反証できません。",
+"r_decisive": "",
+"r_cost": 0.021092,
+"confirmed": true,
+"unit_id": "337AC0000000145|suppl|-|6|2|",
+"unit_label": "附則第6項第2号",
+"scope": "suppl"
+}
+],
+"cost": 0.05944625,
+"errors": 0,
+"error_messages": []
+}

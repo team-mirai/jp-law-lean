@@ -1,0 +1,46 @@
+{
+"law": "415CO0000000369",
+"units": 141,
+"chars": 12277,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 36,
+"law": "415CO0000000369",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "当該児童生徒等のうち生徒若しくは学生が成年に達している場合にあっては当該生徒若しくは学生に対し",
+"fix": "当該児童生徒等のうち生徒若しくは学生が成年に達している場合にあっては当該生徒若しくは学生又は第二条第二項若しくは第四項に定める者に対し",
+"explanation": "成年に達した生徒又は学生の死亡見舞金は、第二条第二項又は第四項に定める遺族に支給されるが、本項は支払先を本人としている。",
+"related": "U8、U13",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2b8adb1501",
+"check": "reading",
+"unit": 36,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "第4条第5項の「保護者」は、第2項で法第15条第1項第7号に規定する保護者と定義されている。同号の保護者には、第2条第2項・第4項により、死亡見舞金の場合の生徒・学生の遺族等が含まれる。したがって死亡見舞金は「保護者」として遺族に支払われる。「成年に達している生徒又は学生に対し」の部分は、生存している成年の生徒・学生が自ら受ける場合(医療費や障害見舞金など)の規定である。死亡した本人に支払う趣旨ではなく、矛盾はない。",
+"v_fix": "",
+"v_cost": 0.007002,
+"confirmed": false,
+"unit_id": "415CO0000000369|main|4|5||",
+"unit_label": "第4条第5項",
+"scope": "main"
+}
+],
+"cost": 0.06062225,
+"errors": 0,
+"error_messages": []
+}

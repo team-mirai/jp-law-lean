@@ -1,0 +1,46 @@
+{
+"law": "418M60000012001",
+"units": 52,
+"chars": 5705,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 25,
+"law": "418M60000012001",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "「同条第二項」とあるのは「同条第三項」と",
+"fix": "「同条第二項」とあるのは「令第三十八条の七第三項」と",
+"explanation": "読み替え後の第三条では、先行する条の指定が「令第三十八条の六第四項」となるため、「同条第三項」は同令第三十八条の六第三項を指す。同項には期間の定めがなく、参照すべきは同令第三十八条の七第三項の期間である。",
+"related": "U2、保険業法施行令第三十八条の六第三項、第三十八条の七第三項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fedea2a1f5a",
+"check": "reading",
+"unit": 25,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "読み替えの指摘の読み違い",
+"reason": "読み替え後の第三条は「令第三十八条の七第五項において準用する令第三十八条の六第四項」となる。この場合の「同条」は、準用の主体である令第三十八条の七を指すと読むのが自然である。したがって「同条第三項」は令第三十八条の七第三項、つまり六月を下らない権利申出期間を指し、準用の趣旨と合致する。令第三十八条の六第三項を指すという指摘は、「同条」を準用元の条に取った誤読である。",
+"v_fix": "",
+"v_cost": 0.013626,
+"confirmed": false,
+"unit_id": "418M60000012001|main|12|3||",
+"unit_label": "第12条第3項",
+"scope": "main"
+}
+],
+"cost": 0.0449245,
+"errors": 0,
+"error_messages": []
+}

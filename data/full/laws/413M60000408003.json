@@ -1,0 +1,45 @@
+{
+"law": "413M60000408003",
+"units": 168,
+"chars": 12156,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "413M60000408003",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第Ｂ部第二節の表の上欄第一号に掲げる関連法令等のうち",
+"fix": "第Ｂ部第二節の表の上欄第一号に掲げる関係法令等のうち",
+"explanation": "令第二条第九号及び他の細分では「関係法令等」とされている。",
+"related": "施行令第2条第9号、U9、U36",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fff4ac2f986",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(協定ごとの用語の違い)",
+"reason": "(9)は日英協定相互承認議定書の通信端末機器等附属書を引用しており、「関連法令等」は同附属書の用語をそのまま写したものとみられる。一方、(1)の日欧協定附属書や(6)の日シ協定附属書は「関係法令等」としており、協定ごとに用語が異なる。施行令第2条は「関係法令等」と定義するが、それは国内法上の定義である。協定附属書の表の欄名を引用する箇所では、附属書の文言に従うのが通例であり、誤記と断定できない。",
+"v_fix": "",
+"v_cost": 0.014006,
+"confirmed": false,
+"unit_id": "413M60000408003|main|3|1|1|9",
+"unit_label": "第3条第1項第1号(9)",
+"scope": "main"
+}
+],
+"cost": 0.07297000000000001,
+"errors": 0
+}

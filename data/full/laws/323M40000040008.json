@@ -1,0 +1,46 @@
+{
+"law": "323M40000040008",
+"units": 25,
+"chars": 1009,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "323M40000040008",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "協栄生命社が前条の夫々の業務に基く収入金額が",
+"fix": "協栄生命社の前条の夫々の業務に基く収入金額が",
+"explanation": "「協栄生命社が」を受ける述語がなく、後の「収入金額が」との係り方も不整合である。第1条と同様に「協栄生命社の」とするのが自然である。",
+"related": "U0",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F65311809c2",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "二重主語構文の読み違い",
+"reason": "「協栄生命社が(前条の夫々の業務に基く収入金額が、夫々の業務に基く支払金額を超過する)額」と、「収入金額が」に対する述語「超過する」が存在し、文法上成立する。第1条は「の」だが、「が」でも意味は明確で適用を誤る恐れもない。旧法令文の表現として許容され、誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.009482,
+"confirmed": false,
+"unit_id": "323M40000040008|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.016565,
+"errors": 0,
+"error_messages": []
+}

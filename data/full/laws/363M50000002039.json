@@ -1,0 +1,46 @@
+{
+"law": "363M50000002039",
+"units": 52,
+"chars": 2252,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 29,
+"law": "363M50000002039",
+"category": "logic",
+"type": "circular_definition",
+"family": "logic",
+"kind": "circular_definition",
+"quote": "調査及び研究を行うこと（研究グループの所掌に属するものを除く。）",
+"fix": "研究グループとセンターの所掌が重なる場合の優先関係を定める。",
+"explanation": "研究グループの所掌をセンターの所掌から除く一方、第9条はセンターの所掌を研究グループの所掌から除いている。両方の対象に当たり得る調査研究について、どちらに属するか相互に依存する。",
+"related": "U37",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F0049f4a51a",
+"check": "reading",
+"unit": 29,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "相互除外規定の読み違い",
+"reason": "第8条第1項第1号は、科学技術の将来予測など研究動向の調査研究をセンターの所掌とし、研究グループの所掌を除く。第9条は科学技術政策の基礎的事項の調査研究を研究グループの所掌とし、センターの所掌を除く。両者は相互に除外し合うが、これは所掌の重複を避ける通常の書き方である。対象事項も異なり、実際に両方に当たる調査研究は想定しにくい。除外の相互参照は、個別の事務の割当てで解消される。循環定義として修正すべき誤りとまではいえない。",
+"v_fix": "",
+"v_cost": 0.005434,
+"confirmed": false,
+"unit_id": "363M50000002039|main|8|1|1|",
+"unit_label": "第8条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.015890750000000002,
+"errors": 0,
+"error_messages": []
+}

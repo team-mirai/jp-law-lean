@@ -1,0 +1,46 @@
+{
+"law": "331AC0000000080",
+"units": 226,
+"chars": 21275,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 90,
+"law": "331AC0000000080",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "法人又は団体であつて、その役員のうちに前三号のいずれかに該当する者があること。",
+"fix": "法人又は団体であつて、その役員のうちに前三号のいずれかに該当する者があるもの。",
+"explanation": "柱書では申請をした者が各号に該当する場合を定めているため、号の末尾は状態を表す「こと」ではなく、該当する者を表す「もの」とする必要がある。",
+"related": "U86",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb0fbe36869",
+"check": "reading",
+"unit": 90,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(号の書き方の慣行)",
+"reason": "第2項柱書は「申請をした者が次の各号のいずれかに該当するとき」とあり、第4号は「法人又は団体であつて、その役員のうちに前三号のいずれかに該当する者があること」と状態で規定している。「者が…に該当するとき」の各号を「こと」で結ぶのは、欠格事由の定め方として通常の書き方で、文として自然に成立する。「もの」に改める必要はない。",
+"v_fix": "",
+"v_cost": 0.004918,
+"confirmed": false,
+"unit_id": "331AC0000000080|main|15|2|4|",
+"unit_label": "第15条第2項第4号",
+"scope": "main"
+}
+],
+"cost": 0.08847675,
+"errors": 0,
+"error_messages": []
+}

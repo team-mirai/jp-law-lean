@@ -1,0 +1,46 @@
+{
+"law": "141AC0000000050",
+"units": 206,
+"chars": 8645,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 195,
+"law": "141AC0000000050",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "数都府県ニ渉ルモノアルトキハ関係都府県知事ノ協議ニ依リ",
+"fix": "数都道府県ニ渉ルモノアルトキハ関係都道府県知事ノ協議ニ依リ",
+"explanation": "都道府県知事の職権に属する事件について定めているが、北海道と一つの都府県にまたがる場合は「数都府県」に当たらず、北海道知事も協議の主体に含まれない。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F2ea229e176",
+"check": "reading",
+"unit": 195,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "意図的な文言(北海道を含まない「都府県」)",
+"reason": "「数都府県ニ渉ル」とあるため、北海道と都府県にまたがる場合は文言上含まれない。しかし水害予防組合は河川の流域など陸続きの区域を対象とし、北海道は他の都府県と陸続きでないため、北海道とまたがる事件は事実上生じない。したがって規律の欠缺が実際に問題になる場面はなく、条文の誤りとはいえない。「都道府県知事」と「都府県」の併用も、この前提に沿った書き分けとして説明がつく。",
+"v_fix": "",
+"v_cost": 0.00942,
+"confirmed": false,
+"unit_id": "141AC0000000050|main|84|1||",
+"unit_label": "第84条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0435285,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "326M50000040055",
+"units": 218,
+"chars": 17109,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 134,
+"law": "326M50000040055",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "当該各号に定める価格を付すべき場合には、当該各号に定める価格を付さなければならない",
+"fix": "当該各号に定める価格を付さなければならない",
+"explanation": "各号に定める価格を付す義務を、その価格を付すべき場合に限って課しており、新たな義務を生じさせない。",
+"related": "U135、U136",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff918323637",
+"check": "reading",
+"unit": 134,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定型的な規定の書き方",
+"reason": "会社計算規則第5条第3項と同じ定型表現で、各号の資産について期末に時価や減額後の価額を付すべき場面(時価が著しく低く回復の見込みがない場合、予測できない減損の場合など)を、会計慣行をしん酌する第9項と合わせて読ませる構造である。循環的に見えても慣行どおりの書き方で、意味は通じ、直すべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.007916,
+"confirmed": false,
+"unit_id": "326M50000040055|main|22_3|5||",
+"unit_label": "第22の3条第5項",
+"scope": "main"
+}
+],
+"cost": 0.087333,
+"errors": 0,
+"error_messages": []
+}

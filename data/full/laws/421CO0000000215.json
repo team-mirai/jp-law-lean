@@ -1,0 +1,46 @@
+{
+"law": "421CO0000000215",
+"units": 111,
+"chars": 5916,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "421CO0000000215",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "重要事項に係るものに参画し",
+"fix": "重要事項に係る企画及び立案に参画し",
+"explanation": "「もの」では参画の対象が具体的に示されていません。同条第三項などでは、重要事項についての企画及び立案に参画すると規定しています。",
+"related": "U7",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F07647f853f",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(定型表現)",
+"reason": "「重要事項に係るもの」の「もの」は、直前の「公文書類の管理…の適正な実施の確保に関する事務」などを受ける形式名詞で、公文書監理官の職務を示す組織令の慣行的な書き方である。他の府省の組織令にも同様の表現が見られ、参画の対象は「重要事項に係るもの」として特定されている。第3項の「企画及び立案」と文言が異なるのは職務の性格の違いによるもので、誤記ではない。",
+"v_fix": "",
+"v_cost": 0.00397,
+"confirmed": false,
+"unit_id": "421CO0000000215|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.031431,
+"errors": 0,
+"error_messages": []
+}

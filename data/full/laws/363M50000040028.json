@@ -1,0 +1,50 @@
+{
+"law": "363M50000040028",
+"units": 14,
+"chars": 921,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "363M50000040028",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "大蔵大臣は、内閣総理大臣から国債の発行の請求を受けたときは",
+"fix": "財務大臣は、内閣総理大臣から国債の発行の請求を受けたときは",
+"explanation": "大蔵省は廃止され、大蔵大臣の職は存在しない。国債の発行に関する事務は財務大臣が所管する。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F871a727508",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "旧省庁名の残存(大蔵大臣)",
+"reason": "大蔵省は2001年の中央省庁再編で財務省となり、国債の発行に関する事務は財務大臣の所管である。現行条文に「大蔵大臣」が残っているのは旧称の未改正と考えられる。整備法などの読み替えにより実務上は財務大臣と解されるため、意味は通じ適用を誤らせるほどではない。ただし条文の表記としては古い。",
+"v_fix": "「大蔵大臣」を「財務大臣」に改める。",
+"v_cost": 0.013432,
+"r_verdict": "upheld",
+"r_reason": "提示された条文には「大蔵大臣」と記載されているが、大蔵省は2001年の中央省庁再編で財務省に改編され、大蔵大臣の職はすでに存在しない。2026年時点の現行法令の規定として、廃止された機関名が残存している状態は明らかな未整備・不整合である。経過措置等による読替規定により実務上は「財務大臣」として機能するとしても、条文表記の古さ・不整合を「誤り」とする校閲者の判断は妥当であり、これを完全に崩すことはできない。",
+"r_decisive": "",
+"r_cost": 0.041948,
+"confirmed": true,
+"unit_id": "363M50000040028|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.06978675,
+"errors": 0,
+"error_messages": []
+}

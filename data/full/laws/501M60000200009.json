@@ -1,0 +1,46 @@
+{
+"law": "501M60000200009",
+"units": 78,
+"chars": 4190,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "501M60000200009",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "次の各号のいずれにも該当しないものであること。",
+"fix": "次に掲げるもののいずれにも該当しないものであること。",
+"explanation": "第2号に続くのは号の細分であり、「次の各号」に当たる号はない。",
+"related": "U4,U5",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbc8a20c20f",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "号の細分を指す「次の各号」の用法",
+"reason": "第2条第1項第2号の下にある(1)(2)は、法令データ上は号の細分(イ・ロ)に当たる。原文では「次の各号」と書かれており、細分を指して「次の各号」と言う例は実在する。細分の符号が抽出時に(1)(2)になっただけで、条文自体の誤りではない。指摘は構造の読み違いによる誤検出である。",
+"v_fix": "",
+"v_cost": 0.004048,
+"confirmed": false,
+"unit_id": "501M60000200009|main|2|1|2|",
+"unit_label": "第2条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.0275685,
+"errors": 0,
+"error_messages": []
+}

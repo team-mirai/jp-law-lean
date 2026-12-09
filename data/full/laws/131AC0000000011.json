@@ -1,0 +1,50 @@
+{
+"law": "131AC0000000011",
+"units": 133,
+"chars": 6445,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 91,
+"law": "131AC0000000011",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "第四十五条ノ規定ハ外国人又ハ外国法人ニ土地ヲ賃貸シタル場合ニ之ヲ準用ス",
+"fix": "準用すべき規定を定める必要がある。",
+"explanation": "準用先の第四十五条は廃止されているため、準用すべき規定が存在しない。",
+"related": "U76",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa98c844bee",
+"check": "reading",
+"unit": 91,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "準用先の条文が廃止されている",
+"reason": "民法施行法第45条は外国人の土地所有権に関する規定で、現行版では「廃止」になっている。第60条第1項はこれを外国人・外国法人への土地賃貸に準用するが、準用先に内容がないため空振りとなる。制定当時は正しい準用だったが、第45条の廃止で前提を失った。第60条側の改正漏れという性質で、現在の適用を誤らせる実害は小さい。",
+"v_fix": "第60条第1項も第45条の廃止に合わせて削除する。ただし立法措置が必要で、校閲で本文を直す対象ではない。",
+"v_cost": 0.004014,
+"r_verdict": "upheld",
+"r_reason": "第60条は第45条を準用していますが、引用先の第45条は既に廃止されており、準用すべき規定が存在しません。過去の法改正時に第45条が廃止された際、第60条の削除等の整備が漏れたものと考えられます。準用先がない以上は規定として機能せず、現行法令における明白な不整合（改正漏れ）であるため、指摘を崩すことはできません。",
+"r_decisive": "",
+"r_cost": 0.021448,
+"confirmed": true,
+"unit_id": "131AC0000000011|main|60|1||",
+"unit_label": "第60条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0631105,
+"errors": 0,
+"error_messages": []
+}

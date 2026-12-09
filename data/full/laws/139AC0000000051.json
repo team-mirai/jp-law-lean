@@ -1,0 +1,46 @@
+{
+"law": "139AC0000000051",
+"units": 7,
+"chars": 347,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "139AC0000000051",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "禁止ニ違反シテ証券ヲ発行シ又ハ其ノ証券ヲ授受シタル者ハ",
+"fix": "禁止ニ違反シテ証券ヲ発行シタル者ハ",
+"explanation": "第2項は流通の目的をもって授受した者を処罰しているが、第1項にも授受を加えると、第2項の対象が第1項に含まれ、目的の要件が意味を失う。",
+"related": "U5",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F88f708a4e2",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(規定の重複は見かけ上のもの)",
+"reason": "第1項の「其ノ証券ヲ授受」は、発行した証券を発行行為に関連して授受する場合を指すと読める。第2項は、禁止に違反した証券を流通させる目的で授受する者について、第1項と同じ刑を科すと定める。両者の適用場面は重なりうるが、重なるからといって文言の誤記とは言えない。第2項の目的要件が無意味になるとまでは断定できず、条文として直すべき誤りの根拠は示されていない。",
+"v_fix": "",
+"v_cost": 0.013588,
+"confirmed": false,
+"unit_id": "139AC0000000051|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.023553499999999998,
+"errors": 0,
+"error_messages": []
+}

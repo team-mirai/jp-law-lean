@@ -1,0 +1,50 @@
+{
+"law": "406M50000200018",
+"units": 79,
+"chars": 5505,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 64,
+"law": "406M50000200018",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "その作成に代えて電磁的記録の作成を作成する場合における当該電磁的記録を含む。",
+"fix": "その作成に代えて電磁的記録を作成する場合における当該電磁的記録を含む。",
+"explanation": "「電磁的記録の作成を作成する」は「作成」が重複している。",
+"related": "U15、U16",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc120704c46",
+"check": "reading",
+"unit": 64,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「電磁的記録の作成を作成する」では「作成」が二重になり、日本語として不自然である。意図は「文書の作成に代えて電磁的記録を作成する場合」であり、読めば意味は通じるため、適用を誤らせるほどではない。ただし条文の表現としては整っておらず、直すのが望ましい。",
+"v_fix": "「その作成に代えて電磁的記録を作成する場合における当該電磁的記録を含む。」とする。または「電磁的記録の作成をする場合」とする。",
+"v_cost": 0.00849,
+"r_verdict": "upheld",
+"r_reason": "提供された条文には「電磁的記録の作成を作成する場合」とあり、指摘のとおり「作成」が重複している。法制執務上「電磁的記録を作成する場合」とするのが通例であり、「作成を作成する」は明らかな誤記である。制度の趣旨や他の事情を考慮してもこの重複を正当化することはできず、現行条文の誤りと言い切れるため、指摘は妥当である。",
+"r_decisive": "",
+"r_cost": 0.019546,
+"confirmed": true,
+"unit_id": "406M50000200018|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.04701825,
+"errors": 0,
+"error_messages": []
+}

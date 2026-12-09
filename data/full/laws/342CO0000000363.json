@@ -1,0 +1,46 @@
+{
+"law": "342CO0000000363",
+"units": 19,
+"chars": 849,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "342CO0000000363",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "都道府県知事以外の行政庁が法人の設立の許可をした団体にあつては国土交通大臣に対し",
+"fix": "法人の設立について行政庁の許可を受けていない団体の届出先を定める。",
+"explanation": "法第十二条第一項は届出対象を法人に限定するが、設立の許可を受けた法人には限定していない。許可を要しない一般社団法人などは、いずれの届出先の区分にも入らない。",
+"related": "法第12条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2ba91de124",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(旧民法34条法人を前提とした制定当時の規定)",
+"reason": "本令は昭和42年制定で、当時の法人は民法第34条の主務官庁の許可による公益法人が前提であり、団体の法人は設立許可を受けたものを想定していた。施行令第2条第2項第4号も「設立の許可を受けた年月日及びその許可をした行政庁」を届出事項とし、同じ前提である。許可不要の一般社団法人が区分に入らないのは公益法人制度改革後の事情だが、条文の記載が直ちに誤りとはいえず、改正の要否は立法政策の問題である。この指摘だけで現行条文の誤りとは断定できない。",
+"v_fix": "",
+"v_cost": 0.005812,
+"confirmed": false,
+"unit_id": "342CO0000000363|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0183425,
+"errors": 0,
+"error_messages": []
+}

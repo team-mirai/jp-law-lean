@@ -1,0 +1,50 @@
+{
+"law": "323CO0000000306",
+"units": 3,
+"chars": 143,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "323CO0000000306",
+"category": "outdated",
+"type": "abolished_body",
+"family": "outdated",
+"kind": "defunct_body",
+"quote": "総理庁恩給局長が、裁定する。",
+"fix": "現行の所管機関の職名に改める。",
+"explanation": "総理庁は廃止されており、総理庁恩給局長は現存しない。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd7886f67fc",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "廃止された機関名の残存",
+"reason": "総理庁は1949年に総理府へ改組され、恩給局も後に再編されたため、「総理庁恩給局長」は現存しない。ただし本政令は沖縄関係事務整理のための終戦直後の特別措置で、制定当時の機関名としては正しい。参照先の恩給法第12条も現在は総務大臣が裁定すると定める。機関名が現状と合わなくなった役目を終えた規定の不整合であり、現行の条文の誤りとして直すべきものとは言い難い。",
+"v_fix": "",
+"v_cost": 0.003922,
+"r_verdict": "refuted",
+"r_reason": "省庁再編等に伴う機関名の変更は、設置法等の附則における包括的な読替規定や事務承継規定によって処理されることが多く、個別の古い法令の字句が改正されないまま残ることは珍しくありません。適用対象が存在しない役目を終えた規定として放置されている場合、法令改正の手続が行われていない以上、条文のテキストとしては原文のままで正しく、現行の条文の誤りとして修正すべきものとは言えません。",
+"r_decisive": "4",
+"r_cost": 0.01748,
+"confirmed": false,
+"unit_id": "323CO0000000306|main|-|2||",
+"unit_label": "第2項",
+"scope": "main"
+}
+],
+"cost": 0.03134375,
+"errors": 0,
+"error_messages": []
+}

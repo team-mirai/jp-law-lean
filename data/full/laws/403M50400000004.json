@@ -1,0 +1,50 @@
+{
+"law": "403M50400000004",
+"units": 448,
+"chars": 30652,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 282,
+"law": "403M50400000004",
+"category": "reference",
+"type": "stale_numbering",
+"family": "reference",
+"kind": "repealed_or_moved",
+"quote": "以下この条及び第二十九条において「離脱希望者」という。",
+"fix": "以下この条及び第二十六条において「離脱希望者」という。",
+"explanation": "第二十九条には「離脱希望者」の用例がなく、第二十六条に用例がある。定義の適用先の条番号がずれている。",
+"related": "U299、U300、U314",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F50c68e4dd0",
+"check": "reading",
+"unit": 282,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "定義の適用先の条番号のずれ",
+"reason": "第24条第1項第2号は「離脱希望者」の定義の適用範囲を「この条及び第二十九条」とする。しかし第29条は法第30条の2の請求者に関する規定で、「離脱希望者」は出てこない。この語を用いるのは第26条第1項・第2項で、同条は第24条各号の措置を受けている。条の繰り下がりなどで引用がずれたまま残った可能性が高い。文脈上は意味が通じるため、影響は小さい。",
+"v_fix": "「以下この条及び第二十六条において「離脱希望者」という。」に改める。",
+"v_cost": 0.013268,
+"r_verdict": "upheld",
+"r_reason": "第24条第1項第2号では「離脱希望者」の定義の適用先を「この条及び第二十九条」としているが、実際の第29条には同語は一切用いられていない。一方で第26条には「離脱希望者」が複数回用いられている。過去の改正による条項移動の際に引用元の整備が漏れたものと認められ、現行条文の明白な誤りである。",
+"r_decisive": "1",
+"r_cost": 0.019898,
+"confirmed": true,
+"unit_id": "403M50400000004|main|24|1|2|",
+"unit_label": "第24条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.16737649999999998,
+"errors": 0,
+"error_messages": []
+}

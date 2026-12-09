@@ -1,0 +1,45 @@
+{
+"law": "326R00000011009",
+"units": 33,
+"chars": 1128,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 28,
+"law": "326R00000011009",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "展覧会その他の催しの名称及び主催者の氏名",
+"fix": "展覧会その他の催しの名称及び主催者の氏名又は名称",
+"explanation": "催しの主催者には法人等も含まれ得るが、その名称を記載する定めがない。",
+"related": "U21",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F837557056f",
+"check": "reading",
+"unit": 28,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行",
+"reason": "第7号の「主催者の氏名」は、同条第4号・第5号が「氏名又は名称」と書き分けているのと比べると確かに不統一に見える。しかし旧来の規則の書きぶりであり、主催者が法人の場合も「氏名」に含めて読むのが実務上の通常の理解である。意味が通じなくなるわけではなく、適用を誤らせる欠落でもない。立法上の不統一にとどまり、直すべき条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00426,
+"confirmed": false,
+"unit_id": "326R00000011009|main|5|1|7|",
+"unit_label": "第5条第1項第7号",
+"scope": "main"
+}
+],
+"cost": 0.01433675,
+"errors": 0
+}

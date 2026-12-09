@@ -1,0 +1,46 @@
+{
+"law": "323AC0000000136",
+"units": 36,
+"chars": 4868,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "323AC0000000136",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "公の機関に、その事件を引き継がなければならない。",
+"fix": "公の機関に引き継がなければならない。",
+"explanation": "同じ文の前半に「その事件を」があり、引き継ぐ対象が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F435d5ebcf7",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "原文どおりの表現・指摘の誤検出",
+"reason": "第3条第2項後段は「すみやかにその事件を…機関又は…他の公の機関に、その事件を引き継がなければならない」と、「その事件を」が二度出る。ただし前半は長い修飾語を挟むため、後半で改めて目的語を受け直したものと読める。重複は冗長ではあるが、意味を誤らせず、文法上も誤りではない。これは昭和23年制定以来の原文の表現で、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004884,
+"confirmed": false,
+"unit_id": "323AC0000000136|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.021672,
+"errors": 0,
+"error_messages": []
+}

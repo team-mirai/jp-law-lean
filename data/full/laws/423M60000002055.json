@@ -1,0 +1,46 @@
+{
+"law": "423M60000002055",
+"units": 111,
+"chars": 9556,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 78,
+"law": "423M60000002055",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第二十七条第一項各号に掲げる事項について通知するものとする。",
+"fix": "第二十七条第一項各号に掲げる事項について通知するものとする。この場合において、同項第三号中「法第四十九条第三項」とあるのは、「法第五十三条第三項」と読み替えるものとする。",
+"explanation": "第二十七条第一項第三号は法第四十九条第三項の通知を受ける知事の管轄区域を指すが、新たな事務所の設置に係る法第五十三条第三項の通知先は、その通知を受ける知事とは限らない。",
+"related": "U68",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa08c850d96",
+"check": "reading",
+"unit": 78,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "準用による読み替えの慣行",
+"reason": "第31条第1項は第27条第1項各号の事項(名称、代表者氏名、事務所の所在場所、認定の有効期間)を、新たに事務所が設置された都道府県の知事への通知事項として流用する規定。第三号の「法第四十九条第三項の通知を受ける所轄庁以外の関係知事」は文言上ずれるが、法第五十三条が第四十九条の手続を新設事務所に及ぼす趣旨であり、通知先の知事に応じて読み替えて理解でき、実務上も意味は通じる。参照先の誤りとまでは言えず、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005816,
+"confirmed": false,
+"unit_id": "423M60000002055|main|31|1||",
+"unit_label": "第31条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0617395,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "417AC0000000040",
+"units": 196,
+"chars": 12657,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 182,
+"law": "417AC0000000040",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第五十六条において準用する民法第六百七十六条第二項の規定にかかわらず",
+"fix": "清算前の組合財産の分割を禁止する規定への参照が必要",
+"explanation": "参照先の民法第六百七十六条第二項は、組合財産である債権の持分についての権利行使に関する規定であり、清算前の組合財産の分割禁止を定める規定ではない。",
+"related": "民法第676条第2項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F562b10fa60",
+"check": "reading",
+"unit": 182,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "reference",
+"v_type": "wrong_target(条ずれ)",
+"reason": "現行民法676条は、1項が持分処分の対抗不能、2項が組合財産である債権の持分権利の単独行使禁止、3項が清算前の組合財産の分割請求禁止です。第74条1項が「かかわらず」と排除する対象は清算前の分割禁止なので、本来の参照先は第3項です。平成29年民法改正で債権の規定が2項に新設され、旧2項が3項に繰り下がったのに、本条の引用が追随していないとみられます。現状の「第二項」は趣旨に合いません。",
+"v_fix": "「第五十六条において準用する民法第六百七十六条第三項の規定にかかわらず」に改める。",
+"v_cost": 0.015504,
+"r_verdict": "upheld",
+"r_reason": "LLP法第74条第1項は清算前の組合財産の分割禁止の特則を定めるが、平成29年民法改正により同規定は民法第676条第3項に繰り下がった。現行の第2項は債権の単独行使禁止であり、本条は整備法での改正漏れによる明らかな条ずれである。",
+"r_decisive": "1",
+"r_cost": 0.026582,
+"confirmed": true,
+"unit_id": "417AC0000000040|main|74|1||",
+"unit_label": "第74条第1項",
+"scope": "main"
+}
+],
+"cost": 0.10908000000000001,
+"errors": 0,
+"error_messages": []
+}

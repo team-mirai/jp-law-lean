@@ -1,0 +1,14 @@
+{
+"law": "350CO0000000277",
+"units": 77,
+"chars": 9318,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.0455485,
+"errors": 0
+}

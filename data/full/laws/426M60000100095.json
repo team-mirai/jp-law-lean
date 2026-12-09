@@ -1,0 +1,50 @@
+{
+"law": "426M60000100095",
+"units": 32,
+"chars": 2422,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 26,
+"law": "426M60000100095",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "平成二十六年厚生労働省令第八十七号以下「整備省令」という。",
+"fix": "平成二十六年厚生労働省令第八十七号。以下「整備省令」という。",
+"explanation": "法令番号と略称の定義との間に句点が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F310a42330f",
+"check": "reading",
+"unit": 26,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "句点の脱落",
+"reason": "法令番号の後に略称を定義する場合、通常は「(平成二十六年厚生労働省令第八十七号。以下「整備省令」という。)」と句点を置く。本文は「号以下」とつながっており、句点が脱落した表記に見える。意味は通じるため軽微な書き誤りである。",
+"v_fix": "「平成二十六年厚生労働省令第八十七号。以下「整備省令」という。」とする。",
+"v_cost": 0.009272,
+"r_verdict": "upheld",
+"r_reason": "附則第2条第1項の括弧書「（平成二十六年厚生労働省令第八十七号以下「整備省令」という。）」において、法令番号と「以下」の間に句点が脱落しているとの指摘は、提供された本文と完全に一致します。法制執務の慣行上、法令番号等の後に略称を定義する場合は「（～号。以下「～」という。）」と句点を打つのが正則です。句点を欠く現行表記は明白な脱字であり、表記上の不整合であるため、指摘は妥当です。",
+"r_decisive": "2",
+"r_cost": 0.016758,
+"confirmed": true,
+"unit_id": "426M60000100095|suppl|2|1||",
+"unit_label": "附則第2条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.03625175,
+"errors": 0,
+"error_messages": []
+}

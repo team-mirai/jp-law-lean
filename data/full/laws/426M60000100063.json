@@ -1,0 +1,45 @@
+{
+"law": "426M60000100063",
+"units": 78,
+"chars": 6360,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 36,
+"law": "426M60000100063",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "専攻する研究科又はこれらに相当する課程を修めて卒業した者",
+"fix": "専攻する研究科又はこれらに相当する課程を修了した者",
+"explanation": "大学院の課程については「卒業」ではなく「修了」という。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fedf72cb245",
+"check": "reading",
+"unit": 36,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "慣行どおりの用語",
+"reason": "学校教育法上、大学院の課程の終了は「修了」が通例であるが、児童福祉施設の設備及び運営に関する基準など関連基準では、この号と同様の「修めて卒業した者」という文言が使われてきた。本基準第10条第3項第7号は厚生労働省令の現行条文であり、同基準の他号(第5号・第8号)と文言を揃えた書き方である。意味は明確で、適用を誤らせる事情もないため、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.006922,
+"confirmed": false,
+"unit_id": "426M60000100063|main|10|3|7|",
+"unit_label": "第10条第3項第7号",
+"scope": "main"
+}
+],
+"cost": 0.037767999999999996,
+"errors": 0
+}

@@ -1,0 +1,46 @@
+{
+"law": "403AC0000000069",
+"units": 175,
+"chars": 18862,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 26,
+"law": "403AC0000000069",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "書類を納税地を所轄する税務署長に届け出たとき。当該公益法人等が",
+"fix": "書類を納税地を所轄する税務署長に届け出たとき　当該公益法人等が",
+"explanation": "句点で文を切ると、後続の「当該公益法人等が…有する当該未利用地」が文として完結しない。場合とその場合に定める未利用地を区切る箇所である。",
+"related": "U24, U25",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd558222c4f",
+"check": "reading",
+"unit": 26,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出時の区切りによる誤検出",
+"reason": "第6条第2項第2号ロの規定は、「〜届け出たとき。」で場合を示し、その後に「当該公益法人等が…有する当該未利用地」と除外される未利用地を定める形式である。これは「場合の区分に応じそれぞれ定める未利用地」という法令の定型的な書き方で、イも同様に全角空白で区切っている。句点で文を切って見える点は条文の形式どおりであり、誤りではない。",
+"v_fix": "",
+"v_cost": 0.006972,
+"confirmed": false,
+"unit_id": "403AC0000000069|main|6|2|2|2",
+"unit_label": "第6条第2項第2号(2)",
+"scope": "main"
+}
+],
+"cost": 0.08971950000000001,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "501M60000400003",
+"units": 36,
+"chars": 1355,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "501M60000400003",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "次に掲げる指定申請者の区分に応じ、当該各号に定める書類",
+"fix": "次に掲げる指定申請者の区分に応じ、それぞれに定める書類",
+"explanation": "区分とそれに対応する書類は各号ではなく、本号の細分に掲げられている。",
+"related": "U7、U8",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb0ebba284e",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "号の細分の表記に関する指摘の読み違い",
+"reason": "第3号は「次に掲げる指定申請者の区分に応じ、当該各号に定める書類」とし、区分を(1)(2)の細分に掲げている。細分は「イ・ロ」ではなく抽出上「(1)(2)」と表示されているにすぎず、「当該各号」は柱書の用語の慣行的な使い方である。法令の書き方として、号の中で更に細分を掲げる場合に「各号」と書く例は実際にある。意味も明確で、適用を誤らせる恐れはない。",
+"v_fix": "",
+"v_cost": 0.005232,
+"confirmed": false,
+"unit_id": "501M60000400003|main|1|2|3|",
+"unit_label": "第1条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.013638749999999998,
+"errors": 0,
+"error_messages": []
+}

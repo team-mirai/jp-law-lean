@@ -1,0 +1,50 @@
+{
+"law": "336AC0000000048",
+"units": 55,
+"chars": 4309,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 13,
+"law": "336AC0000000048",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "施行の日から平成十三年三月三十一日までにするものとする。",
+"fix": "施行の日から［見直し後の期限］までにするものとする。",
+"explanation": "合併経営計画の提出期限がいずれも過ぎており、基準日以後に提出できない。",
+"related": "U1",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3480f68d98",
+"check": "reading",
+"unit": 13,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "expired_deadline",
+"reason": "第3条第4項は、合併経営計画の提出期間を昭和40年12月31日まで及び平成4年改正法の施行日から平成13年3月31日までと定めており、いずれも期限が過ぎている。そのため基準日以後は提出できないが、これは立法時には正しかった期限規定が時間の経過で役目を終えたもので、条文の書き誤りではない。法令は失効規定を残すのが通例であり、直すべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.004762,
+"r_verdict": "refuted",
+"r_reason": "法令において、申請や提出の期限が経過した規定は実効性を喪失するものの、そのまま条文として残されるのが法制執務の通例です。平成13年3月31日という期限が過ぎていることは事実ですが、それは条文の誤りや不整合を意味するものではなく、修正を要するものではありません。",
+"r_decisive": "2",
+"r_cost": 0.014834,
+"confirmed": false,
+"unit_id": "336AC0000000048|main|3|4||",
+"unit_label": "第3条第4項",
+"scope": "main"
+}
+],
+"cost": 0.035811499999999996,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "422M60000002003",
+"units": 447,
+"chars": 36171,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 203,
+"law": "422M60000002003",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "発行の日から償還の日までの年数及び発行の日から供託の日までの年数について生じた一年未満の端数",
+"fix": "償還まで一年未満の債券について、除数が零にならない計算方法が必要。",
+"explanation": "発行日から償還日までが一年未満の場合、その年数は端数の切捨てにより零となる。同項にある差額をその年数で除する計算ができない。",
+"related": "U202",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F94ecab9cec",
+"check": "reading",
+"unit": 203,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "weak",
+"v_category": "logic",
+"v_type": "算式が省略された状態での零除算の指摘",
+"reason": "第2項の算式は本文に出ておらず、除数が何かを確認できない。第3項の文言どおりなら、償還まで一年未満の割引債では年数が零になり、差額を年数で除せない可能性は読み取れる。ただ、第1項の各号が掲げる債券は前条で定められており、一年未満の割引債が実際に対象となるかは与えられた本文からは分からない。条文の誤りと言い切れず、立法上の不備にとどまる可能性もある。",
+"v_fix": "",
+"v_cost": 0.014334,
+"confirmed": false,
+"unit_id": "422M60000002003|main|29|3||",
+"unit_label": "第29条第3項",
+"scope": "main"
+}
+],
+"cost": 0.2100305,
+"errors": 0,
+"error_messages": []
+}

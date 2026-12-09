@@ -1,0 +1,46 @@
+{
+"law": "427M60000010031",
+"units": 253,
+"chars": 14508,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 169,
+"law": "427M60000010031",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "少年鑑別所の長は、法第八十三条第一項の規定による面会の回数の制限は",
+"fix": "法第八十三条第一項の規定による面会の回数の制限は",
+"explanation": "「少年鑑別所の長は」と「面会の回数の制限は」が重なり、文の係り受けが不整合となっている。",
+"related": "U186",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F48db2d5f64",
+"check": "reading",
+"unit": 169,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "二重主題の構文であり、誤りとはいえない",
+"reason": "「少年鑑別所の長は、(…制限は、…面会以外の面会について)行うことができる」という構文で、「長は」が行為者、「制限は」が対象の主題を示す。主語と対象を並べるこの形は、法令の規則文では珍しくない。意味は明確で、法83条1項の制限権限の運用範囲を、権利保護に特に必要な面会以外に限る趣旨として読める。係り受けが破綻しているとまではいえず、条文の誤りとは認められない。",
+"v_fix": "",
+"v_cost": 0.009004,
+"confirmed": false,
+"unit_id": "427M60000010031|main|50|1||",
+"unit_label": "第50条第1項",
+"scope": "main"
+}
+],
+"cost": 0.078726,
+"errors": 0,
+"error_messages": []
+}

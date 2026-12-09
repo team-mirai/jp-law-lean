@@ -1,0 +1,50 @@
+{
+"law": "503M60001400001",
+"units": 9,
+"chars": 821,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 0,
+"law": "503M60001400001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第百二十一条、百三十二条、第百三十八条及び第百四十条",
+"fix": "第百二十一条、第百三十二条、第百三十八条及び第百四十条",
+"explanation": "「百三十二条」の前に、条番号を示す「第」が脱落している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5ab4cbc9ca",
+"check": "reading",
+"unit": 0,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "使用済自動車の再資源化等に関する法律施行規則の条を列挙する箇所が「第百二十一条、百三十二条、第百三十八条及び第百四十条」となっている。同じ列挙の他の条はすべて「第」を付けており、「百三十二条」だけ「第」がない。法令の書き方の慣行に反する単純な脱字で、意味は通じるため weak とする。",
+"v_fix": "「第百二十一条、第百三十二条、第百三十八条及び第百四十条」とする。",
+"v_cost": 0.00832,
+"r_verdict": "upheld",
+"r_reason": "提示された条文第1項の該当箇所には「第百二十一条、百三十二条、第百三十八条及び第百四十条」と記載されており、指摘のとおり「百三十二条」の前に「第」が脱落しています。他の条番号には全て「第」が付されており、列挙する途中の条番号の「第」のみを省略する法制執務上の慣行はないため、単純な脱字であると判断できます。よって指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.018488,
+"confirmed": true,
+"unit_id": "503M60001400001|main|-|1||",
+"unit_label": "第1項",
+"scope": "main"
+}
+],
+"cost": 0.03482975,
+"errors": 0,
+"error_messages": []
+}

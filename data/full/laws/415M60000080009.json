@@ -1,0 +1,50 @@
+{
+"law": "415M60000080009",
+"units": 46,
+"chars": 4209,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 23,
+"law": "415M60000080009",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "同条第四項に規定する識別番号及び暗証番号",
+"fix": "同条第三項に規定する識別番号及び暗証番号",
+"explanation": "識別番号及び暗証番号の入力を規定しているのは第四条第三項であり、第四項は事前の届出を規定している。",
+"related": "U18、U19",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F71f28ebcc5",
+"check": "reading",
+"unit": 23,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第4条第3項が識別番号及び暗証番号の入力を定めており、第4項は事前の届出の規定で、これらの番号の入力は規定していない(第5項は番号の付与・通知)。したがって「同条第四項に規定する識別番号及び暗証番号」は第三項を指すべき参照のずれである。ただし意味は推測できるため影響は小さい。",
+"v_fix": "「同条第四項に規定する識別番号及び暗証番号」を「同条第三項に規定する識別番号及び暗証番号」に改める。",
+"v_cost": 0.012802,
+"r_verdict": "upheld",
+"r_reason": "第4条第4項は事前の届出について定めており、「識別番号及び暗証番号」という文言は一切含まれていない。同文言が存在し規定しているのは同条第3項および第5項である。文言が存在しない項を「同条第四項に規定する識別番号及び暗証番号」として引用するのは明確な参照の誤りであり、指摘のとおりである。",
+"r_decisive": "1",
+"r_cost": 0.018196,
+"confirmed": true,
+"unit_id": "415M60000080009|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.049667249999999996,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,96 @@
+{
+ "mechanical": {
+  "population": {
+   "R-INT": 1752,
+   "R-EXT": 3403,
+   "R-REL": 43,
+   "CITE": 298,
+   "TXT-DAI": 46,
+   "TXT-BR": 158,
+   "TXT-REP": 4
+  },
+  "judged": {
+   "census": 5102,
+   "prior": 602
+  },
+  "verify": {
+   "spent_provision": 1198,
+   "real_error": 332,
+   "not_error": 3480,
+   "unsure": 92
+  },
+  "refute": {
+   "refuted": 810,
+   "upheld": 714,
+   "unsure": 5,
+   "error": 1
+  },
+  "cost_usd": {
+   "verify": 64.583274,
+   "refute": 45.2400208
+  }
+ },
+ "definitions": {
+  "laws": 8999,
+  "defs": 235202,
+  "conflicts": 1199,
+  "cycles": 86,
+  "leak_groups": 11368,
+  "verify": {
+   "cycle:not_error": 86,
+   "scope_leak:not_error": 11221,
+   "scope_leak:spent_provision": 21,
+   "scope_leak:unsure": 26,
+   "scope_leak:real_error": 100
+  },
+  "cost_usd": 123.31
+ },
+ "confirmed": 977,
+ "confirmed_current": 487,
+ "confirmed_stale": 490,
+ "by_cls": {
+  "R-EXT": {
+   "current": 135,
+   "stale": 431
+  },
+  "TXT-BR": {
+   "current": 35
+  },
+  "R-INT": {
+   "current": 147,
+   "stale": 25
+  },
+  "CITE": {
+   "current": 55,
+   "stale": 25
+  },
+  "R-REL": {
+   "current": 15,
+   "stale": 6
+  },
+  "TXT-DAI": {
+   "current": 35
+  },
+  "TXT-REP": {
+   "current": 4
+  },
+  "DEF-scope_leak": {
+   "current": 61,
+   "stale": 3
+  }
+ },
+ "by_family_kind": {
+  "reference/missing": 297,
+  "reference/repealed_or_moved": 487,
+  "wording/punctuation": 35,
+  "reference/mismatch": 55,
+  "wording/missing_word": 35,
+  "wording/extra_word": 4,
+  "logic/ambiguous_term": 64
+ },
+ "by_basis": {
+  "proved": 759,
+  "mechanical": 218
+ },
+ "laws": 462
+}

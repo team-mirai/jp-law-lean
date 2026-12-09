@@ -1,0 +1,15 @@
+{
+"law": "322M40010B72001",
+"units": 16,
+"chars": 1848,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.01593175,
+"errors": 0,
+"error_messages": []
+}

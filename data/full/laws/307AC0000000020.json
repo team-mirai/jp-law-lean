@@ -1,0 +1,46 @@
+{
+"law": "307AC0000000020",
+"units": 256,
+"chars": 13551,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 67,
+"law": "307AC0000000020",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "手形ガ支払人ノ住所ニ於テ支払フベキモノナルトキハ",
+"fix": "手形ガ支払人ノ住所地ニ於テ支払フベキモノナルトキハ",
+"explanation": "第1項は支払人の住所地と異なる支払地の場合を定めている。本項の「住所」では、支払地が住所地と同じでも住所自体ではない場合が対象から漏れる。",
+"related": "U66",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F761299d694",
+"check": "reading",
+"unit": 67,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "手形法27条2項は、支払人の住所で支払うべき手形(いわゆる住所払手形)について、支払人が引受けで支払地内の支払場所を定め得るとする規定で、1項(支払地が支払人の住所地と異なる場合の第三者方払)とは別の場面を扱う。「住所」は支払人の住所そのものを指す正しい用語であり、「住所地」との区別も意図的。語の欠落はなく、ジュネーブ条約の原文にも沿った条文である。",
+"v_fix": "",
+"v_cost": 0.004072,
+"confirmed": false,
+"unit_id": "307AC0000000020|main|27|2||",
+"unit_label": "第27条第2項",
+"scope": "main"
+}
+],
+"cost": 0.05118975,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "413M60000200048",
+"units": 150,
+"chars": 8754,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 137,
+"law": "413M60000200048",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "第六条各号に掲げるもののほか、中長期目標期間を超える債務負担に関する事項",
+"fix": "第六条各号に含まれない追加事項の特定が必要。追加事項がなければ本項を削除する。",
+"explanation": "追加事項とされる「中長期目標期間を超える債務負担に関する事項」は、既に第六条第三号に掲げられており、本項によって事項は追加されない。",
+"related": "第6条第3号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7d5e407155",
+"check": "reading",
+"unit": 137,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "weak",
+"v_category": "outdated",
+"v_type": "dead_provision",
+"reason": "附則第3項は、第六条各号のほかに「中長期目標期間を超える債務負担に関する事項」を加えるとしている。しかし現行の第六条第三号に同じ事項が既に掲げられており、追加の効果がない。第六条が改正されて第三号が加わったことで、附則の上乗せが空文化した可能性が高い。ただし、解釈や適用を誤らせるものではなく、冗長にとどまる。",
+"v_fix": "附則第3項を削除する。または第六条の改正の経緯を踏まえて整理する。",
+"v_cost": 0.01057,
+"r_verdict": "upheld",
+"r_reason": "附則第3項で、第6条各号に掲げるもののほかに追加するとしている「中長期目標期間を超える債務負担に関する事項」は、現行の第6条第3号に全く同じ文言で規定されています。そのため、実質的な追加事項が存在せず明らかな重複となっており、どの観点からも指摘の通り条文の不整合と認められるためです。",
+"r_decisive": "1",
+"r_cost": 0.018234,
+"confirmed": true,
+"unit_id": "413M60000200048|suppl|-|3||",
+"unit_label": "附則第3項",
+"scope": "suppl"
+}
+],
+"cost": 0.06808625,
+"errors": 0,
+"error_messages": []
+}

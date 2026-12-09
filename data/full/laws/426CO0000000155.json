@@ -1,0 +1,46 @@
+{
+"law": "426CO0000000155",
+"units": 214,
+"chars": 24389,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "426CO0000000155",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "法別表の各項の下欄に掲げる事務と同一であることとする。",
+"fix": "法別表の各項の下欄に掲げる事務の目的と同一であることとする。",
+"explanation": "「当該事務の目的」と比較する対象は、法別表に掲げる事務そのものではなく、その事務の目的と考えられる。",
+"related": "法第9条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3d0d94e692",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第8条第1項は「当該事務の目的が、当該事務が準ずるものとされる法別表の各項の下欄に掲げる事務と同一である」と読める。これは「事務の目的」が「事務(の目的)」と同一という、目的を事務の目的と比較する省略的だが通常の法令表現である。法第9条第1項は「事務の性質」が同一とするが、政令は「その他政令で定める基準」として目的の同一性を定めており、比較対象が不適切で意味が変わるような欠落はない。準法定事務の趣旨にも合致し、改めるべき誤りではない。",
+"v_fix": "",
+"v_cost": 0.005256,
+"confirmed": false,
+"unit_id": "426CO0000000155|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.13095775,
+"errors": 0,
+"error_messages": []
+}

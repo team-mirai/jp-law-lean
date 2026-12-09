@@ -1,0 +1,45 @@
+{
+"law": "333CO0000000174",
+"units": 38,
+"chars": 2693,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 37,
+"law": "333CO0000000174",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "Ｘ１×（ｐ１／Ｐ１）／ロ｜市町村が要保護者に対して援助を行う場合｜Ｘ２×（ｐ２／Ｐ２）",
+"fix": "Ｘ１、ｐ１、Ｐ１、Ｘ２、ｐ２及びＰ２の定義を追加する。",
+"explanation": "算式に用いる各記号の意味が定められておらず、算定する数値を特定できない。",
+"related": "U29、U30",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8d9040aadc",
+"check": "reading",
+"unit": 37,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出の欠落(別表の記号説明の取りこぼし)",
+"reason": "別表は算式の部分だけが抽出されている。Ｘ１、Ｘ２、ｐ１、Ｐ１などの記号の意味は、別表に付随する説明部分や、これを引用する本則の条文(国の補助の算定規定)で定められていると考えられる。与えられた本文に定義がないことは条文の誤りの根拠にならず、抽出範囲の問題とみるのが妥当である。",
+"v_fix": "",
+"v_cost": 0.007708,
+"confirmed": false,
+"unit_id": "333CO0000000174|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.02564975,
+"errors": 0
+}

@@ -1,0 +1,46 @@
+{
+"law": "412M50002100006",
+"units": 10,
+"chars": 954,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "412M50002100006",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "補助金等の交付の決定をした年度の翌年度の四月十日のいずれか早い期日までに行うものとする。",
+"fix": "年度をまたいで四月十日後に完了する事業について、完了時の報告期限を区別する文言が必要。",
+"explanation": "事業が翌年度の四月十日後に完了する場合、完了時の実績報告についても完了前の四月十日が期限となり、完了時に報告を求める法第十四条と両立しない。",
+"related": "U5、補助金等に係る予算の執行の適正化に関する法律第14条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb55291cfcc",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い",
+"reason": "適正化法第14条後段は「補助金等の交付の決定に係る国の会計年度が終了した場合も、また同様とする」と定める。事業が翌年度四月十日後まで続く場合は、年度終了時にも実績報告が必要になり、その期限が翌年度四月十日となる。規則第4条第1項の「いずれか早い期日」はこの二つの報告事由に対応しており、法と矛盾しない。事業完了時の報告は、完了後の別の報告として行われる。",
+"v_fix": "",
+"v_cost": 0.00473,
+"confirmed": false,
+"unit_id": "412M50002100006|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02154425,
+"errors": 0,
+"error_messages": []
+}

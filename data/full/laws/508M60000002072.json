@@ -1,0 +1,46 @@
+{
+"law": "508M60000002072",
+"units": 117,
+"chars": 8406,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 46,
+"law": "508M60000002072",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "同項に規定する期間最終事業年度の事業年度末の貸借対照表及び当該期間最終事業年度の損益計算書",
+"fix": "令第二条第三項に列挙された書類以外の添付書類（具体的な書類は不明）",
+"explanation": "令第二条第三項は、貸借対照表及び損益計算書のほかに添付する書類の指定を委任しているが、本項は既に列挙された二書類を再び指定している。",
+"related": "令第二条第三項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2057cabfd9",
+"check": "reading",
+"unit": 46,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "確認的な重複規定",
+"reason": "令第2条第3項は貸借対照表・損益計算書に加え「その他の内閣府令で定める書類」の添付を求める。府令が既出の二書類を再掲しても添付範囲は変わらず、適用を誤らせる実害もない。確認的な再掲にすぎず、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.008528,
+"confirmed": false,
+"unit_id": "508M60000002072|main|12|1||",
+"unit_label": "第12条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03986025,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "326AC0100000246",
+"units": 312,
+"chars": 17431,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 110,
+"law": "326AC0100000246",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該樹木採取区を表示する図面と併せてこれらを公示しなければならない",
+"fix": "当該樹木採取区を表示する図面と併せてその旨を公示しなければならない",
+"explanation": "「これら」が指す複数の事項が示されていない。前項の規定による指定の旨を公示する文脈である。",
+"related": "U109",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F64d7d9ec3f",
+"check": "reading",
+"unit": 110,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指示語の先行事項欠落の疑い",
+"reason": "提示された第2項では「これら」に対応する列挙(指定の旨、所在、面積など)が前にない。ただ、現行条文では前に公示事項が置かれている可能性があり、今回の本文は抽出時にその部分が欠けたとも考えられる。与えられた本文だけでは、条文自体の誤りか抽出の欠落かを判断できない。",
+"v_fix": "",
+"v_cost": 0.01183,
+"confirmed": false,
+"unit_id": "326AC0100000246|main|8_6|2||",
+"unit_label": "第8の6条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0864695,
+"errors": 0,
+"error_messages": []
+}

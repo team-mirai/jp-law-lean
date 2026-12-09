@@ -1,0 +1,15 @@
+{
+"law": "116DT0000000027",
+"units": 1,
+"chars": 20,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.0020905,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "410M50000100004",
+"units": 157,
+"chars": 9097,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 142,
+"law": "410M50000100004",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "旧師範教育令（明治二十年勅令第三百四十六号）",
+"fix": "旧師範教育令（明治三十年勅令第三百四十六号）",
+"explanation": "旧師範教育令の法令番号は明治三十年勅令第三百四十六号であり、制定年が誤っている。",
+"related": "",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F1e7e6fefa0",
+"check": "reading",
+"unit": 142,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "法令番号の年の誤記",
+"reason": "旧師範教育令は明治30年(1897年)10月の勅令第346号である。明治20年勅令第346号という法令は存在せず、「明治二十年」は「明治三十年」の誤記と考えられる。同条第3号の昭和18年勅令第109号は同令の全面改正であり、第5号は改正前の旧令を指すため、明治30年勅令第346号とするのが整合的である。対象の特定は可能で意味は通じるため、影響は小さい。",
+"v_fix": "「旧師範教育令（明治三十年勅令第三百四十六号）」に改める。",
+"v_cost": 0.009126,
+"r_verdict": "upheld",
+"r_reason": "附則第7条第1項第5号には「旧師範教育令（明治二十年勅令第三百四十六号）」とあるが、勅令第346号の師範教育令が制定されたのは明治30年である（明治20年の勅令は第68号までしか存在しない）。したがって、条文上の「明治二十年」は「明治三十年」の明白な誤記であり、指摘の通り条文の誤りと言い切れる。",
+"r_decisive": "4",
+"r_cost": 0.013838,
+"confirmed": true,
+"unit_id": "410M50000100004|suppl|7|1|5|",
+"unit_label": "附則第7条第1項第5号",
+"scope": "suppl"
+}
+],
+"cost": 0.06835000000000001,
+"errors": 0,
+"error_messages": []
+}

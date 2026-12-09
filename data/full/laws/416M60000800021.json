@@ -1,0 +1,50 @@
+{
+"law": "416M60000800021",
+"units": 78,
+"chars": 4445,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 49,
+"law": "416M60000800021",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "株式交付に際して株式を発行しようとする理由",
+"fix": "株式交付に際して新株予約権を発行しようとする理由",
+"explanation": "第4項は株式交付に際しての新株予約権の発行の認可申請に関する規定であり、発行しようとする新株予約権の理由を求めるべき箇所である。",
+"related": "U42",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd074a969b9",
+"check": "reading",
+"unit": 49,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "strong",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第4項は株式交付に際しての新株予約権の発行の認可申請を定め、第2号・第3号・第5号も新株予約権の発行を扱う。対応する第3項第7号は「新株予約権を発行しようとする理由」であり、第4項第7号だけが第2項第7号と同じ「株式を発行しようとする理由」となっていて、項の趣旨と整合しない。",
+"v_fix": "第4項第7号を「株式交付に際して新株予約権を発行しようとする理由」に改める。",
+"v_cost": 0.010484,
+"r_verdict": "upheld",
+"r_reason": "第4項柱書は「株式交付に際しての新株予約権の発行」の認可を定めており、同項各号は新株予約権の発行に係る記載事項である。それにもかかわらず第7号が「株式を発行しようとする理由」となっているのは、明らかな立法過誤（改正時の修正漏れ）である。新株予約権の認可申請において株式の発行理由を記載させる合理性はなく、いずれの観点からも指摘を覆すことはできないため。",
+"r_decisive": "",
+"r_cost": 0.021946,
+"confirmed": true,
+"unit_id": "416M60000800021|main|1_2|4|7|",
+"unit_label": "第1の2条第4項第7号",
+"scope": "main"
+}
+],
+"cost": 0.04977425,
+"errors": 0,
+"error_messages": []
+}

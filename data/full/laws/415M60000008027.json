@@ -1,0 +1,46 @@
+{
+"law": "415M60000008027",
+"units": 236,
+"chars": 14762,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 41,
+"law": "415M60000008027",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "構造が容易に壊れにくく、かつ、",
+"fix": "構造が壊れにくく、かつ、",
+"explanation": "「壊れにくく」に「容易に」を重ねており、表現が不自然である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdab3bd97ff",
+"check": "reading",
+"unit": 41,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "not_error",
+"reason": "「構造が容易に壊れにくく」は「構造が容易には壊れない」という趣旨で、「容易に〜にくい」は日本語として許容される通常の言い回しである。郵便法施行規則の郵便差出箱の基準にも同趣旨の表現があり、意味も明確で、適用を誤らせる恐れもない。誤記ではなく、修正すべき条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.003796,
+"confirmed": false,
+"unit_id": "415M60000008027|main|8|1|1|",
+"unit_label": "第8条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.077038,
+"errors": 0,
+"error_messages": []
+}

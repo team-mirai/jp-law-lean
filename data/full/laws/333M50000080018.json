@@ -1,0 +1,50 @@
+{
+"law": "333M50000080018",
+"units": 182,
+"chars": 10771,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 36,
+"law": "333M50000080018",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "次項から第九項までに定めるもののほか",
+"fix": "次項から第八項までに定めるもののほか",
+"explanation": "第七条は第八項までであり、第九項は存在しない。",
+"related": "U47",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fce1f107c92",
+"check": "reading",
+"unit": 36,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "存在しない項への参照(項ずれ)",
+"reason": "第7条は第8項までで、第9項はありません。第1項の「次項から第九項まで」は、過去の改正で項が削除されて繰り上がった際に直し漏れが生じたものとみられます。「第八項まで」と読めば意味は通じ、適用を誤らせるほどではありませんが、参照先の記載としては誤りです。",
+"v_fix": "「次項から第九項までに定めるもののほか」を「次項から第八項までに定めるもののほか」に改める。",
+"v_cost": 0.016936,
+"r_verdict": "upheld",
+"r_reason": "過去の改正（座高の検査の廃止等）で旧第3項が削除され、第4項以降が繰り上がった際、第1項の「第九項」を「第八項」に改める改正が漏れたことによる明白な誤りです。提供された現行条文の通り、第7条は第8項までしかなく、存在しない項を参照しています。法制執務上も存在しない条項を引用する慣行はなく、どの観点からも指摘を反証できません。",
+"r_decisive": "1",
+"r_cost": 0.018546,
+"confirmed": true,
+"unit_id": "333M50000080018|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.08796100000000001,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "325M50000042002",
+"units": 71,
+"chars": 2653,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "325M50000042002",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "利息附債権無利息債権の別及び利息附債権であるときは、その利率",
+"fix": "利息附債権と無利息債権の別及び利息附債権であるときは、その利率",
+"explanation": "対比する「利息附債権」と「無利息債権」の間に、両者をつなぐ語が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0afeab025b",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第7号「利息附債権無利息債権の別」は、「利息附債権」と「無利息債権」を並べて「の別」と続けているが、両者の間に「又は」などの接続語がない。通常は「利息附債権又は無利息債権の別」と書く。ただし原文に当初からこの形で出ている可能性があり、意味は通じるので影響は軽微。",
+"v_fix": "「利息附債権又は無利息債権の別及び利息附債権であるときは、その利率」とする。",
+"v_cost": 0.00437,
+"r_verdict": "refuted",
+"r_reason": "提示された条文の通り、第5条第1項第7号は「利息附債権無利息債権の別」と規定されています。昭和25年制定の古い法令においては、対概念を接続語なしでそのまま並べる表現が用いられることがあり、原文どおりの正しい記述です。意味も明確に通じるため、現行条文の誤りとは言えません。",
+"r_decisive": "1",
+"r_cost": 0.015296,
+"confirmed": false,
+"unit_id": "325M50000042002|main|5|1|7|",
+"unit_label": "第5条第1項第7号",
+"scope": "main"
+}
+],
+"cost": 0.03011275,
+"errors": 0,
+"error_messages": []
+}

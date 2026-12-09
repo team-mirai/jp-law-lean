@@ -1,0 +1,50 @@
+{
+"law": "325AC1000000222",
+"units": 14,
+"chars": 1204,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "325AC1000000222",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "伊東国際観光温泉文化都市事業の状況を報告しなければならない。",
+"fix": "伊東国際観光温泉文化都市建設事業の状況を報告しなければならない。",
+"explanation": "第2条第2項で定義された事業名の「建設」が欠けている。",
+"related": "U2, U8",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5a842d94ea",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "定義語の脱字",
+"reason": "第2条第2項は「伊東国際観光温泉文化都市建設事業」を定義し、第6条第1項もこの語を使っている。第2項だけ「建設」が抜けた「伊東国際観光温泉文化都市事業」となっており、定義された語と一致しない。文脈から同じ事業を指すと分かるので意味は通じるが、用語の誤脱である。",
+"v_fix": "「伊東国際観光温泉文化都市事業の状況」を「伊東国際観光温泉文化都市建設事業の状況」に改める。",
+"v_cost": 0.007274,
+"r_verdict": "upheld",
+"r_reason": "提示された本文によれば、第2条第2項で「伊東国際観光温泉文化都市建設事業」が定義され、第6条第1項でもその名称が使用されています。しかし、第6条第2項では「建設」が脱落し「伊東国際観光温泉文化都市事業」となっており、定義された用語と一致しません。文脈上同じ事業を指すことは明らかであり、他の観点からもこれを正当化する理由は見当たらず、明らかな用語の誤脱・不整合と言い切れるため、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.02669,
+"confirmed": true,
+"unit_id": "325AC1000000222|main|6|2||",
+"unit_label": "第6条第2項",
+"scope": "main"
+}
+],
+"cost": 0.042124499999999995,
+"errors": 0,
+"error_messages": []
+}

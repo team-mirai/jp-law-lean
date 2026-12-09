@@ -1,0 +1,46 @@
+{
+"law": "419AC0000000052",
+"units": 192,
+"chars": 18724,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 65,
+"law": "419AC0000000052",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第二十二条第一項に規定する特定居住拠点施設に関する事項及び特定居住重点地区の区域",
+"fix": "第二十二条第一項に規定する特定居住拠点施設に関する事項及び当該特定居住拠点施設に係る重点地区の区域",
+"explanation": "「特定居住重点地区」は、第二十二条第一項において、同項限りの用語として定義されているため、本項ではその定義を使えない。",
+"related": "第22条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F291b3ca1b7",
+"check": "reading",
+"unit": 65,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "定義の適用範囲の読み違い",
+"reason": "第22条第1項の括弧書は「以下この項において『特定居住重点地区』という」と定義しており、定義の効力は同項内に限られる。しかし第5条第10項は、第22条第1項に規定する特定居住拠点施設に関する事項及び特定居住重点地区の区域と書き、同項に規定するものを指す。この書き方は、他条で限定定義された語を引用する通常の方法で、定義の範囲を超えた使用ではない。第5条第10項の「第二十二条第一項に規定する」は特定居住重点地区にも及ぶと読める。したがって条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.012988,
+"confirmed": false,
+"unit_id": "419AC0000000052|main|5|10||",
+"unit_label": "第5条第10項",
+"scope": "main"
+}
+],
+"cost": 0.095028,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "328M50000400043",
+"units": 189,
+"chars": 12031,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 148,
+"law": "328M50000400043",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "事業承継届出書」と、「工場または事業場の所在地を管轄する経済産業局長を経由して、経済産業大臣」",
+"fix": "事業承継届出書」と、「工場又は事業場の所在地を管轄する経済産業局長を経由して、経済産業大臣」",
+"explanation": "第八条の該当箇所は「工場又は事業場」であり、読み替え元の文言と一致しない。",
+"related": "第8条",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcd09d6a965",
+"check": "reading",
+"unit": 148,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "読み替え規定における表記ゆれ(又は/または)",
+"reason": "第21条第1項の読み替え規定は、第8条の文言「工場又は事業場の所在地を管轄する経済産業局長を経由して、経済産業大臣」を「工場または事業場の所在地を管轄する経済産業局長を経由して、経済産業大臣」と引用している。「又は」と「または」の表記が異なるだけで、意味は同じ。他の条(第9条・第13条・第14条)は「または」表記であり、同じ引用文言で統一されているため、実質的な不整合はない。読み替えの適用上も支障はなく、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.007018,
+"confirmed": false,
+"unit_id": "328M50000400043|main|21|1||",
+"unit_label": "第21条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0492895,
+"errors": 0,
+"error_messages": []
+}

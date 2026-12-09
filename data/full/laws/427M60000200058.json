@@ -1,0 +1,46 @@
+{
+"law": "427M60000200058",
+"units": 147,
+"chars": 10691,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 21,
+"law": "427M60000200058",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "登録に係る特定農林水産物等に地理的表示を使用する者",
+"fix": "登録に係る特定農林水産物等に係る地理的表示を使用する者",
+"explanation": "法第三条第二項第一号は、登録産品を原料とする加工品又はその包装等に、当該産品に係る地理的表示を使用する場合を規定している。",
+"related": "法第三条第二項第一号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4b2377b33a",
+"check": "reading",
+"unit": 21,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "本項は冒頭で「法第三条第二項第一号の農林水産物等又はその包装等において」と対象を加工品等に限定している。したがって「登録に係る特定農林水産物等に(係る)地理的表示を使用する者」は、その加工品等に地理的表示を使用する者を指すと読めて、意味は通じる。法第三条第二項第一号が加工品への使用を定めていることと矛盾せず、語の欠落により意味が変わるとも言えない。",
+"v_fix": "",
+"v_cost": 0.015222,
+"confirmed": false,
+"unit_id": "427M60000200058|main|4_2|1||",
+"unit_label": "第4の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.07682975,
+"errors": 0,
+"error_messages": []
+}

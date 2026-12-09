@@ -1,0 +1,46 @@
+{
+"law": "502M60000408002",
+"units": 58,
+"chars": 3355,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 17,
+"law": "502M60000408002",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "集合体（法第二条第一項第一号に掲げる特定高度情報通信技術活用システムに限る。）",
+"fix": "集合体（法第二条第一項第一号に掲げる特定高度情報通信技術活用システムに係るものに限る。）",
+"explanation": "括弧内が、システムの一部を構成する集合体を、システムそのものに限定する文言になっている。対象とするシステムに係る集合体である旨を補う必要がある。",
+"related": "U19～U28",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb1dcf3cbd1",
+"check": "reading",
+"unit": 17,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書きの読み違い",
+"reason": "括弧内の「法第二条第一項第一号に掲げる特定高度情報通信技術活用システムに限る」は、主務省令で定める集合体の対象を第一号のシステム(全国5G・ローカル5G)に限る趣旨である。「集合体」自体をシステムそのものに限定するものではない。集合体は各号で「当該システムの区分に応じ」定められ、システムの一部を構成する設備等を指すことが明らかである。法2条2項の「当該システムの一部を構成する」という要件は法律側にあり、省令で補う必要はない。通常の法令の書き方であり、誤りではない。",
+"v_fix": "",
+"v_cost": 0.005808,
+"confirmed": false,
+"unit_id": "502M60000408002|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02295225,
+"errors": 0,
+"error_messages": []
+}

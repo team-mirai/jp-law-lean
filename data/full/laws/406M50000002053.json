@@ -1,0 +1,46 @@
+{
+"law": "406M50000002053",
+"units": 36,
+"chars": 2510,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 23,
+"law": "406M50000002053",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "聴聞の期日に出頭した当事者、参加人、代理人及び補佐人（以下この項において「聴聞関係者」という。）",
+"fix": "当事者、参加人、代理人及び補佐人（以下この項において「聴聞関係者」という。）のうち聴聞の期日に出頭した者",
+"explanation": "「聴聞関係者」を出頭した者に限って定義しているため、次号の「聴聞の期日に出頭しなかった聴聞関係者」に該当する者がいない。",
+"related": "U24",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd7fa6bd325",
+"check": "reading",
+"unit": 23,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義の範囲の読み違い",
+"reason": "第4号の括弧書は呼称を導入するだけで、「聴聞関係者」は当事者・参加人・代理人・補佐人という地位の者を指すと読める。第5号の「出頭しなかった聴聞関係者」も整合的に解釈でき、適用に支障がない。他府省の規則にも同様の書きぶりがあり、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.00766,
+"confirmed": false,
+"unit_id": "406M50000002053|main|11|1|4|",
+"unit_label": "第11条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.019683,
+"errors": 0,
+"error_messages": []
+}

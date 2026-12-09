@@ -1,0 +1,46 @@
+{
+"law": "324AC0000000099",
+"units": 157,
+"chars": 11994,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 129,
+"law": "324AC0000000099",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "第十八条第二項又は第二十一条第七項の規定により航路標識を収用する場合",
+"fix": "第十八条第二項又は第二十一条第七項の規定により航路標識を直接に管理する場合の補償額の定めを追加する。",
+"explanation": "第37条第1項は両規定による損失を補償対象とするが、第1号は収用の場合の額しか定めておらず、直接管理による損失の補償額が定まらない。",
+"related": "U128、第18条第2項、第21条第7項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F0e898f2eaa",
+"check": "reading",
+"unit": 129,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "not_error",
+"reason": "第37条第1項は「第十八条」「第二十一条第六項若しくは第七項」の規定によって生じた損失を補償対象とする。第18条第2項・第21条第7項は「直接に管理し、又は収用する」ことを定めるが、補償額の算定が定められているのは収用の場合だけである。直接管理は航路標識の管理を国が引き受けるもので、通常は所有権の移転を伴わず、補償すべき損失が生じない。生じる場合も、一般の損失補償の法理で扱える。収用に限って額を定めるのは立法上の意図的な整理と読め、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.011496,
+"confirmed": false,
+"unit_id": "324AC0000000099|main|37|1|1|",
+"unit_label": "第37条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.06964875000000001,
+"errors": 0,
+"error_messages": []
+}

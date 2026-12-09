@@ -1,0 +1,45 @@
+{
+"law": "430M60000100005",
+"units": 426,
+"chars": 32901,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 425,
+"law": "430M60000100005",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該診療所の病床を令和六年三月三十一日までの間に転換を行って",
+"fix": "当該診療所の病床を令和六年三月三十一日までの間に転換して",
+"explanation": "「病床を転換を行って」は助詞「を」が重なり、文の構成が不整合になっている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Feb5bc43d74",
+"check": "reading",
+"unit": 425,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(「転換を行って」は一つの動作名詞句)",
+"reason": "「当該診療所の病床を……転換を行って」は、「病床を」が「転換」を修飾する目的関係で、「転換を行う」という一つのまとまりになっている。助詞「を」が二度出ても、「病床を(転換する)」と「転換を行う」が別々の役割を持つため、文として成立している。法令では「病床を転換を行って」のような言い回しは珍しくなく、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004414,
+"confirmed": false,
+"unit_id": "430M60000100005|suppl|11|1||",
+"unit_label": "附則第11条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.16948175000000001,
+"errors": 0
+}

@@ -1,0 +1,46 @@
+{
+"law": "327AC0000000229",
+"units": 398,
+"chars": 41286,
+"requests": 11,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 285,
+"law": "327AC0000000229",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "登記所又は市町村の事務所について、この法律による買収",
+"fix": "登記所又は市町村の事務所において、この法律による買収",
+"explanation": "簿書の閲覧等を行う場所を示す文脈なので、「について」ではなく「において」とするのが適切です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1a6669f047",
+"check": "reading",
+"unit": 285,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(法令の慣行どおり)",
+"reason": "「登記所又は市町村の事務所について、…必要な簿書を閲覧し、又は謄本若しくは登記事項証明書の交付を受けることができる」は、閲覧等の対象となる簿書の所在先を示す定型的な書き方である。「について」は「その事務所に関して、そこにある簿書を」の意で、職員の権限を定める規定として自然であり、意味も通る。「において」への変更は不要で、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.00358,
+"confirmed": false,
+"unit_id": "327AC0000000229|main|48|1||",
+"unit_label": "第48条第1項",
+"scope": "main"
+}
+],
+"cost": 0.20094674999999998,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "505M60000052001",
+"units": 126,
+"chars": 11748,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 67,
+"law": "505M60000052001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "定期に又は随時に、監査することとしていること。",
+"fix": "定期に又は随時に、監査する措置",
+"explanation": "U65は各細分に掲げる「措置が講じられていること」を確認する規定だが、本細分の「監査することとしていること」は「措置が講じられている」に接続しない。",
+"related": "U65、U66",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9634f93104",
+"check": "reading",
+"unit": 67,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "本号は「次に掲げる措置が講じられていることを確認するために必要な措置を講じているとき」であり、(2)の「監査することとしていること」は、その「措置」の内容を示す体言止め的な列挙である。「措置」への接続が多少ぎこちなくても、同種の規定(重要維持管理等の委託の際の措置を定める条項)と同様の書き方で、(2)は「手順を定め…監査することとしている」という措置を指すと読める。意味が通じ、適用を誤らせることもないため、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.005186,
+"confirmed": false,
+"unit_id": "505M60000052001|main|17|1|2|2",
+"unit_label": "第17条第1項第2号(2)",
+"scope": "main"
+}
+],
+"cost": 0.057795,
+"errors": 0,
+"error_messages": []
+}

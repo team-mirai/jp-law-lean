@@ -1,0 +1,15 @@
+{
+"law": "427M60000002017",
+"units": 22,
+"chars": 1222,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.0071905,
+"errors": 0,
+"error_messages": []
+}

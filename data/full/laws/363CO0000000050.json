@@ -1,0 +1,50 @@
+{
+"law": "363CO0000000050",
+"units": 44,
+"chars": 29426,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 40,
+"law": "363CO0000000050",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "ニッケル八十／量日｜七グラム",
+"fix": "ニッケル八十／量目｜七グラム",
+"explanation": "貨幣の重量を示す欄であり、同じ表の他の箇所では「量目」と記載されている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fbc8fe3a9b3",
+"check": "reading",
+"unit": 40,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字（量目→量日）",
+"reason": "別表第一の貨幣の重量欄は他の箇所すべてで「量目」と記載されている。指摘箇所の「量日」は「目」を「日」と書き誤った誤字で、意味は通じるが表の項目名として不整合である。これは条文の誤りと認められる。ただし、原本の誤りか抽出時の誤りかは本文だけでは確定できない。",
+"v_fix": "「量日」を「量目」に改める。",
+"v_cost": 0.023048,
+"r_verdict": "upheld",
+"r_reason": "提示された本文には確かに「量日｜七グラム」という記載が存在します。しかし、同表の他のすべての箇所では貨幣の重量を示す項目名として「量目」が使われています。文脈上ここだけ「量日」とする合理的な理由は一切なく、字形が極めて似ていることからスキャンや抽出時の明らかな誤字（データ上の誤り）と認められます。したがって、不整合・誤りであるとする校閲者の判断はどの観点からも崩せません。",
+"r_decisive": "1",
+"r_cost": 0.027436,
+"confirmed": true,
+"unit_id": "363CO0000000050|appdx:0||||",
+"unit_label": "別表第一",
+"scope": "appdx:0"
+}
+],
+"cost": 0.09735475,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "506M60000100106",
+"units": 36,
+"chars": 4751,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 29,
+"law": "506M60000100106",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "電子計算機その他の機器に表示及び書面を作成できる措置",
+"fix": "電子計算機その他の機器に表示し、及び書面を作成できる措置",
+"explanation": "「表示」と「書面を作成」を並列させるには、「表示し」とする必要がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F7a0e701c36",
+"check": "reading",
+"unit": 29,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "慣行どおりの表現",
+"reason": "「電子計算機その他の機器に表示及び書面を作成できる措置」は、電子文書法関連の各省令で広く使われる定型表現である。「出力することにより、…使用に係る電子計算機その他の機器に表示」し、また「書面を作成」できる措置、という意味が読み取れ、「表示」と「書面を作成」の並列も通常の書き方で意味は通じる。「表示し」とする必要はなく、誤りではない。",
+"v_fix": "",
+"v_cost": 0.005364,
+"confirmed": false,
+"unit_id": "506M60000100106|main|12|5||",
+"unit_label": "第12条第5項",
+"scope": "main"
+}
+],
+"cost": 0.023318250000000002,
+"errors": 0,
+"error_messages": []
+}

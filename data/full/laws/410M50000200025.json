@@ -1,0 +1,50 @@
+{
+"law": "410M50000200025",
+"units": 25,
+"chars": 910,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "410M50000200025",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "事業計画又は収支予算の変更の認可の申請を受けようとするときは",
+"fix": "事業計画又は収支予算の変更の認可を受けようとするときは",
+"explanation": "推進法人が受けるのは認可であり、認可の申請を受けるのではない。",
+"related": "法第11条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F50028ba3bd",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "法第11条第1項後段は推進法人が都道府県知事の「認可を受ける」と定めており、第3条第1項も「認可を受けようとするときは」と書く。第4条第1項の「認可の申請を受けようとするとき」では、申請を受ける側のように読めて不自然である。「の申請」は余分な語と考えられる。ただし意味は通じるので影響は小さい。",
+"v_fix": "「事業計画又は収支予算の変更の認可を受けようとするときは」とする。",
+"v_cost": 0.007624,
+"r_verdict": "upheld",
+"r_reason": "提示された第4条第1項の本文には「認可の申請を受けようとするときは」と記載されています。しかし、法第11条第1項後段の規定により推進法人が受けるのは「認可」であり、申請書を提出する主体である推進法人が「申請を受ける」とするのは文脈上明らかに不自然です。第3条第1項の「認可を受けようとするときは」との整合性からも、「の申請」は不要な語であると認められるため、指摘は妥当であり崩せません。",
+"r_decisive": "",
+"r_cost": 0.023166,
+"confirmed": true,
+"unit_id": "410M50000200025|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.037613,
+"errors": 0,
+"error_messages": []
+}

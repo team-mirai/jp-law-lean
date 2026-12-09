@@ -1,0 +1,45 @@
+{
+"law": "423M60000008095",
+"units": 103,
+"chars": 12228,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 54,
+"law": "423M60000008095",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "次条及び第十七条において同じ。",
+"fix": "「第十七条」の参照先を要確認。",
+"explanation": "第十七条には、ここで定義する「周波数」という語が現れないため、同条における定義の適用先がない。",
+"related": "第17条",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F82e8c8a379",
+"check": "reading",
+"unit": 54,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "定義の適用先条文の過剰な列挙",
+"reason": "「次条及び第十七条において同じ」は、定義語を後続条で同じ意味に用いるための書き方である。第17条本文に「搬送波の受信者端子における周波数」の語が現れないのは確かだが、意味を誤らせる害はなく、改正の経緯で残った過剰な参照にとどまる。現行条文として直すべき誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.01175,
+"confirmed": false,
+"unit_id": "423M60000008095|main|14|1||",
+"unit_label": "第14条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0679645,
+"errors": 0
+}

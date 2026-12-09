@@ -1,0 +1,50 @@
+{
+"law": "212M10000808000",
+"units": 367,
+"chars": 14399,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 306,
+"law": "212M10000808000",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "所管地方運輸局長ニ実施ノ月日ヲ提出スベシ",
+"fix": "実施ノ月日ヲ記載シ所管地方運輸局長ニ之ヲ提出スベシ",
+"explanation": "発着時刻表を添付して提出する文脈で、実施の月日を提出することになっている。実施の月日を記載して提出すべきである。",
+"related": "U304、U305",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F72ff6661c4",
+"check": "reading",
+"unit": 306,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "第3項は「発着時刻表を添付し所管地方運輸局長に実施ノ月日ヲ提出スベシ」とあり、「月日」は提出する物ではなく記載する事項である。第1項・第2項は「実施ノ月日ヲ記載シ…提出スヘシ」と書かれており、第3項だけ「記載シ」が脱落して動詞が不自然になっている。意味は通じるが、前2項と比べると不整合である。",
+"v_fix": "「発着時刻表(第八号様式ノ二)ヲ添付シ実施ノ月日ヲ記載シ所管地方運輸局長ニ提出スベシ」と改める。",
+"v_cost": 0.004546,
+"r_verdict": "refuted",
+"r_reason": "第3項の「実施ノ月日ヲ提出スベシ」は、「実施の月日を（情報として）提出（届出）せよ」という意味で十分に意味が通じ、実務上も意図どおりに機能します。第1項・第2項と表現が異なるものの、古い法令では情報の提示を「提出」と表現することがあり、現行法令として長年運用されている以上、明白な誤りや修正すべき不整合とは言い切れません。",
+"r_decisive": "3",
+"r_cost": 0.029238,
+"confirmed": false,
+"unit_id": "212M10000808000|main|24|3||",
+"unit_label": "第24条第3項",
+"scope": "main"
+}
+],
+"cost": 0.10264174999999999,
+"errors": 0,
+"error_messages": []
+}

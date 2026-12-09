@@ -1,0 +1,45 @@
+{
+"law": "328CO0000000296",
+"units": 149,
+"chars": 9895,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 127,
+"law": "328CO0000000296",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "前項の申請書に同項第二号から第六号までに掲げる事項のいずれかを記載したときは",
+"fix": "前項の申請書に同項第二号から第七号までに掲げる事項のいずれかを記載したときは",
+"explanation": "公益信託は受益者の定めのない信託であるが、その旨を記載する第七号が、受益者の氏名等の記載を不要とする場合に含まれていない。",
+"related": "U116、U121、U122",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F50a6a91acd",
+"check": "reading",
+"unit": 127,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(誤検出)",
+"reason": "公益信託に関する法律上の公益信託は、信託法第258条第1項の受益者の定めのない信託を前提とする(私の記憶による)。そのため公益信託の申請書には第1項第6号の「受益者の定めのない信託である旨」も記載され、第2項の「第二号から第六号まで」で受益者の氏名等の記載を省く場合は足りる。第7号を加えなくても漏れは生じない。",
+"v_fix": "",
+"v_cost": 0.011452,
+"confirmed": false,
+"unit_id": "328CO0000000296|main|49|2||",
+"unit_label": "第49条第2項",
+"scope": "main"
+}
+],
+"cost": 0.045804250000000005,
+"errors": 0
+}

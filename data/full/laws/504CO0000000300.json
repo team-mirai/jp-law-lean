@@ -1,0 +1,46 @@
+{
+"law": "504CO0000000300",
+"units": 34,
+"chars": 4131,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 23,
+"law": "504CO0000000300",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "同法第十八条第二項の規定により行われる同法第十一条第八号に掲げる葬祭扶助",
+"fix": "同法第十八条第二項の規定により行われる同法第十一条第一項第八号に掲げる葬祭扶助",
+"explanation": "生活保護法第十一条の各号は第一項に属するため、第八号の引用に「第一項」が欠けている。",
+"related": "U1",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd173deef24",
+"check": "reading",
+"unit": 23,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "項番号の省略(慣行的表記)",
+"reason": "生活保護法第11条の各号は第1項(項番号なし)に属するが、号だけを「第十一条第八号」と引いても意味は一義的に定まる。直前に「同項」とあり文脈上も第1項が前提で、適用を誤らせるおそれはない。厳密さの問題にとどまり、直すべき誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.009048,
+"confirmed": false,
+"unit_id": "504CO0000000300|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0332485,
+"errors": 0,
+"error_messages": []
+}

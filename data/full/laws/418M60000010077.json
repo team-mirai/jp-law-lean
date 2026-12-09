@@ -1,0 +1,50 @@
+{
+"law": "418M60000010077",
+"units": 187,
+"chars": 13120,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 58,
+"law": "418M60000010077",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "裁定書の謄本を送達をする場合において",
+"fix": "裁定書の謄本を送達する場合において",
+"explanation": "「裁定書の謄本を送達をする」と、目的語と動詞の間に不要な「を」がある。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc62687b739",
+"check": "reading",
+"unit": 58,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「裁定書の謄本を送達をする」は、目的語を示す「を」と、名詞「送達」に付く「を」が重なっている。「送達する」とも「謄本の送達をする」とも書けるのに、どちらでもない形になっている。意味は通じるが、文法的に冗長な書き誤りと考えられる。第2項は「謄本を発送したとき」と書いており、体裁もそろっていない。",
+"v_fix": "「裁定書の謄本を送達する場合において」に改める。",
+"v_cost": 0.00853,
+"r_verdict": "upheld",
+"r_reason": "提示された本文には指摘どおり「裁定書の謄本を送達をする」とあり、助詞「を」が連続する二重ヲ格となっています。法制執務の慣行として「謄本の送達をする」または「謄本を送達する」とするのが適切であり、第2項の「謄本を発送した」との整合性も取れていません。意味は通じるものの、文法的に冗長な書き誤りとする判断はどの観点からも崩せません。",
+"r_decisive": "",
+"r_cost": 0.036556,
+"confirmed": true,
+"unit_id": "418M60000010077|main|14|1||",
+"unit_label": "第14条第1項",
+"scope": "main"
+}
+],
+"cost": 0.11247499999999999,
+"errors": 0,
+"error_messages": []
+}

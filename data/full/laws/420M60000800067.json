@@ -1,0 +1,46 @@
+{
+"law": "420M60000800067",
+"units": 52,
+"chars": 3398,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 18,
+"law": "420M60000800067",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第一条第一項の申請書の副本及びその添付書類を添えて行うものとする",
+"fix": "第一条第一項又は第六条第一項の申請書のうち当該認定の申請に係るものの副本及びその添付書類を添えて行うものとする",
+"explanation": "前項は変更の認定も対象とするが、この項は当初の認定申請書だけを指している。変更の認定の場合に、変更認定申請書を添付する規定になっていない。",
+"related": "U17、U27",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff61a317403",
+"check": "reading",
+"unit": 18,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "変更認定の場合の参照先の読み違い",
+"reason": "第3条第2項が「第一条第一項の申請書」とだけ書くのは、この省令でよくある書き方です。変更の認定申請は、第一条の規定を読み替えて準用する形で定められているのが通常です。その場合、変更の認定でも副本を添えると読めます。変更認定の規定は本文に示されておらず、条文の誤りとは断定できません。",
+"v_fix": "",
+"v_cost": 0.010868,
+"confirmed": false,
+"unit_id": "420M60000800067|main|3|2||",
+"unit_label": "第3条第2項",
+"scope": "main"
+}
+],
+"cost": 0.030751,
+"errors": 0,
+"error_messages": []
+}

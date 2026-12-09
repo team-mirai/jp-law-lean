@@ -1,0 +1,46 @@
+{
+"law": "342M50004000037",
+"units": 231,
+"chars": 12915,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 191,
+"law": "342M50004000037",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "マンホール（雨水吐室及び伏越室を含む。以下同じ。）汚水ます及び雨水ますの数",
+"fix": "マンホール（雨水吐室及び伏越室を含む。以下同じ。）、汚水ます及び雨水ますの数",
+"explanation": "マンホールと汚水ますを列挙する箇所に読点が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5dd4fc28f8",
+"check": "reading",
+"unit": 191,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "並列の読点省略(括弧書き直後)",
+"reason": "「マンホール（…。以下同じ。）汚水ます及び雨水ますの数」は、括弧書きが直前にあるため、その後の読点が省かれた表記と読める。括弧の後に読点を打たない書き方は法令文で珍しくなく、「マンホール、汚水ます及び雨水ます」という意味は明確である。意味が変わる誤りではなく、原文どおりの表記と見られるため、条文の誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.005974,
+"confirmed": false,
+"unit_id": "342M50004000037|main|20|2|3|",
+"unit_label": "第20条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.06735925000000001,
+"errors": 0,
+"error_messages": []
+}

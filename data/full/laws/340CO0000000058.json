@@ -1,0 +1,46 @@
+{
+"law": "340CO0000000058",
+"units": 6,
+"chars": 24841,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "340CO0000000058",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "岐阜県吉城郡河合村同県大野村白川村",
+"fix": "岐阜県吉城郡河合村同県大野郡白川村",
+"explanation": "三百六十号の経過地で、「大野村白川村」となっています。別表百五十六号では白川村は大野郡に属しています。",
+"related": "別表百五十六号",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdead5ae706",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "提示本文に該当箇所がなく確認できない",
+"reason": "提示された別表は百六十八号で途切れており、三百六十号の経過地の記載が含まれていない。そのため「同県大野村白川村」という文字列が現行条文にあるのか、抽出の欠落なのかを確認できない。白川村が大野郡に属する点は別表百五十六号の「同郡白川村」から読み取れ、「大野村」に郡名が欠けているなら脱字の疑いはある。ただし本文で裏づけられないため断定できない。",
+"v_fix": "現行の三百六十号の原文を確認する。「大野村」となっていれば「同県大野郡白川村」に改めるのが適切。",
+"v_cost": 0.034616,
+"confirmed": false,
+"unit_id": "340CO0000000058|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.08221075,
+"errors": 0,
+"error_messages": []
+}

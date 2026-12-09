@@ -1,0 +1,50 @@
+{
+"law": "414CO0000000379",
+"units": 85,
+"chars": 5650,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 62,
+"law": "414CO0000000379",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "補償金支払開始の登記の抹消の申請をする場合には",
+"fix": "補償金支払手続開始の登記の抹消の申請をする場合には",
+"explanation": "法第百六十三条の三十三第五項及び前項では、抹消の対象を「補償金支払手続開始の登記」としている。",
+"related": "U61、法第163条の33第5項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F52d61b3fa0",
+"check": "reading",
+"unit": 62,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第12条第2項は「補償金支払開始の登記」とするが、同条第1項および法第163条の33第5項はいずれも「補償金支払手続開始の登記」と規定している。「手続」が脱落しており、同一の登記を指す用語が不統一である。誤読の余地は小さく意味は通じるが、条文上の誤記と判断できる。",
+"v_fix": "「補償金支払開始の登記」を「補償金支払手続開始の登記」に改める。",
+"v_cost": 0.004206,
+"r_verdict": "upheld",
+"r_reason": "本文との照合により、法第163条の33第5項及び政令第12条第1項では「補償金支払手続開始の登記」と規定されているのに対し、同条第2項では「手続」が脱落し「補償金支払開始の登記」となっていることが確認できる。同一の登記を指す名称は統一されるべきであり、条文上の誤記であるため指摘は覆らない。",
+"r_decisive": "1",
+"r_cost": 0.01508,
+"confirmed": true,
+"unit_id": "414CO0000000379|main|12|2||",
+"unit_label": "第12条第2項",
+"scope": "main"
+}
+],
+"cost": 0.047637,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "353M50000002048",
+"units": 30,
+"chars": 2111,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 20,
+"law": "353M50000002048",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "道路における安全と円滑に支障を及ぼす",
+"fix": "道路における交通の安全と円滑に支障を及ぼす",
+"explanation": "「安全と円滑」の対象となる「交通の」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F21500f177f",
+"check": "reading",
+"unit": 20,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "「道路における安全と円滑」では、何の安全と円滑かが不明である。道路交通法第1条など、道路上の規律に通常用いられる表現は「道路における交通の安全と円滑」である。検査場所の選定が道路交通に支障を与えないようにする趣旨は読み取れるため、意味は通じる。欠落は軽微な語の脱漏にとどまる。ただし、現行条文の原文をこの場で照合できていないため、確度は高くない。",
+"v_fix": "「道路における交通の安全と円滑に支障を及ぼすおそれのない場所」とする。",
+"v_cost": 0.011926,
+"r_verdict": "upheld",
+"r_reason": "提供された本文では「道路における安全と円滑」となっており、指摘の通り「交通の」が欠落している。道路交通法等で用いられる定型句は「道路における交通の安全と円滑」であり、「何の」安全と円滑かが不明確な現行の表記は明らかな脱字（法令の誤植）と認められる。したがって、指摘は妥当であり崩せない。",
+"r_decisive": "1",
+"r_cost": 0.03767,
+"confirmed": true,
+"unit_id": "353M50000002048|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.060254,
+"errors": 0,
+"error_messages": []
+}

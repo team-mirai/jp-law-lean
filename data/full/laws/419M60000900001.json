@@ -1,0 +1,46 @@
+{
+"law": "419M60000900001",
+"units": 32,
+"chars": 2237,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "419M60000900001",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "次に掲げる耐火性能を有する構造の住宅に該当する住宅",
+"fix": "次に掲げる耐火性能を有する構造の住宅",
+"explanation": "「住宅に該当する住宅」は意味が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe317758609",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "冗長表現(誤りとまでは言えない)",
+"reason": "(2)の柱書は「次のいずれかに該当するものをいう」で、各号は名詞句で受ける形である。(2/1)の「…に該当する住宅」と形を合わせて、(2/2)も「…構造の住宅に該当する住宅」と書いたと読める。「住宅」が重なって冗長ではあるが、意味は一義的に通じ、適用を誤らせるおそれもない。条文の誤りとして直すべきものとは言えない。",
+"v_fix": "",
+"v_cost": 0.01425,
+"confirmed": false,
+"unit_id": "419M60000900001|main|1|1|1|2/2",
+"unit_label": "第1条第1項第1号(2/2)",
+"scope": "main"
+}
+],
+"cost": 0.027398,
+"errors": 0,
+"error_messages": []
+}

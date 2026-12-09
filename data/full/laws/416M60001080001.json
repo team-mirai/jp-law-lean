@@ -1,0 +1,46 @@
+{
+"law": "416M60001080001",
+"units": 78,
+"chars": 13467,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 77,
+"law": "416M60001080001",
+"category": "wording",
+"type": "punctuation",
+"family": "wording",
+"kind": "punctuation",
+"quote": "又は発芽しないときを除く。）",
+"fix": "又は発芽しないときを除く。）。",
+"explanation": "括弧書きの後に、事項の末尾を示す句点が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff98325f0bf",
+"check": "reading",
+"unit": 77,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "括弧書き末尾の句点の慣行",
+"reason": "別表第五四ロ(3)は「…措置を講ずること（…発芽しないときを除く。）」で終わる。法令では、文末にかかる括弧書きの中の「。」が文末の句点を兼ねる。括弧の後に句点を重ねないのが通例なので、句点の欠落とはいえない。",
+"v_fix": "",
+"v_cost": 0.00955,
+"confirmed": false,
+"unit_id": "416M60001080001|appdx:4||||",
+"unit_label": "別表第五",
+"scope": "appdx:4"
+}
+],
+"cost": 0.05364075,
+"errors": 0,
+"error_messages": []
+}

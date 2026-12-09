@@ -1,0 +1,50 @@
+{
+"law": "427AC1000000069",
+"units": 22,
+"chars": 2194,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 16,
+"law": "427AC1000000069",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "この法律の施行後、三年以内に法制上の措置を含む必要な措置を講ずるとともに",
+"fix": "法制上の措置を含む必要な措置を講ずるとともに",
+"explanation": "平成27年の本法施行から３年が経過しているが、期限内に措置を講ずる旨が現行規定として残っている。",
+"related": "U20",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fcb781904e9",
+"check": "reading",
+"unit": 16,
+"origin": "reading",
+"verdict": "spent_provision",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "expired_deadline",
+"reason": "本法は平成27年施行で、「施行後三年以内に措置を講ずる」という期限はすでに過ぎている。この措置は平成30年の働き方改革関連法による派遣法改正などで実施済みと考えられる。期限規定は当時は正しく、役目を終えて残っているだけで、条文の誤りではない。後段の「実施状況を勘案し必要があるときは所要の措置を講ずる」という部分は今も意味を持つ。法令は改正されない限り、こうした期限規定を書き換えない。",
+"v_fix": "",
+"v_cost": 0.011578,
+"r_verdict": "refuted",
+"r_reason": "法制執務の慣行上、施行後一定期間内の措置を求めるプログラム規定は、期限が経過し措置が完了した後も、他の改正に合わせて整理される等しない限り条文としてそのまま残されるため、誤りではありません。",
+"r_decisive": "2",
+"r_cost": 0.012352,
+"confirmed": false,
+"unit_id": "427AC1000000069|main|6|2||",
+"unit_label": "第6条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0392705,
+"errors": 0,
+"error_messages": []
+}

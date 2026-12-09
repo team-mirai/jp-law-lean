@@ -1,0 +1,45 @@
+{
+"law": "325AC1000000247",
+"units": 83,
+"chars": 6042,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 59,
+"law": "325AC1000000247",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "政令で定める市については、「市」若しくは「市長」又は「区」若しくは「区長」",
+"fix": "政令で定める市又は特別区については、「市」若しくは「市長」又は「区」若しくは「区長」",
+"explanation": "読み替え後の「区」「区長」に対応する特別区が、読み替えの対象から欠けている。次条も特別区の長が本条により行う処分を規定している。",
+"related": "U60",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9e7f2f70ff",
+"check": "reading",
+"unit": 59,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第25条第1項は、地域保健法第5条第1項に基づく「政令で定める市」についての読み替え規定である。特別区は「市」に当たらないので、この項の対象に含まれなくて当然である。指摘自身も認めるとおり、特別区の長が行う処分は次条で別に規定されている。読み替え後の「区」「区長」に対応する特別区が欠けているわけではなく、条文の欠落ではない。",
+"v_fix": "",
+"v_cost": 0.008732,
+"confirmed": false,
+"unit_id": "325AC1000000247|main|25|1||",
+"unit_label": "第25条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03537799999999999,
+"errors": 0
+}

@@ -1,0 +1,50 @@
+{
+"law": "347M50000180002",
+"units": 71,
+"chars": 4102,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 46,
+"law": "347M50000180002",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "令第九条の規定より読み替えて適用する同項",
+"fix": "令第九条の規定により読み替えて適用する同項",
+"explanation": "「規定より」は、読み替えの根拠を示す「規定により」とすべき箇所で、「に」が欠けている。",
+"related": "U45",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F55b7861513",
+"check": "reading",
+"unit": 46,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "脱字・誤字(助詞)",
+"reason": "第4条第4項の「令第九条の規定より読み替えて適用する同項」は、第1項・第3項の「令第九条の規定により読み替えて適用する」と同じ用法であり、「規定により」とすべき箇所である。「より」だけでは読み替えの根拠を示す表現として不自然で、「に」の脱落と見られる。ただし意味は通じるため影響は小さい。",
+"v_fix": "「令第九条の規定により読み替えて適用する同項」に改める。",
+"v_cost": 0.00572,
+"r_verdict": "upheld",
+"r_reason": "第4条第4項の原文には確かに「規定より」と記載されていますが、法令において読み替えの根拠を示す場合は「～の規定により読み替えて適用する」とするのが法制執務の定型句です。同条第1項及び第3項では「規定により」と正しく記載されており、第4項の「より」は「に」が脱落した明らかな誤記と判断できます。指摘は妥当であり、崩せません。",
+"r_decisive": "2",
+"r_cost": 0.01472,
+"confirmed": true,
+"unit_id": "347M50000180002|main|4|4||",
+"unit_label": "第4条第4項",
+"scope": "main"
+}
+],
+"cost": 0.03601175,
+"errors": 0,
+"error_messages": []
+}

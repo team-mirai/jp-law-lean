@@ -1,0 +1,46 @@
+{
+"law": "420M60000F5A001",
+"units": 453,
+"chars": 50005,
+"requests": 12,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 318,
+"law": "420M60000F5A001",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "法第二条第二項第一号から第四十四号までに掲げる特定事業者",
+"fix": "法第二条第二項第一号から第四十五号までに掲げる特定事業者",
+"explanation": "法第八条第一項は第四十五号の特定事業者にも適用されるが、この号と次号の区分のいずれにも第四十五号が含まれていない。",
+"related": "U322、法第八条第一項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F08eb220d1c",
+"check": "reading",
+"unit": 318,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "false_positive_scope",
+"reason": "法第二条第二項の第四十五号(弁護士)と第四十六号(司法書士)は、規則第26条の区分のどちらにも入れていない。これは、この二つの業種について法第八条の疑わしい取引の届出に関する規定を別の枠組み(日弁連・司法書士会の規程など)で扱う立法上の仕組みに合致する。第一号の「第一号から第四十四号」と第二号の「第四十七号から第四十九号」が意図的に分かれている。区分の抜けによる誤りとは言えない。なお、この判断は条文の番号と業種の対応についての記憶に基づく。",
+"v_fix": "",
+"v_cost": 0.024788,
+"confirmed": false,
+"unit_id": "420M60000F5A001|main|26|1|1|",
+"unit_label": "第26条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.28104149999999994,
+"errors": 0,
+"error_messages": []
+}

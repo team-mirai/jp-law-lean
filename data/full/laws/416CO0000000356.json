@@ -1,0 +1,46 @@
+{
+"law": "416CO0000000356",
+"units": 66,
+"chars": 5690,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 62,
+"law": "416CO0000000356",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "その伴う事業再編（法附則第二十六条第一項に規定する事業再編をいう。）",
+"fix": "それに伴う事業再編（法附則第二十六条第一項に規定する事業再編をいう。）",
+"explanation": "「その伴う」では文法上つながらない。製造基盤整備措置に伴う事業再編を指すには「それに伴う」とする必要がある。",
+"related": "U61",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F276e46fb79",
+"check": "reading",
+"unit": 62,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "「その伴う事業再編」の「その」は「その製造基盤整備措置が」の意味で、「伴う」は事業再編を目的語に取る他動詞である。つまり「製造基盤整備措置が伴う事業再編」と読め、文法上つながる。指摘のように「それに伴う」とすると、事業再編が主、措置が従という逆の関係になり、意味がずれる。したがって誤りではない。",
+"v_fix": "",
+"v_cost": 0.009142,
+"confirmed": false,
+"unit_id": "416CO0000000356|suppl|17|1|1|",
+"unit_label": "附則第17条第1項第1号",
+"scope": "suppl"
+}
+],
+"cost": 0.031075500000000002,
+"errors": 0,
+"error_messages": []
+}

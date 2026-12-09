@@ -1,0 +1,46 @@
+{
+"law": "332M50000002071",
+"units": 272,
+"chars": 18717,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 265,
+"law": "332M50000002071",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "法第二十一条の二第三項及び第四項の規定において読み替えて準用する法第十七条の規定による手続",
+"fix": "法第二十一条の二第三項及び第四項の規定による手続",
+"explanation": "法第二十一条の二第三項は公告・閲覧を直接定めており、法第十七条を準用していない。同条第四項が準用するのは法第十七条第二項及び第三項である。",
+"related": "国土調査法第二十一条の二第三項及び第四項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdec27a2bc9",
+"check": "reading",
+"unit": 265,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "準用関係の総称的な引用",
+"reason": "指摘のとおり、法第21条の2第3項は公告・閲覧を直接定め、第17条を準用するのは第4項(第17条第2項・第3項と第18条)だけである。しかし準則の文言は、第3項の公告・閲覧と第4項で準用される申出・修正を合わせた「法第17条に相当する手続」の全体を、第3項及び第4項をまとめて指す表現と読める。参照先の条項番号は誤っておらず、意味も取り違えない。厳密さに欠ける書き方ではあるが、条文の誤りとして直すべきものとは言えない。",
+"v_fix": "",
+"v_cost": 0.011198,
+"confirmed": false,
+"unit_id": "332M50000002071|main|89_2|1||",
+"unit_label": "第89の2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.08550875000000001,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "329CO0000000294",
+"units": 49,
+"chars": 4506,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 48,
+"law": "329CO0000000294",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "ジョークラッシャー、ジャイレクトリークラッシャー、コーンクラッシャー",
+"fix": "ジョークラッシャー、ジャイレトリークラッシャー、コーンクラッシャー",
+"explanation": "「ジャイレクトリークラッシャー」は「ジャイレトリークラッシャー」の誤記と考えられる。",
+"related": "",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb0ba42db04",
+"check": "reading",
+"unit": 48,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "外来語表記の揺れ",
+"reason": "gyratory crusher の片仮名表記には「ジャイレトリー」と「ジャイレクトリー」の揺れがある。別表は制定当時から「ジャイレクトリークラッシャー」としており、意味や適用範囲に影響しない。条文として直すべき誤記とは言えない。",
+"v_fix": "",
+"v_cost": 0.008274,
+"confirmed": false,
+"unit_id": "329CO0000000294|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.024807,
+"errors": 0,
+"error_messages": []
+}

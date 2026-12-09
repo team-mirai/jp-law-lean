@@ -1,0 +1,49 @@
+{
+"law": "349M50000002060",
+"units": 272,
+"chars": 13918,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 239,
+"law": "349M50000002060",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "請求者が申請中死亡者又申請前死亡者について葬祭を行う者",
+"fix": "請求者が申請中死亡者又は申請前死亡者について葬祭を行う者",
+"explanation": "「又」の後に「は」が脱落している。",
+"related": "U231",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F28cc1ee7c9",
+"check": "reading",
+"unit": 239,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "第37条第2項第2号の「申請中死亡者又申請前死亡者」は「又」の後の「は」が脱落している。同条第1項各号や第2項第1号は「又は」と記しており、同条内で表記が食い違う。意味は通じるが、現行条文の誤脱である。",
+"v_fix": "「申請中死亡者又は申請前死亡者について葬祭を行う者」に改める。",
+"v_cost": 0.005804,
+"r_verdict": "upheld",
+"r_reason": "提供された第37条第2項第2号の条文には「申請中死亡者又申請前死亡者」とあり、指摘のとおり「は」が脱落しています。同条の他の項号ではいずれも「又は」と表記されており、「は」を省略する法制執務上の慣行もありません。現行条文上の明らかな脱字であるため、指摘を崩すことはできません。",
+"r_decisive": "1",
+"r_cost": 0.011042,
+"confirmed": true,
+"unit_id": "349M50000002060|main|37|2|2|",
+"unit_label": "第37条第2項第2号",
+"scope": "main"
+}
+],
+"cost": 0.07269375,
+"errors": 0
+}

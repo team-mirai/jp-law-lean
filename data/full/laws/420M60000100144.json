@@ -1,0 +1,46 @@
+{
+"law": "420M60000100144",
+"units": 100,
+"chars": 5997,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 42,
+"law": "420M60000100144",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "次に掲げる主な資産及び負債の明細",
+"fix": "次に掲げる主な資産、負債及び純資産の明細",
+"explanation": "この号の細分には、資産・負債ではなく純資産に属する資本金、準備金等の明細が含まれる。準備金を純資産の部に計上することは第26条第1項にも規定されている。",
+"related": "U44、U85",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fb04a332b6c",
+"check": "reading",
+"unit": 42,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "見出し的な総称表現の慣行",
+"reason": "附属明細書の第1号は「主な資産及び負債の明細」を総称する見出し的表現で、引当金、資本金等、固定資産という貸借対照表項目の明細を並べている。資本金や準備金は純資産で、厳密には資産・負債ではないが、貸借対照表の項目を包括的に指す慣行的な書き方であり、意味を誤らせない。独立行政法人通則法系の財務会計省令にも同様の構成があり、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.004918,
+"confirmed": false,
+"unit_id": "420M60000100144|main|14|1|1|",
+"unit_label": "第14条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.033964,
+"errors": 0,
+"error_messages": []
+}

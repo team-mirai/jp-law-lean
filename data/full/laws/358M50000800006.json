@@ -1,0 +1,46 @@
+{
+"law": "358M50000800006",
+"units": 95,
+"chars": 5587,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 12,
+"law": "358M50000800006",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第一号の測定した自船の位置を補正することができる",
+"fix": "第一号に規定する測定により得られた自船の位置を補正することができる",
+"explanation": "第一号は測定の主体ではなく、装置による位置の測定を規定している。「第一号の測定した」では、号が測定した位置を指す文言になっている。",
+"related": "U10",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9b3109d574",
+"check": "reading",
+"unit": 12,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(法令の慣行どおりの表現)",
+"reason": "第5条第1項第1号は「自動的に自船の位置を測定できるものであること」と規定しており、「第一号の測定した自船の位置」は「第一号の(規定する装置が)測定した自船の位置」を省略した通常の言い回しである。号が測定の主体になる文言ではなく、文意は明確で、参照先も正しい。第1号の位置測定を補正するという趣旨に誤りはない。法令上よくある簡略表現であり、直すべき誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.00581,
+"confirmed": false,
+"unit_id": "358M50000800006|main|5|1|3|",
+"unit_label": "第5条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.034862250000000004,
+"errors": 0,
+"error_messages": []
+}

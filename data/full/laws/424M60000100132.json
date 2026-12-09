@@ -1,0 +1,50 @@
+{
+"law": "424M60000100132",
+"units": 41,
+"chars": 2700,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 28,
+"law": "424M60000100132",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "使用者による虐待を行った使用者と被虐侍者との関係",
+"fix": "使用者による虐待を行った使用者と被虐待者との関係",
+"explanation": "「被虐侍者」は、第4条第1項第2号で定義された「被虐待者」の誤記。",
+"related": "U13",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F058656bd2b",
+"check": "reading",
+"unit": 28,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(被虐待者→被虐侍者)",
+"reason": "第7条第1項第2号の「被虐侍者」は誤字である。第4条第1項第2号は「被虐待者」と定義しており、同条第4号も「被虐待者との関係」と書いている。「被虐侍者」という語は法にも規則にも存在しない。「侍」は「待」の誤りであり、意味は通じるが、現行条文として直すべき誤記である。",
+"v_fix": "「被虐侍者」を「被虐待者」に改める。",
+"v_cost": 0.00469,
+"r_verdict": "upheld",
+"r_reason": "提供された第7条第1項第2号の本文に「被虐侍者」とあり、第4条第1項第2号で定義された「被虐待者」の明白な誤記（漢字の誤り）であることが確認できる。文脈や制度の趣旨からも「侍」を用いる合理的な理由はなく、条文データの誤りと言い切れるため。",
+"r_decisive": "",
+"r_cost": 0.02287,
+"confirmed": true,
+"unit_id": "424M60000100132|main|7|1|2|",
+"unit_label": "第7条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.04005175,
+"errors": 0,
+"error_messages": []
+}

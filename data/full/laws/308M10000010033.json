@@ -1,0 +1,50 @@
+{
+"law": "308M10000010033",
+"units": 56,
+"chars": 3127,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 45,
+"law": "308M10000010033",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第五条第八号ノ通知簿ニハ",
+"fix": "第五条第七号ノ通知簿ニハ",
+"explanation": "第五条第七号が通知簿を定めており、同条第八号は受領証原符元帳を定めている。",
+"related": "U11、U12",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F556bd86a89",
+"check": "reading",
+"unit": 45,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "wrong_target",
+"reason": "第27条第1項は「第五条第八号ノ通知簿」と書くが、第5条第1項で通知簿は第7号である。第8号は受領証原符元帳で、通知簿ではない。号番号と帳簿名が食い違っている。帳簿名が明記されているため、読めば通知簿のことだと分かり意味は通じる。ただ、参照号が誤っているので現行条文として直すべきである。",
+"v_fix": "「第五条第八号ノ通知簿」を「第五条第七号ノ通知簿」に改める。",
+"v_cost": 0.00993,
+"r_verdict": "upheld",
+"r_reason": "第27条第1項は「第五条第八号ノ通知簿」と規定していますが、第5条の本文を確認すると、第7号が「通知簿」であり、第8号は「受領証原符元帳」です。本文の照合から明らかなように、参照している号番号と実際の帳簿の名称が食い違っています。過去の改正に伴う号ずれの未修正等の原因が推測されますが、帳簿名で意図は通じるとしても参照先が誤っていることは間違いなく、現行条文の明白な不整合と言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.012152,
+"confirmed": true,
+"unit_id": "308M10000010033|main|27|1||",
+"unit_label": "第27条第1項",
+"scope": "main"
+}
+],
+"cost": 0.03458,
+"errors": 0,
+"error_messages": []
+}

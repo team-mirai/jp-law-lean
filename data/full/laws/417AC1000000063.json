@@ -1,0 +1,46 @@
+{
+"law": "417AC1000000063",
+"units": 66,
+"chars": 6739,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 34,
+"law": "417AC1000000063",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "栄養教諭その他の食育の指導にふさわしい教職員の設置",
+"fix": "栄養教諭その他の食育の指導にふさわしい教職員の配置",
+"explanation": "教職員については「設置」ではなく「配置」とするのが適切です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3337a4f6a2",
+"check": "reading",
+"unit": 34,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の誤り(原文どおり)",
+"reason": "食育基本法第20条第1項の原文は「栄養教諭その他の食育の指導にふさわしい教職員の設置」であり、条文は現行でもこの表現のままである。「設置」を「配置」と改める必要はなく、誤記とはいえない。教職員の「配置」の方が通常の用法に近いという主張は、文体上の好みの域を出ない。「設置」でも意味は通じ、適用を誤らせるおそれもない。",
+"v_fix": "",
+"v_cost": 0.004278,
+"confirmed": false,
+"unit_id": "417AC1000000063|main|20|1||",
+"unit_label": "第20条第1項",
+"scope": "main"
+}
+],
+"cost": 0.028084,
+"errors": 0,
+"error_messages": []
+}

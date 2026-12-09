@@ -1,0 +1,46 @@
+{
+"law": "417M60000100103",
+"units": 167,
+"chars": 10726,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 59,
+"law": "417M60000100103",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "研修実施責任者（当該研修協力施設における臨床研修の実施を管理する者をいう。次項において同じ。）",
+"fix": "研修実施責任者（研修協力施設又は臨床研修施設における臨床研修の実施を管理する者をいう。次項において同じ。）",
+"explanation": "次項第四号は臨床研修施設の研修実施責任者を規定するが、この定義は研修協力施設における者に限られている。研修協力施設には臨床研修施設は含まれない。",
+"related": "U3、U64",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe969bd4b42",
+"check": "reading",
+"unit": 59,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "第2項第4号は研修協力施設の研修実施責任者を定義し、「次項において同じ」とあるのは第3項第4号・第5号で同語を使うことを示す。第3項第4号は臨床研修施設群の研修実施責任者を挙げ、第5号は研修協力施設の責任者を挙げるだけで、定義の範囲に不整合はない。単独型は研修協力施設分のみを定め、臨床研修施設を含める必要はない。",
+"v_fix": "",
+"v_cost": 0.00518,
+"confirmed": false,
+"unit_id": "417M60000100103|main|7|2|4|",
+"unit_label": "第7条第2項第4号",
+"scope": "main"
+}
+],
+"cost": 0.0584315,
+"errors": 0,
+"error_messages": []
+}

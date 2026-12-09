@@ -1,0 +1,46 @@
+{
+"law": "402M50000200018",
+"units": 6,
+"chars": 2756,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "402M50000200018",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "施設が遊歩道等である場合には、当該施設の区域内の土地について",
+"fix": "遊歩道等の区域内の土地について",
+"explanation": "別表一の（二）のロでは「施設」から遊歩道等を除いているため、この条件は成立せず、遊歩道等の幅の基準が適用されない。",
+"related": "別表一の（二）のロ",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3815310a9a",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義の適用範囲の読み違い",
+"reason": "別表一の（二）のロにある「施設」の定義(遊歩道等を除く)は「この表において」とあるものの、一の項のロに限った括弧書きと読むのが自然。三の（三）は「施設が遊歩道等である場合」と、遊歩道等を施設として扱っている。五の（二）も「施設(遊歩道等を含む。この項の（三）において同じ。)」と明示しており、表内で「施設」の範囲が項ごとに調整されている。遊歩道等の幅の基準は適用されるため、指摘は当たらない。",
+"v_fix": "",
+"v_cost": 0.008404,
+"confirmed": false,
+"unit_id": "402M50000200018|appdx:0||||",
+"unit_label": "別表",
+"scope": "appdx:0"
+}
+],
+"cost": 0.0180845,
+"errors": 0,
+"error_messages": []
+}

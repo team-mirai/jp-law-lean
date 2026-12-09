@@ -1,0 +1,46 @@
+{
+"law": "502AC0000000022",
+"units": 88,
+"chars": 9865,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 73,
+"law": "502AC0000000022",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第二項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第二項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "国外犯に適用する対象は、第二項の罪ではなく、第二項の規定である。",
+"related": "U71",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F608918b407",
+"check": "reading",
+"unit": 73,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の通常の書き方",
+"reason": "「〜の罪は、日本国外において同項の罪を犯した者にも適用する」は、国外犯規定の標準的な書き方である。不正競争防止法第21条第6項にも「第二項(中略)の罪は、日本国外において同項の罪を犯した者にも適用する。」と同じ形がある。第2項は秘密保持命令違反の罪を定めるので、「罪」を適用対象とする表現は正しい。「規定」に改める必要はなく、指摘は誤検出である。",
+"v_fix": "",
+"v_cost": 0.007414,
+"confirmed": false,
+"unit_id": "502AC0000000022|main|18|4||",
+"unit_label": "第18条第4項",
+"scope": "main"
+}
+],
+"cost": 0.049793,
+"errors": 0,
+"error_messages": []
+}

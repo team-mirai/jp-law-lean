@@ -1,0 +1,46 @@
+{
+"law": "418AC0000000077",
+"units": 239,
+"chars": 25621,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 163,
+"law": "418AC0000000077",
+"category": "logic",
+"type": "overlapping_definition",
+"family": "logic",
+"kind": "ambiguous_term",
+"quote": "指定都市等所在施設　指定都市等の長",
+"fix": "指定都市等所在施設（前二号に掲げる幼保連携型認定こども園を除く。）　指定都市等の長",
+"explanation": "指定都市等の区域内にある国又は国立大学法人の設置する園は、第一号又は第二号と第三号の双方に該当し、異なる者が所管行政庁となる。",
+"related": "U161、U162、U189",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fca8df045a7",
+"check": "reading",
+"unit": 163,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "抽出の欠落による誤検出",
+"reason": "第3号の「指定都市等所在施設」は、見出し部分で定義される用語と考えられる。通常は「(指定都市等の区域内に所在する幼保連携型認定こども園(前二号に掲げるものを除く。)をいう。)」のように、第1・2号の園を除く括弧書きが置かれる。提示文ではこの括弧書きが落ちている可能性が高い。第4号が「前三号以外」と書かれていることも、第1~3号が互いに排他的な区分である前提と合う。重複は条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.011064,
+"confirmed": false,
+"unit_id": "418AC0000000077|main|27_2|2|3|",
+"unit_label": "第27の2条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.12831199999999998,
+"errors": 0,
+"error_messages": []
+}

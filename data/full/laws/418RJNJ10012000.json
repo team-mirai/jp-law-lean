@@ -1,0 +1,46 @@
+{
+"law": "418RJNJ10012000",
+"units": 62,
+"chars": 5616,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "418RJNJ10012000",
+"category": "reference",
+"type": "stale_numbering",
+"family": "reference",
+"kind": "repealed_or_moved",
+"quote": "通勤（補償法第一条の二に規定する通勤をいう。次条第二号において同じ。）",
+"fix": "通勤（補償法第一条の二に規定する通勤をいう。次条第三号において同じ。）",
+"explanation": "次条第二号には「通勤」の語がなく、通勤に言及しているのは次条第三号である。",
+"related": "U34、U35",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F09638a9f8f",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "次条の号参照の確認不能",
+"reason": "与えられた次条（第9条）の本文は第2項第2号（六十年到達後の退職）だけである。「次条第二号」は第1項第二号を指す可能性が高く、そこに通勤が出ることも十分ありうる。第1号の「派遣職員等」「派遣職員等業務」の定義が第8条第2項から次条第一号に続く構成とも整合する。指摘は第1項を確認せず、第2項の号だけを見て読み違えた疑いがある。第9条第1項の全文がなければ誤りとは断定できない。",
+"v_fix": "",
+"v_cost": 0.01781,
+"confirmed": false,
+"unit_id": "418RJNJ10012000|main|8|1|1|",
+"unit_label": "第8条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.04917725,
+"errors": 0,
+"error_messages": []
+}

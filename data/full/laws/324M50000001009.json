@@ -1,0 +1,46 @@
+{
+"law": "324M50000001009",
+"units": 327,
+"chars": 23686,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 123,
+"law": "324M50000001009",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "交付を請求した者の氏名又は名称",
+"fix": "提供を請求した者の氏名又は名称",
+"explanation": "法第四十四条第一項第三号は電磁的記録の「提供」の請求を定めており、送信による提供も含む。",
+"related": "U120、法第四十四条第一項第三号",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3f3e020d5d",
+"check": "reading",
+"unit": 123,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の過剰(語の選択の問題)",
+"reason": "第36条第2項柱書は、提供の方法として送信と媒体への記録・交付の両方を認め、請求者を「当該請求をした者」と書いている。第3号の「交付を請求した者」は、これを受けた付記事項の表現で、送信の場合を含めて請求者を指すと読める。意味に支障はなく、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00732,
+"confirmed": false,
+"unit_id": "324M50000001009|main|36|2|3|",
+"unit_label": "第36条第2項第3号",
+"scope": "main"
+}
+],
+"cost": 0.11224875000000001,
+"errors": 0,
+"error_messages": []
+}

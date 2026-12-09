@@ -1,0 +1,46 @@
+{
+"law": "422M60003D08001",
+"units": 38,
+"chars": 1800,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "422M60003D08001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "次の各号に掲げる事項を早期に発見するために必要な措置",
+"fix": "次の各号に掲げる事項に係る異常を早期に発見するために必要な措置",
+"explanation": "各号に掲げるのは漏出等がないことであり、そのままでは異常がないことを早期に発見する措置となる。",
+"related": "U23、U24、U25",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1cc377d610",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(慣行的な書き方)",
+"reason": "「次の各号に掲げる事項を早期に発見する」は、各号の事項(漏出、損傷・腐食、ひび割れがないこと)に反する状態、つまり「ないこと」の否定を発見するという趣旨に読むのが自然です。法令では「〜でないこと」を点検事項とし、その違反状態を発見する措置と読むのは通常の書き方で、意味も明確に通じます。したがって条文の誤りとはいえません。",
+"v_fix": "",
+"v_cost": 0.004594,
+"confirmed": false,
+"unit_id": "422M60003D08001|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.013191999999999999,
+"errors": 0,
+"error_messages": []
+}

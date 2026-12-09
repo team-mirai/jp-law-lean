@@ -1,0 +1,45 @@
+{
+"law": "324RJNJ14007000",
+"units": 33,
+"chars": 2283,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "324RJNJ14007000",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "職員が勤務時間外において行う場合においても、適用される。",
+"fix": "職員が勤務時間外において行う場合においても、禁止又は制限される。",
+"explanation": "主語は「政治的行為」であり、「適用される」では受けられない。U1及びU2と同様に、行為が禁止又は制限される旨とすべきである。",
+"related": "U1、U2",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F56cec32bb6",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い（現行条文の表現どおり）",
+"reason": "第4項は「禁止又は制限される職員の政治的行為は…勤務時間外において行う場合においても、適用される。」という文で、主語と述語の不一致は文法上やや緩い。ただし、これは人事院規則一四―七の長年の原文どおりの表現で、意味は「禁止又は制限の規定が勤務時間外にも適用される」と明確に通じる。第2項・第3項は「禁止又は制限される」で結んでいるが、第4項の表現でも解釈を誤らせない。現行条文として直すべき誤りとは言えない。",
+"v_fix": "",
+"v_cost": 0.008668,
+"confirmed": false,
+"unit_id": "324RJNJ14007000|main|-|4||",
+"unit_label": "第4項",
+"scope": "main"
+}
+],
+"cost": 0.0161835,
+"errors": 0
+}

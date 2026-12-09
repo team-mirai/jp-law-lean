@@ -1,0 +1,46 @@
+{
+"law": "417M60000002012",
+"units": 109,
+"chars": 7087,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 31,
+"law": "417M60000002012",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "弁解の機会を与え、及び同条第四項の陳述を聴取し終えたときは",
+"fix": "弁解の機会を与え、及び同条第四項の陳述を聴取する場合にあってはその聴取を終えたときは",
+"explanation": "参考人の陳述は反則被疑者が求めることができるものであり、必ず聴取するものではない。陳述を聴取しない場合、懲戒処分を行うかどうかの決定義務が定められていない。",
+"related": "U17、U22、U23",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F22cefa28d6",
+"check": "reading",
+"unit": 31,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(条件節の解釈)",
+"reason": "「同条第四項の陳述を聴取し終えたとき」は、被収容者が参考人の陳述を求めた場合にその聴取が済んだことを指す。求めがない場合は聴取すべき陳述が存在せず、弁解の機会を与え終えた時点で足りると読むのが通常である。第四項は「求めることができる」としているので、必ず聴取するという前提は条文にない。決定義務の欠缺という指摘は成り立たない。",
+"v_fix": "",
+"v_cost": 0.00414,
+"confirmed": false,
+"unit_id": "417M60000002012|main|13|1||",
+"unit_label": "第13条第1項",
+"scope": "main"
+}
+],
+"cost": 0.042016,
+"errors": 0,
+"error_messages": []
+}

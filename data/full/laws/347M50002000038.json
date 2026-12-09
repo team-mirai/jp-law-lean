@@ -1,0 +1,46 @@
+{
+"law": "347M50002000038",
+"units": 208,
+"chars": 13408,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 126,
+"law": "347M50002000038",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "焼却その他の方法により廃棄し、又は当該汚染を除去すること。",
+"fix": "焼却その他の方法により廃棄し、又は当該汚染を除去しなければならない。",
+"explanation": "独立した項の末尾が「すること。」となっており、事業者の義務を述べる文が完結していない。",
+"related": "U127",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F6760022253",
+"check": "reading",
+"unit": 126,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり",
+"reason": "第3項は主語を「事業者は」とし、「作業終了後、速やかに…点検し、…廃棄し、又は当該汚染を除去すること。」と結ぶ。日本の義務規定では「〜こと。」止めも一般的で、「しなければならない」を省いた形として用いられる。この規則でも第1項各号が「〜こと。」で終わる。なお第3項は項全体がこの形で珍しいが、条文として文意は完結しており、誤りとは言えない。第4項も「必要がある旨を周知させなければならない」と整合している。",
+"v_fix": "",
+"v_cost": 0.005664,
+"confirmed": false,
+"unit_id": "347M50002000038|main|16|3||",
+"unit_label": "第16条第3項",
+"scope": "main"
+}
+],
+"cost": 0.062593,
+"errors": 0,
+"error_messages": []
+}

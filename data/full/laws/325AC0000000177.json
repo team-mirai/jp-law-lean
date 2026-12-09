@@ -1,0 +1,46 @@
+{
+"law": "325AC0000000177",
+"units": 388,
+"chars": 35216,
+"requests": 8,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 95,
+"law": "325AC0000000177",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "当該処分のあつた日の三十日以前に当該組合の理事又は監事であつた者",
+"fix": "当該処分のあつた日前三十日以内に当該組合の理事又は監事であつた者",
+"explanation": "「三十日以前」では、処分直前の30日間に就任した役員を除き、何年も前に退任した役員を含む。処分前30日以内の在任者を対象とする文言の向きが逆になっていると考えられる。",
+"related": "U92",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F090fdbabf9",
+"check": "reading",
+"unit": 95,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "inverted_wording?",
+"reason": "「三十日以前」は文字どおりだと処分の30日前及びそれ以前を指し、処分直前の役員を外すため趣旨に合わない。一方、他の法令の「前三十日以内」という定型とは異なる。ただし立法当時から続く文言か誤記かは、本文だけでは断定できない。",
+"v_fix": "誤りと確認できる場合は「当該処分のあつた日前三十日以内に」とする。",
+"v_cost": 0.01155,
+"confirmed": false,
+"unit_id": "325AC0000000177|main|17|1|3|3",
+"unit_label": "第17条第1項第3号(3)",
+"scope": "main"
+}
+],
+"cost": 0.18152275,
+"errors": 0,
+"error_messages": []
+}

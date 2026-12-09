@@ -1,0 +1,46 @@
+{
+"law": "425AC0000000051",
+"units": 140,
+"chars": 9080,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 122,
+"law": "425AC0000000051",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第三十九条第一項の罪は、日本国外において同項の罪を犯した者にも適用する。",
+"fix": "第三十九条第一項の規定は、日本国外において同項の罪を犯した者にも適用する。",
+"explanation": "国外で罪を犯した者に適用されるのは「罪」ではなく、罪を定める規定である。",
+"related": "U118",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ff1a4f6d106",
+"check": "reading",
+"unit": 122,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の慣行どおりの表現",
+"reason": "「第○条の罪は、日本国外において同項の罪を犯した者にも適用する」は、国外犯規定の定型表現であり、多数の法律で同様に使われている。「罪」を主語とする書き方は慣行どおりで、誤りではない。厳密には罪を定める規定が適用されるという解釈もできるが、条文の誤記とはいえない。なお第2項の「前条第一項の罪」は本条の前条(第40条)を指すため、第39条第1項との関係は別問題で、本指摘の対象ではない。",
+"v_fix": "",
+"v_cost": 0.004164,
+"confirmed": false,
+"unit_id": "425AC0000000051|main|41|1||",
+"unit_label": "第41条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0439975,
+"errors": 0,
+"error_messages": []
+}

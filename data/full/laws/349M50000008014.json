@@ -1,0 +1,50 @@
+{
+"law": "349M50000008014",
+"units": 16,
+"chars": 1983,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "349M50000008014",
+"category": "reference",
+"type": "missing_target",
+"family": "reference",
+"kind": "missing",
+"quote": "施行令附則第二項及び前項に規定する数又は割合",
+"fix": "施行令附則第二項及び前条に規定する数又は割合",
+"explanation": "第2条第1項には「前項」に当たる項がない。数又は割合を規定する第1条を参照すべきである。",
+"related": "U0",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa25ace5ff2",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "missing_target",
+"reason": "第2条は第1項のみで、同条内に「前項」に当たる項がない。数又は割合(三千人以上、六パーセント以上など)を定めているのは第1条第1項である。したがって「前項」は「前条」の書き誤りと考えられる。文脈から意味は推測できるため、適用を誤らせるほどではない。",
+"v_fix": "「施行令附則第二項及び前項に規定する数又は割合」を「施行令附則第二項及び前条に規定する数又は割合」に改める。",
+"v_cost": 0.010984,
+"r_verdict": "upheld",
+"r_reason": "第2条は第1項のみで構成されており、同条内に「前項」は存在しません。数や割合を定めているのは第1条であるため、ここでの「前項」は「前条」の明白な起草ミス（誤植）です。文脈上は第1条を指すことが推測できますが、条文上の表記としては指摘のとおり誤りであり、反証できません。",
+"r_decisive": "1",
+"r_cost": 0.027974,
+"confirmed": true,
+"unit_id": "349M50000008014|main|2|1||",
+"unit_label": "第2条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0472235,
+"errors": 0,
+"error_messages": []
+}

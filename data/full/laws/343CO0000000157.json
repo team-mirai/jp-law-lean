@@ -1,0 +1,46 @@
+{
+"law": "343CO0000000157",
+"units": 9,
+"chars": 789,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 7,
+"law": "343CO0000000157",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "令第百二十八条の規定の適用については",
+"fix": "「令」が指す法令の名称又は略称の定義を補う。",
+"explanation": "「令」は示された条文中で定義されておらず、参照先の法令を特定できない。第一条では「法」のみが定義されている。",
+"related": "U0、U6",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa2122c3b81",
+"check": "reading",
+"unit": 7,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "定義語の所在が不明",
+"reason": "「令」は公職選挙法施行令の略称とみられるが、示された第一条には「法」の定義しかない。第二条・第三条など第四条より前の条で「以下「令」という。」と定義されている可能性があり、その場合は誤りではない。提示された範囲では、定義の有無を確認できない。",
+"v_fix": "",
+"v_cost": 0.009344,
+"confirmed": false,
+"unit_id": "343CO0000000157|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02013075,
+"errors": 0,
+"error_messages": []
+}

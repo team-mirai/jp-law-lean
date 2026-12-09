@@ -1,0 +1,46 @@
+{
+"law": "414M60000800005",
+"units": 31,
+"chars": 2308,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 24,
+"law": "414M60000800005",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "小型船舶の船籍及び総トン数に関する省令（昭和二十八年運輸省令第四十六号）",
+"fix": "小型船舶の船籍及び総トン数の測度に関する省令（昭和二十八年運輸省令第四十六号）",
+"explanation": "同じ改正省令の第一条による改正前の省令を指すU26では、「総トン数の測度に関する省令」とされている。",
+"related": "U26",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F4d52a3fb30",
+"check": "reading",
+"unit": 24,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "旧省令名称の取り違えによる誤検出",
+"reason": "第8条第1項が指すのは「第一条による改正前」の省令で、船名標示(第十一条)など船籍に関する規定を含んでいた時代の題名「小型船舶の船籍及び総トン数に関する省令」と読むのが自然である。指摘の「総トン数の測度に関する省令」は、船籍部分を除いた改正後の題名か、別の箇所の記述を指していると考えられる。条文に脱字や誤記があるとは言えない。なお、旧省令の題名は手元の資料だけでは確認できず、上記は推測を含む。",
+"v_fix": "",
+"v_cost": 0.01269,
+"confirmed": false,
+"unit_id": "414M60000800005|main|8|1||",
+"unit_label": "第8条第1項",
+"scope": "main"
+}
+],
+"cost": 0.025412999999999998,
+"errors": 0,
+"error_messages": []
+}

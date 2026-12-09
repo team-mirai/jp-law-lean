@@ -1,0 +1,46 @@
+{
+"law": "430AC0000000089",
+"units": 347,
+"chars": 30113,
+"requests": 7,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 57,
+"law": "430AC0000000089",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "第四項又は第七項の規定による環境保全意見の表明",
+"fix": "第四項又は第六項の規定による環境保全意見の表明",
+"explanation": "第七項は第六項前段による意見の表明があった場合の勘案義務を定めており、意見の表明を求める規定は第六項である。",
+"related": "U54、U55",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F495f37545e",
+"check": "reading",
+"unit": 57,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "第9項は「第四項又は第七項の規定による環境保全意見の表明」とする。第四項は公衆等による表明、第六項前段は都道府県知事・市町村長に意見を求める規定である。第七項は同項前段による表明があったときの勘案義務を定めるのみで、「第七項の規定による表明」は文言として厳密ではない。ただし、実質的には第六項前段で求めた意見の表明を第七項が受けて勘案する構造であり、第七項を挙げても趣旨は通じる。類似の法令でも同様の書き方がある。意味が変わる誤りとはいえず、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.006962,
+"confirmed": false,
+"unit_id": "430AC0000000089|main|11|9||",
+"unit_label": "第11条第9項",
+"scope": "main"
+}
+],
+"cost": 0.13380925,
+"errors": 0,
+"error_messages": []
+}

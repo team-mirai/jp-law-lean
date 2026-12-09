@@ -1,0 +1,46 @@
+{
+"law": "138AC0000000054",
+"units": 124,
+"chars": 7541,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 68,
+"law": "138AC0000000054",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "其ノ申出ノ取消アラサルトキ又ハ其ノ申出ノ理由ナキコトノ証明アラサルトキ",
+"fix": "其ノ申出ノ取消アラサルトキ且ツ其ノ申出ノ理由ナキコトノ証明アラサルトキ",
+"explanation": "「又ハ」では、申出が取り消されても理由がないことの証明がなければ却下され、証明があっても取消しがなければ却下される。いずれか一方では却下を免れない。",
+"related": "U30",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F37c72f3e52",
+"check": "reading",
+"unit": 68,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "否定形の並列における「又ハ」の読み違い",
+"reason": "「取消アラサルトキ又ハ証明アラサルトキ」は、取消しも証明もない場合に却下するという趣旨ではなく、どちらか一方が欠けていれば却下する、という意味でもない。条文の趣旨は、申出があっても、取消しか理由なき旨の証明のいずれか一方があれば却下を免れるということ。「又ハ」で否定を並べた場合は、「取消しも証明もない」場合を指す(「A又はBがないとき」は「AもBもないとき」)。指摘は「又ハ」を「いずれか欠ければ」と読んでおり、読み違いである。「又ハ」のままで正しい。",
+"v_fix": "",
+"v_cost": 0.00569,
+"confirmed": false,
+"unit_id": "138AC0000000054|main|27|1|3|",
+"unit_label": "第27条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.041656,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "428CO0000000008",
+"units": 32,
+"chars": 2229,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 9,
+"law": "428CO0000000008",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該開口部の面積の合計の割合が当該階又はその一部の床面積の二十分の一以上",
+"fix": "当該開口部の面積の合計が当該階又はその一部の床面積の二十分の一以上",
+"explanation": "「割合」を床面積の二十分の一という面積と比較しており、比較する量が一致しない。「の割合」を削れば面積同士の比較になる。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3e4f5d9997",
+"check": "reading",
+"unit": 9,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "false_positive",
+"reason": "「当該開口部の面積の合計の割合が…床面積の二十分の一以上」は、開口部面積の合計が床面積に占める割合が二十分の一以上、という意味で通る。「床面積の二十分の一」は面積ではなく割合の基準値として読めるので、量の不一致という指摘は当たらない。「の割合」を削っても意味は変わらないが、現行の書きぶりを誤りとする理由はない。法令でも同種の表現は見られる。",
+"v_fix": "",
+"v_cost": 0.004048,
+"confirmed": false,
+"unit_id": "428CO0000000008|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02154725,
+"errors": 0,
+"error_messages": []
+}

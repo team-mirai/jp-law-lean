@@ -1,0 +1,50 @@
+{
+"law": "416M60000008069",
+"units": 75,
+"chars": 4488,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 68,
+"law": "416M60000008069",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "当該中長期目標期間の期間の最後の事業年度の事業年度末の貸借対照表",
+"fix": "当該中長期目標期間の最後の事業年度の事業年度末の貸借対照表",
+"explanation": "「中長期目標期間の期間」と「期間」が重複している。",
+"related": "U69",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F3e426c155a",
+"check": "reading",
+"unit": 68,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "第1号の「中長期目標期間の期間」は「期間」が重複していて不自然です。同条第2号は「中長期目標の期間の最後の事業年度」と書いており、法令上の用語も「中長期目標の期間」です。第1号だけ表記が揺れており、意味は通じるものの書き誤りと考えられます。",
+"v_fix": "「当該中長期目標の期間の最後の事業年度の事業年度末の貸借対照表」に改める。",
+"v_cost": 0.007588,
+"r_verdict": "refuted",
+"r_reason": "第1号の「中長期目標期間の期間」は「中長期目標期間」という特定の期間を指す名詞句に「の期間」を付加した表現と解釈できます。第2号と表記の揺れがあり冗長ではあるものの、指し示す対象は一意に特定可能で文意は明確です。制度の趣旨どおりに機能するため、直ちに条文の誤りとは断定できません。",
+"r_decisive": "3",
+"r_cost": 0.041534,
+"confirmed": false,
+"unit_id": "416M60000008069|main|13|1|1|",
+"unit_label": "第13条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.06723125,
+"errors": 0,
+"error_messages": []
+}

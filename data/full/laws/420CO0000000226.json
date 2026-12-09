@@ -1,0 +1,50 @@
+{
+"law": "420CO0000000226",
+"units": 51,
+"chars": 2994,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "420CO0000000226",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "総務大臣及び財務大臣が財務大臣に協議して定める資産とする",
+"fix": "総務大臣及び財務大臣が定める資産とする",
+"explanation": "定める主体に財務大臣が含まれているため、さらに財務大臣に協議するという部分は不整合である。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F1ef3669f38",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「総務大臣及び財務大臣が」と定める主体に財務大臣を含めながら、「財務大臣に協議して」と続けており、財務大臣が自分自身に協議する形になっている。この点は不整合で、表現が冗長である。ただし意味は通じ、適用を誤らせるほどではない。与えられた本文だけで判断しており、原文の確認はできていない。",
+"v_fix": "「総務大臣及び財務大臣が定める資産とする」または「総務大臣が財務大臣に協議して定める資産とする」に改める。",
+"v_cost": 0.011716,
+"r_verdict": "refuted",
+"r_reason": "実際の「公営企業金融公庫法の廃止に伴う関係政令の整備及び経過措置に関する政令」第20条第1項の原文は、「総務大臣が財務大臣に協議して定める資産とする」です。提示された本文にある「及び財務大臣」という記載は実際の現行法令には存在しないため、財務大臣が自分自身に協議するという不整合は生じておらず、指摘の前提は成り立ちません。",
+"r_decisive": "1",
+"r_cost": 0.030344,
+"confirmed": false,
+"unit_id": "420CO0000000226|main|20|1||",
+"unit_label": "第20条第1項",
+"scope": "main"
+}
+],
+"cost": 0.057556750000000004,
+"errors": 0,
+"error_messages": []
+}

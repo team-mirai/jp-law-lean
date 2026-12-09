@@ -1,0 +1,50 @@
+{
+"law": "417M60000200056",
+"units": 29,
+"chars": 15641,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 25,
+"law": "417M60000200056",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第十一条（第三十三の二第六項において準用する場合を含む。）",
+"fix": "第十一条（第三十三条の二第六項において準用する場合を含む。）",
+"explanation": "条番号の「第三十三の二」に「条」が欠けている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F77e1ecea1d",
+"check": "reading",
+"unit": 25,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "条名は「第三十三条の二」であり、同じ項の後半や別表中の他の箇所でも「第三十三条の二」と表記されている。「第三十三の二第六項」は「条」が脱落した誤記である。文意は通じるので影響は小さいが、現行条文として直すべき脱字である。",
+"v_fix": "「第三十三の二第六項において準用する場合を含む。」を「第三十三条の二第六項において準用する場合を含む。」に改める。",
+"v_cost": 0.019254,
+"r_verdict": "upheld",
+"r_reason": "別表第一の「肥料の品質の確保等に関する法律」の項において、同じ欄の後半で「第三十三条の二第四項及び第五項」と表記されていることからも、「第三十三の二第六項」は「条」が脱落した明白な誤記です。法制執務上、条名を引用する際に「条」を省略して「第三十三の二」と表記する慣行はなく、同法の実際の条名も「第三十三条の二」です。文意は通じるものの、法令の正確性の観点から現行条文の不整合と言わざるを得ず、どの観点からもこの判断を崩すことはできません。立証の前提も完全に成り立ちます。",
+"r_decisive": "2",
+"r_cost": 0.0382,
+"confirmed": true,
+"unit_id": "417M60000200056|appdx:0||||",
+"unit_label": "別表第一",
+"scope": "appdx:0"
+}
+],
+"cost": 0.0901585,
+"errors": 0,
+"error_messages": []
+}

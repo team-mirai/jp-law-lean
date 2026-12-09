@@ -1,0 +1,46 @@
+{
+"law": "428AC1000000029",
+"units": 51,
+"chars": 4390,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "428AC1000000029",
+"category": "outdated",
+"type": "expired_deadline",
+"family": "outdated",
+"kind": "deadline_passed",
+"quote": "この法律の施行後三年以内を目途として講ずるものとする。",
+"fix": "速やかに講ずるものとする。",
+"explanation": "この法律は平成28年5月13日に施行され、施行後3年の目途は既に過ぎている。",
+"related": "第9条第1項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa8a287f190",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "outdated",
+"v_type": "期限経過の指摘(目途規定)",
+"reason": "「施行後三年以内を目途として」は、政府が措置を講ずる際の努力目標の期限を定めた規定です。期限を過ぎても条文が誤りになるわけではありません。実際に、令和元年の成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律などで措置が講じられました。期限を過ぎたことは条文の誤記や不整合ではなく、法令の書き方としても通常のものです。改正する必要はありません。",
+"v_fix": "",
+"v_cost": 0.005494,
+"confirmed": false,
+"unit_id": "428AC1000000029|main|9|1||",
+"unit_label": "第9条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0173595,
+"errors": 0,
+"error_messages": []
+}

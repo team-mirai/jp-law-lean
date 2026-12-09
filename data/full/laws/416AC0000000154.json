@@ -1,0 +1,45 @@
+{
+"law": "416AC0000000154",
+"units": 863,
+"chars": 68893,
+"requests": 16,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 351,
+"law": "416AC0000000154",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "信託の引受けについては、第三条及び前条の規定は、適用しない。",
+"fix": "信託の引受けについては、第三条及び第七条の規定は、適用しない。",
+"explanation": "前条は自己信託の登録を定める第五十条の二であり、信託の引受けに係る管理型信託会社の登録を定める第七条を指すべきです。",
+"related": "U310, U350",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F100720d19e",
+"check": "reading",
+"unit": 351,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "第51条は第50条の2の直後にあり、「前条」は第50条の2を指す。同条は自己信託の登録(信託法3条3号の信託)を定めており、会社集団内の信託の引受けに第3条(免許)と第50条の2(自己信託の登録)を適用しないとする趣旨に合致する。第7条は管理型信託業の登録で、前条ではなく指すべき対象でもない。",
+"v_fix": "",
+"v_cost": 0.01302,
+"confirmed": false,
+"unit_id": "416AC0000000154|main|51|1||",
+"unit_label": "第51条第1項",
+"scope": "main"
+}
+],
+"cost": 0.3682005,
+"errors": 0
+}

@@ -1,0 +1,46 @@
+{
+"law": "354M50002000018",
+"units": 248,
+"chars": 18069,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 31,
+"law": "354M50002000018",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "当該認定に係る事業場が同項第一号及び第三号から第五号までに該当することを確認できる書面",
+"fix": "当該認定に係る事業場が同項第一号及び第三号から第五号まで（粉じん作業に労働者が常時従事していない事業場については、第四号を除く。）に該当することを確認できる書面",
+"explanation": "第一項は、粉じん作業に労働者が常時従事していない事業場について第四号を認定要件から除いているが、申請時の添付書面にはその場合の除外がない。過去三年間のじん肺健康診断の結果により第四号に該当しない事業場は、認定要件を満たしていても添付書面を用意できない。",
+"related": "U22、U28",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F4b51ef4da7",
+"check": "reading",
+"unit": 31,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "uncovered_case の指摘は成立しない",
+"reason": "第2項の書面は、認定の要件に「該当することを確認できる書面」である。第1項は、粉じん作業に常時従事する労働者がいない事業場には第四号を適用しない。この場合、第四号の対象者(常時粉じん作業従事者で管理区分が決定された者)は元々おらず、「いないこと」を示す書面は通常用意できる。仮に用意が不要な場合も、第1項括弧書の適用除外が第2項の「同項」の各号にも当然及ぶ。条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.014822,
+"confirmed": false,
+"unit_id": "354M50002000018|main|3_2|2||",
+"unit_label": "第3の2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.09815775,
+"errors": 0,
+"error_messages": []
+}

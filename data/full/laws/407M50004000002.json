@@ -1,0 +1,46 @@
+{
+"law": "407M50004000002",
+"units": 54,
+"chars": 3777,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 35,
+"law": "407M50004000002",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "場合におけるその住宅並びに建物の区分所有等に関する法律",
+"fix": "場合におけるその住宅の敷地である土地並びに建物の区分所有等に関する法律",
+"explanation": "第十四条第一項は位置及び形状を表示する土地を列挙しているが、この部分は土地ではなく住宅を掲げている。住宅の敷地である土地を指す文言が欠けている。",
+"related": "U32、U34",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd55a82d827",
+"check": "reading",
+"unit": 35,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "抽出・読み違い",
+"reason": "第3号は「住宅及びその敷地を与える場合におけるその住宅」並びに「区分所有権の目的たる建築物の部分…及びその建築物の敷地に関する権利を与える場合」における「その建築物の敷地である土地」という構造。末尾が「その建築物の敷地である土地」で、土地を指す語は備わっている。指摘された箇所は途中の「その住宅並びに〜」の句にすぎず、これは法15条2項の「住宅等」の定義(住宅及びその敷地又は区分所有の住宅部分及び敷地権)を言い換えた条件句である。欠落はない。",
+"v_fix": "",
+"v_cost": 0.007364,
+"confirmed": false,
+"unit_id": "407M50004000002|main|14|1|3|",
+"unit_label": "第14条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.03216075,
+"errors": 0,
+"error_messages": []
+}

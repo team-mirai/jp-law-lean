@@ -1,0 +1,15 @@
+{
+"law": "411AC0000000095",
+"units": 178,
+"chars": 7930,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.0356235,
+"errors": 0,
+"error_messages": []
+}

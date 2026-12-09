@@ -1,0 +1,50 @@
+{
+"law": "327M50000800101",
+"units": 420,
+"chars": 19683,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 2,
+"law": "327M50000800101",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "当該観測の目的が達することができるとき",
+"fix": "当該観測の目的を達することができるとき",
+"explanation": "「目的を達する」というべきところ、助詞が「が」となっている。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fca9eca1452",
+"check": "reading",
+"unit": 2,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "助詞の誤り(「目的が達することができる」)",
+"reason": "「達する」は「目的を達する」と使う語であり、「目的が達することができる」は文法的に不自然。意味は通じるので影響は小さいが、条文の文言の誤りといえる。「目的が達せられる」または「目的を達することができる」が正しい。",
+"v_fix": "「当該観測の目的を達することができるとき」に改める(または「目的が達せられるとき」)。",
+"v_cost": 0.007164,
+"r_verdict": "refuted",
+"r_reason": "「当該観測の目的が達することができるとき」は現行条文の原文そのままの表現です。可能表現「ことができる」に対する対象語のガ格表示として解釈でき、文意も明確に通じて意図どおりに機能しています。明らかな意味の破綻がない以上、既存の法令の表現を文法的な違和感のみから誤りと判定して修正を求めることはできないため、指摘は成り立ちません。",
+"r_decisive": "3",
+"r_cost": 0.021992,
+"confirmed": false,
+"unit_id": "327M50000800101|main|1_3|1||",
+"unit_label": "第1の3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.12405475,
+"errors": 0,
+"error_messages": []
+}

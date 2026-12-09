@@ -1,0 +1,46 @@
+{
+"law": "406M50000600004",
+"units": 35,
+"chars": 2236,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "406M50000600004",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "聴聞の期日に出頭した当事者及び参加人",
+"fix": "「当事者等」の定義を出頭の有無にかかわらないものとし、第四号の記載対象を出頭者に限定する。",
+"explanation": "「当事者等」を出頭者に限定しているため、次号の「出頭しなかった当事者等」と両立しない。また、期日の審理が行われなかった場合、第六号の陳述書における意見の記載対象もなくなる。",
+"related": "U18、U23、U24",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F796ee0e00d",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "定義語の用法に関する指摘の読み違い",
+"reason": "第4号の「当事者等」は出頭者の記載事項を示すための定義で、第5号は出頭しなかった同種の者を指す定型的な書き方であり、矛盾しない。審理が行われなかった場合でも第5号の記載や陳述書の意見の記載は残るため、除外が第4号のみであることは整合する。",
+"v_fix": "",
+"v_cost": 0.009126,
+"confirmed": false,
+"unit_id": "406M50000600004|main|11|1|4|",
+"unit_label": "第11条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.025217749999999997,
+"errors": 0,
+"error_messages": []
+}

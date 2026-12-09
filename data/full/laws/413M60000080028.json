@@ -1,0 +1,50 @@
+{
+"law": "413M60000080028",
+"units": 83,
+"chars": 4400,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 79,
+"law": "413M60000080028",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "事業年度末の貸借対照表及び当該年度の損益計算表とする。",
+"fix": "事業年度末の貸借対照表及び当該年度の損益計算書とする。",
+"explanation": "通則法第三十八条第一項は、財務諸表として作成する書類を「損益計算書」としています。",
+"related": "通則法第三十八条第一項",
+"severity": "weak",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F00b411122c",
+"check": "reading",
+"unit": 79,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "通則法第38条第1項は財務諸表の一つを「損益計算書」と定めており、会計基準や他の独立行政法人の省令でも同じ用語を使う。第15条第1項の「損益計算表」はこの用語と合わない誤記とみられる。意味は通じるので、適用を誤らせるほどの誤りではない。",
+"v_fix": "「当該年度の損益計算表」を「当該年度の損益計算書」に改める。",
+"v_cost": 0.0076,
+"r_verdict": "upheld",
+"r_reason": "通則法第38条第1項や独立行政法人会計基準において、作成すべき財務諸表の名称は「損益計算書」と定められています。与えられた本文にある「損益計算表」という用語を用いる法的な根拠や制度上の趣旨、特段の事情は存在せず、明らかな誤記・法令間の用語の不整合であると言い切れます。したがって、いずれの観点からも指摘を崩すことはできません。",
+"r_decisive": "",
+"r_cost": 0.02319,
+"confirmed": true,
+"unit_id": "413M60000080028|main|15|1||",
+"unit_label": "第15条第1項",
+"scope": "main"
+}
+],
+"cost": 0.053204249999999995,
+"errors": 0,
+"error_messages": []
+}

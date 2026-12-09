@@ -1,0 +1,46 @@
+{
+"law": "328CO0000000215",
+"units": 530,
+"chars": 83183,
+"requests": 10,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 528,
+"law": "328CO0000000215",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "平成八年四月以後平成十八年三月以前の医療職俸給表（二）",
+"fix": "平成八年四月以後平成十八年三月以前の一般職給与法の医療職俸給表（二）",
+"explanation": "「平成八年四月以後平成十八年三月以前の一般職給与法」は定義されているが、医療職俸給表についてはそのような略称が定義されていない。「一般職給与法の」が欠けている。",
+"related": "U528",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F76f486b62e",
+"check": "reading",
+"unit": 528,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extraction_misread",
+"reason": "別表第一第六号区分の十一は「平成八年四月以後平成十八年三月以前の一般職給与法の医療職俸給表（二）の適用を受けていた者で…」と書かれており、「一般職給与法の」は欠けていない。指摘が引く「平成八年四月以後平成十八年三月以前の医療職俸給表（二）」という文言は本文に存在せず、誤検出である。",
+"v_fix": "",
+"v_cost": 0.021524,
+"confirmed": false,
+"unit_id": "328CO0000000215|appdx:0||||",
+"unit_label": "別表第一",
+"scope": "appdx:0"
+}
+],
+"cost": 0.22601150000000003,
+"errors": 0,
+"error_messages": []
+}

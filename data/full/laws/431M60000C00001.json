@@ -1,0 +1,46 @@
+{
+"law": "431M60000C00001",
+"units": 100,
+"chars": 6426,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 71,
+"law": "431M60000C00001",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "要旨を官報の掲載、インターネットの利用",
+"fix": "要旨を官報への掲載、インターネットの利用",
+"explanation": "事項の要旨を官報に掲載して公示する方法を指す箇所であり、「官報の掲載」ではなく「官報への掲載」とするのが適切である。",
+"related": "U0、U4、U8",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fa4ff471bec",
+"check": "reading",
+"unit": 71,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "並列列挙における助詞の省略(慣行表現)",
+"reason": "「官報の掲載、インターネットの利用その他の適切な方法」は、「Aの掲載、Bの利用その他の適切な方法」という法令でよく見られる定型の列挙で、「方法」に係る名詞句として「官報の掲載」「インターネットの利用」を並べている。「官報への掲載」としなくても意味は明確で、日本語としても法令の書き方としても誤りではない。類似の規則(例:船舶・水路関係の公示規定)にも同様の表現がある。",
+"v_fix": "",
+"v_cost": 0.00489,
+"confirmed": false,
+"unit_id": "431M60000C00001|main|17|1|2|",
+"unit_label": "第17条第1項第2号",
+"scope": "main"
+}
+],
+"cost": 0.03912975,
+"errors": 0,
+"error_messages": []
+}

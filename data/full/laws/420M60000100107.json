@@ -1,0 +1,50 @@
+{
+"law": "420M60000100107",
+"units": 388,
+"chars": 24332,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 248,
+"law": "420M60000100107",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "次条から附則第十七条の定めるところによる。",
+"fix": "次条から附則第十七条までに定めるところによる。",
+"explanation": "「次条から」に対応する範囲の終点を示す「まで」が欠けている。",
+"related": "U249, U250",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fca78f605e9",
+"check": "reading",
+"unit": 248,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "脱字(範囲を示す「まで」の欠落)",
+"reason": "「次条から附則第十七条の定めるところによる」は、「から」に対応する終点の「まで」がなく、法令上の範囲の表現として不完全である。同条第1号・第2号では「附則第三条から附則第十条までの規定」「附則第十一条から附則第十七条までの規定」と「まで」を用いており、表記も揃っていない。意味は推測できるため、適用を誤らせるほどではない。",
+"v_fix": "「次条から附則第十七条までの定めるところによる。」とする。",
+"v_cost": 0.007696,
+"r_verdict": "upheld",
+"r_reason": "提供された本文の通り「次条から附則第十七条の定めるところ」となっており、「まで」が欠落しています。同一項内の「第二条から第三十三条の二までの規定」や各号の「附則第三条から附則第十条まで」の表記と比較しても不整合です。連続する条文の範囲を示す際は「から〜まで」とするのが法制執務の原則であり、起草時の脱字であると言い切れるため、指摘は妥当です。",
+"r_decisive": "1",
+"r_cost": 0.017234,
+"confirmed": true,
+"unit_id": "420M60000100107|suppl|2|1||",
+"unit_label": "附則第2条第1項",
+"scope": "suppl"
+}
+],
+"cost": 0.12457799999999998,
+"errors": 0,
+"error_messages": []
+}

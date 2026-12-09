@@ -1,0 +1,46 @@
+{
+"law": "212M10000800004",
+"units": 38,
+"chars": 1871,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 22,
+"law": "212M10000800004",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "荷送人及荷送人ヲ確知スルコト能ハザル鉄道運送品等ノ公告ニ関スル件",
+"fix": "荷受人及荷送人ヲ確知スルコト能ハザル鉄道運送品等ノ公告ニ関スル件",
+"explanation": "法令名で「荷送人」が重複している。準用先の鉄道営業法第十三条ノ三は、荷送人及び荷受人への通知を定めている。",
+"related": "鉄道営業法第13条ノ3",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F33e021432e",
+"check": "reading",
+"unit": 22,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令名の誤認(抽出の誤り)",
+"reason": "「荷送人及荷送人ヲ確知スルコト能ハザル鉄道運送品等ノ公告ニ関スル件」は昭和十九年運輸通信省令第百十一号の正式な題名で、「荷送人及荷送人ヲ確知スルコト能ハザル…」と「荷送人」を重ねるのが原題どおりである。重複は誤記ではない。また、準用先の鉄道営業法第十三条ノ三が荷送人及び荷受人への通知を定めていることと、この法令名の表記は無関係である。したがって条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.013484,
+"confirmed": false,
+"unit_id": "212M10000800004|main|16|1||",
+"unit_label": "第16条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0323995,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,46 @@
+{
+"law": "418AC0000000087",
+"units": 196,
+"chars": 20393,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 158,
+"law": "418AC0000000087",
+"category": "logic",
+"type": "contradiction",
+"family": "logic",
+"kind": "conflict",
+"quote": "当該審査の申立てが第四十条第一項に規定する期間が経過した後にされたものである場合",
+"fix": "当該審査の申立てが第四十条第一項に規定する期間が経過した後に正当な理由なくされたものである場合",
+"explanation": "第四十条第二項は正当な理由があれば期間経過後の申立てを認めるが、本号はその場合も含めて却下を命じている。",
+"related": "U145",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F990ba30157",
+"check": "reading",
+"unit": 158,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(不服申立期間と例外規定の関係)",
+"reason": "第40条第2項は、正当な理由があれば期間経過後の申立ても適法としている。したがって第42条第1項第1号の「第四十条第一項に規定する期間が経過した後にされたものである場合」は、第2項の正当な理由がある場合を除く趣旨と読める。期間経過後でも正当な理由があれば不適法にならず、「その他不適法である場合」の解釈にも整合する。行政不服審査法の類似規定にも同様の書き方があり、条文の矛盾ではない。",
+"v_fix": "",
+"v_cost": 0.007504,
+"confirmed": false,
+"unit_id": "418AC0000000087|main|42|1|1|",
+"unit_label": "第42条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.1017865,
+"errors": 0,
+"error_messages": []
+}

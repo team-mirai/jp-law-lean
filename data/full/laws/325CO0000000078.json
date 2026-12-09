@@ -1,0 +1,46 @@
+{
+"law": "325CO0000000078",
+"units": 61,
+"chars": 6451,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 31,
+"law": "325CO0000000078",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "第九条の規定により居住地若しくは氏名を変更し",
+"fix": "第九条第二項又は第四項の規定により居住地又は氏名の変更を届け出",
+"explanation": "第九条は居住地又は氏名を変更した者に届出を求める規定であり、同条の規定によって居住地又は氏名を変更するものではない。",
+"related": "U15、U21",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Feafd504680",
+"check": "reading",
+"unit": 31,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(法令の慣用表現)",
+"reason": "第11条第1項の「第九条の規定により居住地若しくは氏名を変更し」は、第九条の届出の規定の適用を受けて居住地・氏名の変更が手帳に記載される場面を、簡略に表した慣用的な書き方である。第九条第2項・第4項は変更の届出を定め、それを受けて手帳に記載する手続を置いているので、「変更し」は届出による変更の手続を指すと読める。意味は通じ、適用を誤らせることもなく、条文の誤りとはいえない。",
+"v_fix": "",
+"v_cost": 0.008706,
+"confirmed": false,
+"unit_id": "325CO0000000078|main|11|1||",
+"unit_label": "第11条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0492595,
+"errors": 0,
+"error_messages": []
+}

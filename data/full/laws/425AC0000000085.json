@@ -1,0 +1,46 @@
+{
+"law": "425AC0000000085",
+"units": 252,
+"chars": 23090,
+"requests": 6,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 121,
+"law": "425AC0000000085",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "又は当該職員に、認定委員会設置者の事務所に立ち入り",
+"fix": "又はその職員に、認定委員会設置者の事務所に立ち入り",
+"explanation": "「当該職員」が指す職員は、それ以前に特定されていない。立入検査等を行う職員が厚生労働大臣の職員であることを示す必要がある。",
+"related": "",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F704c44fba0",
+"check": "reading",
+"unit": 121,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "法令の書き方の慣行どおり",
+"reason": "同じ文の主語が「厚生労働大臣は」であり、「当該職員」は「厚生労働省の職員」等を明示せず用いられる立入検査規定の定型表現である。文脈上、大臣の職員と読め、あいまいさはない。第2項で準用される第24条第3項・第4項(身分証明書の携帯、権限の解釈)とも整合する。他の立入検査規定でも同様の書き方が通例で、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.003874,
+"confirmed": false,
+"unit_id": "425AC0000000085|main|31|1||",
+"unit_label": "第31条第1項",
+"scope": "main"
+}
+],
+"cost": 0.105167,
+"errors": 0,
+"error_messages": []
+}

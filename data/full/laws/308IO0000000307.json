@@ -1,0 +1,46 @@
+{
+"law": "308IO0000000307",
+"units": 37,
+"chars": 1562,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 3,
+"law": "308IO0000000307",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "コンバイン、堀取機、かんしよつるきり機",
+"fix": "コンバイン、掘取機、かんしよつるきり機",
+"explanation": "収穫物を掘り取る機械を指すため、「堀取機」は「掘取機」の誤字です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8e9948defe",
+"check": "reading",
+"unit": 3,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "旧用字の残存(誤字ではない)",
+"reason": "「堀取機」は制定当時の用字で、「堀」と「掘」は農機具名で混用されてきた。意味は通じ、適用を誤らせることもない。法令の表記は原文を保つのが通例で、条文の誤りとして直す必要はない。",
+"v_fix": "",
+"v_cost": 0.00906,
+"confirmed": false,
+"unit_id": "308IO0000000307|main|1|1|3|",
+"unit_label": "第1条第1項第3号",
+"scope": "main"
+}
+],
+"cost": 0.0179505,
+"errors": 0,
+"error_messages": []
+}

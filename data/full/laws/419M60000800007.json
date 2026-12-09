@@ -1,0 +1,50 @@
+{
+"law": "419M60000800007",
+"units": 11,
+"chars": 1741,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "419M60000800007",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "申請前六箇月前以内に撮影した手札形台紙なし",
+"fix": "申請前六箇月以内に撮影した手札形台紙なし",
+"explanation": "「申請前六箇月前以内」は「前」が重複している。第一条第一項でも「申請前六箇月以内」と規定されている。",
+"related": "U0",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Ffc52c3782e",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "「申請前六箇月前以内」は「前」が重複した不自然な表現である。同じ省令の第1条第1項は「申請前六箇月以内」と規定しており、同種の写真要件で表記が揃っていない。意味は通じるが、誤記と見るのが相当。",
+"v_fix": "「申請前六箇月以内に撮影した手札形台紙なしのもの」に改める。",
+"v_cost": 0.004832,
+"r_verdict": "upheld",
+"r_reason": "提供された第3条第1項の本文には確かに「申請前六箇月前以内に撮影した」と記載されており、指摘の前提が成り立っています。同じ省令の第1条第1項では「申請前六箇月以内」と規定されており、通常の法制執務の慣行や日本語の表現として「前」が重複する「前六箇月前以内」は明らかな誤記（衍字）です。いずれの観点からもこの重複を正当化することはできず、条文の誤りと言い切れます。",
+"r_decisive": "1",
+"r_cost": 0.015442,
+"confirmed": true,
+"unit_id": "419M60000800007|main|3|1||",
+"unit_label": "第3条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02664325,
+"errors": 0,
+"error_messages": []
+}

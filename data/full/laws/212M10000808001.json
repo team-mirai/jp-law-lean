@@ -1,0 +1,50 @@
+{
+"law": "212M10000808001",
+"units": 104,
+"chars": 5939,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "212M10000808001",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "軌条頭ノ内側ヨリ内則迄ノ距離ニ依リ之ヲ測定ス",
+"fix": "軌条頭ノ内側ヨリ内側迄ノ距離ニ依リ之ヲ測定ス",
+"explanation": "軌間の測定箇所を示す文脈では、「内則」は「内側」の誤字。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Faf95581d00",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(内側→内則)",
+"reason": "軌間は左右のレール頭部の内側間の距離で測るので、「軌条頭ノ内側ヨリ内側迄」とあるのが自然である。「内則」は法令用語として存在せず、文脈上も意味をなさない。「側」と「則」の字形が近いことによる誤字・誤植とみられる。意味は通じるため、適用を誤らせるほどではない。",
+"v_fix": "「軌条頭ノ内側ヨリ内側迄ノ距離ニ依リ之ヲ測定ス」に改める。",
+"v_cost": 0.006974,
+"r_verdict": "upheld",
+"r_reason": "軌間の測定において、左右のレール頭部の内側から内側までの距離を測るという文脈上、同一対象を指すにもかかわらず「内側」と「内則」という異なる表記が混在していることは不自然です。字形が類似していることも踏まえると、「内則」は「内側」の誤字（または誤植）であるとする校閲者の指摘は完全に妥当であり、法制執務の慣行や制度の趣旨等のいずれの観点からも反証することはできません。",
+"r_decisive": "",
+"r_cost": 0.026418,
+"confirmed": true,
+"unit_id": "212M10000808001|main|4|1||",
+"unit_label": "第4条第1項",
+"scope": "main"
+}
+],
+"cost": 0.0575355,
+"errors": 0,
+"error_messages": []
+}

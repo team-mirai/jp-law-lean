@@ -1,0 +1,45 @@
+{
+"law": "348AC0000000070",
+"units": 31,
+"chars": 2293,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "348AC0000000070",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "関税定率法第十七条第四項（徴収法第十三条第三項において準用する場合を含む。）",
+"fix": "徴収法において関税定率法第十七条第四項を準用する条項の指定が必要",
+"explanation": "徴収法第十三条第三項は内国消費税の免除を定める規定であり、関税定率法第十七条第四項を準用していない。",
+"related": "徴収法第13条第3項",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc5a815647b",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "unsure",
+"v_severity": "weak",
+"v_category": "reference",
+"v_type": "準用規定の参照先(項番号)の不整合の疑い",
+"reason": "与えられた徴収法第13条第3項は、関税が免除される物品の内国消費税を免除する規定で、関税定率法第17条第4項を準用する文言がない。指摘の前半は本文上は正しい。ただし、同条に準用規定が別の項として置かれ、改正による項ずれで本条の「第三項」が古くなった可能性もある。徴収法第13条の他の項の本文がないため、誤りと断定できない。",
+"v_fix": "徴収法第13条の現行全文で準用規定の所在を確認する。第3項以外の項にあるなら、本項の「第三項」をその項番号に改める。",
+"v_cost": 0.02214,
+"confirmed": false,
+"unit_id": "348AC0000000070|main|5|4||",
+"unit_label": "第5条第4項",
+"scope": "main"
+}
+],
+"cost": 0.04048175,
+"errors": 0
+}

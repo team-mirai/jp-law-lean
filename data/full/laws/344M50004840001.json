@@ -1,0 +1,50 @@
+{
+"law": "344M50004840001",
+"units": 16,
+"chars": 2499,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "344M50004840001",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "予決令第十七条に規定する移用又は流用を必用とする理由、科目及び金額を明らかにした書類",
+"fix": "予決令第十七条に規定する移用又は流用を必要とする理由、科目及び金額を明らかにした書類",
+"explanation": "「必用」は「必要」の誤記です。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe4bcf345fa",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "誤字(必用→必要)",
+"reason": "別表第二の四は予決令第十七条の移用・流用の手続に関する書類を定める箇所です。「移用又は流用を必用とする」は「必要とする」の誤記と考えられます。「必用」は法令用語として慣行になく、同じ号の後半にも「移用又は流用をする必要がある」とあります。意味は通じるため、適用を誤らせる程度ではありません。",
+"v_fix": "「移用又は流用を必要とする理由、科目及び金額を明らかにした書類」に改める。",
+"v_cost": 0.007666,
+"r_verdict": "upheld",
+"r_reason": "提供された本文には確かに「必用」と記載されています。しかし、引用元である予算決算及び会計令第17条では「移用又は流用を必要とするときは」と規定されており、本条の「必用」は「必要」の明らかな誤記と考えられます。他の法令との整合性や法令用語の慣行に照らしても正当化できず、指摘を覆すことはできません。",
+"r_decisive": "4",
+"r_cost": 0.016258,
+"confirmed": true,
+"unit_id": "344M50004840001|appdx:1||||",
+"unit_label": "別表第二",
+"scope": "appdx:1"
+}
+],
+"cost": 0.0309695,
+"errors": 0,
+"error_messages": []
+}

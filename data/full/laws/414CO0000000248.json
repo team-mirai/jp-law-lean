@@ -1,0 +1,46 @@
+{
+"law": "414CO0000000248",
+"units": 79,
+"chars": 6419,
+"requests": 2,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 27,
+"law": "414CO0000000248",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "近傍類地の取引事例が収集できないときは",
+"fix": "近傍類地に属する土石砂れきの取引事例が収集できないときは",
+"explanation": "前項は近傍類地に属する土石砂れきの取引事例が収集できる場合を定めているのに対し、本項は土地の取引事例が収集できない場合を条件としているため、両項の適用条件が対応しない。",
+"related": "U26",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F91255362aa",
+"check": "reading",
+"unit": 27,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(省略表現)",
+"reason": "第2項の「近傍類地の取引事例」は、前項の「近傍類地に属する土石砂れきの取引事例」を受けた簡略表記である。直前の項で定義済みの内容を略しており、法令の書き方として通常の範囲にある。「前項の相当な価格は」と始まり、前項の取引事例が収集できない場合を対にしているので、両項の適用条件は対応している。「土地の取引事例」と読む必要はなく、意味が変わる不整合もない。",
+"v_fix": "",
+"v_cost": 0.004088,
+"confirmed": false,
+"unit_id": "414CO0000000248|main|8|2||",
+"unit_label": "第8条第2項",
+"scope": "main"
+}
+],
+"cost": 0.0290915,
+"errors": 0,
+"error_messages": []
+}

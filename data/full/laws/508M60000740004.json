@@ -1,0 +1,46 @@
+{
+"law": "508M60000740004",
+"units": 27,
+"chars": 1354,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 14,
+"law": "508M60000740004",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "当該物品の臭いを除去できる物品が充塡されたものを除く。）",
+"fix": "当該物品の臭いを除去できる物品であって、ポリエチレンテレフタレート製の容器に充塡されたものを除く。）",
+"explanation": "飲食料品のうち除外するものを定める箇所だが、物品が充塡される先が示されていない。U25では対応する容器をポリエチレンテレフタレート製の容器としている。",
+"related": "U25",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F5d83f7444d",
+"check": "reading",
+"unit": 14,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "extraction_misread",
+"reason": "「当該物品の臭いを除去できる物品が充塡されたものを除く」は、直前の「簡易な洗浄により当該物品を充塡したポリエチレンテレフタレート製の容器から当該物品及び当該物品の臭いを除去できる物品」が省略されずに続く構造である。「除去できる物品が充塡されたもの」は、洗浄でにおいを除去できる物品が充塡された容器を指し、充塡先は文脈上明らかである。したがって語の脱落ではない。U25(第2号)の表現との差も、文の構造が異なるだけで誤りではない。",
+"v_fix": "",
+"v_cost": 0.006996,
+"confirmed": false,
+"unit_id": "508M60000740004|main|2|1|1|1",
+"unit_label": "第2条第1項第1号(1)",
+"scope": "main"
+}
+],
+"cost": 0.025221499999999997,
+"errors": 0,
+"error_messages": []
+}

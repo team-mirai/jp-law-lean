@@ -1,0 +1,46 @@
+{
+"law": "332AC0000000177",
+"units": 574,
+"chars": 40283,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 68,
+"law": "332AC0000000177",
+"category": "logic",
+"type": "uncovered_case",
+"family": "logic",
+"kind": "uncovered_case",
+"quote": "協議会の区域をその区域に含む市町村",
+"fix": "協議会の区域の全部又は一部をその区域に含む市町村",
+"explanation": "協議会の区域が複数の市町村にまたがる場合、その全域を区域に含む市町村はなく、関係市町村がこの号の構成員に入らない。",
+"related": "U65、U70",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F18c08072ee",
+"check": "reading",
+"unit": 68,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "指摘の読み違い(「区域に含む」は一部を含む意)",
+"reason": "「協議会の区域をその区域に含む市町村」は、協議会の区域と重なる市町村、すなわち協議会の区域の一部でもその区域に含む市町村を指す趣旨と読むのが自然である。複数市町村にまたがっても各市町村が構成員となり、欠落は生じない。第3号の「給水区域に含む」も同様の書き方で、条文の誤りではない。",
+"v_fix": "",
+"v_cost": 0.00405,
+"confirmed": false,
+"unit_id": "332AC0000000177|main|5_4|2|2|",
+"unit_label": "第5の4条第2項第2号",
+"scope": "main"
+}
+],
+"cost": 0.18029325000000002,
+"errors": 0,
+"error_messages": []
+}

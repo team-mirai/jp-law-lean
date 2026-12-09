@@ -1,0 +1,46 @@
+{
+"law": "424M60000004002",
+"units": 65,
+"chars": 2879,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 5,
+"law": "424M60000004002",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "機械器具等をその当該試験研究等を行う者に貸し付けるとき。",
+"fix": "機械器具等を当該試験研究等を行う者に貸し付けるとき。",
+"explanation": "「その」と「当該」が重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8cdcaee4d8",
+"check": "reading",
+"unit": 5,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "慣行どおりの表現",
+"reason": "「その当該」は、前に出た語を受ける「その」と特定を示す「当該」を重ねた表現で、旧来の法令、特に物品管理法関連の省令に例が多い。ここでは「その当該試験研究等」が直前の「委託する試験研究等又は補助金の交付の対象となる試験研究等」を指しており、意味は明確で適用を誤らせることもない。冗長ではあるが、直すべき条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.00478,
+"confirmed": false,
+"unit_id": "424M60000004002|main|2|1|4|",
+"unit_label": "第2条第1項第4号",
+"scope": "main"
+}
+],
+"cost": 0.014197999999999999,
+"errors": 0,
+"error_messages": []
+}

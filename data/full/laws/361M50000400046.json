@@ -1,0 +1,50 @@
+{
+"law": "361M50000400046",
+"units": 73,
+"chars": 2799,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 43,
+"law": "361M50000400046",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "農学（水産学を含み、農学経済学を除く。）",
+"fix": "農学（水産学を含み、農業経済学を除く。）",
+"explanation": "「農学経済学」は「農業経済学」の誤りと考えられる。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F2d823037da",
+"check": "reading",
+"unit": 43,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "wrong_word",
+"reason": "「農学経済学」という学問分野は通常なく、農学から除外する対象としては「農業経済学」が自然である。類似の資格要件規定でも「農業経済学を除く」と書かれる。除外対象は文脈から推測でき、意味は通じるため、weak の書き誤りと判断した。ただし、原文がそのとおりである可能性は残る。",
+"v_fix": "「農学（水産学を含み、農業経済学を除く。）」に改める。",
+"v_cost": 0.007486,
+"r_verdict": "refuted",
+"r_reason": "提供された第7条第1項第1号の本文には明確に「農学経済学」と記載されています。法令の条文において、たとえ制定時の書き誤り（農業経済学の誤字）が疑われる場合であっても、現行の法令原文にそう書かれている以上、勝手に修正することはできません。原文どおりの記載が正しいため、修正を求める指摘は成り立ちません。",
+"r_decisive": "1",
+"r_cost": 0.01618,
+"confirmed": false,
+"unit_id": "361M50000400046|main|7|1|1|",
+"unit_label": "第7条第1項第1号",
+"scope": "main"
+}
+],
+"cost": 0.03742525,
+"errors": 0,
+"error_messages": []
+}

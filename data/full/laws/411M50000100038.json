@@ -1,0 +1,46 @@
+{
+"law": "411M50000100038",
+"units": 163,
+"chars": 17207,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 56,
+"law": "411M50000100038",
+"category": "wording",
+"type": "wrong_word",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "既に提供を受けている指定居宅サービス等のその置かれている環境等",
+"fix": "既に提供を受けている指定居宅サービス等、その置かれている環境等",
+"explanation": "評価対象としてサービス等と利用者の置かれている環境等を並列する箇所で、「等のその」では文がつながらない。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F735479d336",
+"check": "reading",
+"unit": 56,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い(並列構造の読点なし)",
+"reason": "「その有する能力、既に提供を受けている指定居宅サービス等、その置かれている環境等」の並列で、「その」は利用者を指す。読点がないため「等のその」が連なって見えるが、制定当初からの規定どおりの表現で、文意は通じる。誤字や誤用ではない。",
+"v_fix": "",
+"v_cost": 0.017246,
+"confirmed": false,
+"unit_id": "411M50000100038|main|13|1|6|",
+"unit_label": "第13条第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.09167349999999999,
+"errors": 0,
+"error_messages": []
+}

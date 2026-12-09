@@ -1,0 +1,46 @@
+{
+"law": "419CO0000000234",
+"units": 32,
+"chars": 3318,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 6,
+"law": "419CO0000000234",
+"category": "wording",
+"type": "typo",
+"family": "wording",
+"kind": "wrong_word",
+"quote": "法第二十九条第三号への政令で定める社債は",
+"fix": "法第二十九条第三号ヘの政令で定める社債は",
+"explanation": "号の細分を示す文字は、平仮名の「へ」ではなく片仮名の「ヘ」である。",
+"related": "法第二十九条第三号ヘ",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fc4e69d9adb",
+"check": "reading",
+"unit": 6,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "号の細分の表記(へ/ヘ)",
+"reason": "法第二十九条第三号の細分(イ・ロ・ハ・ニ・ホ・ヘ・ト…)は、構造上、イロハ順の片仮名で付される。しかし、この条文では参照先を「へ」と平仮名で書いていても、実質は「ヘ」を指すことが明らかで、意味を取り違える余地はない。ただし、法令では「へ」と「ヘ」の字体は慣行上区別されないか、条文データ上の表記揺れにすぎず、条文の誤りと断定する根拠は乏しい。社債に当たる細分は「ヘ」であり、参照の対象は正しく特定できる。よって、これは条文内容の誤りではなく、表記上の差異か抽出上の問題である。",
+"v_fix": "",
+"v_cost": 0.006038,
+"confirmed": false,
+"unit_id": "419CO0000000234|main|5|1||",
+"unit_label": "第5条第1項",
+"scope": "main"
+}
+],
+"cost": 0.024565999999999998,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,50 @@
+{
+"law": "336AC0000000138",
+"units": 5,
+"chars": 509,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 1,
+"law": "336AC0000000138",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "国家公務員等退職手当法（昭和二十八年法律第百八十二号）",
+"fix": "国家公務員退職手当法（昭和二十八年法律第百八十二号）",
+"explanation": "参照先の法令の現行題名は「国家公務員退職手当法」であり、「等」は含まれない。",
+"related": "国家公務員退職手当法第7条の2",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd758dab72a",
+"check": "reading",
+"unit": 1,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "extra_word",
+"reason": "昭和二十八年法律第百八十二号の現行題名は「国家公務員退職手当法」で、「等」は入らない。参照先の本文も同じ題名で、第7条の2を引く点に問題はない。法律番号があるため対象は特定でき、意味は通じるが、題名の引用としては誤記である。",
+"v_fix": "「国家公務員等退職手当法（昭和二十八年法律第百八十二号）」を「国家公務員退職手当法（昭和二十八年法律第百八十二号）」に改める。",
+"v_cost": 0.012788,
+"r_verdict": "upheld",
+"r_reason": "昭和28年法律第182号はかつて「国家公務員等退職手当法」であったが、平成24年の法改正等により「国家公務員退職手当法」に改題された。本法は大会終了等により実効性を喪失しているためか、この改題に伴う規定の整備が行われず、旧題名が残存したままとなっている。法律番号により対象は特定可能だが、現在の参照先の題名と明らかな不整合が生じており、条文上の不備・誤りとする指摘は崩せない。",
+"r_decisive": "4",
+"r_cost": 0.040374,
+"confirmed": true,
+"unit_id": "336AC0000000138|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.07207749999999999,
+"errors": 0,
+"error_messages": []
+}

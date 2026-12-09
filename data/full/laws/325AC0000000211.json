@@ -1,0 +1,46 @@
+{
+"law": "325AC0000000211",
+"units": 216,
+"chars": 35690,
+"requests": 9,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 155,
+"law": "325AC0000000211",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "令和十三年度から令和二十六年度までの各年度にあつては同項の規定による額から五百八十五億七千三百二十二万円を",
+"fix": "令和十三年度から令和十八年度までの各年度にあつては同項の規定による額から五百八十五億七千三百二十二万円を、令和十九年度から令和二十六年度までの各年度にあつては第二項の規定による額から五百八十五億七千三百二十二万円を",
+"explanation": "「同項」が指す前項は令和十八年度までの額しか定めておらず、令和十九年度から令和二十六年度までの減額の基礎となる額を指せない。",
+"related": "U150、U154",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fd30b962d60",
+"check": "reading",
+"unit": 155,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "前項参照の読み方(指摘の読み違い)",
+"reason": "第4項の「前項(同項)の規定による額」は、第3項の加算が定められている令和十八年度までの額に限られない。令和十九年度以降は第3項の加算がなく、総額の基礎は第2項の額になる。減額の基礎となる額は、加算の有無に応じて「前項による額」と読める。同種の積み上げ型の附則でよくある書き方で、各年度の減額額も明示されており、適用を誤らせるものではない。",
+"v_fix": "",
+"v_cost": 0.015396,
+"confirmed": false,
+"unit_id": "325AC0000000211|suppl|4_2|4||",
+"unit_label": "附則第4の2条第4項",
+"scope": "suppl"
+}
+],
+"cost": 0.13752425,
+"errors": 0,
+"error_messages": []
+}

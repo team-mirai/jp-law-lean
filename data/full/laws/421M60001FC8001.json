@@ -1,0 +1,46 @@
+{
+"law": "421M60001FC8001",
+"units": 20,
+"chars": 2419,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 10,
+"law": "421M60001FC8001",
+"category": "reference",
+"type": "wrong_target",
+"family": "reference",
+"kind": "mismatch",
+"quote": "前条に規定する書面の交付等に代えて",
+"fix": "書面の交付等の対象を定め、その規定を参照する。",
+"explanation": "前条は書面の交付等ではなく、書面の縦覧等に代わる方法を定めている。",
+"related": "U9",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F65b41bfdaa",
+"check": "reading",
+"unit": 10,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "reference",
+"v_type": "指摘の読み違い",
+"reason": "第7条第1項は法第6条第1項に基づく「書面の交付等」に代わる電磁的方法を定める規定です。法第6条第1項は交付等に関する条文で、「前条に規定する書面の交付等」はこの交付等の対象書面を定めた前条を指すと自然に読めます。法と同じ構成の省令では、縦覧等はより前の条で扱うのが通例です。前条の本文は与えられていませんが、縦覧等の条を指しているという指摘の根拠はなく、参照先の誤りとは認められません。",
+"v_fix": "",
+"v_cost": 0.008316,
+"confirmed": false,
+"unit_id": "421M60001FC8001|main|7|1||",
+"unit_label": "第7条第1項",
+"scope": "main"
+}
+],
+"cost": 0.02820525,
+"errors": 0,
+"error_messages": []
+}

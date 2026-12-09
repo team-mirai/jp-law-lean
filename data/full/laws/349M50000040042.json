@@ -1,0 +1,46 @@
+{
+"law": "349M50000040042",
+"units": 161,
+"chars": 20856,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 116,
+"law": "349M50000040042",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "第十一条第一項の規定に基づき財政融資資金元利金受入内訳書を作成したときは",
+"fix": "第十一条第一項の規定に基づき財政融資資金貸付金元利金受入内訳書を作成したときは",
+"explanation": "参照先の出納規則第十一条第一項では、貸付金の元金に係る書類を「財政融資資金貸付金元利金受入内訳書」としている。",
+"related": "財政融資資金出納及び計算整理規則第11条第1項",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fe91bf2b392",
+"check": "reading",
+"unit": 116,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "略称による引用で、誤りではない",
+"reason": "出納規則第11条第1項の書類名は「財政融資資金貸付金元利金受入内訳書又は帰属貸付金元利金受入内訳書」である。第41条の2第2項の「財政融資資金元利金受入内訳書」は「貸付金」を省いた略記にすぎない。この規定は貸付金の償還元金の受入れを扱っており、該当する書類は「財政融資資金貸付金元利金受入内訳書」と明らかに分かるため、適用を誤らせる余地はない。脱字とはいえず、条文の誤りではない。なお、書類名を厳密に揃える改正をするのであれば望ましいが、必須の修正ではない。",
+"v_fix": "",
+"v_cost": 0.007156,
+"confirmed": false,
+"unit_id": "349M50000040042|main|41_2|2||",
+"unit_label": "第41の2条第2項",
+"scope": "main"
+}
+],
+"cost": 0.09822724999999999,
+"errors": 0,
+"error_messages": []
+}

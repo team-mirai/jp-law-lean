@@ -1,0 +1,46 @@
+{
+"law": "506M60001500003",
+"units": 57,
+"chars": 3161,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 35,
+"law": "506M60001500003",
+"category": "logic",
+"type": "inverted_wording",
+"family": "logic",
+"kind": "inverted",
+"quote": "次の各号に掲げる事項を早期に発見するために必要な措置",
+"fix": "次の各号に掲げる事項に反する異常を早期に発見するために必要な措置",
+"explanation": "各号に掲げるのは漏出や損傷等がないことであり、そのままでは監視によって異常を早期に発見する規定にならない。",
+"related": "U36-U39",
+"severity": "strong",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fac218e2027",
+"check": "reading",
+"unit": 35,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "号の列挙事項と「発見」の目的語の読み違い",
+"reason": "第1項本文は「次の各号に掲げる事項を定期的に点検」と書かれ、各号は「漏出していないこと」のように良好な状態を示す。ただし書の「各号に掲げる事項を早期に発見するために必要な措置」は、各号の事項が満たされない状態(漏出、損傷など)を早期に発見する措置と読める。点検対象の書き方を受けた簡略表現で、意味は通じる。厳密には「に反する事態」などの補足もあり得るが、条文の誤りとまでは言えない。",
+"v_fix": "",
+"v_cost": 0.004904,
+"confirmed": false,
+"unit_id": "506M60001500003|main|6|1||",
+"unit_label": "第6条第1項",
+"scope": "main"
+}
+],
+"cost": 0.01579325,
+"errors": 0,
+"error_messages": []
+}

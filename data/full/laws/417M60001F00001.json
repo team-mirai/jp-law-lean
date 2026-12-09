@@ -1,0 +1,49 @@
+{
+"law": "417M60001F00001",
+"units": 10,
+"chars": 992,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 4,
+"law": "417M60001F00001",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "電子計算機その他の機器に表示及び書面を作成できなければならない",
+"fix": "電子計算機その他の機器に表示し、書面を作成できなければならない",
+"explanation": "「表示」と「書面を作成」を並列するには、「表示」を動詞として受ける語が必要である。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "Fdf0647a8ae",
+"check": "reading",
+"unit": 4,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "「表示及び書面を作成できなければ」では、名詞的な「表示」と動詞「作成」が並列されており、「表示」を受ける動詞がない。「表示し、及び書面を作成できなければ」とするのが文法上正確である。ただし意味は通じ、適用への影響はほぼない軽微な不備である。",
+"v_fix": "「…その他の機器に表示し、及び書面を作成できなければならない。」",
+"v_cost": 0.008454,
+"r_verdict": "refuted",
+"r_reason": "指摘のとおり原文は「表示及び書面を作成」となっているが、「表示（すること）及び書面を作成（すること）ができなければならない」という趣旨として意味は明確に通じる。実務上の適用に支障はなく、意図どおりに機能しているため、条文の誤りと言い切ることはできない。",
+"r_decisive": "3",
+"r_cost": 0.02992,
+"confirmed": false,
+"unit_id": "417M60001F00001|main|4|2||",
+"unit_label": "第4条第2項",
+"scope": "main"
+}
+],
+"cost": 0.05270825,
+"errors": 0
+}

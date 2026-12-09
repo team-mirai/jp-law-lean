@@ -1,0 +1,46 @@
+{
+"law": "350AC0000000028",
+"units": 202,
+"chars": 16810,
+"requests": 4,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 166,
+"law": "350AC0000000028",
+"category": "logic",
+"type": "dead_provision",
+"family": "logic",
+"kind": "never_applies",
+"quote": "合格証又は講習修了証の再交付（都道府県労働局長が行う講習修了証の再交付に限る。）を受けようとする者",
+"fix": "合格証の再交付又は講習修了証の再交付（都道府県労働局長が行うものに限る。）を受けようとする者",
+"explanation": "括弧書きが再交付を講習修了証の再交付に限っているため、併記された合格証の再交付が対象から外れる。第49条第1項柱書は合格証の再交付についても手数料の納付先を定めている。",
+"related": "U160",
+"severity": "strong",
+"confidence": "medium",
+"model": "openai/gpt-6.1-terra",
+"id": "F6ada7cef15",
+"check": "reading",
+"unit": 166,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "logic",
+"v_type": "括弧書きの読み違い",
+"reason": "第6号の括弧書きは「合格証又は講習修了証の再交付」全体ではなく、都道府県労働局長が行う講習修了証の再交付に限る趣旨である。合格証の再交付は指定試験機関が行い、柱書の括弧書きで指定試験機関への納付が定められているので、合格証の再交付も第6号の対象に含まれる。講習修了証は労働局長が行う場合のみ国に納付し、指定機関が行う場合は別に扱われる。柱書と整合しており、対象から外れてはいない。",
+"v_fix": "",
+"v_cost": 0.005622,
+"confirmed": false,
+"unit_id": "350AC0000000028|main|49|1|6|",
+"unit_label": "第49条第1項第6号",
+"scope": "main"
+}
+],
+"cost": 0.0842315,
+"errors": 0,
+"error_messages": []
+}

@@ -1,0 +1,49 @@
+{
+"law": "417CO0000000035",
+"units": 25,
+"chars": 16533,
+"requests": 3,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 23,
+"law": "417CO0000000035",
+"category": "wording",
+"type": "missing_word",
+"family": "wording",
+"kind": "missing_word",
+"quote": "全形のもので皮を除いてないものに限るものとし",
+"fix": "全形のもので皮を除いていないものに限るものとし",
+"explanation": "「除いてない」は「除いていない」の「い」が抜けた形。同じ条件を定める四の（二）では「皮を除いていない」と記されている。",
+"related": "U23",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F9ce9f5294f",
+"check": "reading",
+"unit": 23,
+"origin": "reading",
+"verdict": "real_error",
+"v_severity": "weak",
+"v_category": "wording",
+"v_type": "missing_word",
+"reason": "別表第三五（二）の「皮を除いてないものに限る」は、法令の標準的な表記「除いていない」から「い」が脱落した形である。同じ条件を定める四（二）は「皮を除いていない」と書かれ、表記が食い違う。意味は通じるが、現行条文の書き誤りといえる。",
+"v_fix": "「皮を除いてないものに限るものとし」を「皮を除いていないものに限るものとし」に改める。",
+"v_cost": 0.013732,
+"r_verdict": "refuted",
+"r_reason": "関税関係法令（関税定率法別表等）では、物品の状態を規定する際に「加工してないもの」「粉砕してないもの」のように「〜してない」という表現が定型的に多用されます。したがって「皮を除いてないもの」は「い」が脱落した誤記ではなく、関税率表における正式な品目表記をそのまま用いた適法な記述である可能性が高く、単なる書き誤りとは断定できません。",
+"r_decisive": "4",
+"r_cost": 0.041474,
+"confirmed": false,
+"unit_id": "417CO0000000035|appdx:2||||",
+"unit_label": "別表第三",
+"scope": "appdx:2"
+}
+],
+"cost": 0.089285,
+"errors": 0
+}

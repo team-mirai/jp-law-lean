@@ -1,0 +1,46 @@
+{
+"law": "407AC0000000123",
+"units": 197,
+"chars": 17999,
+"requests": 5,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [
+{
+"u": 192,
+"law": "407AC0000000123",
+"category": "wording",
+"type": "extra_word",
+"family": "wording",
+"kind": "extra_word",
+"quote": "要安全確認計画記載建築物である要緊急安全確認大規模建築物であるものについて",
+"fix": "要安全確認計画記載建築物である要緊急安全確認大規模建築物について",
+"explanation": "「要緊急安全確認大規模建築物」で対象が示されており、直後の「であるもの」は重複している。",
+"related": "",
+"severity": "weak",
+"confidence": "high",
+"model": "openai/gpt-6.1-terra",
+"id": "F8e0e5d3992",
+"check": "reading",
+"unit": 192,
+"origin": "reading",
+"verdict": "not_error",
+"v_severity": "none",
+"v_category": "wording",
+"v_type": "指摘の読み違い",
+"reason": "附則第3条第2項の「要安全確認計画記載建築物である要緊急安全確認大規模建築物であるものについて」は、「要緊急安全確認大規模建築物」のうち「要安全確認計画記載建築物であるもの」という限定を表す構文である。「要安全確認計画記載建築物である」は条件、「要緊急安全確認大規模建築物であるもの」は対象の特定で、後者の「であるもの」は名詞化に必要。第1項で、期限が平成27年12月30日以前の要安全確認計画記載建築物だけが除かれていることとも整合し、重複や衍字ではない。",
+"v_fix": "",
+"v_cost": 0.009638,
+"confirmed": false,
+"unit_id": "407AC0000000123|suppl|3|2||",
+"unit_label": "附則第3条第2項",
+"scope": "suppl"
+}
+],
+"cost": 0.09541050000000001,
+"errors": 0,
+"error_messages": []
+}

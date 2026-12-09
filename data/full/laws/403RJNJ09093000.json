@@ -1,0 +1,15 @@
+{
+"law": "403RJNJ09093000",
+"units": 68,
+"chars": 2534,
+"requests": 1,
+"dropped": {
+"quote": 0,
+"unit": 0,
+"type": 0
+},
+"items": [],
+"cost": 0.0101105,
+"errors": 0,
+"error_messages": []
+}
