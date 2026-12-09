@@ -16,6 +16,7 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 - 結果・手順・抜き取り検査: [docs/FULL.md](docs/FULL.md)
 - 機械の検査の全数判定と定義の検査 (期間 2): [docs/CENSUS.md](docs/CENSUS.md)
 - 実行と再開の手順: [docs/full/RUNBOOK.md](docs/full/RUNBOOK.md)
+- 次の段 (期間 4: 実在の証明もカーネル検査にし、確定に Lean の証拠を付ける) の計画: [docs/PLAN_LEAN.md](docs/PLAN_LEAN.md)
 - 確定の一覧: `data/full/final.json`、集計: `data/full/summary.json`、抜き取り検査: `data/full/audit.json`
 - コード: `py/full/`、`py/census/`
 
