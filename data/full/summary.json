@@ -1,0 +1,121 @@
+{
+ "laws_read": 8999,
+ "laws_total": 8999,
+ "reading_confirmed": 3705,
+ "reading_dup_of_mechanical": 291,
+ "mechanical_confirmed": 977,
+ "mechanical_dup_same_unit": 152,
+ "final": 4239,
+ "final_current": 3414,
+ "final_stale": 825,
+ "lag_checked": 1129,
+ "lag_suspected": 459,
+ "final_no_lag": 3780,
+ "final_current_no_lag": 3197,
+ "by_source": {
+  "mechanical": 761,
+  "definition": 64,
+  "reading": 3414
+ },
+ "by_family": {
+  "reference": 2104,
+  "wording": 1897,
+  "logic": 184,
+  "outdated": 53,
+  "numbering": 1
+ },
+ "by_family_kind": {
+  "reference/mismatch": 1069,
+  "wording/wrong_word": 899,
+  "reference/repealed_or_moved": 599,
+  "wording/missing_word": 584,
+  "reference/missing": 436,
+  "wording/extra_word": 257,
+  "wording/punctuation": 132,
+  "logic/ambiguous_term": 65,
+  "logic/never_applies": 41,
+  "outdated/defunct_body": 29,
+  "logic/uncovered_case": 29,
+  "logic/conflict": 27,
+  "wording/figure": 25,
+  "logic/inverted": 20,
+  "outdated/defunct_system": 14,
+  "outdated/defunct_law": 10,
+  "logic/circular_definition": 2,
+  "numbering/duplicate": 1
+ },
+ "by_basis": {
+  "proved": 609,
+  "mechanical": 216,
+  "reading": 3414
+ },
+ "by_severity": {
+  "strong": 706,
+  "none": 78,
+  "weak": 3320,
+  "slip": 135
+ },
+ "laws_with_findings": 1665,
+ "top_laws": [
+  [
+   "動物用医薬品等取締規則",
+   46
+  ],
+  [
+   "長期信用銀行法施行規則",
+   41
+  ],
+  [
+   "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律",
+   37
+  ],
+  [
+   "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則",
+   30
+  ],
+  [
+   "中小企業における経営の承継の円滑化に関する法律施行規則",
+   30
+  ],
+  [
+   "介護保険法施行規則",
+   28
+  ],
+  [
+   "船員保険法施行規則",
+   27
+  ],
+  [
+   "保険業法施行規則",
+   26
+  ],
+  [
+   "廃棄物の処理及び清掃に関する法律施行規則",
+   24
+  ],
+  [
+   "温室効果ガス算定排出量等の集計の方法等を定める省令",
+   24
+  ],
+  [
+   "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令",
+   21
+  ],
+  [
+   "雇用保険法施行規則",
+   21
+  ],
+  [
+   "私立学校教職員共済法施行規則",
+   21
+  ],
+  [
+   "ドイツ財産管理令",
+   20
+  ],
+  [
+   "水産業協同組合法施行規則",
+   20
+  ]
+ ]
+}
