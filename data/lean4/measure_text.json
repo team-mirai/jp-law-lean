@@ -1,0 +1,82 @@
+[
+ {
+  "target_refs": 3000,
+  "laws": 15,
+  "first_law": "129AC0000000089",
+  "last_law": "212AC0000000048",
+  "refs": 3007,
+  "refs_string_checked": 2932,
+  "units": 1469,
+  "chars": 153260,
+  "skipped_no_unit": 0,
+  "ok": true,
+  "seconds": 51.2,
+  "max_rss_mb": 2676,
+  "extrapolation": {
+   "total_chars": 115000000,
+   "modules_at_this_size": 750,
+   "cpu_hours_serial": 10.7
+  },
+  "layout": "one units list for the whole module (superseded)"
+ },
+ {
+  "target_refs": 6000,
+  "laws": 26,
+  "first_law": "129AC0000000089",
+  "last_law": "309M10001000006",
+  "refs": 6124,
+  "refs_string_checked": 5994,
+  "units": 2842,
+  "chars": 301386,
+  "skipped_no_unit": 0,
+  "ok": true,
+  "seconds": 138.2,
+  "max_rss_mb": 4270,
+  "extrapolation": {
+   "total_chars": 115000000,
+   "modules_at_this_size": 382,
+   "cpu_hours_serial": 14.6
+  },
+  "layout": "one units list for the whole module (superseded)"
+ },
+ {
+  "target_refs": 12000,
+  "laws": 49,
+  "first_law": "129AC0000000089",
+  "last_law": "322AC0000000067",
+  "refs": 13448,
+  "refs_string_checked": 13217,
+  "units": 6009,
+  "chars": 673901,
+  "skipped_no_unit": 0,
+  "ok": true,
+  "seconds": 538.6,
+  "max_rss_mb": 7709,
+  "extrapolation": {
+   "total_chars": 115000000,
+   "modules_at_this_size": 171,
+   "cpu_hours_serial": 25.5
+  },
+  "layout": "one units list for the whole module (superseded)"
+ },
+ {
+  "target_refs": 12000,
+  "laws": 49,
+  "first_law": "129AC0000000089",
+  "last_law": "322AC0000000067",
+  "refs": 13448,
+  "refs_string_checked": 13217,
+  "units": 6009,
+  "chars": 673901,
+  "skipped_no_unit": 0,
+  "ok": true,
+  "seconds": 116.9,
+  "max_rss_mb": 5796,
+  "extrapolation": {
+   "total_chars": 115000000,
+   "modules_at_this_size": 171,
+   "cpu_hours_serial": 5.5
+  },
+  "layout": "units list per theorem (used for the decision)"
+ }
+]

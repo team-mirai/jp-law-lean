@@ -1,8 +1,8 @@
 """全定理の公理を調べる。`native_decide` の公理 (`Lean.ofReduceBool`、Lean 4.36 では `<定理>._native.native_decide.ax_…`) が出ないことを確かめる。
 
 モジュールごとに、そのモジュールで宣言された定理すべてについて `Lean.collectAxioms` を呼ぶ Lean のファイルを
-一時ディレクトリに書き、`lake env lean` で評価する。対象は既定で `JpLaw.Full.R*` と `JpLaw.Check.C*` と
-`JpLaw.Full.Base`・`JpLaw.Pilot.Kernel`。
+一時ディレクトリに書き、`lake env lean` で評価する。対象は既定で `JpLaw.Full.R*` (段 A)・`JpLaw.Full.Faults.F*` (段 B)・
+`JpLaw.Check.C*` と、`JpLaw.Full.Base`・`JpLaw.Full.Evidence`・`JpLaw.Pilot.Kernel`。
 
 出力: data/lean4/axioms.json
   {"modules": {...}, "theorems": 定理の数, "by_axioms": {"<公理の組>": 定理の数}, "native": [native_decide の公理を使う定理]}
@@ -66,8 +66,9 @@ def main():
     ap.add_argument("-j", "--jobs", type=int, default=6)
     ap.add_argument("modules", nargs="*")
     args = ap.parse_args()
-    mods = args.modules or (["JpLaw.Pilot.Kernel", "JpLaw.Full.Base"] +
+    mods = args.modules or (["JpLaw.Pilot.Kernel", "JpLaw.Full.Base", "JpLaw.Full.Evidence"] +
                             sorted(f"JpLaw.Full.{p.stem}" for p in (LEAN / "JpLaw" / "Full").glob("R*.lean")) +
+                            sorted(f"JpLaw.Full.Faults.{p.stem}" for p in (LEAN / "JpLaw" / "Full" / "Faults").glob("F*.lean")) +
                             sorted(f"JpLaw.Check.{p.stem}" for p in (LEAN / "JpLaw" / "Check").glob("C*.lean")))
     with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(args.jobs) as ex:
         results = dict(ex.map(lambda m: run(m, tmp), mods))

@@ -19,3 +19,6 @@ __pycache__/
 /data/census/defs_verify/
 /data/census/defs_refute/
 /data/census/defs_probe/
+
+# 期間 4 段 C の測定用モジュール (py/lean4/measure_text.py が作る。大きいので含めない)
+/lean/JpLaw/Full/Measure/

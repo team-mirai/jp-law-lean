@@ -1,0 +1,935 @@
+{
+ "cases": 147,
+ "rejected": 147,
+ "controls_passed": 16,
+ "by_kind": {
+  "brokenRef": [
+   17,
+   17
+  ],
+  "cite": [
+   17,
+   17
+  ],
+  "noDai": [
+   12,
+   12
+  ],
+  "reading": [
+   11,
+   11
+  ],
+  "relDeleted": [
+   17,
+   17
+  ],
+  "relGap": [
+   12,
+   12
+  ],
+  "repeated": [
+   8,
+   8
+  ],
+  "scopeLeak": [
+   17,
+   17
+  ],
+  "staleName": [
+   12,
+   12
+  ],
+  "substMissing": [
+   18,
+   18
+  ],
+  "bracket": [
+   6,
+   6
+  ]
+ },
+ "results": [
+  {
+   "kind": "brokenRef",
+   "id": "Ma89be2e6a5",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Ma89be2e6a5",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Ma89be2e6a5",
+   "mutation": "status swapped",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "M8b0be292b1",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "M8b0be292b1",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "M8b0be292b1",
+   "mutation": "status swapped",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Mbd5980916b",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Mbd5980916b",
+   "mutation": "status swapped",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "M9caba4f78c",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "M9caba4f78c",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "M9caba4f78c",
+   "mutation": "status swapped",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Mda4762a00e",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Mda4762a00e",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Mda4762a00e",
+   "mutation": "status swapped",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Md7ed0a864c",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Md7ed0a864c",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "brokenRef",
+   "id": "Md7ed0a864c",
+   "mutation": "status swapped",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M969a28f03e",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M969a28f03e",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M969a28f03e",
+   "mutation": "title := written name",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "Mba66e29977",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "Mba66e29977",
+   "mutation": "title := written name",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M81ba9085a8",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M81ba9085a8",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M81ba9085a8",
+   "mutation": "title := written name",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M355aa0277f",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M355aa0277f",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M355aa0277f",
+   "mutation": "title := written name",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "Ma3baff4b06",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "Ma3baff4b06",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "Ma3baff4b06",
+   "mutation": "title := written name",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M814701eabb",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M814701eabb",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "cite",
+   "id": "M814701eabb",
+   "mutation": "title := written name",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "M21d23febf9",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "M21d23febf9",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "Mfc6150551c",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "Mfc6150551c",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "Mc955e77358",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "Mc955e77358",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "M63e42fe45c",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "M63e42fe45c",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "M0cf8b85730",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "M0cf8b85730",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "Mb1c41ade47",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "noDai",
+   "id": "Mb1c41ade47",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "F6e7edc768e",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "Fc6831d68aa",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "Fc6831d68aa",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "F8f955a523f",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "F8f955a523f",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "Fab1035e11b",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "Fab1035e11b",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "F95df912cfb",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "F95df912cfb",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "Ff1ebf22aef",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "reading",
+   "id": "Ff1ebf22aef",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M8f5196cdaf",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M8f5196cdaf",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M8f5196cdaf",
+   "mutation": "direction flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M62e9802cc3",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M62e9802cc3",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M62e9802cc3",
+   "mutation": "direction flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M6662a07ab7",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M6662a07ab7",
+   "mutation": "direction flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "Ma6c19e0085",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "Ma6c19e0085",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "Ma6c19e0085",
+   "mutation": "direction flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "Mb8cc205870",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "Mb8cc205870",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "Mb8cc205870",
+   "mutation": "direction flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M460268fc06",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M460268fc06",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "relDeleted",
+   "id": "M460268fc06",
+   "mutation": "direction flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "M82d68e7dc1",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "M82d68e7dc1",
+   "mutation": "need flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "M4748a50150",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "M4748a50150",
+   "mutation": "need flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "Mea54a4a282",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "Mea54a4a282",
+   "mutation": "need flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "Mda6ce5465f",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "Mda6ce5465f",
+   "mutation": "need flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "M20db7289a3",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "M20db7289a3",
+   "mutation": "need flipped",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "M8624c54883",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "relGap",
+   "id": "M8624c54883",
+   "mutation": "need flipped",
+   "rejected": true
+  },
+  {
+   "kind": "repeated",
+   "id": "Mcf64cb4def",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "repeated",
+   "id": "Mcf64cb4def",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "repeated",
+   "id": "Mc4fb4f1563",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "repeated",
+   "id": "Mc4fb4f1563",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "repeated",
+   "id": "Mfc9f1bdec5",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "repeated",
+   "id": "Mfc9f1bdec5",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "repeated",
+   "id": "M67758e1153",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "repeated",
+   "id": "M67758e1153",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D030_0086",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D030_0086",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D030_0086",
+   "mutation": "use unit := definition unit",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D010_0126",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D010_0126",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D010_0126",
+   "mutation": "use unit := definition unit",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D028_0144",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D028_0144",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D028_0144",
+   "mutation": "use unit := definition unit",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D046_0109",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D046_0109",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D046_0109",
+   "mutation": "use unit := definition unit",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D034_0119",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D034_0119",
+   "mutation": "use unit := definition unit",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D038_0073",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D038_0073",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "scopeLeak",
+   "id": "D038_0073",
+   "mutation": "use unit := definition unit",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "F9cb02c3356",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "F9cb02c3356",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "Fedfc073de9",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "Fedfc073de9",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "F55e489d099",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "F55e489d099",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "Fc0fe403cd7",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "Fc0fe403cd7",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "F7fc2a4a7ed",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "F7fc2a4a7ed",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "F56cde1a9ca",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "staleName",
+   "id": "F56cde1a9ca",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F64bffc018c",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F64bffc018c",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F64bffc018c",
+   "mutation": "targets := [the substituting unit]",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F7d47c7824e",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F7d47c7824e",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F7d47c7824e",
+   "mutation": "targets := [the substituting unit]",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F3675ead988",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F3675ead988",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F3675ead988",
+   "mutation": "targets := [the substituting unit]",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F4c97cbcdee",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F4c97cbcdee",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F4c97cbcdee",
+   "mutation": "targets := [the substituting unit]",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "Fe6a33dd783",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "Fe6a33dd783",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "Fe6a33dd783",
+   "mutation": "targets := [the substituting unit]",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F2ef4cd6194",
+   "mutation": "off+1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F2ef4cd6194",
+   "mutation": "off-1",
+   "rejected": true
+  },
+  {
+   "kind": "substMissing",
+   "id": "F2ef4cd6194",
+   "mutation": "targets := [the substituting unit]",
+   "rejected": true
+  },
+  {
+   "kind": "bracket",
+   "id": "Fa98c844bee",
+   "mutation": "balanced unit",
+   "rejected": true
+  },
+  {
+   "kind": "bracket",
+   "id": "Ff54e942d35",
+   "mutation": "balanced unit",
+   "rejected": true
+  },
+  {
+   "kind": "bracket",
+   "id": "Fa7bd95c6b3",
+   "mutation": "balanced unit",
+   "rejected": true
+  },
+  {
+   "kind": "bracket",
+   "id": "F7b3fca36d5",
+   "mutation": "balanced unit",
+   "rejected": true
+  },
+  {
+   "kind": "bracket",
+   "id": "F73c3be8075",
+   "mutation": "balanced unit",
+   "rejected": true
+  },
+  {
+   "kind": "bracket",
+   "id": "F1b150c222c",
+   "mutation": "balanced unit",
+   "rejected": true
+  }
+ ]
+}

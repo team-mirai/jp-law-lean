@@ -16,11 +16,20 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 - 結果・手順・抜き取り検査: [docs/FULL.md](docs/FULL.md)
 - 機械の検査の全数判定と定義の検査 (期間 2): [docs/CENSUS.md](docs/CENSUS.md)
 - 実行と再開の手順: [docs/full/RUNBOOK.md](docs/full/RUNBOOK.md)
-- 次の段 (期間 4: 実在の証明もカーネル検査にし、確定に Lean の証拠を付ける) の計画: [docs/PLAN_LEAN.md](docs/PLAN_LEAN.md)
 - 確定の一覧: `data/full/final.json`、集計: `data/full/summary.json`、抜き取り検査: `data/full/audit.json`
 - コード: `py/full/`、`py/census/`
 
 最初の版 (機械の検査を標本で判定) の結果は、法令本文の誤り 119 件と古い規定に残った参照 80 件でした ([REPORT.md](REPORT.md))。
+
+## Lean の検証を米国版と同じ強さにする (期間 4)
+
+全法令の「参照先が実在する」証明 557,667 参照を、すべてカーネル検査 (`decide +kernel`) の定理 12,305 個にし、`native_decide` を使わなくなりました。
+全 45,051 定理の公理に `native_decide` 由来のものはありません。
+確定した 4,239 件にはすべて Lean の証拠を付け、うち 779 件は誤りの元になった機械的な事実 (参照先が無い・括弧が合わない・法令名が題名と食い違う など) を原文と木に対して確かめます。
+
+- 結果・手順・米国版との対比: [docs/LEAN4.md](docs/LEAN4.md)
+- 計画: [docs/PLAN_LEAN.md](docs/PLAN_LEAN.md)
+- コード: `py/lean4/`、`lean/JpLaw/Full/`。索引と記録: `data/lean4/`
 
 ## 法令系統ごとの試行 (個人情報保護法)
 
@@ -51,7 +60,7 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 ## 構成
 
 - `py/` 抽出・Lean 生成・候補作成・判定・集計のスクリプト (Python 3 の標準ライブラリだけで動きます)
-- `lean/` Lean 4 プロジェクト。`lean/JpLaw/Data/` と `lean/JpLaw/Check/` は `py/gen_lean.py` が生成したもの
+- `lean/` Lean 4 プロジェクト。`lean/JpLaw/Data/` と `lean/JpLaw/Check/` は `py/gen_lean.py` が、`lean/JpLaw/Full/R*.lean` と `lean/JpLaw/Full/Faults/` は `py/lean4/` が生成したもの
 - `viz/` 可視化。`viz/index.html` は生成済みのページ
 
 ## 法令 XML の入手
@@ -73,7 +82,7 @@ unzip -q data/dl/all_xml.zip -d data/xml
 
 ## data/ に含めたもの
 
-判定の結果と中間データ (約 21MB) は `data/` に入れています。
+判定の結果と中間データ (約 119MB) は `data/` に入れています。
 一括 XML からは作り直せないもの (LLM の判定とラベル) と、作り直しに時間がかかるものです。
 
 版の選択と抽出
@@ -87,7 +96,10 @@ unzip -q data/dl/all_xml.zip -d data/xml
 Lean
 
 - `lean_index.json` 定理と参照の対応。`py/gen_lean.py` が書く
-- `lean_build.log` `lean/` のクリーンビルドのログ
+- `lean_build.log` `lean/` のクリーンビルドのログ (期間 3 まで)
+- `lean4/groups.json` 実在を確かめる参照の束。`lean4/index.json` そのカーネル検査の定理の索引。`py/lean4/gen_kernel.py` が書く
+- `lean4/faults.json` 確定 1 件ごとの Lean の証拠と定理。`py/lean4/gen_faults.py` が書く
+- `lean4/progress.jsonl`・`lean4/clean_build.log` ビルドの記録、`lean4/axioms.json` 全定理の公理、`lean4/mutation.json` 証拠の変異の検査、`lean4/measure_text.json` 段 C の測定
 
 候補と判定
 

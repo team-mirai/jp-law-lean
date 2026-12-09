@@ -1,0 +1,20 @@
+# 期間 4 のクリーンビルド (2026-12-09T10:09:44Z)。lean/.lake を消してから、既定の対象 (JpLaw: Basic・Data・Check)、段 A、段 B の順に回した
+## lake build JpLaw JpLaw.Pilot.Kernel
+Build completed successfully (458 jobs).
+real 58.81
+user 673.50
+sys 90.58
+## python3 py/lean4/build.py -j 8
+2026-12-09T10:13:22+00:00 R046 ok 18.0s 2060MB
+2026-12-09T10:13:25+00:00 R045 ok 21.4s 2288MB
+built 48  failed 0 []
+real 162.25
+user 1653.34
+sys 311.62
+## python3 py/lean4/build.py --set faults -j 8
+2026-12-09T10:14:27+00:00 Faults.F027 ok 16.3s 2193MB
+2026-12-09T10:14:54+00:00 Faults.F014 ok 72.1s 3486MB
+built 29  failed 0 []
+real 89.09
+user 553.52
+sys 125.73

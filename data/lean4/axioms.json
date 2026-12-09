@@ -1,9 +1,10 @@
 {
- "theorems": 36514,
+ "theorems": 45051,
  "by_axioms": {
-  "propext": 24676,
-  "(none)": 11835,
-  "Quot.sound,propext": 3
+  "propext": 24692,
+  "(none)": 11865,
+  "Quot.sound,propext": 3,
+  "Classical.choice,Quot.sound,propext": 8491
  },
  "native": [],
  "modules": {
@@ -20,6 +21,14 @@
    "by_axioms": {
     "Quot.sound,propext": 1,
     "propext": 1
+   }
+  },
+  "JpLaw.Full.Evidence": {
+   "theorems": 59,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 13,
+    "propext": 16,
+    "(none)": 30
    }
   },
   "JpLaw.Full.R000": {
@@ -308,6 +317,180 @@
    "theorems": 526,
    "by_axioms": {
     "propext": 526
+   }
+  },
+  "JpLaw.Full.Faults.F000": {
+   "theorems": 286,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 286
+   }
+  },
+  "JpLaw.Full.Faults.F001": {
+   "theorems": 294,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 294
+   }
+  },
+  "JpLaw.Full.Faults.F002": {
+   "theorems": 298,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 298
+   }
+  },
+  "JpLaw.Full.Faults.F003": {
+   "theorems": 292,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 292
+   }
+  },
+  "JpLaw.Full.Faults.F004": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F005": {
+   "theorems": 282,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 282
+   }
+  },
+  "JpLaw.Full.Faults.F006": {
+   "theorems": 284,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 284
+   }
+  },
+  "JpLaw.Full.Faults.F007": {
+   "theorems": 298,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 298
+   }
+  },
+  "JpLaw.Full.Faults.F008": {
+   "theorems": 296,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 296
+   }
+  },
+  "JpLaw.Full.Faults.F009": {
+   "theorems": 296,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 296
+   }
+  },
+  "JpLaw.Full.Faults.F010": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F011": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F012": {
+   "theorems": 220,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 220
+   }
+  },
+  "JpLaw.Full.Faults.F013": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F014": {
+   "theorems": 286,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 286
+   }
+  },
+  "JpLaw.Full.Faults.F015": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F016": {
+   "theorems": 292,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 292
+   }
+  },
+  "JpLaw.Full.Faults.F017": {
+   "theorems": 298,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 298
+   }
+  },
+  "JpLaw.Full.Faults.F018": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F019": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F020": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F021": {
+   "theorems": 296,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 296
+   }
+  },
+  "JpLaw.Full.Faults.F022": {
+   "theorems": 296,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 296
+   }
+  },
+  "JpLaw.Full.Faults.F023": {
+   "theorems": 296,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 296
+   }
+  },
+  "JpLaw.Full.Faults.F024": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F025": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F026": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F027": {
+   "theorems": 300,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 300
+   }
+  },
+  "JpLaw.Full.Faults.F028": {
+   "theorems": 268,
+   "by_axioms": {
+    "Classical.choice,Quot.sound,propext": 268
    }
   },
   "JpLaw.Check.C000": {

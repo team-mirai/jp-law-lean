@@ -160,11 +160,22 @@ def main():
     lean_txt = "".join(Path(f).read_text() for f in sorted(glob.glob(str(R / "lean/JpLaw/Check/*.lean"))))
     lean_all = lean_txt + "".join(Path(f).read_text() for f in glob.glob(str(R / "lean/**/*.lean"), recursive=True) if "/Check/" not in f and "/.lake/" not in f)
     thm = C(m.group(1) for m in re.finditer(r"^theorem (refs_ok|alt_ok|fail|noante)_", lean_txt, re.M))
-    thm_names = set(re.findall(r"^theorem (\S+)", lean_txt, re.M))
+    # 期間 4: 実在の証明 (refs_ok・alt_ok、native_decide) は外し、JpLaw.Full.R* のカーネル検査の定理にした
+    full_txt = "".join(Path(f).read_text() for f in sorted(glob.glob(str(R / "lean/JpLaw/Full/R*.lean"))))
+    thm_names = set(re.findall(r"^theorem (\S+)", lean_txt + full_txt, re.M))
     pos_keys, pos_thms = sum(li["positive"].values()), len(li["positive"])
     alt_keys, alt_thms = sum(li["positive_alt"].values()), len(li["positive_alt"])
     neg, noante, nounp = len(li["negative"]), len(li["noante"]), len(li["noante_unproven"])
-    same("theorems in lean/JpLaw/Check", (thm["refs_ok"], thm["alt_ok"], thm["fail"], thm["noante"]), (pos_thms, alt_thms, neg, noante))
+    same("theorems in lean/JpLaw/Check", (thm["refs_ok"], thm["alt_ok"], thm["fail"], thm["noante"]), (0, 0, neg, noante))
+    k4 = J("lean4/index.json")
+    full_thm = C(m.group(1) for m in re.finditer(r"^theorem (refs|alt)_\w+ : \w+\.all Ref\.checkTarget = true := by decide \+kernel$", full_txt, re.M))
+    same("kernel theorems in lean/JpLaw/Full", (full_thm["refs"], full_thm["alt"]),
+         (sum(t["kind"] == "main" for t in k4["theorems"]), sum(t["kind"] == "alt" for t in k4["theorems"])))
+    same("kernel theorems cover lean_index positive", (k4["totals"]["main"], k4["totals"]["alt"], len(k4["unproven"]), k4["refs_in_theorems"]),
+         (pos_keys, alt_keys, 0, pos_keys + alt_keys))
+    same("no native_decide in lean/", len(re.findall(r"by native_decide", "".join(
+        Path(f).read_text() for f in glob.glob(str(R / "lean/JpLaw/**/*.lean"), recursive=True)))), 0)
+    same("axioms.json has no native axioms", J("lean4/axioms.json")["native"], [])
     same("final.json lean_thm names exist in lean/", [r["id"] for r in rs if r["lean_thm"] and r["lean_thm"] not in thm_names], [])
     n_sorry = len(re.findall(r"\bsorry\b", lean_all))
     n_data = len(glob.glob(str(R / "lean/JpLaw/Data/*.lean")))

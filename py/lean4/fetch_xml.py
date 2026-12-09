@@ -2,8 +2,10 @@
 
 一括ダウンロード (all_xml.zip) は日々更新されるので、後日取ると版が変わる。API は版 ID
 (`<法令ID>_<施行日>_<改正法令ID>`) を指定して取れるので、`data/current.txt` に記録した基準日 (2026-12-08) の版と
-同じものが手に入る。応答の `<law_full_text>` の中の `<Law>` 要素を、一括ダウンロードと同じ配置
-(`data/xml/<版ID>/<版ID>.xml`) に書く。既にあるファイルは取り直さない。
+同じものが手に入る。`law_file/xml/<版ID>` は一括ダウンロードと同じ形の XML を返すので、そのまま
+一括ダウンロードと同じ配置 (`data/xml/<版ID>/<版ID>.xml`) に書く。既にあるファイルは取り直さない。
+(`law_data/<版ID>` の応答の `<law_full_text>` から取り出しても区分の文言は同じになることを 2 法令で確かめたが、
+`law_data` は一部の版 ID (346AC… など) で 404 を返したので `law_file` を使う)
 
 使い方: python3 py/lean4/fetch_xml.py [法令ID ...]   (省略時は data/full/final.json の法令と、その参照先の法令)
 """
@@ -16,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 XML = ROOT / "data" / "xml"
-API = "https://laws.e-gov.go.jp/api/2/law_data/{rev}?law_full_text_format=xml&response_format=xml"
+API = "https://laws.e-gov.go.jp/api/2/law_file/xml/{rev}"
 
 
 def revisions():
@@ -44,10 +46,11 @@ def fetch(rev):
     for attempt in range(5):
         try:
             req = urllib.request.Request(API.format(rev=rev), headers={"User-Agent": "jp-law-lean"})
-            body = urllib.request.urlopen(req, timeout=120).read().decode("utf-8")
-            a, b = body.index("<Law "), body.rindex("</Law>") + len("</Law>")
+            body = urllib.request.urlopen(req, timeout=120).read()
+            if b"<Law " not in body[:2000] or b"</Law>" not in body[-200:]:
+                raise ValueError("not a law XML")
             dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_text('<?xml version="1.0" encoding="UTF-8"?>\n' + body[a:b])
+            dest.write_bytes(body)
             return rev, "ok"
         except Exception as e:  # noqa: BLE001
             err = e
