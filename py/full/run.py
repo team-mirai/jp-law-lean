@@ -102,6 +102,23 @@ class Spend:
         return self.total > self.budget
 
 
+def parse_loose(text):
+    """応答から最初の JSON の値を読む。後ろに続く文字 (2 つ目の JSON や説明文) は捨てる"""
+    try:
+        return RD.parse_json(text)
+    except (ValueError, json.JSONDecodeError):
+        i = text.find("{")
+        if i < 0:
+            raise
+        return json.JSONDecoder().raw_decode(text[i:])[0]
+
+
+# 二次読解と反証の応答も同じく読む (失敗した依頼は保存されず、再実行で依頼し直すので、取りこぼしを減らす)
+import verify as _V  # noqa: E402
+import confirm as _C  # noqa: E402
+_V.parse_json = _C.parse_json = parse_loose
+
+
 def ask_read(key, model, units, ns, cache, tag, tocs, ctx):
     lid = units[ns[0]]["law"]
     body = "\n".join(f"[U{n}] {label(units[n])}{('（' + units[n]['caption'] + '）') if units[n]['caption'] and not units[n]['scope'].startswith('appdx') else ''}: {units[n]['text']}" for n in ns)
@@ -109,12 +126,20 @@ def ask_read(key, model, units, ns, cache, tag, tocs, ctx):
     h = hashlib.sha1(prompt.encode()).hexdigest()[:10]
     path = cache / f"{tag}_{h}.json"
     if path.exists():
-        return json.loads(path.read_text()), False
+        rec = json.loads(path.read_text())
+        if rec.get("error") and rec.get("response"):
+            try:
+                rec["parsed"] = parse_loose(rec["response"])
+                del rec["error"]
+                path.write_text(json.dumps(rec, ensure_ascii=False, indent=1))
+            except (ValueError, json.JSONDecodeError):
+                pass
+        return rec, False
     from openrouter import chat
     text, usage = chat(key, model, prompt, 16000, 900)
     rec = {"model": model, "units": ns, "usage": usage, "response": text}
     try:
-        rec["parsed"] = RD.parse_json(text)
+        rec["parsed"] = parse_loose(text)
     except (ValueError, json.JSONDecodeError) as e:
         rec["error"] = str(e)
     path.write_text(json.dumps(rec, ensure_ascii=False, indent=1))
