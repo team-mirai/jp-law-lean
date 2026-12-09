@@ -1,0 +1,1222 @@
+{
+ "theorems": 36514,
+ "by_axioms": {
+  "propext": 24676,
+  "(none)": 11835,
+  "Quot.sound,propext": 3
+ },
+ "native": [],
+ "modules": {
+  "JpLaw.Pilot.Kernel": {
+   "theorems": 190,
+   "by_axioms": {
+    "propext": 49,
+    "(none)": 139,
+    "Quot.sound,propext": 2
+   }
+  },
+  "JpLaw.Full.Base": {
+   "theorems": 2,
+   "by_axioms": {
+    "Quot.sound,propext": 1,
+    "propext": 1
+   }
+  },
+  "JpLaw.Full.R000": {
+   "theorems": 562,
+   "by_axioms": {
+    "propext": 562
+   }
+  },
+  "JpLaw.Full.R001": {
+   "theorems": 390,
+   "by_axioms": {
+    "propext": 390
+   }
+  },
+  "JpLaw.Full.R002": {
+   "theorems": 382,
+   "by_axioms": {
+    "propext": 382
+   }
+  },
+  "JpLaw.Full.R003": {
+   "theorems": 452,
+   "by_axioms": {
+    "propext": 452
+   }
+  },
+  "JpLaw.Full.R004": {
+   "theorems": 300,
+   "by_axioms": {
+    "propext": 300
+   }
+  },
+  "JpLaw.Full.R005": {
+   "theorems": 368,
+   "by_axioms": {
+    "propext": 368
+   }
+  },
+  "JpLaw.Full.R006": {
+   "theorems": 426,
+   "by_axioms": {
+    "propext": 426
+   }
+  },
+  "JpLaw.Full.R007": {
+   "theorems": 558,
+   "by_axioms": {
+    "propext": 558
+   }
+  },
+  "JpLaw.Full.R008": {
+   "theorems": 550,
+   "by_axioms": {
+    "propext": 550
+   }
+  },
+  "JpLaw.Full.R009": {
+   "theorems": 518,
+   "by_axioms": {
+    "propext": 518
+   }
+  },
+  "JpLaw.Full.R010": {
+   "theorems": 290,
+   "by_axioms": {
+    "propext": 290
+   }
+  },
+  "JpLaw.Full.R011": {
+   "theorems": 246,
+   "by_axioms": {
+    "propext": 246
+   }
+  },
+  "JpLaw.Full.R012": {
+   "theorems": 334,
+   "by_axioms": {
+    "propext": 334
+   }
+  },
+  "JpLaw.Full.R013": {
+   "theorems": 440,
+   "by_axioms": {
+    "propext": 440
+   }
+  },
+  "JpLaw.Full.R014": {
+   "theorems": 392,
+   "by_axioms": {
+    "propext": 392
+   }
+  },
+  "JpLaw.Full.R015": {
+   "theorems": 412,
+   "by_axioms": {
+    "propext": 412
+   }
+  },
+  "JpLaw.Full.R016": {
+   "theorems": 452,
+   "by_axioms": {
+    "propext": 452
+   }
+  },
+  "JpLaw.Full.R017": {
+   "theorems": 418,
+   "by_axioms": {
+    "propext": 418
+   }
+  },
+  "JpLaw.Full.R018": {
+   "theorems": 488,
+   "by_axioms": {
+    "propext": 488
+   }
+  },
+  "JpLaw.Full.R019": {
+   "theorems": 494,
+   "by_axioms": {
+    "propext": 494
+   }
+  },
+  "JpLaw.Full.R020": {
+   "theorems": 476,
+   "by_axioms": {
+    "propext": 476
+   }
+  },
+  "JpLaw.Full.R021": {
+   "theorems": 544,
+   "by_axioms": {
+    "propext": 544
+   }
+  },
+  "JpLaw.Full.R022": {
+   "theorems": 582,
+   "by_axioms": {
+    "propext": 582
+   }
+  },
+  "JpLaw.Full.R023": {
+   "theorems": 384,
+   "by_axioms": {
+    "propext": 384
+   }
+  },
+  "JpLaw.Full.R024": {
+   "theorems": 558,
+   "by_axioms": {
+    "propext": 558
+   }
+  },
+  "JpLaw.Full.R025": {
+   "theorems": 560,
+   "by_axioms": {
+    "propext": 560
+   }
+  },
+  "JpLaw.Full.R026": {
+   "theorems": 528,
+   "by_axioms": {
+    "propext": 528
+   }
+  },
+  "JpLaw.Full.R027": {
+   "theorems": 502,
+   "by_axioms": {
+    "propext": 502
+   }
+  },
+  "JpLaw.Full.R028": {
+   "theorems": 414,
+   "by_axioms": {
+    "propext": 414
+   }
+  },
+  "JpLaw.Full.R029": {
+   "theorems": 484,
+   "by_axioms": {
+    "propext": 484
+   }
+  },
+  "JpLaw.Full.R030": {
+   "theorems": 542,
+   "by_axioms": {
+    "propext": 542
+   }
+  },
+  "JpLaw.Full.R031": {
+   "theorems": 606,
+   "by_axioms": {
+    "propext": 606
+   }
+  },
+  "JpLaw.Full.R032": {
+   "theorems": 670,
+   "by_axioms": {
+    "propext": 670
+   }
+  },
+  "JpLaw.Full.R033": {
+   "theorems": 460,
+   "by_axioms": {
+    "propext": 460
+   }
+  },
+  "JpLaw.Full.R034": {
+   "theorems": 648,
+   "by_axioms": {
+    "propext": 648
+   }
+  },
+  "JpLaw.Full.R035": {
+   "theorems": 442,
+   "by_axioms": {
+    "propext": 442
+   }
+  },
+  "JpLaw.Full.R036": {
+   "theorems": 498,
+   "by_axioms": {
+    "propext": 498
+   }
+  },
+  "JpLaw.Full.R037": {
+   "theorems": 546,
+   "by_axioms": {
+    "propext": 546
+   }
+  },
+  "JpLaw.Full.R038": {
+   "theorems": 520,
+   "by_axioms": {
+    "propext": 520
+   }
+  },
+  "JpLaw.Full.R039": {
+   "theorems": 522,
+   "by_axioms": {
+    "propext": 522
+   }
+  },
+  "JpLaw.Full.R040": {
+   "theorems": 692,
+   "by_axioms": {
+    "propext": 692
+   }
+  },
+  "JpLaw.Full.R041": {
+   "theorems": 648,
+   "by_axioms": {
+    "propext": 648
+   }
+  },
+  "JpLaw.Full.R042": {
+   "theorems": 680,
+   "by_axioms": {
+    "propext": 680
+   }
+  },
+  "JpLaw.Full.R043": {
+   "theorems": 748,
+   "by_axioms": {
+    "propext": 748
+   }
+  },
+  "JpLaw.Full.R044": {
+   "theorems": 732,
+   "by_axioms": {
+    "propext": 732
+   }
+  },
+  "JpLaw.Full.R045": {
+   "theorems": 900,
+   "by_axioms": {
+    "propext": 900
+   }
+  },
+  "JpLaw.Full.R046": {
+   "theorems": 726,
+   "by_axioms": {
+    "propext": 726
+   }
+  },
+  "JpLaw.Full.R047": {
+   "theorems": 526,
+   "by_axioms": {
+    "propext": 526
+   }
+  },
+  "JpLaw.Check.C000": {
+   "theorems": 122,
+   "by_axioms": {
+    "(none)": 122
+   }
+  },
+  "JpLaw.Check.C001": {
+   "theorems": 14,
+   "by_axioms": {
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C002": {
+   "theorems": 34,
+   "by_axioms": {
+    "(none)": 34
+   }
+  },
+  "JpLaw.Check.C003": {
+   "theorems": 48,
+   "by_axioms": {
+    "(none)": 48
+   }
+  },
+  "JpLaw.Check.C004": {
+   "theorems": 272,
+   "by_axioms": {
+    "(none)": 272
+   }
+  },
+  "JpLaw.Check.C005": {
+   "theorems": 334,
+   "by_axioms": {
+    "(none)": 332,
+    "propext": 2
+   }
+  },
+  "JpLaw.Check.C006": {
+   "theorems": 92,
+   "by_axioms": {
+    "(none)": 92
+   }
+  },
+  "JpLaw.Check.C007": {
+   "theorems": 80,
+   "by_axioms": {
+    "(none)": 80
+   }
+  },
+  "JpLaw.Check.C008": {
+   "theorems": 154,
+   "by_axioms": {
+    "(none)": 154
+   }
+  },
+  "JpLaw.Check.C009": {
+   "theorems": 82,
+   "by_axioms": {
+    "(none)": 82
+   }
+  },
+  "JpLaw.Check.C010": {
+   "theorems": 96,
+   "by_axioms": {
+    "(none)": 96
+   }
+  },
+  "JpLaw.Check.C011": {
+   "theorems": 172,
+   "by_axioms": {
+    "(none)": 172
+   }
+  },
+  "JpLaw.Check.C012": {
+   "theorems": 36,
+   "by_axioms": {
+    "(none)": 36
+   }
+  },
+  "JpLaw.Check.C013": {
+   "theorems": 62,
+   "by_axioms": {
+    "(none)": 62
+   }
+  },
+  "JpLaw.Check.C014": {
+   "theorems": 58,
+   "by_axioms": {
+    "(none)": 58
+   }
+  },
+  "JpLaw.Check.C015": {
+   "theorems": 44,
+   "by_axioms": {
+    "(none)": 44
+   }
+  },
+  "JpLaw.Check.C016": {
+   "theorems": 78,
+   "by_axioms": {
+    "(none)": 78
+   }
+  },
+  "JpLaw.Check.C017": {
+   "theorems": 32,
+   "by_axioms": {
+    "(none)": 30,
+    "propext": 2
+   }
+  },
+  "JpLaw.Check.C018": {
+   "theorems": 14,
+   "by_axioms": {
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C019": {
+   "theorems": 10,
+   "by_axioms": {
+    "(none)": 10
+   }
+  },
+  "JpLaw.Check.C020": {
+   "theorems": 164,
+   "by_axioms": {
+    "(none)": 164
+   }
+  },
+  "JpLaw.Check.C021": {
+   "theorems": 62,
+   "by_axioms": {
+    "(none)": 62
+   }
+  },
+  "JpLaw.Check.C022": {
+   "theorems": 62,
+   "by_axioms": {
+    "(none)": 62
+   }
+  },
+  "JpLaw.Check.C023": {
+   "theorems": 64,
+   "by_axioms": {
+    "(none)": 64
+   }
+  },
+  "JpLaw.Check.C024": {
+   "theorems": 22,
+   "by_axioms": {
+    "(none)": 22
+   }
+  },
+  "JpLaw.Check.C025": {
+   "theorems": 64,
+   "by_axioms": {
+    "(none)": 64
+   }
+  },
+  "JpLaw.Check.C026": {
+   "theorems": 184,
+   "by_axioms": {
+    "(none)": 184
+   }
+  },
+  "JpLaw.Check.C027": {
+   "theorems": 44,
+   "by_axioms": {
+    "(none)": 44
+   }
+  },
+  "JpLaw.Check.C028": {
+   "theorems": 54,
+   "by_axioms": {
+    "(none)": 54
+   }
+  },
+  "JpLaw.Check.C029": {
+   "theorems": 46,
+   "by_axioms": {
+    "(none)": 46
+   }
+  },
+  "JpLaw.Check.C030": {
+   "theorems": 80,
+   "by_axioms": {
+    "(none)": 80
+   }
+  },
+  "JpLaw.Check.C031": {
+   "theorems": 64,
+   "by_axioms": {
+    "(none)": 64
+   }
+  },
+  "JpLaw.Check.C032": {
+   "theorems": 56,
+   "by_axioms": {
+    "(none)": 56
+   }
+  },
+  "JpLaw.Check.C033": {
+   "theorems": 40,
+   "by_axioms": {
+    "(none)": 40
+   }
+  },
+  "JpLaw.Check.C034": {
+   "theorems": 18,
+   "by_axioms": {
+    "(none)": 18
+   }
+  },
+  "JpLaw.Check.C035": {
+   "theorems": 40,
+   "by_axioms": {
+    "(none)": 40
+   }
+  },
+  "JpLaw.Check.C036": {
+   "theorems": 24,
+   "by_axioms": {
+    "(none)": 24
+   }
+  },
+  "JpLaw.Check.C037": {
+   "theorems": 48,
+   "by_axioms": {
+    "(none)": 48
+   }
+  },
+  "JpLaw.Check.C038": {
+   "theorems": 14,
+   "by_axioms": {
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C039": {
+   "theorems": 100,
+   "by_axioms": {
+    "(none)": 100
+   }
+  },
+  "JpLaw.Check.C040": {
+   "theorems": 98,
+   "by_axioms": {
+    "(none)": 98
+   }
+  },
+  "JpLaw.Check.C041": {
+   "theorems": 64,
+   "by_axioms": {
+    "(none)": 64
+   }
+  },
+  "JpLaw.Check.C042": {
+   "theorems": 30,
+   "by_axioms": {
+    "(none)": 30
+   }
+  },
+  "JpLaw.Check.C043": {
+   "theorems": 16,
+   "by_axioms": {
+    "(none)": 16
+   }
+  },
+  "JpLaw.Check.C044": {
+   "theorems": 86,
+   "by_axioms": {
+    "(none)": 86
+   }
+  },
+  "JpLaw.Check.C045": {
+   "theorems": 56,
+   "by_axioms": {
+    "(none)": 56
+   }
+  },
+  "JpLaw.Check.C046": {
+   "theorems": 962,
+   "by_axioms": {
+    "(none)": 962
+   }
+  },
+  "JpLaw.Check.C047": {
+   "theorems": 316,
+   "by_axioms": {
+    "(none)": 316
+   }
+  },
+  "JpLaw.Check.C048": {
+   "theorems": 46,
+   "by_axioms": {
+    "(none)": 46
+   }
+  },
+  "JpLaw.Check.C049": {
+   "theorems": 24,
+   "by_axioms": {
+    "(none)": 22,
+    "propext": 2
+   }
+  },
+  "JpLaw.Check.C050": {
+   "theorems": 34,
+   "by_axioms": {
+    "(none)": 34
+   }
+  },
+  "JpLaw.Check.C051": {
+   "theorems": 276,
+   "by_axioms": {
+    "(none)": 276
+   }
+  },
+  "JpLaw.Check.C052": {
+   "theorems": 214,
+   "by_axioms": {
+    "(none)": 214
+   }
+  },
+  "JpLaw.Check.C053": {
+   "theorems": 12,
+   "by_axioms": {
+    "(none)": 12
+   }
+  },
+  "JpLaw.Check.C054": {
+   "theorems": 24,
+   "by_axioms": {
+    "(none)": 24
+   }
+  },
+  "JpLaw.Check.C055": {
+   "theorems": 64,
+   "by_axioms": {
+    "(none)": 62,
+    "propext": 2
+   }
+  },
+  "JpLaw.Check.C056": {
+   "theorems": 114,
+   "by_axioms": {
+    "(none)": 114
+   }
+  },
+  "JpLaw.Check.C057": {
+   "theorems": 38,
+   "by_axioms": {
+    "(none)": 38
+   }
+  },
+  "JpLaw.Check.C058": {
+   "theorems": 124,
+   "by_axioms": {
+    "(none)": 124
+   }
+  },
+  "JpLaw.Check.C059": {
+   "theorems": 128,
+   "by_axioms": {
+    "(none)": 128
+   }
+  },
+  "JpLaw.Check.C060": {
+   "theorems": 64,
+   "by_axioms": {
+    "(none)": 64
+   }
+  },
+  "JpLaw.Check.C061": {
+   "theorems": 44,
+   "by_axioms": {
+    "(none)": 44
+   }
+  },
+  "JpLaw.Check.C062": {
+   "theorems": 50,
+   "by_axioms": {
+    "(none)": 50
+   }
+  },
+  "JpLaw.Check.C063": {
+   "theorems": 42,
+   "by_axioms": {
+    "(none)": 42
+   }
+  },
+  "JpLaw.Check.C064": {
+   "theorems": 40,
+   "by_axioms": {
+    "(none)": 40
+   }
+  },
+  "JpLaw.Check.C065": {
+   "theorems": 14,
+   "by_axioms": {
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C066": {
+   "theorems": 212,
+   "by_axioms": {
+    "(none)": 212
+   }
+  },
+  "JpLaw.Check.C067": {
+   "theorems": 256,
+   "by_axioms": {
+    "(none)": 256
+   }
+  },
+  "JpLaw.Check.C068": {
+   "theorems": 348,
+   "by_axioms": {
+    "(none)": 348
+   }
+  },
+  "JpLaw.Check.C069": {
+   "theorems": 100,
+   "by_axioms": {
+    "(none)": 100
+   }
+  },
+  "JpLaw.Check.C070": {
+   "theorems": 124,
+   "by_axioms": {
+    "(none)": 124
+   }
+  },
+  "JpLaw.Check.C071": {
+   "theorems": 106,
+   "by_axioms": {
+    "(none)": 106
+   }
+  },
+  "JpLaw.Check.C072": {
+   "theorems": 160,
+   "by_axioms": {
+    "(none)": 160
+   }
+  },
+  "JpLaw.Check.C073": {
+   "theorems": 38,
+   "by_axioms": {
+    "(none)": 38
+   }
+  },
+  "JpLaw.Check.C074": {
+   "theorems": 36,
+   "by_axioms": {
+    "(none)": 36
+   }
+  },
+  "JpLaw.Check.C075": {
+   "theorems": 8,
+   "by_axioms": {
+    "(none)": 8
+   }
+  },
+  "JpLaw.Check.C076": {
+   "theorems": 112,
+   "by_axioms": {
+    "(none)": 112
+   }
+  },
+  "JpLaw.Check.C077": {
+   "theorems": 24,
+   "by_axioms": {
+    "(none)": 24
+   }
+  },
+  "JpLaw.Check.C078": {
+   "theorems": 14,
+   "by_axioms": {
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C079": {
+   "theorems": 24,
+   "by_axioms": {
+    "(none)": 24
+   }
+  },
+  "JpLaw.Check.C080": {
+   "theorems": 34,
+   "by_axioms": {
+    "(none)": 34
+   }
+  },
+  "JpLaw.Check.C081": {
+   "theorems": 18,
+   "by_axioms": {
+    "(none)": 18
+   }
+  },
+  "JpLaw.Check.C082": {
+   "theorems": 50,
+   "by_axioms": {
+    "(none)": 50
+   }
+  },
+  "JpLaw.Check.C083": {
+   "theorems": 38,
+   "by_axioms": {
+    "(none)": 38
+   }
+  },
+  "JpLaw.Check.C084": {
+   "theorems": 16,
+   "by_axioms": {
+    "propext": 2,
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C085": {
+   "theorems": 12,
+   "by_axioms": {
+    "(none)": 12
+   }
+  },
+  "JpLaw.Check.C086": {
+   "theorems": 54,
+   "by_axioms": {
+    "(none)": 54
+   }
+  },
+  "JpLaw.Check.C087": {
+   "theorems": 40,
+   "by_axioms": {
+    "(none)": 40
+   }
+  },
+  "JpLaw.Check.C088": {
+   "theorems": 90,
+   "by_axioms": {
+    "(none)": 90
+   }
+  },
+  "JpLaw.Check.C089": {
+   "theorems": 78,
+   "by_axioms": {
+    "(none)": 78
+   }
+  },
+  "JpLaw.Check.C090": {
+   "theorems": 84,
+   "by_axioms": {
+    "(none)": 84
+   }
+  },
+  "JpLaw.Check.C091": {
+   "theorems": 30,
+   "by_axioms": {
+    "(none)": 30
+   }
+  },
+  "JpLaw.Check.C092": {
+   "theorems": 2,
+   "by_axioms": {
+    "(none)": 2
+   }
+  },
+  "JpLaw.Check.C093": {
+   "theorems": 14,
+   "by_axioms": {
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C094": {
+   "theorems": 68,
+   "by_axioms": {
+    "(none)": 68
+   }
+  },
+  "JpLaw.Check.C095": {
+   "theorems": 58,
+   "by_axioms": {
+    "(none)": 58
+   }
+  },
+  "JpLaw.Check.C096": {
+   "theorems": 68,
+   "by_axioms": {
+    "(none)": 68
+   }
+  },
+  "JpLaw.Check.C097": {
+   "theorems": 392,
+   "by_axioms": {
+    "(none)": 392
+   }
+  },
+  "JpLaw.Check.C098": {
+   "theorems": 46,
+   "by_axioms": {
+    "(none)": 46
+   }
+  },
+  "JpLaw.Check.C099": {
+   "theorems": 116,
+   "by_axioms": {
+    "(none)": 116
+   }
+  },
+  "JpLaw.Check.C100": {
+   "theorems": 16,
+   "by_axioms": {
+    "(none)": 16
+   }
+  },
+  "JpLaw.Check.C101": {
+   "theorems": 44,
+   "by_axioms": {
+    "(none)": 44
+   }
+  },
+  "JpLaw.Check.C102": {
+   "theorems": 112,
+   "by_axioms": {
+    "(none)": 112
+   }
+  },
+  "JpLaw.Check.C103": {
+   "theorems": 18,
+   "by_axioms": {
+    "(none)": 18
+   }
+  },
+  "JpLaw.Check.C104": {
+   "theorems": 60,
+   "by_axioms": {
+    "(none)": 60
+   }
+  },
+  "JpLaw.Check.C105": {
+   "theorems": 48,
+   "by_axioms": {
+    "(none)": 46,
+    "propext": 2
+   }
+  },
+  "JpLaw.Check.C106": {
+   "theorems": 356,
+   "by_axioms": {
+    "(none)": 356
+   }
+  },
+  "JpLaw.Check.C107": {
+   "theorems": 42,
+   "by_axioms": {
+    "(none)": 42
+   }
+  },
+  "JpLaw.Check.C108": {
+   "theorems": 36,
+   "by_axioms": {
+    "(none)": 36
+   }
+  },
+  "JpLaw.Check.C109": {
+   "theorems": 22,
+   "by_axioms": {
+    "(none)": 22
+   }
+  },
+  "JpLaw.Check.C110": {
+   "theorems": 22,
+   "by_axioms": {
+    "(none)": 22
+   }
+  },
+  "JpLaw.Check.C111": {
+   "theorems": 42,
+   "by_axioms": {
+    "(none)": 42
+   }
+  },
+  "JpLaw.Check.C112": {
+   "theorems": 18,
+   "by_axioms": {
+    "(none)": 18
+   }
+  },
+  "JpLaw.Check.C113": {
+   "theorems": 24,
+   "by_axioms": {
+    "(none)": 24
+   }
+  },
+  "JpLaw.Check.C114": {
+   "theorems": 210,
+   "by_axioms": {
+    "(none)": 210
+   }
+  },
+  "JpLaw.Check.C115": {
+   "theorems": 80,
+   "by_axioms": {
+    "(none)": 78,
+    "propext": 2
+   }
+  },
+  "JpLaw.Check.C116": {
+   "theorems": 34,
+   "by_axioms": {
+    "(none)": 34
+   }
+  },
+  "JpLaw.Check.C117": {
+   "theorems": 24,
+   "by_axioms": {
+    "(none)": 24
+   }
+  },
+  "JpLaw.Check.C118": {
+   "theorems": 52,
+   "by_axioms": {
+    "(none)": 52
+   }
+  },
+  "JpLaw.Check.C119": {
+   "theorems": 78,
+   "by_axioms": {
+    "(none)": 78
+   }
+  },
+  "JpLaw.Check.C120": {
+   "theorems": 478,
+   "by_axioms": {
+    "(none)": 478
+   }
+  },
+  "JpLaw.Check.C121": {
+   "theorems": 16,
+   "by_axioms": {
+    "(none)": 16
+   }
+  },
+  "JpLaw.Check.C122": {
+   "theorems": 24,
+   "by_axioms": {
+    "(none)": 24
+   }
+  },
+  "JpLaw.Check.C123": {
+   "theorems": 98,
+   "by_axioms": {
+    "(none)": 98
+   }
+  },
+  "JpLaw.Check.C124": {
+   "theorems": 50,
+   "by_axioms": {
+    "(none)": 50
+   }
+  },
+  "JpLaw.Check.C125": {
+   "theorems": 38,
+   "by_axioms": {
+    "(none)": 38
+   }
+  },
+  "JpLaw.Check.C126": {
+   "theorems": 16,
+   "by_axioms": {
+    "(none)": 16
+   }
+  },
+  "JpLaw.Check.C127": {
+   "theorems": 110,
+   "by_axioms": {
+    "(none)": 108,
+    "propext": 2
+   }
+  },
+  "JpLaw.Check.C128": {
+   "theorems": 32,
+   "by_axioms": {
+    "(none)": 32
+   }
+  },
+  "JpLaw.Check.C129": {
+   "theorems": 34,
+   "by_axioms": {
+    "(none)": 34
+   }
+  },
+  "JpLaw.Check.C130": {
+   "theorems": 30,
+   "by_axioms": {
+    "(none)": 30
+   }
+  },
+  "JpLaw.Check.C131": {
+   "theorems": 40,
+   "by_axioms": {
+    "(none)": 40
+   }
+  },
+  "JpLaw.Check.C132": {
+   "theorems": 74,
+   "by_axioms": {
+    "(none)": 74
+   }
+  },
+  "JpLaw.Check.C133": {
+   "theorems": 26,
+   "by_axioms": {
+    "(none)": 26
+   }
+  },
+  "JpLaw.Check.C134": {
+   "theorems": 12,
+   "by_axioms": {
+    "(none)": 12
+   }
+  },
+  "JpLaw.Check.C135": {
+   "theorems": 26,
+   "by_axioms": {
+    "(none)": 26
+   }
+  },
+  "JpLaw.Check.C136": {
+   "theorems": 12,
+   "by_axioms": {
+    "(none)": 12
+   }
+  },
+  "JpLaw.Check.C137": {
+   "theorems": 14,
+   "by_axioms": {
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C138": {
+   "theorems": 12,
+   "by_axioms": {
+    "(none)": 12
+   }
+  },
+  "JpLaw.Check.C139": {
+   "theorems": 18,
+   "by_axioms": {
+    "(none)": 18
+   }
+  },
+  "JpLaw.Check.C140": {
+   "theorems": 54,
+   "by_axioms": {
+    "(none)": 54
+   }
+  },
+  "JpLaw.Check.C141": {
+   "theorems": 18,
+   "by_axioms": {
+    "(none)": 18
+   }
+  },
+  "JpLaw.Check.C142": {
+   "theorems": 16,
+   "by_axioms": {
+    "(none)": 16
+   }
+  },
+  "JpLaw.Check.C143": {
+   "theorems": 10,
+   "by_axioms": {
+    "(none)": 10
+   }
+  },
+  "JpLaw.Check.C144": {
+   "theorems": 10,
+   "by_axioms": {
+    "(none)": 10
+   }
+  },
+  "JpLaw.Check.C145": {
+   "theorems": 88,
+   "by_axioms": {
+    "(none)": 88
+   }
+  },
+  "JpLaw.Check.C146": {
+   "theorems": 14,
+   "by_axioms": {
+    "(none)": 14
+   }
+  },
+  "JpLaw.Check.C147": {
+   "theorems": 18,
+   "by_axioms": {
+    "(none)": 18
+   }
+  },
+  "JpLaw.Check.C148": {
+   "theorems": 48,
+   "by_axioms": {
+    "(none)": 48
+   }
+  },
+  "JpLaw.Check.C149": {
+   "theorems": 4,
+   "by_axioms": {
+    "(none)": 4
+   }
+  }
+ }
+}
