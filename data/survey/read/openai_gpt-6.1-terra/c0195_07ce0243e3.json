@@ -1,0 +1,28 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  11543,
+  11544
+ ],
+ "usage": {
+  "prompt_tokens": 10305,
+  "completion_tokens": 806,
+  "cost": 0.0169105
+ },
+ "response": "{\"faults\":[{\"u\":\"U11544\",\"category\":\"wording\",\"type\":\"missing_word\",\"quote\":\"長期信用銀行代理業である個人が死亡したとき\",\"fix\":\"長期信用銀行代理業者である個人が死亡したとき\",\"explanation\":\"個人について「代理業である」としており、「代理業者」の「者」が欠けている。同じ欄の添付書類にも「長期信用銀行代理業者である個人」とある。\",\"related\":\"U11544\",\"severity\":\"weak\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U11544",
+    "category": "wording",
+    "type": "missing_word",
+    "quote": "長期信用銀行代理業である個人が死亡したとき",
+    "fix": "長期信用銀行代理業者である個人が死亡したとき",
+    "explanation": "個人について「代理業である」としており、「代理業者」の「者」が欠けている。同じ欄の添付書類にも「長期信用銀行代理業者である個人」とある。",
+    "related": "U11544",
+    "severity": "weak",
+    "confidence": "high"
+   }
+  ]
+ }
+}

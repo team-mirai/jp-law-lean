@@ -1,0 +1,79 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  24335,
+  24336,
+  24337,
+  24338,
+  24339,
+  24340,
+  24341,
+  24342,
+  24343,
+  24344,
+  24345,
+  24346,
+  24347,
+  24348,
+  24349,
+  24350,
+  24351,
+  24352,
+  24353,
+  24354
+ ],
+ "usage": {
+  "prompt_tokens": 17629,
+  "completion_tokens": 1426,
+  "cost": 0.0291655
+ },
+ "response": "{\"faults\":[{\"u\":\"U24345\",\"category\":\"wording\",\"type\":\"wrong_word\",\"quote\":\"当該都道府県から当該負担金のうち\",\"fix\":\"当該都道府県に当該負担金のうち\",\"explanation\":\"「負担させる」の相手を示す助詞は「から」ではなく「に」とする。\",\"related\":\"\",\"severity\":\"weak\",\"confidence\":\"high\"},{\"u\":\"U24346\",\"category\":\"wording\",\"type\":\"wrong_word\",\"quote\":\"当該都道府県から当該負担金のうち\",\"fix\":\"当該都道府県に当該負担金のうち\",\"explanation\":\"「負担させる」の相手を示す助詞は「から」ではなく「に」とする。\",\"related\":\"\",\"severity\":\"weak\",\"confidence\":\"high\"},{\"u\":\"U24347\",\"category\":\"wording\",\"type\":\"wrong_word\",\"quote\":\"当該都道府県から当該負担金のうち\",\"fix\":\"当該都道府県に当該負担金のうち\",\"explanation\":\"「負担させる」の相手を示す助詞は「から」ではなく「に」とする。\",\"related\":\"\",\"severity\":\"weak\",\"confidence\":\"high\"},{\"u\":\"U24350\",\"category\":\"wording\",\"type\":\"wrong_word\",\"quote\":\"当該都道府県から当該負担金のうち\",\"fix\":\"当該都道府県に当該負担金のうち\",\"explanation\":\"「負担させる」の相手を示す助詞は「から」ではなく「に」とする。\",\"related\":\"\",\"severity\":\"weak\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U24345",
+    "category": "wording",
+    "type": "wrong_word",
+    "quote": "当該都道府県から当該負担金のうち",
+    "fix": "当該都道府県に当該負担金のうち",
+    "explanation": "「負担させる」の相手を示す助詞は「から」ではなく「に」とする。",
+    "related": "",
+    "severity": "weak",
+    "confidence": "high"
+   },
+   {
+    "u": "U24346",
+    "category": "wording",
+    "type": "wrong_word",
+    "quote": "当該都道府県から当該負担金のうち",
+    "fix": "当該都道府県に当該負担金のうち",
+    "explanation": "「負担させる」の相手を示す助詞は「から」ではなく「に」とする。",
+    "related": "",
+    "severity": "weak",
+    "confidence": "high"
+   },
+   {
+    "u": "U24347",
+    "category": "wording",
+    "type": "wrong_word",
+    "quote": "当該都道府県から当該負担金のうち",
+    "fix": "当該都道府県に当該負担金のうち",
+    "explanation": "「負担させる」の相手を示す助詞は「から」ではなく「に」とする。",
+    "related": "",
+    "severity": "weak",
+    "confidence": "high"
+   },
+   {
+    "u": "U24350",
+    "category": "wording",
+    "type": "wrong_word",
+    "quote": "当該都道府県から当該負担金のうち",
+    "fix": "当該都道府県に当該負担金のうち",
+    "explanation": "「負担させる」の相手を示す助詞は「から」ではなく「に」とする。",
+    "related": "",
+    "severity": "weak",
+    "confidence": "high"
+   }
+  ]
+ }
+}

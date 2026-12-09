@@ -1,0 +1,201 @@
+{
+ "population": {
+  "laws": 8999,
+  "chars": 148124735
+ },
+ "sample": {
+  "laws": 60,
+  "chars": 2780122
+ },
+ "lag_exposed": 42,
+ "estimates": {
+  "all": {
+   "sample": 134,
+   "est": 6508,
+   "lo": 3530,
+   "hi": 12125
+  },
+  "error": {
+   "sample": 126,
+   "est": 5800,
+   "lo": 2952,
+   "hi": 9261
+  },
+  "spent": {
+   "sample": 8,
+   "est": 708,
+   "lo": 46,
+   "hi": 5672
+  },
+  "no_lag": {
+   "sample": 92,
+   "est": 3526,
+   "lo": 2153,
+   "hi": 4953
+  },
+  "family:logic": {
+   "sample": 1,
+   "est": 10,
+   "lo": 0,
+   "hi": 31
+  },
+  "family:outdated": {
+   "sample": 1,
+   "est": 46,
+   "lo": 0,
+   "hi": 144
+  },
+  "family:reference": {
+   "sample": 64,
+   "est": 3780,
+   "lo": 1346,
+   "hi": 9398
+  },
+  "family:wording": {
+   "sample": 68,
+   "est": 2672,
+   "lo": 1389,
+   "hi": 3959
+  },
+  "severity:strong": {
+   "sample": 33,
+   "est": 1937,
+   "lo": 195,
+   "hi": 4003
+  },
+  "severity:weak": {
+   "sample": 101,
+   "est": 4570,
+   "lo": 2700,
+   "hi": 9850
+  }
+ },
+ "by_stratum": {
+  "大/平成以後": {
+   "sample_laws": 3,
+   "sample_chars": 656281,
+   "confirmed": 65,
+   "per_100k_chars": 9.9,
+   "est": 670
+  },
+  "大/昭和以前": {
+   "sample_laws": 3,
+   "sample_chars": 757782,
+   "confirmed": 41,
+   "per_100k_chars": 5.41,
+   "est": 1885
+  },
+  "府省令/平成以後/中": {
+   "sample_laws": 5,
+   "sample_chars": 168219,
+   "confirmed": 11,
+   "per_100k_chars": 6.54,
+   "est": 1070
+  },
+  "府省令/平成以後/小": {
+   "sample_laws": 4,
+   "sample_chars": 28439,
+   "confirmed": 2,
+   "per_100k_chars": 7.03,
+   "est": 754
+  },
+  "府省令/昭和以前/中": {
+   "sample_laws": 5,
+   "sample_chars": 161506,
+   "confirmed": 7,
+   "per_100k_chars": 4.33,
+   "est": 658
+  },
+  "府省令/昭和以前/小": {
+   "sample_laws": 4,
+   "sample_chars": 15224,
+   "confirmed": 2,
+   "per_100k_chars": 13.14,
+   "est": 764
+  },
+  "政令/平成以後/中": {
+   "sample_laws": 5,
+   "sample_chars": 229916,
+   "confirmed": 1,
+   "per_100k_chars": 0.43,
+   "est": 20
+  },
+  "政令/平成以後/小": {
+   "sample_laws": 4,
+   "sample_chars": 8372,
+   "confirmed": 1,
+   "per_100k_chars": 11.94,
+   "est": 462
+  },
+  "政令/昭和以前/中": {
+   "sample_laws": 5,
+   "sample_chars": 253213,
+   "confirmed": 0,
+   "per_100k_chars": 0.0,
+   "est": 0
+  },
+  "政令/昭和以前/小": {
+   "sample_laws": 4,
+   "sample_chars": 20469,
+   "confirmed": 0,
+   "per_100k_chars": 0.0,
+   "est": 0
+  },
+  "法律/平成以後/中": {
+   "sample_laws": 5,
+   "sample_chars": 199734,
+   "confirmed": 4,
+   "per_100k_chars": 2.0,
+   "est": 225
+  },
+  "法律/平成以後/小": {
+   "sample_laws": 4,
+   "sample_chars": 35249,
+   "confirmed": 0,
+   "per_100k_chars": 0.0,
+   "est": 0
+  },
+  "法律/昭和以前/中": {
+   "sample_laws": 5,
+   "sample_chars": 210505,
+   "confirmed": 0,
+   "per_100k_chars": 0.0,
+   "est": 0
+  },
+  "法律/昭和以前/小": {
+   "sample_laws": 4,
+   "sample_chars": 35213,
+   "confirmed": 0,
+   "per_100k_chars": 0.0,
+   "est": 0
+  }
+ },
+ "precision": {
+  "audited": 128,
+  "correct": 122,
+  "precision": 0.953,
+  "unsure": 6
+ },
+ "estimates_after_audit": {
+  "all": {
+   "est": 6203,
+   "lo": 3365,
+   "hi": 11557
+  },
+  "error": {
+   "est": 5528,
+   "lo": 2814,
+   "hi": 8827
+  },
+  "spent": {
+   "est": 675,
+   "lo": 44,
+   "hi": 5406
+  },
+  "no_lag": {
+   "est": 3361,
+   "lo": 2052,
+   "hi": 4721
+  }
+ }
+}

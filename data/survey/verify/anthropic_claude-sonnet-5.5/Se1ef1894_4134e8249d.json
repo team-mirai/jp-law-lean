@@ -1,0 +1,18 @@
+{
+ "id": "Se1ef1894",
+ "model": "anthropic/claude-sonnet-5.5",
+ "usage": {
+  "prompt_tokens": 1339,
+  "completion_tokens": 144,
+  "cost": 0.004118
+ },
+ "response": "{\"verdict\": \"real_error\", \"severity\": \"weak\", \"category\": \"wording\", \"type\": \"extra_word\", \"reason\": \"「提出してしなければならない」は「して」が重複しており、日本語として不自然。他の条文では「提出しなければならない」と書くのが通例で、意味は通じるものの明らかな誤記・衍字と考えられる。\", \"fix\": \"「農林水産大臣に提出しなければならない。」\"}",
+ "parsed": {
+  "verdict": "real_error",
+  "severity": "weak",
+  "category": "wording",
+  "type": "extra_word",
+  "reason": "「提出してしなければならない」は「して」が重複しており、日本語として不自然。他の条文では「提出しなければならない」と書くのが通例で、意味は通じるものの明らかな誤記・衍字と考えられる。",
+  "fix": "「農林水産大臣に提出しなければならない。」"
+ }
+}

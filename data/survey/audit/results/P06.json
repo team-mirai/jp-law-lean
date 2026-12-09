@@ -1,0 +1,19 @@
+[
+{"id": "Sde2c0048", "audit": "correct", "spent": false, "reason": "e-Gov XML(20260810版)で第130条第1項が「措置を講じなればならない。」であることを確認。同規則内の他条や人用の施行規則は「講じなければならない」で、「け」の脱字。", "auditor": "claude-subagent"},
+{"id": "S28137cc2", "audit": "correct", "spent": false, "reason": "第130条第1項第2号(2)は原文どおり「その業務の適性を確保するために必要な措置」。直後のハや他条は「業務の適正を確保」、人用の施行規則の同じ箇所14か所もすべて「適正」なので、「適性」は誤記。", "auditor": "claude-subagent"},
+{"id": "Sd3574a02", "audit": "correct", "spent": false, "reason": "第134条第1項の「同条中「第四十条第一項」」の「同条」は直前の第125条を指す。全文で準用される第122条から第128条を確かめたが「第四十条第一項」の字句はどこにもなく、読み替えの対象が存在しない。", "auditor": "claude-subagent"},
+{"id": "S11e31fd0", "audit": "correct", "spent": false, "reason": "現行の法第40条の3は第23条の2の14第5項から第9項までを準用し、第4項(総括製造販売責任者の業務等)は準用していない。人用の施行規則も同じ規定で「第二十三条の二の十四第五項」としており、「第四項」は誤り。", "auditor": "claude-subagent"},
+{"id": "S548a9b03", "audit": "correct", "spent": false, "reason": "現行の法第23条の2の14は第14項までしかなく、第十九項は存在しない。遵守事項の委任は第9項で、同じ条の第1項は第九項を引いており、人用の施行規則も「第九項の医療機器修理責任技術者が遵守すべき事項」としている。", "auditor": "claude-subagent"},
+{"id": "S32daed8c", "audit": "correct", "spent": false, "reason": "XMLで第146条の2第1項が「第三項各号に掲げる措置を講じなればならない。」であることを確認。「講じなければならない」の脱字。", "auditor": "claude-subagent"},
+{"id": "S0c32d2e1", "audit": "correct", "spent": false, "reason": "第146条の2第1項第2号(2)は原文どおり「その業務の適性を確保するために必要な措置」。同じ条のハや人用の施行規則の同じ文言は「適正」で、「適性」は誤記。", "auditor": "claude-subagent"},
+{"id": "S02a90bb4", "audit": "correct", "spent": false, "reason": "XMLで第150条の11の2第2項第2号が「法四十条の七第一項において準用する」となっており「第」が欠けていることを確認。同じ条の他の号は「法第四十条の七」と書いている。", "auditor": "claude-subagent"},
+{"id": "Saa311195", "audit": "correct", "spent": false, "reason": "XMLで第150条の11の3第1項が「法第九条の二第一項各号に掲げる措置を講じなればならない。」であることを確認。「け」の脱字。", "auditor": "claude-subagent"},
+{"id": "S4d0de10f", "audit": "correct", "spent": false, "reason": "XMLで第152条の7第1項が「…に規定する者」と「法第十四条第一項」とあるのは「同項」と」となっていることを確認。同じ項の他の読み替えはすべて「と、「」と読点で区切っており、読点が抜けている。", "auditor": "claude-subagent"},
+{"id": "Sb617822b", "audit": "correct", "spent": false, "reason": "第179条の2第3項第4号は列挙した規定の「承認」を受けていないことを要件にしているが、現行の法第14条の9第1項と第23条の2の12第1項は製造販売の届出の規定で、承認の規定ではない。法第56条の2第1項は承認と届出を書き分けている。", "auditor": "claude-subagent"},
+{"id": "S4f392ff0", "audit": "correct", "spent": false, "reason": "現行の法第65条の5は再生医療等製品の販売・製造等の禁止の規定で、法第56条の2を準用していない。法第56条の2を再生医療等製品に準用しているのは法第65条の4。", "auditor": "claude-subagent"},
+{"id": "Sae26c02c", "audit": "correct", "spent": false, "reason": "「二項医療機器注意事項等情報」は法第63条の2第2項各号の事項(第183条の4で定義)。添付文書等への記載義務は第2項にあり、第1項は符号の記載の規定。第183条の8第1項は「第二項」としており、第2項の「第一項」は誤り。", "auditor": "claude-subagent"},
+{"id": "S851905fe", "audit": "correct", "spent": false, "reason": "XMLで第184条の4第2項が「法第六十五条の三条第一項ただし書」であることを確認。同じ条の第1項は「法第六十五条の三第一項」で、「条」が余分。", "auditor": "claude-subagent"},
+{"id": "S532ea430", "audit": "correct", "spent": false, "reason": "委任元の法第68条の2の2は「医療機器プログラムを電気通信回線を通じて提供を受けようとする者」としている。この規則も他の21か所では「電気通信回線」で、「電気回線」はここと第125条だけ。人用の施行規則にも同じ字句があるが、字句の誤りと判断した。", "auditor": "claude-subagent"},
+{"id": "S5d8e21f9", "audit": "correct", "spent": false, "reason": "現行の法第68条の2の5は符号の表示等の規定で、「外国特例承認取得者」の語はない。この語の総称を定義しているのは法第68条の2の6第1項(「以下「外国特例承認取得者」と総称する。」)。", "auditor": "claude-subagent"},
+{"id": "S0c45b67f", "audit": "correct", "spent": false, "reason": "第184条の19第2項は「次に掲げる事項を速やかに報告」としているが、各号は「…とき」と報告を要する場合を挙げていて、柱書と合わない。人用の施行規則の同じ規定は「次に掲げる場合は速やかに…報告」となっている。", "auditor": "claude-subagent"}
+]

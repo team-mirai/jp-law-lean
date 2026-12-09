@@ -8,3 +8,5 @@ __pycache__/
 .env
 .env*.local
 /data/pilot/tmp/
+/data/survey/units.json
+/data/survey/audit/laws/

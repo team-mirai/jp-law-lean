@@ -1,0 +1,19 @@
+[
+{"id": "Sfdaf48e8", "audit": "correct", "spent": false, "reason": "XMLで第16条第4号は「第二十一条の規定より登録を消除され」。同規則の審判員の欠格事由や附則は「規定により登録を消除され」としており、「に」の脱字と認められる。", "auditor": "claude-subagent"},
+{"id": "Sce89c561", "audit": "correct", "spent": false, "reason": "XMLで附則(平16政令286)第4条第2項に「平成十六改正法附則第五条第一項」とあり、同じ項の直前や第1項は「平成十六年改正法」。「年」の脱字。平成26年4月以後の月分の年金に今も適用される規定。", "auditor": "claude-subagent"},
+{"id": "S01b236af", "audit": "correct", "spent": false, "reason": "第21条第4項第3号はイが貯蔵タンク、ロが安全装置、ハが容器弁。「安全装置」の語を含むのはロで、ハには安全装置の語がない。第20条第4項第4号イ(安全装置)とも対応せず、ハはロの誤り。", "auditor": "claude-subagent"},
+{"id": "S42b20e03", "audit": "correct", "spent": false, "reason": "XMLで「同号ホ（（二）を除く。）」の「二」はU+4E8C(漢数字)。第4項第1号ホの細分は（イ）〜（ニ）で、直前の「ニ（（チ）を除く。）」は片仮名。片仮名「ニ」の誤記。", "auditor": "claude-subagent"},
+{"id": "S153a5718", "audit": "correct", "spent": false, "reason": "第3項第4号は「機械器具を設備等技術基準…に適合していることを検査した日」で「を」が二重になる。同条第2項第2号は「機械器具が…適合していることを検査する」。他法令に同型の用例もなく、「が」の誤り。", "auditor": "claude-subagent"},
+{"id": "Sd6bf11c1", "audit": "correct", "spent": false, "reason": "XMLで「（十七）項及び（十八）項までに掲げる」。二つの項の列挙に「まで」は合わない。他の法令では「（十七）項及び（十八）項に掲げる」が6例あり、「まで」付きはこの1例だけ。", "auditor": "claude-subagent"},
+{"id": "S42ec3295", "audit": "correct", "spent": false, "reason": "第36条第3項の文言は「第七条第二項の申請書」。第4項の読替えは「前項中「第七項第二項」とあるのは」で、前項にない字句を読み替えている(XMLで確認)。「第七条第二項」の誤記。", "auditor": "claude-subagent"},
+{"id": "S6a68ce46", "audit": "correct", "spent": false, "reason": "XMLで第68条第2項は「第三十八条第二項第各号に掲げるもの」。第1項は「第三十八条第一項各号」で、「第各号」は余分な「第」が入った誤記。", "auditor": "claude-subagent"},
+{"id": "Sf4a6a6b3", "audit": "correct", "spent": false, "reason": "法第36条第4項が定めるのは土石除却の「確認」の申請。規則第73条は見出しが（確認の申請）で様式も確認申請書。同様の第43条は「法第十七条第四項の確認を申請しようとする者」としており、「検査」は誤り。", "auditor": "claude-subagent"},
+{"id": "S843a0541", "audit": "correct", "spent": false, "reason": "XMLで「別記様式」が43例あり、「第」がないのは第82条第2項の「別記様式十六」の1例だけ。前項は「別記様式第十五」、第85条は「別記様式第十七」で、「第」の脱字。", "auditor": "claude-subagent"},
+{"id": "Scd17ff70", "audit": "correct", "spent": false, "reason": "現行の水道法では第3条第8項が「水道施設」、第9項が「給水装置」の定義(簡易専用水道の第7項が加わって項がずれた)。規則のXMLは「第三条第八項に規定する給水装置」のままで、参照先がずれている。", "auditor": "claude-subagent"},
+{"id": "S1aef1504", "audit": "correct", "spent": false, "reason": "XMLの別表第三・備讃瀬戸東航路等の項で、第三十一号は「…千五百三十メートル」で終わる。前後の地点はすべて「…メートルの地点」で、「の地点」の脱落。", "auditor": "claude-subagent"},
+{"id": "Sf08b1567", "audit": "correct", "spent": false, "reason": "XMLの同じ表の第三十号は「…から七十度三十分八百九十メートル」で終わる。他の地点は「…メートルの地点」で統一されており、「の地点」の脱落(第三十一号と同じ型)。", "auditor": "claude-subagent"},
+{"id": "S88c1a82d", "audit": "correct", "spent": false, "reason": "第6項柱書は対象を「建設事業主又は建設事業主団体等」とする。第1号柱書は「建設事業主団体等であること」だが、イは中小建設事業主等、ロは中小建設事業主(個々の事業主)で柱書と食い違う。他の項の柱書は事業主も挙げている。", "auditor": "claude-subagent"},
+{"id": "S8ef5d358", "audit": "correct", "spent": false, "reason": "現行の金商法第2条第24項第3号の2が定めるのは「暗号等資産」。並行する銀行法施行規則の同文は「…第三号の二に規定する暗号等資産をいう」に改められているが、長銀規則だけが旧語「暗号資産」のまま残っている。", "auditor": "claude-subagent"},
+{"id": "Sc1d100e7", "audit": "correct", "spent": false, "reason": "現行の金商法第185条の22第1項第1号が定義するのは「暗号等資産関連金融指標」で、同法には「暗号資産関連金融指標」の語が1例もない。銀行法施行規則の同文は「暗号等資産関連金融指標」に改められている。", "auditor": "claude-subagent"},
+{"id": "S154c29ee", "audit": "correct", "spent": false, "reason": "現行の長銀法第13条の2では、子会社対象銀行等を子会社とする認可は第6項(第15項で準用)にある。第9項は外国特定金融関連業務会社への第6項の準用、第11項は承認の基準で、第9項を準用していない。参照がずれている。", "auditor": "claude-subagent"}
+]

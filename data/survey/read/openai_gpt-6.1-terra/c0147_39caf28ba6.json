@@ -1,0 +1,46 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  8927,
+  8928,
+  8929,
+  8930,
+  8931,
+  8932,
+  8933,
+  8934,
+  8935
+ ],
+ "usage": {
+  "prompt_tokens": 12275,
+  "completion_tokens": 1725,
+  "cost": 0.023968
+ },
+ "response": "{\"faults\":[{\"u\":\"U8927\",\"category\":\"reference\",\"type\":\"wrong_target\",\"quote\":\"第五十二条の二十四第九項及び第五十三条第四項並びに銀行法施行令第四条第四項\",\"fix\":\"「第五十三条第四項」に代わる準用規定の特定が必要。\",\"explanation\":\"銀行法第五十三条第四項は銀行代理業の開始等の届出に関する規定であり、議決権に関する規定を準用していない。\",\"related\":\"銀行法第五十三条第四項\",\"severity\":\"strong\",\"confidence\":\"high\"},{\"u\":\"U8934\",\"category\":\"reference\",\"type\":\"wrong_target\",\"quote\":\"第一項第四号の承認を受けようとするときは\",\"fix\":\"第一項第五号の承認を受けようとするときは\",\"explanation\":\"第一項第四号には承認の規定がなく、金融庁長官の承認を規定しているのは第五号である。\",\"related\":\"U8931、U8932\",\"severity\":\"strong\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U8927",
+    "category": "reference",
+    "type": "wrong_target",
+    "quote": "第五十二条の二十四第九項及び第五十三条第四項並びに銀行法施行令第四条第四項",
+    "fix": "「第五十三条第四項」に代わる準用規定の特定が必要。",
+    "explanation": "銀行法第五十三条第四項は銀行代理業の開始等の届出に関する規定であり、議決権に関する規定を準用していない。",
+    "related": "銀行法第五十三条第四項",
+    "severity": "strong",
+    "confidence": "high"
+   },
+   {
+    "u": "U8934",
+    "category": "reference",
+    "type": "wrong_target",
+    "quote": "第一項第四号の承認を受けようとするときは",
+    "fix": "第一項第五号の承認を受けようとするときは",
+    "explanation": "第一項第四号には承認の規定がなく、金融庁長官の承認を規定しているのは第五号である。",
+    "related": "U8931、U8932",
+    "severity": "strong",
+    "confidence": "high"
+   }
+  ]
+ }
+}

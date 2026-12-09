@@ -17,6 +17,8 @@ FAMILIES = {
     # 道路関係の法律。titles の順に一つずつ広げる (先頭が親。各題名の施行令・施行規則も含む)
     "road": {"title": "道路法", "name": "道路法",
              "titles": ["道路法", "高速自動車国道法"]},
+    # 全法令の件数を見積もるための層別標本 (py/survey/sample.py が ids_file を書く)。出力は data/survey/
+    "survey": {"title": "", "name": "層別標本", "ids_file": "survey/sample.json", "dir": "survey"},
 }
 
 # 基準日。未施行の版は data/current.txt に含まれない。
@@ -24,7 +26,7 @@ BASE_DATE = (2026, 12, 8)
 
 
 def out_dir(fam):
-    d = DATA / "pilot" / fam
+    d = DATA / FAMILIES[fam].get("dir", f"pilot/{fam}")
     d.mkdir(parents=True, exist_ok=True)
     return d
 
@@ -49,6 +51,8 @@ def titles():
 
 
 def members(fam):
+    if "ids_file" in FAMILIES[fam]:
+        return [x["id"] for x in json.loads((DATA / FAMILIES[fam]["ids_file"]).read_text())["laws"]]
     ts = FAMILIES[fam].get("titles") or [FAMILIES[fam]["title"]]
     cur = current_paths()
     ids = [lid for lid, title in titles().items() if lid in cur

@@ -1,0 +1,31 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  24902,
+  24903,
+  24904,
+  24905,
+  24906
+ ],
+ "usage": {
+  "prompt_tokens": 6511,
+  "completion_tokens": 1268,
+  "cost": 0.014478
+ },
+ "response": "{\"faults\":[{\"u\":\"U24906\",\"category\":\"logic\",\"type\":\"contradiction\",\"quote\":\"除塩事業に要する事業費（三の項に掲げるものを除く。）\",\"fix\":\"除塩事業に要する事業費（三の項及び四の項に掲げるものを除く。）\",\"explanation\":\"一の項と四の項は同じ除塩事業に異なる補助割合を定めている。一の項の除外対象に四の項を加える必要がある。\",\"related\":\"別表第十二の三の四の項\",\"severity\":\"strong\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U24906",
+    "category": "logic",
+    "type": "contradiction",
+    "quote": "除塩事業に要する事業費（三の項に掲げるものを除く。）",
+    "fix": "除塩事業に要する事業費（三の項及び四の項に掲げるものを除く。）",
+    "explanation": "一の項と四の項は同じ除塩事業に異なる補助割合を定めている。一の項の除外対象に四の項を加える必要がある。",
+    "related": "別表第十二の三の四の項",
+    "severity": "strong",
+    "confidence": "high"
+   }
+  ]
+ }
+}

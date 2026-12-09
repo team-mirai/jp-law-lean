@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  29880,
+  29881,
+  29882
+ ],
+ "usage": {
+  "prompt_tokens": 7142,
+  "completion_tokens": 98,
+  "cost": 0.00941675
+ },
+ "response": "{\"faults\": []}",
+ "parsed": {
+  "faults": []
+ }
+}

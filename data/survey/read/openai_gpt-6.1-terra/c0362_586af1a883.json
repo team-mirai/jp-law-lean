@@ -1,0 +1,38 @@
+{
+ "model": "openai/gpt-6.1-terra",
+ "units": [
+  20305
+ ],
+ "usage": {
+  "prompt_tokens": 8007,
+  "completion_tokens": 634,
+  "cost": 0.013178
+ },
+ "response": "{\"faults\":[{\"u\":\"U20305\",\"category\":\"wording\",\"type\":\"missing_word\",\"quote\":\"東経百三十三度四十分五十七秒）から七十度三十分八百九十メートル\",\"fix\":\"東経百三十三度四十分五十七秒）から七十度三十分八百九十メートルの地点\",\"explanation\":\"地点を列挙している中で、距離の後に「の地点」が欠けています。\",\"related\":\"別表第三・備讃瀬戸東航路等の項第三十号\",\"severity\":\"weak\",\"confidence\":\"high\"},{\"u\":\"U20305\",\"category\":\"wording\",\"type\":\"missing_word\",\"quote\":\"高見港南防波堤灯台から六十七度三十分千五百三十メートル\",\"fix\":\"高見港南防波堤灯台から六十七度三十分千五百三十メートルの地点\",\"explanation\":\"地点を列挙している中で、距離の後に「の地点」が欠けています。\",\"related\":\"別表第三・備讃瀬戸東航路等の項第三十一号\",\"severity\":\"weak\",\"confidence\":\"high\"}]}",
+ "parsed": {
+  "faults": [
+   {
+    "u": "U20305",
+    "category": "wording",
+    "type": "missing_word",
+    "quote": "東経百三十三度四十分五十七秒）から七十度三十分八百九十メートル",
+    "fix": "東経百三十三度四十分五十七秒）から七十度三十分八百九十メートルの地点",
+    "explanation": "地点を列挙している中で、距離の後に「の地点」が欠けています。",
+    "related": "別表第三・備讃瀬戸東航路等の項第三十号",
+    "severity": "weak",
+    "confidence": "high"
+   },
+   {
+    "u": "U20305",
+    "category": "wording",
+    "type": "missing_word",
+    "quote": "高見港南防波堤灯台から六十七度三十分千五百三十メートル",
+    "fix": "高見港南防波堤灯台から六十七度三十分千五百三十メートルの地点",
+    "explanation": "地点を列挙している中で、距離の後に「の地点」が欠けています。",
+    "related": "別表第三・備讃瀬戸東航路等の項第三十一号",
+    "severity": "weak",
+    "confidence": "high"
+   }
+  ]
+ }
+}
