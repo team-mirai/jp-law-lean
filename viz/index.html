@@ -68,8 +68,9 @@ td,th{border-bottom:1px solid var(--grid);padding:4px 10px;text-align:left}
 <p class="lede">Lean が証明するのは「抽出器が出した参照先が木にあるか」まで。木に無い参照の多くは抽出の誤りで、誤りかどうかは判定で決めた。判定した候補には、不存在の定理から取った参照の候補のほか、字句・法令名・相対参照のチェックの候補も含む。うち 89 件は 2 回目の修正で母集団から外れたので、確定した誤りは母集団に残る 700 件で数えた。</p>
 <div class="funnel"><div class="step"><div class="tl">抽出した参照</div><div class="tv">1,358,708</div></div><div class="step"><div class="tl">Lean で照合した参照</div><div class="tv">1,042,577</div></div><div class="step"><div class="tl">Lean で実在を証明したキー</div><div class="tv">556,355</div></div><div class="step"><div class="tl">不存在の定理</div><div class="tv">5,839</div></div><div class="step"><div class="tl">判定した候補</div><div class="tv">789</div></div><div class="step"><div class="tl">母集団に残る候補</div><div class="tv">700</div></div><div class="step"><div class="tl">確定した誤り</div><div class="tv">119</div></div></div>
 <h3>Lean の定理の形</h3>
-<pre>theorem refs_ok_340AC0000000034 :
-  checkGroupsT [(T_140AC0000000045, &quot;198||&quot;), …, (T_340AC0000000034, &quot;12||;…&quot;), …] = true := by native_decide
+<pre>def refs_340AC0000000034_000_data : List Ref := [
+  ⟨0, 0, [], T_140AC0000000045, ⟨223, none, none⟩, ⟨[198], none, none⟩⟩, …]
+theorem refs_340AC0000000034_000 : refs_340AC0000000034_000_data.all Ref.checkTarget = true := by decide +kernel
 
 theorem fail_413M60000008104_470cf41e :
   resolve T_413M60000008104 ⟨[3], some 1, some [11]⟩ = .missingItem := by decide +kernel</pre>

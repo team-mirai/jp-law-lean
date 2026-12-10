@@ -127,16 +127,14 @@ def noante_claim(tree, tname_, r):
     return stmt, None
 
 
-def pairs_term(g, laws, deps, data_mod):
-    pairs, n = [], 0
+def pairs_of(g, laws):
+    """参照の束を、data/lean4/groups.json の形 ([木の名前, [キー, ...]] のリスト) にする"""
+    pairs = []
     for (law, which), keys in sorted(g.items()):
         if law not in laws:
             continue
-        deps.add(data_mod[law])
-        keys = sorted(set(keys))
-        n += len(keys)
-        pairs.append(f"({tname(law, which)}, \"{';'.join(key_str(k) for k in keys)}\")")
-    return pairs, n
+        pairs.append([tname(law, which), sorted(set(keys))])
+    return pairs
 
 
 def main():
@@ -217,6 +215,7 @@ def main():
         noante_by_src[lid].append(r)
 
     index = {"positive": {}, "positive_alt": {}, "negative": [], "noante": [], "noante_unproven": []}
+    ref_groups = {}
     check_modules = []
     total_pos = total_alt = 0
     for mi in range(0, len(ids), SRC_PER_MODULE):
@@ -226,18 +225,18 @@ def main():
         deps = set()
         body = []
         for lid in src_ids:
-            pairs, npos = pairs_term(groups[lid], laws, deps, data_mod)
-            if pairs:
-                total_pos += npos
-                index["positive"][lid] = npos
-                body.append(f"/-- {laws[lid]['title']}: {npos} distinct references resolve -/")
-                body.append(f"theorem refs_ok_{lid} : checkGroupsT [{', '.join(pairs)}] = true := by native_decide")
-            pairs, nalt = pairs_term(alt_groups[lid], laws, deps, data_mod)
-            if pairs:
-                total_alt += nalt
-                index["positive_alt"][lid] = nalt
-                body.append(f"/-- {laws[lid]['title']}: {nalt} references resolve only under an alternative reading -/")
-                body.append(f"theorem alt_ok_{lid} : checkGroupsT [{', '.join(pairs)}] = true := by native_decide")
+            # 参照先が実在することの証明は、期間 4 から py/lean4/gen_kernel.py が JpLaw.Full.R* に
+            # カーネル検査 (decide +kernel) の定理として出す。ここでは参照の束を groups.json に書くだけにする
+            for kind, g, key in (("main", groups[lid], "positive"), ("alt", alt_groups[lid], "positive_alt")):
+                pairs = pairs_of(g, laws)
+                if pairs:
+                    n = sum(len(ks) for _, ks in pairs)
+                    index[key][lid] = n
+                    ref_groups.setdefault(lid, {})[kind] = pairs
+                    if kind == "main":
+                        total_pos += n
+                    else:
+                        total_alt += n
             names = set()
             neg = {}
             for (_, law, which, r) in fails_by_src.get(lid, []):
@@ -276,6 +275,9 @@ def main():
 
     (ROOT / "lean" / "JpLaw.lean").write_text("\n".join(["import JpLaw.Basic"] + [f"import JpLaw.Check.{c}" for c in check_modules]))
     (ROOT / "data" / "lean_index.json").write_text(json.dumps(index, ensure_ascii=False))
+    (ROOT / "data" / "lean4").mkdir(exist_ok=True)
+    (ROOT / "data" / "lean4" / "groups.json").write_text(
+        json.dumps(ref_groups, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
     print("data modules", len(data_modules), "check modules", len(check_modules))
     print("positive distinct refs", total_pos, "alt-only distinct refs", total_alt, "negative theorems", len(index["negative"]),
           "noante", len(index["noante"]), "noante_unproven", len(index["noante_unproven"]))

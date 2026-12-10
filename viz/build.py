@@ -261,7 +261,8 @@ def main():
         ("独立行政法人造幣局法・国立印刷局法の整備政令", "改題され条を置かなくなった昭和25年政令の「第一条」を準用したまま。両法人が成立した平成15年より前の退職者に関わる納付の経過措置。"),
     ]
 
-    lean_ok = "theorem refs_ok_340AC0000000034 :\n  checkGroupsT [(T_140AC0000000045, \"198||\"), …, (T_340AC0000000034, \"12||;…\"), …] = true := by native_decide"
+    lean_ok = ("def refs_340AC0000000034_000_data : List Ref := [\n  ⟨0, 0, [], T_140AC0000000045, ⟨223, none, none⟩, ⟨[198], none, none⟩⟩, …]\n"
+               "theorem refs_340AC0000000034_000 : refs_340AC0000000034_000_data.all Ref.checkTarget = true := by decide +kernel")
     lean_fail = "theorem fail_413M60000008104_470cf41e :\n  resolve T_413M60000008104 ⟨[3], some 1, some [11]⟩ = .missingItem := by decide +kernel"
 
     cj_html = ""
