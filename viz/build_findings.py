@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 FAULTS_LEAN = ROOT / "lean" / "JpLaw" / "Full" / "Faults"
 OUT = Path(__file__).resolve().parent / "findings.html"
+HEAD = 30  # 全件のデータを待たずに先に描く件数 (一覧の 1 ページ分)
 REPO = "https://github.com/team-mirai/jp-law-lean/blob/main/"
 
 # 種類 (family) と型 (kind)。docs/TAXONOMY.md の順
@@ -258,7 +259,18 @@ def main(artifact_dir=None):
             it["a"] = [a["audit"], a["reason"]]
         items.append(it)
 
+    gorder = {g: i for i, (g, _, _) in enumerate(GROUPS)}
+    forder = {f: i for i, (f, *_) in enumerate(FAMILIES)}
+    for n_, it in enumerate(items):
+        it["_n"] = n_
+    items.sort(key=lambda it: (gorder[it["g"]], forder[it["f"]], laws[it["l"]][1], it["_n"]))
+    for it in items:
+        del it["_n"]
     payload = {"laws": laws, "items": items}
+    head_items = items[:HEAD]
+    head = {"laws": {str(it["l"]): laws[it["l"]] for it in head_items}, "items": head_items}
+    head_tag = ('<script type="application/json" id="head-data">'
+                + json.dumps(head, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>")
     raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode()
     if artifact_dir:
         data_tag = ""
@@ -407,7 +419,7 @@ def main(artifact_dir=None):
         "P1_ERR": p1_err, "P1_STALE": p1_stale,
         "FAM_ROWS": "".join(fam_rows), "SEM_CARDS": "".join(sem_cards), "MM_LIST": mm_list,
         "BASIS_BAR": basis_bar, "BASIS_LEG": basis_leg, "EV_ROWS": "".join(ev_rows), "TOP_ROWS": top_rows, "AUD_LIST": aud_list,
-        "FAM_OPTS": fam_opts, "DATA_TAG": data_tag, "LINK": link, "META": meta,
+        "FAM_OPTS": fam_opts, "DATA_TAG": data_tag, "HEAD_TAG": head_tag, "NEEDS_FETCH": "true" if artifact_dir else "false", "LINK": link, "META": meta,
         "FAMJS": json.dumps({f: [label, {k: kl for k, kl in ks}] for f, label, _, ks in FAMILIES}, ensure_ascii=False),
         "EVJS": json.dumps(EVIDENCE, ensure_ascii=False),
     }
@@ -661,6 +673,10 @@ details.more p{margin:6px 0 0;line-height:1.85;color:var(--ink2)}
 .egov:hover{background:var(--secondary)}
 .more-btn{all:unset;cursor:pointer;display:block;margin:22px auto 0;font-family:var(--font-main);font-weight:600;font-size:14px;border:1.5px solid var(--ink);border-radius:var(--pill);padding:10px 26px}
 .more-btn:hover{background:var(--secondary)}
+.more-btn[hidden]{display:none}
+.status{margin:0 0 16px;padding:10px 16px;border-radius:var(--r-sm);background:var(--secondary);color:#174e45;font-size:13.5px}
+.status.err{background:var(--strong-bg);color:var(--strong-ink)}
+.status:empty{display:none}
 .empty{display:none;text-align:center;color:var(--ink2);padding:40px 0}
 .loading{text-align:center;color:var(--ink2);padding:30px 0}
 
@@ -800,7 +816,9 @@ footer a{color:inherit}
     <label class="search"><input id="q" type="search" placeholder="法令名・条文・理由で探す" aria-label="法令名・条文・理由で探す"></label>
     <div class="count" aria-live="polite"><span><b id="shown">{{N}}</b> 件</span><span id="chips"></span></div>
   </div>
-  <div class="items" id="items"><p class="loading">データを展開しています…</p></div>
+  <p class="status" id="status" role="status">先頭の 30 件を表示しています。残りのデータを読み込んでいます…</p>
+  <noscript><p class="status">一覧の表示には JavaScript が要ります。</p></noscript>
+  <div class="items" id="items"></div>
   <button type="button" class="more-btn" id="more" hidden>さらに表示</button>
   <p class="empty" id="empty">当てはまる不整合はありません。</p>
 </section>
@@ -830,17 +848,16 @@ footer a{color:inherit}
 <footer>jp-law-lean ・ 結果の詳細は <a href="{{LINK}}docs/FULL.md">docs/FULL.md</a>・<a href="{{LINK}}docs/LEAN4.md">docs/LEAN4.md</a>・分類は <a href="{{LINK}}docs/TAXONOMY.md">docs/TAXONOMY.md</a> ・ <a href="https://github.com/team-mirai/jp-law-lean">GitHub</a> ・ AGPL-3.0</footer>
 <div id="tip" role="tooltip"></div>
 
-{{DATA_TAG}}
+{{HEAD_TAG}}
 <script>
 (() => {
   const FAM = {{FAMJS}};
+  const NEEDS_FETCH = {{NEEDS_FETCH}};
   const EV = {{EVJS}};
   const SEM = new Set(['logic/conflict','logic/uncovered_case','logic/never_applies','logic/inverted','logic/ambiguous_term','logic/circular_definition','wording/figure']);
   const GL = {strong:['重い誤り','意味が変わる、または適用を誤らせる'], weak:['軽い誤り','意味は読み取れる書き誤り'], stale:['役目を終えた規定','適用の終わった附則・特例などに残った不整合']};
   const BL = {proved:'Lean で証明', mechanical:'機械の検査', reading:'読解'};
   const AL = {correct:'抜き取り検査：正しい', incorrect:'抜き取り検査：誤判定', unsure:'抜き取り検査：保留'};
-  const ORDER = {strong:0, weak:1, stale:2};
-  const FORDER = {reference:0, wording:1, logic:2, outdated:3, numbering:4};
   const PAGE = 30;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -857,15 +874,25 @@ footer a{color:inherit}
   });
 
   const state = {g:'', f:'', b:'', lag:false, aud:false, q:'', law:null, only:null};
-  let DATA = null, LAWS = null, list = [], shownN = 0;
+  let DATA = null, LAWS = null, list = [], shownN = 0, full = false;
   const $ = id => document.getElementById(id);
+  const status = (msg, err) => { const el = $('status'); el.textContent = msg || ''; el.classList.toggle('err', !!err); };
+  const prep = items => items.map((it, n) => {
+    it.n = n;
+    it.t = LAWS[it.l][1];
+    it.hay = (it.t + it.u + it.c.slice(0,3).join('') + it.e + it.r + (it.fx || '') + it.i).replace(/\s+/g, '');
+    return it;
+  });
 
   async function readData() {
     const el = $('blob');
+    if (!el && !NEEDS_FETCH) throw new Error('ページのデータが見つかりません。ファイルが途中で切れているかもしれません');
     if (el) {
-      const bin = Uint8Array.from(atob(el.textContent.trim()), c => c.charCodeAt(0));
-      if (!('DecompressionStream' in window)) throw new Error('このブラウザは DecompressionStream に対応していません');
-      return new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+      if (!('DecompressionStream' in window)) throw new Error('このブラウザは埋め込んだデータの展開 (DecompressionStream) に対応していません');
+      try {
+        const bin = Uint8Array.from(atob(el.textContent.trim()), c => c.charCodeAt(0));
+        return await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+      } catch (e) { throw new Error('ページに埋め込んだデータが壊れているか、途中で切れています'); }
     }
     const res = await fetch('data.json');
     if (!res.ok || !res.body) throw new Error('data.json を読めませんでした (' + res.status + ')');
@@ -875,7 +902,7 @@ footer a{color:inherit}
       const {done, value} = await reader.read();
       if (done) break;
       chunks.push(value); got += value.length;
-      $('items').innerHTML = `<p class="loading">データを読み込んでいます… ${(got / 1048576).toFixed(1)} MB</p>`;
+      status(`先頭の 30 件を表示しています。残りのデータを読み込んでいます… ${(got / 1048576).toFixed(1)} MB`);
     }
     return new Blob(chunks).text();
   }
@@ -883,13 +910,8 @@ footer a{color:inherit}
   async function load() {
     const p = JSON.parse(await readData());
     LAWS = p.laws;
-    DATA = p.items.map((it, n) => {
-      it.n = n;
-      it.t = LAWS[it.l][1];
-      it.hay = (it.t + it.u + it.c.slice(0,3).join('') + it.e + it.r + (it.fx || '') + it.i).replace(/\s+/g, '');
-      return it;
-    });
-    DATA.sort((a, b) => ORDER[a.g] - ORDER[b.g] || FORDER[a.f] - FORDER[b.f] || a.t.localeCompare(b.t, 'ja') || a.n - b.n);
+    DATA = prep(p.items);
+    full = true;
   }
 
   function ctxHTML(it) {
@@ -978,7 +1000,7 @@ footer a{color:inherit}
     $('items').insertAdjacentHTML('beforeend', next.map(card).join(''));
     shownN += next.length;
     const left = list.length - shownN;
-    $('more').hidden = left <= 0;
+    $('more').hidden = left <= 0 || !full;
     $('more').textContent = `さらに ${Math.min(PAGE, left)} 件を表示（残り ${left.toLocaleString()} 件）`;
   }
   $('more').onclick = more;
@@ -1004,10 +1026,18 @@ footer a{color:inherit}
   }
   window.addEventListener('hashchange', fromHash);
 
-  load().then(() => { if (!fromHash()) apply(); })
-    .catch(err => { $('items').innerHTML = `<p class="loading">データを展開できませんでした：${esc(err.message)}</p>`; });
+  // 先頭の 1 ページは全件のデータを待たずに描く
+  try {
+    const h = JSON.parse($('head-data').textContent);
+    LAWS = h.laws; DATA = prep(h.items); apply();
+  } catch (e) { status('先頭の不整合を描けませんでした：' + e.message, true); }
+  const slow = setTimeout(() => { if (!full) status('残りのデータの読み込みに時間がかかっています。先頭の 30 件だけを表示しています…'); }, 15000);
+  const start = () => load().then(() => { clearTimeout(slow); status(''); if (!fromHash()) apply(); })
+    .catch(err => { clearTimeout(slow); status(`残りのデータを読み込めませんでした (${err.message})。先頭の 30 件だけを表示しています。絞り込みと検索も、この 30 件の中だけで働きます。`, true); });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 </script>
+{{DATA_TAG}}
 </body></html>
 """
 
