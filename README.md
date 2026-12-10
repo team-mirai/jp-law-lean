@@ -61,7 +61,7 @@ Lexifina が米国連邦法で行った手法を、日本法に当てはめま�
 
 - `py/` 抽出・Lean 生成・候補作成・判定・集計のスクリプト (Python 3 の標準ライブラリだけで動きます)
 - `lean/` Lean 4 プロジェクト。`lean/JpLaw/Data/` と `lean/JpLaw/Check/` は `py/gen_lean.py` が、`lean/JpLaw/Full/R*.lean` と `lean/JpLaw/Full/Faults/` は `py/lean4/` が生成したもの
-- `viz/` 可視化。`viz/index.html` は生成済みのページ
+- `viz/` 可視化。`viz/index.html` は期間 1 (標本) の全体の結果、`viz/findings.html` は期間 4 までに確定した 4,239 件を、意味内容の誤りも含めて条文とともに一件ずつ見るページ (どちらも生成済み)
 
 ## 法令 XML の入手
 
@@ -145,6 +145,7 @@ Lean
 
 `py/finalize.py` と `viz/precompute.py` は、抽出結果 (3)、`data/lean_index.json` (5)、`data/textchecks.json` (6) から母集団を数えるので、3〜6 を先に済ませてください。
 可視化だけなら、同梱の `data/viz_cache.json` から `python3 viz/build.py` で作り直せます。
+`viz/findings.html` は、同梱の `data/full/`・`data/lean4/` と、段 B で生成した `lean/JpLaw/Full/Faults/` (区分の文言) から `python3 viz/build_findings.py` で作り直せます。
 
 `py/check_docs.py` は、README・REPORT・`viz/index.html` に書いた数を `data/` と `lean/` から数え直して照合し、一つでも合わなければ 0 以外で終わります。
 1 回目の修正後の値は commit `1fa9993` の `data/` から読むので、この commit を含む git の履歴が要ります。浅い clone や git の履歴の無いアーカイブでは、その旨を表示して止まります。
