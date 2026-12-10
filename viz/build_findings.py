@@ -14,12 +14,14 @@ import gzip
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 FAULTS_LEAN = ROOT / "lean" / "JpLaw" / "Full" / "Faults"
 OUT = Path(__file__).resolve().parent / "findings.html"
+REPO = "https://github.com/team-mirai/jp-law-lean/blob/main/"
 
 # 種類 (family) と型 (kind)。docs/TAXONOMY.md の順
 FAMILIES = [
@@ -194,7 +196,9 @@ def window(text, q, off=None, before=70, after=90):
     return [text[a:i], q, text[i + len(q):b], int(a > 0), int(b < len(text))]
 
 
-def main():
+def main(artifact_dir=None):
+    """artifact_dir を渡すと、claude.ai のアーティファクト用に index.html と data.json をそこへ書く。
+    データは埋め込まずに data.json を fetch し、文書へのリンクは GitHub に向ける。"""
     final = load(D / "full" / "final.json")
     summ = load(D / "full" / "summary.json")
     audit = load(D / "full" / "audit.json")
@@ -256,7 +260,16 @@ def main():
 
     payload = {"laws": laws, "items": items}
     raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode()
-    blob = base64.b64encode(gzip.compress(raw, 9)).decode()
+    if artifact_dir:
+        data_tag = ""
+        link = REPO
+        meta = ('<meta name="claude:search" content="日本の現行法令から見つかった条文の不整合を、条文の抜粋・理由・直し方とともに一件ずつ見るページ。'
+                '種類・重さ・知り方・法令で絞り込み、文字列で検索できる。参照切れや誤字のほか、規定の矛盾や数値の不一致といった意味内容の誤りも載せる。">')
+    else:
+        blob = base64.b64encode(gzip.compress(raw, 9)).decode()
+        data_tag = f'<script type="application/octet-stream" id="blob">{blob}</script>'
+        link = "../"
+        meta = ""
 
     # ---- 集計 (ページの静的な部分) ----
     n = len(final)
@@ -394,7 +407,7 @@ def main():
         "P1_ERR": p1_err, "P1_STALE": p1_stale,
         "FAM_ROWS": "".join(fam_rows), "SEM_CARDS": "".join(sem_cards), "MM_LIST": mm_list,
         "BASIS_BAR": basis_bar, "BASIS_LEG": basis_leg, "EV_ROWS": "".join(ev_rows), "TOP_ROWS": top_rows, "AUD_LIST": aud_list,
-        "FAM_OPTS": fam_opts, "BLOB": blob,
+        "FAM_OPTS": fam_opts, "DATA_TAG": data_tag, "LINK": link, "META": meta,
         "FAMJS": json.dumps({f: [label, {k: kl for k, kl in ks}] for f, label, _, ks in FAMILIES}, ensure_ascii=False),
         "EVJS": json.dumps(EVIDENCE, ensure_ascii=False),
     }
@@ -403,6 +416,14 @@ def main():
         page = page.replace("{{" + k + "}}", str(v))
     left = re.findall(r"\{\{[A-Z_0-9]+\}\}", page)
     assert not left, left
+    if artifact_dir:
+        out = Path(artifact_dir)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(page)
+        rows = ",\n".join(json.dumps(it, ensure_ascii=False, separators=(",", ":")) for it in items)
+        (out / "data.json").write_text('{"laws":' + json.dumps(laws, ensure_ascii=False, separators=(",", ":")) + ',\n"items":[\n' + rows + "\n]}\n")
+        print(f"wrote {out}/index.html ({len(page.encode()) // 1024} KB) and data.json ({(out / 'data.json').stat().st_size // 1024} KB)")
+        return
     OUT.write_text(page)
     print(f"wrote {OUT.relative_to(ROOT)} ({n} items, data {len(raw) // 1024} KB -> {len(blob) // 1024} KB, page {len(page.encode()) // 1024} KB)")
 
@@ -410,6 +431,7 @@ def main():
 TEMPLATE = r"""<!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>現行法令に残る条文の不整合 4,239 件 (期間 4 まで)</title>
+{{META}}
 <style>
 :root{
   color-scheme:light;
@@ -805,10 +827,10 @@ footer a{color:inherit}
   </ul>
 </section>
 </main>
-<footer>jp-law-lean ・ 結果の詳細は <a href="../docs/FULL.md">docs/FULL.md</a>・<a href="../docs/LEAN4.md">docs/LEAN4.md</a>・分類は <a href="../docs/TAXONOMY.md">docs/TAXONOMY.md</a> ・ <a href="https://github.com/team-mirai/jp-law-lean">GitHub</a> ・ AGPL-3.0</footer>
+<footer>jp-law-lean ・ 結果の詳細は <a href="{{LINK}}docs/FULL.md">docs/FULL.md</a>・<a href="{{LINK}}docs/LEAN4.md">docs/LEAN4.md</a>・分類は <a href="{{LINK}}docs/TAXONOMY.md">docs/TAXONOMY.md</a> ・ <a href="https://github.com/team-mirai/jp-law-lean">GitHub</a> ・ AGPL-3.0</footer>
 <div id="tip" role="tooltip"></div>
 
-<script type="application/octet-stream" id="blob">{{BLOB}}</script>
+{{DATA_TAG}}
 <script>
 (() => {
   const FAM = {{FAMJS}};
@@ -838,13 +860,28 @@ footer a{color:inherit}
   let DATA = null, LAWS = null, list = [], shownN = 0;
   const $ = id => document.getElementById(id);
 
+  async function readData() {
+    const el = $('blob');
+    if (el) {
+      const bin = Uint8Array.from(atob(el.textContent.trim()), c => c.charCodeAt(0));
+      if (!('DecompressionStream' in window)) throw new Error('このブラウザは DecompressionStream に対応していません');
+      return new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    }
+    const res = await fetch('data.json');
+    if (!res.ok || !res.body) throw new Error('data.json を読めませんでした (' + res.status + ')');
+    const reader = res.body.getReader(), chunks = [];
+    let got = 0;
+    for (;;) {
+      const {done, value} = await reader.read();
+      if (done) break;
+      chunks.push(value); got += value.length;
+      $('items').innerHTML = `<p class="loading">データを読み込んでいます… ${(got / 1048576).toFixed(1)} MB</p>`;
+    }
+    return new Blob(chunks).text();
+  }
+
   async function load() {
-    const b64 = $('blob').textContent.trim();
-    const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
-    if (!('DecompressionStream' in window)) throw new Error('このブラウザは DecompressionStream に対応していません');
-    const stream = new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'));
-    const txt = await new Response(stream).text();
-    const p = JSON.parse(txt);
+    const p = JSON.parse(await readData());
     LAWS = p.laws;
     DATA = p.items.map((it, n) => {
       it.n = n;
@@ -975,4 +1012,4 @@ footer a{color:inherit}
 """
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--artifact" else None)

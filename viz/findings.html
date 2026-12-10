@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>現行法令に残る条文の不整合 4,239 件 (期間 4 まで)</title>
+
 <style>
 :root{
   color-scheme:light;
@@ -496,13 +497,28 @@ footer a{color:inherit}
   let DATA = null, LAWS = null, list = [], shownN = 0;
   const $ = id => document.getElementById(id);
 
+  async function readData() {
+    const el = $('blob');
+    if (el) {
+      const bin = Uint8Array.from(atob(el.textContent.trim()), c => c.charCodeAt(0));
+      if (!('DecompressionStream' in window)) throw new Error('このブラウザは DecompressionStream に対応していません');
+      return new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    }
+    const res = await fetch('data.json');
+    if (!res.ok || !res.body) throw new Error('data.json を読めませんでした (' + res.status + ')');
+    const reader = res.body.getReader(), chunks = [];
+    let got = 0;
+    for (;;) {
+      const {done, value} = await reader.read();
+      if (done) break;
+      chunks.push(value); got += value.length;
+      $('items').innerHTML = `<p class="loading">データを読み込んでいます… ${(got / 1048576).toFixed(1)} MB</p>`;
+    }
+    return new Blob(chunks).text();
+  }
+
   async function load() {
-    const b64 = $('blob').textContent.trim();
-    const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
-    if (!('DecompressionStream' in window)) throw new Error('このブラウザは DecompressionStream に対応していません');
-    const stream = new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'));
-    const txt = await new Response(stream).text();
-    const p = JSON.parse(txt);
+    const p = JSON.parse(await readData());
     LAWS = p.laws;
     DATA = p.items.map((it, n) => {
       it.n = n;
